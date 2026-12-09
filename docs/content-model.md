@@ -93,5 +93,20 @@ Mapped from the Elementor widgets found on the current site and the Phase 2 list
 ## 4. SEO fields (`seo_meta`, on every routable model)
 meta_title, meta_description, canonical (default = self), robots (index/noindex, follow/nofollow), og_title, og_description, og_image, twitter_title/description/image, schema_type (auto: Organization, WebSite, BreadcrumbList, Article, FAQPage, Service, QAPage), custom_jsonld, breadcrumb_title, exclude_from_sitemap. Imported 1:1 from the crawl (Yoast output), so the titles and descriptions on day one are identical to today's.
 
-## 5. Decisions needed
+## 5. Media: storage and URLs (new paths; old server is wiped at launch)
+The old `/wp-content/uploads/...` paths are not reused. At launch the old server is removed completely, so every image gets a new, clean path and all content is rewritten to it during import (Phase 4).
+
+| Item | Scheme |
+|---|---|
+| Public URL | `/media/{yyyy}/{mm}/{descriptive-slug}-{hash6}.{ext}`, e.g. `/media/2026/12/shopify-store-design-trends-3fa9c1.avif` |
+| Filename | slug of the alt text/title (SEO-friendly), not camera names like `IMG_0393-scaled`. A short content hash keeps URLs unique and cache-safe |
+| Variants | generated on upload: AVIF + WebP at 320/640/960/1280/1920 px wide (never upscaled) + original. `-{width}w` suffix |
+| Storage | Laravel `public` disk on the VPS (S3-compatible storage possible later without changing URLs) |
+| Delivery | served by nginx directly, `Cache-Control: public, max-age=31536000, immutable`; Next.js `<Image>` with a custom loader picks the right variant (no paid image service) |
+| Required data | alt text (required), title, caption, width/height, focal point, `legacy_url` (old URL, used only by the importer to rewrite content) |
+| Old paths | `/wp-content/*`, `/wp-admin/*`, `/wp-json/*`, `/wp-login.php`, `/xmlrpc.php` return **410 Gone** after launch (also blocks WordPress exploit scanners cheaply) |
+
+Media set to import: the 1,706 files used by kept content (`scripts/output/media/manifest.json`); unused files were deleted on owner request.
+
+## 6. Decisions needed
 See "Open questions" in the Phase 1 summary (web stories, portfolio-new URLs, test pages, CF7 vs HubSpot forms, tracking clean-up).

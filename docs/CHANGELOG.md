@@ -34,3 +34,8 @@
 - Contact email: info@silverwebbuzz.com, managed in admin settings.
 - `/case-study/fake-id-de/`: skipped (not migrated).
 - Reference research: structural crawl of avyanco.com and virtuzone.com (layout/IA only, no text or images reused).
+
+### Content and media scope (owner, 2026-12-09)
+- Keep all 100 blog posts and 32 Q&A; remove all 14 landing pages (410). Final plan: 300 kept URLs, 86 removed (`docs/content-plan.csv`).
+- Media pruned to the 1,706 files used by kept content (489 MB). 1,728 unused files and the 2.4 GB uploads backup deleted on owner request. Search Console export kept in `scripts/input/gsc/`.
+- New media URL scheme `/media/{yyyy}/{mm}/{slug}-{hash}.{ext}` with AVIF/WebP variants; the old `/wp-content/*` and other WP paths return 410 after launch (old server wiped).
