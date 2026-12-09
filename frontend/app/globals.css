@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+/*
+ * Silver WebBuzz design tokens.
+ * Source: visual language of silverwebbuzz.com/portfolio/ (extracted 2026-12-09, see docs/design-system.md).
+ */
+@theme {
+  /* Ink (navy) scale: text and dark surfaces */
+  --color-ink-950: #081120;
+  --color-ink-900: #0b1628;
+  --color-ink-850: #0e1726;
+  --color-ink-700: #26324a;
+  --color-ink-600: #46526a;
+  --color-ink-500: #5f6b80; /* muted text: darkened from #6d788c to pass 4.5:1 on #f5f7fa */
+  --color-ink-400: #7f8ca3;
+  --color-ink-300: #a3aec2;
+  --color-ink-200: #c3ccdb;
+  --color-ink-100: #e3e7ee;
+
+  /* Surfaces and lines */
+  --color-surface: #ffffff;
+  --color-surface-muted: #f5f7fa;
+  --color-surface-subtle: #f1f3f7;
+  --color-line: #e3e7ee;
+  --color-line-strong: #d3d9e2;
+
+  /* Brand blue: actions, links, eyebrows */
+  --color-brand-50: #ebf1fd;
+  --color-brand-100: #d6e2fb;
+  --color-brand-300: #8daefa;
+  --color-brand-400: #6b93f0;
+  --color-brand-500: #3f6fe0;
+  --color-brand-600: #2f62d8;
+  --color-brand-700: #2450b8;
+  --color-brand-800: #1d4093;
+
+  /* Logo colours: used sparingly for accents only */
+  --color-logo-red: #ef1b28;
+  --color-logo-orange: #fe6726;
+
+  /* Feedback */
+  --color-success-600: #15803d;
+  --color-danger-600: #b91c1c;
+
+  /* Typography */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: var(--font-inter-tight), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --text-eyebrow: 0.8125rem;
+  --text-eyebrow--line-height: 1.6;
+  --text-eyebrow--letter-spacing: 0.14em;
+  --text-display: clamp(2.5rem, 1.6rem + 3.6vw, 4rem);
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.028em;
+  --text-h2: clamp(2rem, 1.45rem + 2.2vw, 3.25rem);
+  --text-h2--line-height: 1.08;
+  --text-h2--letter-spacing: -0.025em;
+  --text-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem);
+  --text-h3--line-height: 1.25;
+  --text-h3--letter-spacing: -0.02em;
+  --text-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  --text-lead--line-height: 1.6;
+
+  /* Shape */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+  --radius-2xl: 18px;
+
+  --shadow-card: 0 2px 6px 0 rgb(11 22 40 / 0.05), 0 32px 64px -36px rgb(11 22 40 / 0.4);
+  --shadow-lift: 0 24px 40px -16px rgb(11 22 40 / 0.5);
+  --shadow-shot: 0 30px 60px -20px rgb(0 0 0 / 0.6);
+  --shadow-focus: 0 0 0 3px rgb(47 98 216 / 0.35);
+
+  /* Layout */
+  --container-site: 77.5rem; /* 1240px */
+  --container-prose: 48.75rem; /* 780px */
+  --spacing-section: clamp(4.5rem, 3rem + 6vw, 8.5rem); /* 72px → 136px */
+
+  --animate-fade-up: fade-up 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-surface font-sans text-[0.9375rem] leading-relaxed text-ink-850 antialiased md:text-base;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-ink-850 font-semibold text-balance;
+  }
+  p { @apply text-pretty; }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-600);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  ::selection { background: var(--color-brand-100); color: var(--color-ink-900); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Rich text coming from the CMS (sanitised server-side). */
+  .prose-swb {
+    @apply max-w-(--container-prose) text-ink-700;
+  }
+  .prose-swb > * + * { @apply mt-5; }
+  .prose-swb h2 { @apply mt-12 text-[1.75rem] leading-tight tracking-[-0.02em] md:text-[2rem]; }
+  .prose-swb h3 { @apply mt-10 text-h3; }
+  .prose-swb h4 { @apply mt-8 text-lg; }
+  .prose-swb a { @apply font-medium text-brand-600 underline decoration-brand-300 underline-offset-4 hover:decoration-brand-600; }
+  .prose-swb ul { @apply list-disc space-y-2 pl-5 marker:text-brand-600; }
+  .prose-swb ol { @apply list-decimal space-y-2 pl-5 marker:text-ink-500; }
+  .prose-swb blockquote { @apply border-l-2 border-brand-600 pl-5 text-lg text-ink-850; }
+  .prose-swb img { @apply rounded-lg border border-line; }
+  .prose-swb code { @apply rounded bg-surface-subtle px-1.5 py-0.5 font-mono text-[0.875em] text-ink-850; }
+  .prose-swb pre { @apply overflow-x-auto rounded-lg bg-ink-900 p-5 text-sm text-ink-100; }
+  .prose-swb pre code { @apply bg-transparent p-0 text-inherit; }
+  .prose-swb table { @apply w-full border-collapse text-sm; }
+  .prose-swb th, .prose-swb td { @apply border-b border-line px-3 py-2.5 text-left align-top; }
+  .prose-swb th { @apply font-semibold text-ink-850; }
+}
+
+@layer base {
+  /* Dark sections: white focus ring so keyboard focus stays visible (WCAG 2.4.7 / 1.4.11). */
+  .dark-tone :is(h1, h2, h3, h4) { color: #fff; }
+  .dark-tone :focus-visible { outline-color: #fff; }
+  .dark-tone ::selection { background: var(--color-brand-600); color: #fff; }
+}

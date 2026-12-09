@@ -17,5 +17,9 @@
     "robots-parser": "^3.1.2",
     "turndown": "^7.2.5",
     "turndown-plugin-gfm": "^1.0.2"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "lighthouse": "^13.7.0"
   }
 }

@@ -1,0 +1,49 @@
+import type { IconName } from '@/lib/types';
+
+/** Inline SVG icons (no icon-font or library download). Decorative by default. */
+const paths: Record<IconName, string> = {
+  'arrow-right': 'M5 12h14m-6-6 6 6-6 6',
+  'arrow-up-right': 'M7 17 17 7M8 7h9v9',
+  check: 'm5 12.5 4.5 4.5L19 7.5',
+  plus: 'M12 5v14M5 12h14',
+  menu: 'M4 7h16M4 12h16M4 17h16',
+  close: 'm6 6 12 12M18 6 6 18',
+  'chevron-down': 'm6 9 6 6 6-6',
+  phone: 'M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5l1.5-2 4 1.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z',
+  mail: 'M4 6h16v12H4zM4 7l8 6 8-6',
+  whatsapp: 'M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Zm-3 5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c0 .2 0 .4-.1.5l-.5.6c-.1.2-.2.3 0 .6a6.6 6.6 0 0 0 3.2 2.8c.3.1.4 0 .6-.1l.7-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.4.4 0 .6-.3 1.6-1.4 2-.9.4-2 .4-4.2-.6a9.4 9.4 0 0 1-4.3-4.6c-.6-1.4-.4-2.6.3-3.4Z',
+  star: 'm12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9Z',
+  calculator: 'M6 3h12v18H6zM9 7h6M9 11h.01M12 11h.01M15 11h.01M9 14.5h.01M12 14.5h.01M15 14.5v3M9 18h.01M12 18h.01',
+  code: 'm8 8-4 4 4 4m8-8 4 4-4 4M13.5 5l-3 14',
+  cart: 'M3.5 4h2l2.2 11h10.6l1.9-7.5H7M10 20h.01M17 20h.01',
+  mobile: 'M7.5 3h9v18h-9zM11 18h2',
+  spark: 'M12 3v4m0 10v4M3 12h4m10 0h4M6 6l2.5 2.5m7 7L18 18M6 18l2.5-2.5m7-7L18 6',
+  chart: 'M4 20V10m6 10V4m6 16v-7m4 7H3',
+  shield: 'M12 3 5 6v5.5c0 4.4 3 8 7 9.5 4-1.5 7-5.1 7-9.5V6Zm-3 9 2 2 4-4',
+  globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z',
+  layers: 'm12 4 9 4.5-9 4.5-9-4.5Zm-9 9 9 4.5 9-4.5',
+  workflow: 'M4 5h6v5H4zM14 14h6v5h-6zM7 10v4a2 2 0 0 0 2 2h5M17 14v-4a2 2 0 0 0-2-2h-5',
+  building: 'M4 21V6l8-3v18M12 9h8v12M8 8h.01M8 12h.01M8 16h.01M16 13h.01M16 17h.01M3 21h18',
+};
+
+type Props = { name: IconName; className?: string; title?: string; strokeWidth?: number };
+
+export function Icon({ name, className = 'size-5', title, strokeWidth = 1.75 }: Props) {
+  const filled = name === 'whatsapp' || name === 'star';
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className={className}
+      fill={filled ? 'currentColor' : 'none'}
+      stroke={filled ? 'none' : 'currentColor'}
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden={title ? undefined : true}
+      role={title ? 'img' : undefined}
+    >
+      {title ? <title>{title}</title> : null}
+      <path d={paths[name]} />
+    </svg>
+  );
+}

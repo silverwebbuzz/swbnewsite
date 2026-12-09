@@ -1,0 +1,271 @@
+/**
+ * Content types shared by the block renderer and the CMS API (Phase 3).
+ * The Laravel API returns pages as ordered `blocks`, each `{ id, type, data, settings }`.
+ */
+
+export type ImageRef = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+};
+
+export type Cta = {
+  label: string;
+  href: string;
+  variant?: 'primary' | 'secondary' | 'ghost' | 'light' | 'outline-light';
+  external?: boolean;
+};
+
+export type Tone = 'light' | 'muted' | 'dark';
+
+export type BlockSettings = {
+  tone?: Tone;
+  /** Small label above the heading, e.g. "Our services". */
+  eyebrow?: string;
+  /** Show a running section number ("03") before the eyebrow. */
+  numbered?: boolean;
+  /** HTML id for in-page links. */
+  anchor?: string;
+};
+
+type Block<T extends string, D> = { id: string; type: T; data: D; settings?: BlockSettings };
+
+export type HeroBlock = Block<'hero', {
+  title: string;
+  lead?: string;
+  ctas?: Cta[];
+  stats?: { value: string; label: string }[];
+  /** "showcase" = tilted project screenshots, "image" = single image, none = text only. */
+  media?: { kind: 'showcase'; images: ImageRef[] } | { kind: 'image'; image: ImageRef };
+  breadcrumbs?: { label: string; href?: string }[];
+  note?: string;
+}>;
+
+export type LogoStripBlock = Block<'logoStrip', {
+  title?: string;
+  items: { name: string; image?: ImageRef }[];
+}>;
+
+export type ServiceGridBlock = Block<'serviceGrid', {
+  title: string;
+  intro?: string;
+  variant?: 'cards' | 'lists' | 'feature';
+  columns?: 2 | 3 | 4;
+  items: {
+    title: string;
+    text?: string;
+    href?: string;
+    icon?: IconName;
+    links?: { label: string; href: string }[];
+    badge?: string;
+    ctas?: Cta[];
+  }[];
+}>;
+
+export type StepsBlock = Block<'steps', {
+  title: string;
+  intro?: string;
+  steps: { title: string; text: string }[];
+}>;
+
+export type StatsBlock = Block<'stats', {
+  title?: string;
+  intro?: string;
+  variant?: 'row' | 'table';
+  items: { value: string; label: string }[];
+}>;
+
+export type ComparisonTableBlock = Block<'comparisonTable', {
+  title: string;
+  intro?: string;
+  columns: string[];
+  highlightColumn?: number;
+  rows: { label: string; values: (string | boolean)[] }[];
+  note?: string;
+}>;
+
+export type PricingCardsBlock = Block<'pricingCards', {
+  title: string;
+  intro?: string;
+  currency?: string;
+  plans: {
+    name: string;
+    price?: string;
+    period?: string;
+    description?: string;
+    features: string[];
+    cta: Cta;
+    featured?: boolean;
+  }[];
+  /** ISO date the prices were published; rendered as "Prices as published on …". */
+  publishedOn?: string;
+  disclaimer?: string;
+}>;
+
+export type TestimonialsBlock = Block<'testimonials', {
+  title: string;
+  items: { quote: string; name: string; role?: string; company?: string; rating?: number }[];
+}>;
+
+export type FaqBlock = Block<'faq', {
+  title: string;
+  intro?: string;
+  items: { question: string; answer: string }[];
+}>;
+
+export type CtaBannerBlock = Block<'ctaBanner', {
+  title: string;
+  text?: string;
+  ctas: Cta[];
+}>;
+
+export type RichTextBlock = Block<'richText', {
+  title?: string;
+  /** Sanitised HTML from the CMS. */
+  html: string;
+}>;
+
+export type ImageTextBlock = Block<'imageText', {
+  title: string;
+  body: string[];
+  bullets?: string[];
+  image: ImageRef;
+  imageSide?: 'left' | 'right';
+  ctas?: Cta[];
+}>;
+
+export type GalleryBlock = Block<'gallery', {
+  title?: string;
+  images: (ImageRef & { caption?: string })[];
+}>;
+
+export type PortfolioGridBlock = Block<'portfolioGrid', {
+  title: string;
+  intro?: string;
+  items: {
+    name: string;
+    category: string;
+    domain?: string;
+    href?: string;
+    desktop: ImageRef;
+    mobile?: ImageRef;
+  }[];
+  cta?: Cta;
+}>;
+
+export type BlogListBlock = Block<'blogList', {
+  title: string;
+  intro?: string;
+  posts: { title: string; href: string; excerpt: string; date: string; category: string; readingMinutes?: number }[];
+  cta?: Cta;
+}>;
+
+export type FormField = {
+  name: string;
+  label: string;
+  type: 'text' | 'email' | 'tel' | 'select' | 'textarea' | 'number';
+  required?: boolean;
+  placeholder?: string;
+  options?: string[];
+  autoComplete?: string;
+  half?: boolean;
+};
+
+export type ContactFormBlock = Block<'contactForm', {
+  title: string;
+  intro?: string;
+  /** Which CMS form definition this posts to (Phase 3). */
+  formKey: string;
+  fields: FormField[];
+  submitLabel: string;
+  consent?: string;
+  aside?: { label: string; value: string; href?: string }[];
+}>;
+
+export type CalculatorBlock = Block<'calculator', {
+  title: string;
+  intro?: string;
+  note?: string;
+}>;
+
+export type PageBlock =
+  | HeroBlock
+  | LogoStripBlock
+  | ServiceGridBlock
+  | StepsBlock
+  | StatsBlock
+  | ComparisonTableBlock
+  | PricingCardsBlock
+  | TestimonialsBlock
+  | FaqBlock
+  | CtaBannerBlock
+  | RichTextBlock
+  | ImageTextBlock
+  | GalleryBlock
+  | PortfolioGridBlock
+  | BlogListBlock
+  | ContactFormBlock
+  | CalculatorBlock;
+
+export type Seo = {
+  title: string;
+  description: string;
+  canonical?: string;
+  robots?: { index: boolean; follow: boolean };
+  ogImage?: ImageRef;
+};
+
+export type Page = {
+  path: string;
+  title: string;
+  seo: Seo;
+  blocks: PageBlock[];
+  updatedAt?: string;
+};
+
+export type MenuItem = {
+  label: string;
+  href: string;
+  description?: string;
+  groups?: { title: string; links: { label: string; href: string; description?: string }[] }[];
+  featured?: { title: string; text: string; href: string; cta: string };
+};
+
+export type SiteSettings = {
+  name: string;
+  legalName: string;
+  url: string;
+  logo: { src: string; width: number; height: number; alt: string };
+  email: string;
+  phones: { label: string; value: string; href: string }[];
+  whatsapp?: string;
+  address: string;
+  social: { label: string; href: string }[];
+  disclaimer: string;
+  primaryCta: Cta;
+};
+
+export type IconName =
+  | 'arrow-right'
+  | 'arrow-up-right'
+  | 'check'
+  | 'plus'
+  | 'menu'
+  | 'close'
+  | 'chevron-down'
+  | 'phone'
+  | 'mail'
+  | 'whatsapp'
+  | 'star'
+  | 'calculator'
+  | 'code'
+  | 'cart'
+  | 'mobile'
+  | 'spark'
+  | 'chart'
+  | 'shield'
+  | 'globe'
+  | 'layers'
+  | 'workflow'
+  | 'building';

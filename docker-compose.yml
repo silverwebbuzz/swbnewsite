@@ -1,5 +1,5 @@
 # Local development stack for silverwebbuzz.test
-#   Site + admin : http://silverwebbuzz.test:8090   (admin at /swbadmin)
+#   Site + admin : http://silverwebbuzz.test:8090   (Next.js site; admin at /swbadmin)
 #   Mailpit      : http://localhost:8026
 #   MySQL        : 127.0.0.1:3307
 name: swb
@@ -39,6 +39,20 @@ services:
     depends_on: [php]
     restart: unless-stopped
 
+  # Next.js public site (dev server with hot reload). node_modules and .next live in volumes so
+  # Linux-native packages never mix with the macOS ones in ./frontend.
+  frontend:
+    image: node:24-alpine
+    working_dir: /app
+    command: sh -c "npm install --no-audit --no-fund && npm run dev -- -H 0.0.0.0 -p 3000"
+    environment:
+      NEXT_TELEMETRY_DISABLED: "1"
+    volumes:
+      - ./frontend:/app
+      - frontend-node-modules:/app/node_modules
+      - frontend-next:/app/.next
+    restart: unless-stopped
+
   mysql:
     image: mysql:8.4
     environment:
@@ -69,3 +83,5 @@ services:
 volumes:
   mysql-data:
   redis-data:
+  frontend-node-modules:
+  frontend-next:
