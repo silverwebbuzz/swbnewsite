@@ -20,3 +20,7 @@ vendor/
 # Owner-supplied WordPress uploads backup (large, kept on disk only)
 /scripts/input/
 /scripts/output/reference/*/shots/
+
+# QA run output (Lighthouse JSON etc.)
+/scripts/qa/reports/
+/frontend/cache/

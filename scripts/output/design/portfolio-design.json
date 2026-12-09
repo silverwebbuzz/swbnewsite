@@ -1,0 +1,2803 @@
+{
+  "url": "https://www.silverwebbuzz.com/portfolio/",
+  "extractedAt": "2026-12-09T13:37:05.811Z",
+  "desktop": {
+    "title": "Silver Webbuzz Pvt Ltd: Company Portfolio",
+    "textColors": [
+      [
+        "rgb(14, 23, 38)",
+        80
+      ],
+      [
+        "rgb(109, 120, 140)",
+        73
+      ],
+      [
+        "rgb(38, 50, 74)",
+        47
+      ],
+      [
+        "rgb(255, 255, 255)",
+        30
+      ],
+      [
+        "rgb(47, 98, 216)",
+        25
+      ],
+      [
+        "rgb(127, 140, 163)",
+        12
+      ],
+      [
+        "rgb(70, 82, 106)",
+        12
+      ],
+      [
+        "rgb(163, 174, 194)",
+        12
+      ],
+      [
+        "rgb(195, 204, 219)",
+        8
+      ],
+      [
+        "rgb(179, 190, 208)",
+        5
+      ],
+      [
+        "rgb(141, 174, 250)",
+        3
+      ],
+      [
+        "rgb(11, 22, 40)",
+        2
+      ]
+    ],
+    "bgColorsByArea": [
+      [
+        "rgb(245, 247, 250)",
+        5349
+      ],
+      [
+        "rgb(255, 255, 255)",
+        4027
+      ],
+      [
+        "rgb(11, 22, 40)",
+        2775
+      ],
+      [
+        "rgb(8, 17, 32)",
+        1296
+      ],
+      [
+        "rgb(14, 23, 38)",
+        455
+      ],
+      [
+        "rgb(227, 231, 238)",
+        307
+      ],
+      [
+        "rgb(241, 243, 247)",
+        256
+      ],
+      [
+        "rgb(235, 241, 253)",
+        17
+      ],
+      [
+        "rgb(47, 98, 216)",
+        6
+      ],
+      [
+        "rgb(211, 217, 226)",
+        0
+      ]
+    ],
+    "gradients": [
+      [
+        "radial-gradient(1000px 640px at 88% 18%, rgba(47, 98, 216, 0.28), rgba(0, 0, 0, 0) 62%), none",
+        1
+      ]
+    ],
+    "borderColors": [
+      [
+        "rgb(227, 231, 238)",
+        43
+      ],
+      [
+        "rgb(221, 226, 234)",
+        16
+      ],
+      [
+        "rgb(14, 23, 38)",
+        5
+      ],
+      [
+        "rgba(0, 0, 0, 0)",
+        4
+      ],
+      [
+        "rgba(255, 255, 255, 0.12)",
+        3
+      ],
+      [
+        "rgba(255, 255, 255, 0.28)",
+        2
+      ]
+    ],
+    "fonts": [
+      [
+        "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        228
+      ],
+      [
+        "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        81
+      ]
+    ],
+    "fontSizes": [
+      [
+        "15px/400",
+        71
+      ],
+      [
+        "20px/600",
+        29
+      ],
+      [
+        "12px/600",
+        28
+      ],
+      [
+        "14px/500",
+        24
+      ],
+      [
+        "17px/600",
+        22
+      ],
+      [
+        "14px/400",
+        20
+      ],
+      [
+        "11px/400",
+        16
+      ],
+      [
+        "13px/600",
+        15
+      ],
+      [
+        "14.5px/400",
+        15
+      ],
+      [
+        "16px/400",
+        9
+      ],
+      [
+        "18px/400",
+        9
+      ],
+      [
+        "15px/600",
+        8
+      ],
+      [
+        "51.84px/600",
+        8
+      ],
+      [
+        "13px/400",
+        7
+      ],
+      [
+        "19px/600",
+        6
+      ],
+      [
+        "22px/600",
+        5
+      ],
+      [
+        "42px/600",
+        4
+      ],
+      [
+        "26px/600",
+        4
+      ],
+      [
+        "15.5px/400",
+        4
+      ],
+      [
+        "14px/600",
+        1
+      ]
+    ],
+    "radii": [
+      [
+        "50%",
+        48
+      ],
+      [
+        "14px",
+        21
+      ],
+      [
+        "12px",
+        16
+      ],
+      [
+        "6px",
+        16
+      ],
+      [
+        "18px",
+        16
+      ],
+      [
+        "8px",
+        10
+      ],
+      [
+        "999px",
+        10
+      ]
+    ],
+    "shadows": [
+      [
+        "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        16
+      ],
+      [
+        "rgba(11, 22, 40, 0.5) 0px 24px 40px -16px",
+        16
+      ],
+      [
+        "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        9
+      ]
+    ],
+    "containers": [
+      [
+        "1240px",
+        13
+      ],
+      [
+        "780px",
+        2
+      ],
+      [
+        "660px",
+        1
+      ],
+      [
+        "820px",
+        1
+      ]
+    ],
+    "sectionPad": [
+      [
+        "136px/136px",
+        6
+      ],
+      [
+        "0px/0px",
+        5
+      ],
+      [
+        "136px/0px",
+        2
+      ],
+      [
+        "72px/136px",
+        2
+      ],
+      [
+        "136px/48px",
+        1
+      ]
+    ],
+    "gaps": [
+      [
+        "16px",
+        43
+      ],
+      [
+        "6px",
+        38
+      ],
+      [
+        "12px",
+        17
+      ],
+      [
+        "8px",
+        6
+      ],
+      [
+        "18px",
+        4
+      ],
+      [
+        "10px",
+        4
+      ],
+      [
+        "72px 40px",
+        4
+      ],
+      [
+        "20px",
+        3
+      ],
+      [
+        "64px",
+        3
+      ],
+      [
+        "24px",
+        2
+      ]
+    ],
+    "headings": {
+      "h1": [
+        {
+          "tag": "h1",
+          "cls": "",
+          "text": "Web development and ecommerce partner for brands, ",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "64px",
+          "weight": "600",
+          "lh": "67.2px",
+          "ls": "-1.792px",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        }
+      ],
+      "h2": [
+        {
+          "tag": "h2",
+          "cls": "",
+          "text": "An experienced development team you can rely on.",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "51.84px",
+          "weight": "600",
+          "lh": "55.9872px",
+          "ls": "-1.296px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        },
+        {
+          "tag": "h2",
+          "cls": "",
+          "text": "Specialists in the platforms brands rely on.",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "51.84px",
+          "weight": "600",
+          "lh": "55.9872px",
+          "ls": "-1.296px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        },
+        {
+          "tag": "h2",
+          "cls": "",
+          "text": "End-to-end development services.",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "51.84px",
+          "weight": "600",
+          "lh": "55.9872px",
+          "ls": "-1.296px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        },
+        {
+          "tag": "h2",
+          "cls": "",
+          "text": "Selected WordPress projects.",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "51.84px",
+          "weight": "600",
+          "lh": "55.9872px",
+          "ls": "-1.296px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        }
+      ],
+      "h3": [
+        {
+          "tag": "h3",
+          "cls": "mini-title",
+          "text": "WHO WE WORK WITH",
+          "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "13px",
+          "weight": "600",
+          "lh": "21.45px",
+          "ls": "1.82px",
+          "color": "rgb(109, 120, 140)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(109, 120, 140)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "uppercase"
+        },
+        {
+          "tag": "h3",
+          "cls": "",
+          "text": "WordPress",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "26px",
+          "weight": "600",
+          "lh": "42.9px",
+          "ls": "-0.65px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        },
+        {
+          "tag": "h3",
+          "cls": "",
+          "text": "Shopify",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "26px",
+          "weight": "600",
+          "lh": "42.9px",
+          "ls": "-0.65px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        },
+        {
+          "tag": "h3",
+          "cls": "",
+          "text": "Shopify Plus",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "26px",
+          "weight": "600",
+          "lh": "42.9px",
+          "ls": "-0.65px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        }
+      ],
+      "h4": [],
+      "h5": [],
+      "h6": []
+    },
+    "buttons": [
+      {
+        "tag": "a",
+        "cls": "btn btn--primary btn--sm",
+        "text": "Download PDF",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "14px",
+        "weight": "600",
+        "lh": "14px",
+        "ls": "normal",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(47, 98, 216)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "padding": "10px 16px",
+        "transform": "none"
+      },
+      {
+        "tag": "a",
+        "cls": "btn btn--light",
+        "text": "View our work",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "15px",
+        "weight": "600",
+        "lh": "15px",
+        "ls": "normal",
+        "color": "rgb(11, 22, 40)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "padding": "14px 22px",
+        "transform": "none"
+      },
+      {
+        "tag": "a",
+        "cls": "btn btn--ghost-light",
+        "text": "Download portfolio (PDF)",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "15px",
+        "weight": "600",
+        "lh": "15px",
+        "ls": "normal",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(255, 255, 255, 0.28)",
+        "shadow": "none",
+        "padding": "14px 22px",
+        "transform": "none"
+      },
+      {
+        "tag": "a",
+        "cls": "btn btn--light",
+        "text": "Email info@silverwebbuzz.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "15px",
+        "weight": "600",
+        "lh": "15px",
+        "ls": "normal",
+        "color": "rgb(11, 22, 40)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "padding": "14px 22px",
+        "transform": "none"
+      },
+      {
+        "tag": "a",
+        "cls": "btn btn--ghost-light no-print",
+        "text": "Download portfolio (PDF)",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "15px",
+        "weight": "600",
+        "lh": "15px",
+        "ls": "normal",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(255, 255, 255, 0.28)",
+        "shadow": "none",
+        "padding": "14px 22px",
+        "transform": "none"
+      },
+      {
+        "tag": "button",
+        "cls": "btn btn--text-light no-print",
+        "text": "Print",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "15px",
+        "weight": "600",
+        "lh": "15px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "padding": "14px 12px",
+        "transform": "none"
+      }
+    ],
+    "cards": [
+      {
+        "tag": "img",
+        "cls": "",
+        "text": "",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "8px",
+        "border": "0px none rgb(179, 190, 208)",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 331,
+        "h": 236
+      },
+      {
+        "tag": "img",
+        "cls": "",
+        "text": "",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "8px",
+        "border": "0px none rgb(179, 190, 208)",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 331,
+        "h": 236
+      },
+      {
+        "tag": "img",
+        "cls": "",
+        "text": "",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "8px",
+        "border": "0px none rgb(179, 190, 208)",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 331,
+        "h": 236
+      },
+      {
+        "tag": "img",
+        "cls": "",
+        "text": "",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "8px",
+        "border": "0px none rgb(179, 190, 208)",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 331,
+        "h": 236
+      },
+      {
+        "tag": "img",
+        "cls": "",
+        "text": "",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "8px",
+        "border": "0px none rgb(179, 190, 208)",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 331,
+        "h": 236
+      },
+      {
+        "tag": "img",
+        "cls": "",
+        "text": "",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "8px",
+        "border": "0px none rgb(179, 190, 208)",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 331,
+        "h": 236
+      },
+      {
+        "tag": "img",
+        "cls": "",
+        "text": "",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "8px",
+        "border": "0px none rgb(179, 190, 208)",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 331,
+        "h": 236
+      },
+      {
+        "tag": "img",
+        "cls": "",
+        "text": "",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "8px",
+        "border": "0px none rgb(179, 190, 208)",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 331,
+        "h": 236
+      },
+      {
+        "tag": "img",
+        "cls": "",
+        "text": "",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "8px",
+        "border": "0px none rgb(179, 190, 208)",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 331,
+        "h": 236
+      },
+      {
+        "tag": "article",
+        "cls": "pillar reveal is-in",
+        "text": "8+ years · 100+ websites\nWordPress\n\nCustom themes,",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "14px",
+        "border": "1px solid rgb(227, 231, 238)",
+        "shadow": "none",
+        "padding": "32px 28px",
+        "transform": "none",
+        "w": 271,
+        "h": 541
+      },
+      {
+        "tag": "article",
+        "cls": "pillar reveal is-in",
+        "text": "8+ years\nShopify\n\nStore builds, theme customizatio",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "14px",
+        "border": "1px solid rgb(227, 231, 238)",
+        "shadow": "none",
+        "padding": "32px 28px",
+        "transform": "none",
+        "w": 271,
+        "h": 541
+      },
+      {
+        "tag": "article",
+        "cls": "pillar reveal is-in",
+        "text": "Enterprise ecommerce\nShopify Plus\n\nDevelopment for",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "14px",
+        "border": "1px solid rgb(227, 231, 238)",
+        "shadow": "none",
+        "padding": "32px 28px",
+        "transform": "none",
+        "w": 271,
+        "h": 541
+      },
+      {
+        "tag": "article",
+        "cls": "pillar reveal is-in",
+        "text": "PHP · Laravel · MySQL\nCustom Development\n\nWeb appl",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "14px",
+        "border": "1px solid rgb(227, 231, 238)",
+        "shadow": "none",
+        "padding": "32px 28px",
+        "transform": "none",
+        "w": 271,
+        "h": 541
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "fake-id.de",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "stalwartint.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "samhi.co.in",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "nickwatch.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "leelphone.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "zestandbark.co.uk",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "monarchstudiosla.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "ventivehospitality.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "tracki.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "faoschwarz.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "absolutevape.co.uk",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "petloc8.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 524,
+        "h": 359
+      }
+    ],
+    "images": [
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/logo-on-dark.svg",
+        "w": 115,
+        "h": 34,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "fill",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/faoschwarz-desktop.jpg",
+        "w": 331,
+        "h": 236,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/samhi-desktop.jpg",
+        "w": 331,
+        "h": 236,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/zestandbark-desktop.jpg",
+        "w": 331,
+        "h": 236,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/tracki-desktop.jpg",
+        "w": 331,
+        "h": 236,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/monarch-desktop.jpg",
+        "w": 331,
+        "h": 236,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/peteora-desktop.jpg",
+        "w": 331,
+        "h": 236,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/ventive-desktop.jpg",
+        "w": 331,
+        "h": 236,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/leelphone-desktop.jpg",
+        "w": 331,
+        "h": 236,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/stalwart-desktop.jpg",
+        "w": 331,
+        "h": 236,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/fakeid-desktop.jpg",
+        "w": 522,
+        "h": 327,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/fakeid-mobile.jpg",
+        "w": 108,
+        "h": 233,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/stalwart-desktop.jpg",
+        "w": 522,
+        "h": 327,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/stalwart-mobile.jpg",
+        "w": 108,
+        "h": 233,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/samhi-desktop.jpg",
+        "w": 522,
+        "h": 327,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/samhi-mobile.jpg",
+        "w": 108,
+        "h": 233,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/nickwatch-desktop.jpg",
+        "w": 522,
+        "h": 327,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/nickwatch-mobile.jpg",
+        "w": 108,
+        "h": 233,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/leelphone-desktop.jpg",
+        "w": 522,
+        "h": 327,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/leelphone-mobile.jpg",
+        "w": 108,
+        "h": 233,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/zestandbark-desktop.jpg",
+        "w": 522,
+        "h": 327,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/zestandbark-mobile.jpg",
+        "w": 108,
+        "h": 233,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/monarch-desktop.jpg",
+        "w": 522,
+        "h": 327,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/monarch-mobile.jpg",
+        "w": 108,
+        "h": 233,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/ventive-desktop.jpg",
+        "w": 522,
+        "h": 327,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/ventive-mobile.jpg",
+        "w": 108,
+        "h": 233,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/tracki-desktop.jpg",
+        "w": 522,
+        "h": 327,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/tracki-mobile.jpg",
+        "w": 108,
+        "h": 233,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/faoschwarz-desktop.jpg",
+        "w": 522,
+        "h": 327,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/faoschwarz-mobile.jpg",
+        "w": 108,
+        "h": 233,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      }
+    ],
+    "fontFaces": [
+      "Inter 400 700 normal",
+      "Inter Tight 500 700 normal"
+    ],
+    "cssVars": {}
+  },
+  "mobile": {
+    "title": "Silver Webbuzz Pvt Ltd: Company Portfolio",
+    "textColors": [
+      [
+        "rgb(14, 23, 38)",
+        80
+      ],
+      [
+        "rgb(109, 120, 140)",
+        73
+      ],
+      [
+        "rgb(38, 50, 74)",
+        47
+      ],
+      [
+        "rgb(255, 255, 255)",
+        29
+      ],
+      [
+        "rgb(47, 98, 216)",
+        25
+      ],
+      [
+        "rgb(127, 140, 163)",
+        12
+      ],
+      [
+        "rgb(70, 82, 106)",
+        12
+      ],
+      [
+        "rgb(163, 174, 194)",
+        12
+      ],
+      [
+        "rgb(179, 190, 208)",
+        5
+      ],
+      [
+        "rgb(141, 174, 250)",
+        3
+      ],
+      [
+        "rgb(11, 22, 40)",
+        2
+      ]
+    ],
+    "bgColorsByArea": [
+      [
+        "rgb(245, 247, 250)",
+        2327
+      ],
+      [
+        "rgb(255, 255, 255)",
+        2222
+      ],
+      [
+        "rgb(11, 22, 40)",
+        1387
+      ],
+      [
+        "rgb(8, 17, 32)",
+        404
+      ],
+      [
+        "rgb(227, 231, 238)",
+        305
+      ],
+      [
+        "rgb(14, 23, 38)",
+        183
+      ],
+      [
+        "rgb(241, 243, 247)",
+        160
+      ],
+      [
+        "rgb(235, 241, 253)",
+        17
+      ],
+      [
+        "rgb(47, 98, 216)",
+        2
+      ],
+      [
+        "rgb(211, 217, 226)",
+        0
+      ]
+    ],
+    "gradients": [
+      [
+        "radial-gradient(1000px 640px at 88% 18%, rgba(47, 98, 216, 0.28), rgba(0, 0, 0, 0) 62%), none",
+        1
+      ]
+    ],
+    "borderColors": [
+      [
+        "rgb(227, 231, 238)",
+        43
+      ],
+      [
+        "rgb(221, 226, 234)",
+        16
+      ],
+      [
+        "rgb(14, 23, 38)",
+        5
+      ],
+      [
+        "rgba(0, 0, 0, 0)",
+        4
+      ],
+      [
+        "rgba(255, 255, 255, 0.12)",
+        3
+      ],
+      [
+        "rgba(255, 255, 255, 0.28)",
+        2
+      ],
+      [
+        "rgba(255, 255, 255, 0.3)",
+        1
+      ]
+    ],
+    "fonts": [
+      [
+        "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        219
+      ],
+      [
+        "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        81
+      ]
+    ],
+    "fontSizes": [
+      [
+        "15px/400",
+        71
+      ],
+      [
+        "20px/600",
+        29
+      ],
+      [
+        "12px/600",
+        28
+      ],
+      [
+        "17px/600",
+        22
+      ],
+      [
+        "14px/400",
+        20
+      ],
+      [
+        "11px/400",
+        16
+      ],
+      [
+        "14px/500",
+        16
+      ],
+      [
+        "13px/600",
+        15
+      ],
+      [
+        "14.5px/400",
+        15
+      ],
+      [
+        "32px/600",
+        12
+      ],
+      [
+        "17px/400",
+        10
+      ],
+      [
+        "16px/400",
+        9
+      ],
+      [
+        "15px/600",
+        8
+      ],
+      [
+        "13px/400",
+        7
+      ],
+      [
+        "19px/600",
+        6
+      ],
+      [
+        "22px/600",
+        5
+      ],
+      [
+        "26px/600",
+        4
+      ],
+      [
+        "15.5px/400",
+        4
+      ],
+      [
+        "38.4px/600",
+        1
+      ],
+      [
+        "24px/600",
+        1
+      ]
+    ],
+    "radii": [
+      [
+        "50%",
+        49
+      ],
+      [
+        "14px",
+        21
+      ],
+      [
+        "12px",
+        16
+      ],
+      [
+        "6px",
+        16
+      ],
+      [
+        "18px",
+        16
+      ],
+      [
+        "8px",
+        10
+      ],
+      [
+        "999px",
+        10
+      ]
+    ],
+    "shadows": [
+      [
+        "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        16
+      ],
+      [
+        "rgba(11, 22, 40, 0.5) 0px 24px 40px -16px",
+        16
+      ],
+      [
+        "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        9
+      ]
+    ],
+    "containers": [],
+    "sectionPad": [
+      [
+        "0px/0px",
+        17
+      ],
+      [
+        "80px/80px",
+        6
+      ],
+      [
+        "80px/0px",
+        2
+      ],
+      [
+        "48px/80px",
+        2
+      ],
+      [
+        "126px/44px",
+        1
+      ],
+      [
+        "80px/48px",
+        1
+      ]
+    ],
+    "gaps": [
+      [
+        "6px",
+        38
+      ],
+      [
+        "12px",
+        17
+      ],
+      [
+        "6px 16px",
+        16
+      ],
+      [
+        "2px",
+        16
+      ],
+      [
+        "8px",
+        6
+      ],
+      [
+        "16px",
+        6
+      ],
+      [
+        "4px",
+        5
+      ],
+      [
+        "18px",
+        4
+      ],
+      [
+        "10px",
+        4
+      ],
+      [
+        "48px 40px",
+        4
+      ]
+    ],
+    "headings": {
+      "h1": [
+        {
+          "tag": "h1",
+          "cls": "",
+          "text": "Web development and ecommerce partner for brands, ",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "38.4px",
+          "weight": "600",
+          "lh": "40.32px",
+          "ls": "-1.0752px",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        }
+      ],
+      "h2": [
+        {
+          "tag": "h2",
+          "cls": "",
+          "text": "An experienced development team you can rely on.",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "32px",
+          "weight": "600",
+          "lh": "34.56px",
+          "ls": "-0.8px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        },
+        {
+          "tag": "h2",
+          "cls": "",
+          "text": "Specialists in the platforms brands rely on.",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "32px",
+          "weight": "600",
+          "lh": "34.56px",
+          "ls": "-0.8px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        },
+        {
+          "tag": "h2",
+          "cls": "",
+          "text": "End-to-end development services.",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "32px",
+          "weight": "600",
+          "lh": "34.56px",
+          "ls": "-0.8px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        },
+        {
+          "tag": "h2",
+          "cls": "",
+          "text": "Selected WordPress projects.",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "32px",
+          "weight": "600",
+          "lh": "34.56px",
+          "ls": "-0.8px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        }
+      ],
+      "h3": [
+        {
+          "tag": "h3",
+          "cls": "mini-title",
+          "text": "WHO WE WORK WITH",
+          "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "13px",
+          "weight": "600",
+          "lh": "21.45px",
+          "ls": "1.82px",
+          "color": "rgb(109, 120, 140)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(109, 120, 140)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "uppercase"
+        },
+        {
+          "tag": "h3",
+          "cls": "",
+          "text": "WordPress",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "26px",
+          "weight": "600",
+          "lh": "42.9px",
+          "ls": "-0.65px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        },
+        {
+          "tag": "h3",
+          "cls": "",
+          "text": "Shopify",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "26px",
+          "weight": "600",
+          "lh": "42.9px",
+          "ls": "-0.65px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        },
+        {
+          "tag": "h3",
+          "cls": "",
+          "text": "Shopify Plus",
+          "font": "\"Inter Tight\", Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+          "size": "26px",
+          "weight": "600",
+          "lh": "42.9px",
+          "ls": "-0.65px",
+          "color": "rgb(14, 23, 38)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "none",
+          "radius": "0px",
+          "border": "0px none rgb(14, 23, 38)",
+          "shadow": "none",
+          "padding": "0px",
+          "transform": "none"
+        }
+      ],
+      "h4": [],
+      "h5": [],
+      "h6": []
+    },
+    "buttons": [
+      {
+        "tag": "a",
+        "cls": "btn btn--primary btn--sm",
+        "text": "",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "14px",
+        "weight": "600",
+        "lh": "14px",
+        "ls": "normal",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(47, 98, 216)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "padding": "0px",
+        "transform": "none"
+      },
+      {
+        "tag": "button",
+        "cls": "nav-toggle",
+        "text": "",
+        "font": "Arial",
+        "size": "13.3333px",
+        "weight": "400",
+        "lh": "normal",
+        "ls": "normal",
+        "color": "rgb(0, 0, 0)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "50%",
+        "border": "1px solid rgba(255, 255, 255, 0.3)",
+        "shadow": "none",
+        "padding": "1px 6px",
+        "transform": "none"
+      },
+      {
+        "tag": "a",
+        "cls": "btn btn--light",
+        "text": "View our work",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "15px",
+        "weight": "600",
+        "lh": "15px",
+        "ls": "normal",
+        "color": "rgb(11, 22, 40)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "padding": "14px 22px",
+        "transform": "none"
+      },
+      {
+        "tag": "a",
+        "cls": "btn btn--ghost-light",
+        "text": "Download portfolio (PDF)",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "15px",
+        "weight": "600",
+        "lh": "15px",
+        "ls": "normal",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(255, 255, 255, 0.28)",
+        "shadow": "none",
+        "padding": "14px 22px",
+        "transform": "none"
+      },
+      {
+        "tag": "a",
+        "cls": "btn btn--light",
+        "text": "Email info@silverwebbuzz.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "15px",
+        "weight": "600",
+        "lh": "15px",
+        "ls": "normal",
+        "color": "rgb(11, 22, 40)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "padding": "14px 22px",
+        "transform": "none"
+      },
+      {
+        "tag": "a",
+        "cls": "btn btn--ghost-light no-print",
+        "text": "Download portfolio (PDF)",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "15px",
+        "weight": "600",
+        "lh": "15px",
+        "ls": "normal",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(255, 255, 255, 0.28)",
+        "shadow": "none",
+        "padding": "14px 22px",
+        "transform": "none"
+      },
+      {
+        "tag": "button",
+        "cls": "btn btn--text-light no-print",
+        "text": "Print",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "15px",
+        "weight": "600",
+        "lh": "15px",
+        "ls": "normal",
+        "color": "rgb(179, 190, 208)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "bgImage": "none",
+        "radius": "999px",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "padding": "14px 12px",
+        "transform": "none"
+      }
+    ],
+    "cards": [
+      {
+        "tag": "ul",
+        "cls": "audience-grid",
+        "text": "Corporate & enterprise\nCorporate websites and plat",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(227, 231, 238)",
+        "bgImage": "none",
+        "radius": "14px",
+        "border": "1px solid rgb(227, 231, 238)",
+        "shadow": "none",
+        "padding": "0px",
+        "transform": "none",
+        "w": 350,
+        "h": 872
+      },
+      {
+        "tag": "article",
+        "cls": "pillar reveal is-in",
+        "text": "8+ years · 100+ websites\nWordPress\n\nCustom themes,",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "14px",
+        "border": "1px solid rgb(227, 231, 238)",
+        "shadow": "none",
+        "padding": "32px 28px",
+        "transform": "none",
+        "w": 350,
+        "h": 442
+      },
+      {
+        "tag": "article",
+        "cls": "pillar reveal is-in",
+        "text": "8+ years\nShopify\n\nStore builds, theme customizatio",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "14px",
+        "border": "1px solid rgb(227, 231, 238)",
+        "shadow": "none",
+        "padding": "32px 28px",
+        "transform": "none",
+        "w": 350,
+        "h": 392
+      },
+      {
+        "tag": "article",
+        "cls": "pillar reveal is-in",
+        "text": "Enterprise ecommerce\nShopify Plus\n\nDevelopment for",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "14px",
+        "border": "1px solid rgb(227, 231, 238)",
+        "shadow": "none",
+        "padding": "32px 28px",
+        "transform": "none",
+        "w": 350,
+        "h": 418
+      },
+      {
+        "tag": "article",
+        "cls": "pillar reveal is-in",
+        "text": "PHP · Laravel · MySQL\nCustom Development\n\nWeb appl",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "14px",
+        "border": "1px solid rgb(227, 231, 238)",
+        "shadow": "none",
+        "padding": "32px 28px",
+        "transform": "none",
+        "w": 350,
+        "h": 392
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "fake-id.de",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "stalwartint.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "samhi.co.in",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "nickwatch.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "leelphone.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "zestandbark.co.uk",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "monarchstudiosla.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "ventivehospitality.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "tracki.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "faoschwarz.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "absolutevape.co.uk",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "petloc8.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "myloc8.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "trackipet.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "ukecigstore.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      },
+      {
+        "tag": "div",
+        "cls": "browser",
+        "text": "peteora.com",
+        "font": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lh": "26.4px",
+        "ls": "normal",
+        "color": "rgb(70, 82, 106)",
+        "bg": "rgb(255, 255, 255)",
+        "bgImage": "none",
+        "radius": "12px",
+        "border": "1px solid rgb(221, 226, 234)",
+        "shadow": "rgba(11, 22, 40, 0.4) 0px 32px 64px -36px, rgba(11, 22, 40, 0.05) 0px 2px 6px 0px",
+        "padding": "0px",
+        "transform": "none",
+        "w": 333,
+        "h": 239
+      }
+    ],
+    "images": [
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/logo-on-dark.svg",
+        "w": 95,
+        "h": 28,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "fill",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/faoschwarz-desktop.jpg",
+        "w": 156,
+        "h": 111,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/samhi-desktop.jpg",
+        "w": 156,
+        "h": 111,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/zestandbark-desktop.jpg",
+        "w": 156,
+        "h": 111,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/tracki-desktop.jpg",
+        "w": 156,
+        "h": 111,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/monarch-desktop.jpg",
+        "w": 156,
+        "h": 111,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/peteora-desktop.jpg",
+        "w": 156,
+        "h": 111,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/ventive-desktop.jpg",
+        "w": 156,
+        "h": 111,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/leelphone-desktop.jpg",
+        "w": 156,
+        "h": 111,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/stalwart-desktop.jpg",
+        "w": 156,
+        "h": 111,
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.6) 0px 30px 60px -20px",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(179, 190, 208)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/fakeid-desktop.jpg",
+        "w": 331,
+        "h": 207,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/fakeid-mobile.jpg",
+        "w": 66,
+        "h": 142,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/stalwart-desktop.jpg",
+        "w": 331,
+        "h": 207,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/stalwart-mobile.jpg",
+        "w": 66,
+        "h": 142,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/samhi-desktop.jpg",
+        "w": 331,
+        "h": 207,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/samhi-mobile.jpg",
+        "w": 66,
+        "h": 142,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/nickwatch-desktop.jpg",
+        "w": 331,
+        "h": 207,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/nickwatch-mobile.jpg",
+        "w": 66,
+        "h": 142,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/leelphone-desktop.jpg",
+        "w": 331,
+        "h": 207,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/leelphone-mobile.jpg",
+        "w": 66,
+        "h": 142,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/zestandbark-desktop.jpg",
+        "w": 331,
+        "h": 207,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/zestandbark-mobile.jpg",
+        "w": 66,
+        "h": 142,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/monarch-desktop.jpg",
+        "w": 331,
+        "h": 207,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/monarch-mobile.jpg",
+        "w": 66,
+        "h": 142,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/ventive-desktop.jpg",
+        "w": 331,
+        "h": 207,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/ventive-mobile.jpg",
+        "w": 66,
+        "h": 142,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/tracki-desktop.jpg",
+        "w": 331,
+        "h": 207,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/tracki-mobile.jpg",
+        "w": 66,
+        "h": 142,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/faoschwarz-desktop.jpg",
+        "w": 331,
+        "h": 207,
+        "radius": "0px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      },
+      {
+        "src": "https://www.silverwebbuzz.com/portfolio/assets/img/work/faoschwarz-mobile.jpg",
+        "w": 66,
+        "h": 142,
+        "radius": "14px",
+        "shadow": "none",
+        "fit": "cover",
+        "filter": "none",
+        "border": "0px none rgb(70, 82, 106)"
+      }
+    ],
+    "fontFaces": [
+      "Inter 400 700 normal",
+      "Inter Tight 500 700 normal"
+    ],
+    "cssVars": {}
+  }
+}

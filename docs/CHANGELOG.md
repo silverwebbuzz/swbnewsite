@@ -13,6 +13,15 @@
 - Admin panel at `/swbadmin` on the same domain as the site.
 - Keep the current logo unchanged.
 
+## Phase 2: Design system (2026-12-09)
+- Reference crawl finished: avyanco.com and virtuzone.com (structure only), notes in `docs/reference-sites.md`. Topic gap for UAE setup content: `docs/reference-topic-gap.md`.
+- Design tokens extracted from /portfolio/ (`scripts/crawler/design-tokens.mjs`) into Tailwind 4 theme tokens (`frontend/app/globals.css`).
+- Next.js 16.5 front end: UI primitives, 17 blocks plus `BlockRenderer`, sticky header with accessible mega menus and mobile drawer, footer with the UAE referral disclaimer, breadcrumbs, Organization, BreadcrumbList and FAQPage JSON-LD.
+- Sample pages: home, `/services/shopify-development-company/` (live-site text) and a noindex `/design-system/` block gallery.
+- Real 404 status for unknown URLs via `proxy.ts`; trailing-slash URLs as on the old site; `robots.txt` with the agreed AI-bot policy.
+- Docker: `frontend` service (Node 24, Next dev server) behind nginx at silverwebbuzz.test:8090.
+- QA: axe-core shows 0 WCAG 2.1 AA violations. Lighthouse home 93/100/96/100 (mobile), Shopify page 99/100/96/100. `scripts/qa/axe.mjs`; `docs/design-system.md`.
+
 ## Phase 3 foundation (started early at owner's request, 2026-12-09)
 - Docker stack: PHP 8.5-FPM (gd with WebP/AVIF, imagick, redis), nginx 1.29, MySQL 8.4, Redis 7, Mailpit; queue + scheduler under the `workers` profile. Site on http://silverwebbuzz.test:8090.
 - Laravel 13.46 + Filament 5.12 admin at `/swbadmin`, using the current SVG logo (unchanged) and favicon.
