@@ -24,3 +24,13 @@
 - Content models (pages, blocks, blog, SEO, redirects, leads) are deliberately not built yet; they wait for approval of `docs/content-model.md`.
 
 - Owner requirements recorded in `docs/requirements.md`: responsive/fast, secure (including email/form abuse), SEO + AI search + sitemaps.
+
+### Owner decisions after Phase 1 (2026-12-09)
+- Build the complete new site first, then swap it in for the live site.
+- Fresh, clean site: remove pages that aren't needed or have issues; owner prefers no redirects (see open recommendation on 410/minimal 301s).
+- Case studies: index them in the new site if the content supports it.
+- Web stories: keep if useful, otherwise drop.
+- Leads: built-in CRM in Laravel; minimise third-party data handling.
+- Contact email: info@silverwebbuzz.com, managed in admin settings.
+- `/case-study/fake-id-de/`: skipped (not migrated).
+- Reference research: structural crawl of avyanco.com and virtuzone.com (layout/IA only, no text or images reused).

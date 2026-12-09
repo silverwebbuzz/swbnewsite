@@ -1,0 +1,22 @@
+User-Agent: *
+Allow: /
+Disallow: /sales-kit/
+
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-Web
+User-Agent: anthropic-ai
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: CCBot
+User-Agent: Amazonbot
+User-Agent: Meta-ExternalAgent
+User-Agent: Bytespider
+Allow: /
+Disallow: /sales-kit/
+
+Sitemap: https://avyanco.com/sitemap.xml

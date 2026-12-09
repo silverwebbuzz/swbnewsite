@@ -1,0 +1,1260 @@
+{
+  "url": "https://avyanco.com/tax-and-compliance/e-invoicing/",
+  "finalUrl": "https://avyanco.com/tax-and-compliance/e-invoicing/",
+  "status": 200,
+  "template": "tax-and-compliance/*",
+  "sitemap": "page-sitemap.xml",
+  "title": "E-Invoicing Services in UAE 2026 | ASP Onboarding & FTA Compliance Support",
+  "description": "E-invoicing services in UAE to get your business ready for the FTA mandate: readiness review, accredited service provider (ASP) onboarding, ERP integration and testing. Book a readiness check!",
+  "robots": "index, follow",
+  "canonical": "https://avyanco.com/tax-and-compliance/e-invoicing/",
+  "ogImage": true,
+  "lang": "en",
+  "hreflang": [],
+  "schema": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "Service",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    "H1: Avyanco: Prepare Your Business for UAE E-Invoicing",
+    "H2: Find your deadline in 10 seconds",
+    "H2: UAE E-Invoicing: Key Requirements at a Glance",
+    "H3: Invoice_1042.pdf sent by email",
+    "H3: Structured invoice in PINT AE format",
+    "H2: E-Invoicing Implementation Timeline in UAE",
+    "H2: Who Needs to Comply with E-Invoicing in UAE?",
+    "H3: Which Transactions Are Covered?",
+    "H3: Which Transactions Are Excluded?",
+    "H2: UAE e-invoicing Framework: The 5 Corner Model",
+    "H3: E-invoicing users",
+    "H3: Accredited Service Providers (ASP)",
+    "H3: Ministry of Finance and Federal Tax Authority",
+    "H2: E-Invoicing Penalties for Non-Compliance",
+    "H2: Our E-Invoicing Services in UAE: What Avyanco Offers?",
+    "H3: E-Invoicing Readiness Assessment",
+    "H3: Invoice and Master Data Review",
+    "H3: Accredited Service Provider Selection",
+    "H3: VAT Treatment and Invoice Field Mapping",
+    "H3: Implementation and Testing Coordination",
+    "H3: Finance Team Training",
+    "H3: Post-Implementation Support",
+    "H2: Avyanco's Role in ASP Selection and E-Invoicing Compliance",
+    "H2: What to Ask an Accredited Service Provider Before Signing",
+    "H3: Is your accreditation confirmed by the Ministry of Finance?",
+    "H3: Can your solution integrate with our accounting software?",
+    "H3: What fees will we pay?",
+    "H3: How will our invoice records be stored and accessed?",
+    "H3: How are rejected invoices handled?",
+    "H3: What support is included during implementation?",
+    "H3: What happens if the system becomes unavailable?",
+    "H2: E-Invoicing Implementation Roadmap: Our 5 Step Process",
+    "H3: Consultation and Discovery",
+    "H3: Assessment and Mapping",
+    "H3: Integration & Testing",
+    "H3: Go Live and Validation",
+    "H3: Post-Go-Live Support",
+    "H2: Will Your Invoice Data Meet E-Invoicing Requirements?",
+    "H2: Five E-Invoicing Implementation Issues to Address Early",
+    "H2: E-Invoicing Compliance Support for Dubai Businesses",
+    "H3: Who usually calls us first",
+    "H2: FAQs",
+    "H2: Know Where You Stand Before Your Deadline Arrives",
+    "H2: Sources and official references",
+    "H2: Company Setup",
+    "H2: Tax, Audit & Accounting",
+    "H2: Compliance & Lifecycle",
+    "H2: Visa, Wealth & Company"
+  ],
+  "wordCount": 3140,
+  "pageHeight": 14988,
+  "sections": [
+    {
+      "index": 0,
+      "kind": "hero",
+      "heading": {
+        "level": 1,
+        "text": "Avyanco: Prepare Your Business for UAE E-Invoicing"
+      },
+      "subheadings": [
+        "H2: Find your deadline in 10 seconds"
+      ],
+      "height": 883,
+      "repeatedItems": 4,
+      "images": 6,
+      "ctas": [
+        "Book an E-Invoicing Consultation",
+        "Check your Compliance Deadline",
+        "Revenue AED 50 million or more",
+        "Revenue below AED 50 million",
+        "Government entity",
+        "We only sell to consumers"
+      ],
+      "forms": [],
+      "words": 160,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 1,
+      "kind": "steps",
+      "heading": null,
+      "subheadings": [],
+      "height": 128,
+      "repeatedItems": 4,
+      "images": 0,
+      "ctas": [],
+      "forms": [],
+      "words": 46,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 2,
+      "kind": "testimonials",
+      "heading": null,
+      "subheadings": [],
+      "height": 354,
+      "repeatedItems": 0,
+      "images": 3,
+      "ctas": [],
+      "forms": [],
+      "words": 70,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 3,
+      "kind": "table",
+      "heading": {
+        "level": 2,
+        "text": "UAE E-Invoicing: Key Requirements at a Glance"
+      },
+      "subheadings": [
+        "H2: UAE E-Invoicing: Key Requirements at a Glance",
+        "H3: Invoice_1042.pdf sent by email",
+        "H3: Structured invoice in PINT AE format",
+        "H4: SELLER",
+        "H4: BUYER",
+        "H4: INVOICE DATA",
+        "H4: OTHER AND PAYMENT INFORMATION"
+      ],
+      "height": 1522,
+      "repeatedItems": 8,
+      "images": 10,
+      "ctas": [],
+      "forms": [],
+      "words": 332,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 4,
+      "kind": "table",
+      "heading": {
+        "level": 2,
+        "text": "E-Invoicing Implementation Timeline in UAE"
+      },
+      "subheadings": [
+        "H2: E-Invoicing Implementation Timeline in UAE"
+      ],
+      "height": 911,
+      "repeatedItems": 3,
+      "images": 0,
+      "ctas": [],
+      "forms": [],
+      "words": 200,
+      "background": "rgb(247, 248, 250)",
+      "hasVideo": false
+    },
+    {
+      "index": 5,
+      "kind": "testimonials",
+      "heading": {
+        "level": 2,
+        "text": "Who Needs to Comply with E-Invoicing in UAE?"
+      },
+      "subheadings": [
+        "H2: Who Needs to Comply with E-Invoicing in UAE?",
+        "H3: Which Transactions Are Covered?",
+        "H3: Which Transactions Are Excluded?"
+      ],
+      "height": 939,
+      "repeatedItems": 3,
+      "images": 3,
+      "ctas": [
+        "Book an E-Invoicing Consultation"
+      ],
+      "forms": [],
+      "words": 213,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 6,
+      "kind": "steps",
+      "heading": {
+        "level": 2,
+        "text": "UAE e-invoicing Framework: The 5 Corner Model"
+      },
+      "subheadings": [
+        "H2: UAE e-invoicing Framework: The 5 Corner Model",
+        "H3: E-invoicing users",
+        "H4: Issuer",
+        "H4: Receiver",
+        "H3: Accredited Service Providers (ASP)",
+        "H4: Sender Accredited Service Provider (ASP)",
+        "H4: Confirm ID",
+        "H4: Send securely",
+        "H4: Receiver ASP",
+        "H3: Ministry of Finance and Federal Tax Authority",
+        "H4: E-Billing System by FTA",
+        "H4: Collect, process and store"
+      ],
+      "height": 896,
+      "repeatedItems": 4,
+      "images": 8,
+      "ctas": [],
+      "forms": [],
+      "words": 205,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 7,
+      "kind": "table",
+      "heading": {
+        "level": 2,
+        "text": "E-Invoicing Penalties for Non-Compliance"
+      },
+      "subheadings": [
+        "H2: E-Invoicing Penalties for Non-Compliance"
+      ],
+      "height": 940,
+      "repeatedItems": 6,
+      "images": 0,
+      "ctas": [],
+      "forms": [],
+      "words": 261,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 8,
+      "kind": "testimonials",
+      "heading": {
+        "level": 2,
+        "text": "Our E-Invoicing Services in UAE: What Avyanco Offers?"
+      },
+      "subheadings": [
+        "H2: Our E-Invoicing Services in UAE: What Avyanco Offers?",
+        "H3: E-Invoicing Readiness Assessment",
+        "H3: Invoice and Master Data Review",
+        "H3: Accredited Service Provider Selection",
+        "H3: VAT Treatment and Invoice Field Mapping",
+        "H3: Implementation and Testing Coordination",
+        "H3: Finance Team Training",
+        "H3: Post-Implementation Support"
+      ],
+      "height": 1239,
+      "repeatedItems": 7,
+      "images": 8,
+      "ctas": [
+        "Talk to a Tax Specialist"
+      ],
+      "forms": [],
+      "words": 279,
+      "background": "rgb(247, 248, 250)",
+      "hasVideo": false
+    },
+    {
+      "index": 9,
+      "kind": "table",
+      "heading": {
+        "level": 2,
+        "text": "Avyanco's Role in ASP Selection and E-Invoicing Compliance"
+      },
+      "subheadings": [
+        "H2: Avyanco's Role in ASP Selection and E-Invoicing Compliance"
+      ],
+      "height": 921,
+      "repeatedItems": 5,
+      "images": 1,
+      "ctas": [
+        "Get Independent E-Invoicing Advice from Avyanco"
+      ],
+      "forms": [],
+      "words": 186,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 10,
+      "kind": "content",
+      "heading": {
+        "level": 2,
+        "text": "What to Ask an Accredited Service Provider Before Signing"
+      },
+      "subheadings": [
+        "H2: What to Ask an Accredited Service Provider Before Signing",
+        "H3: Is your accreditation confirmed by the Ministry of Finance?",
+        "H3: Can your solution integrate with our accounting software?",
+        "H3: What fees will we pay?",
+        "H3: How will our invoice records be stored and accessed?",
+        "H3: How are rejected invoices handled?",
+        "H3: What support is included during implementation?",
+        "H3: What happens if the system becomes unavailable?"
+      ],
+      "height": 1017,
+      "repeatedItems": 6,
+      "images": 1,
+      "ctas": [
+        "Discuss ASP Selection with Avyanco"
+      ],
+      "forms": [],
+      "words": 232,
+      "background": "rgb(247, 248, 250)",
+      "hasVideo": false
+    },
+    {
+      "index": 11,
+      "kind": "steps",
+      "heading": {
+        "level": 2,
+        "text": "E-Invoicing Implementation Roadmap: Our 5 Step Process"
+      },
+      "subheadings": [
+        "H2: E-Invoicing Implementation Roadmap: Our 5 Step Process",
+        "H3: Consultation and Discovery",
+        "H3: Assessment and Mapping",
+        "H3: Integration & Testing",
+        "H3: Go Live and Validation",
+        "H3: Post-Go-Live Support"
+      ],
+      "height": 685,
+      "repeatedItems": 4,
+      "images": 0,
+      "ctas": [],
+      "forms": [],
+      "words": 177,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 12,
+      "kind": "testimonials",
+      "heading": {
+        "level": 2,
+        "text": "Will Your Invoice Data Meet E-Invoicing Requirements?"
+      },
+      "subheadings": [
+        "H2: Will Your Invoice Data Meet E-Invoicing Requirements?",
+        "H2: Five E-Invoicing Implementation Issues to Address Early"
+      ],
+      "height": 871,
+      "repeatedItems": 5,
+      "images": 10,
+      "ctas": [
+        "Book an E-Invoicing Consultation"
+      ],
+      "forms": [],
+      "words": 262,
+      "background": "rgb(247, 248, 250)",
+      "hasVideo": false
+    },
+    {
+      "index": 13,
+      "kind": "testimonials",
+      "heading": {
+        "level": 2,
+        "text": "E-Invoicing Compliance Support for Dubai Businesses"
+      },
+      "subheadings": [
+        "H2: E-Invoicing Compliance Support for Dubai Businesses",
+        "H3: Who usually calls us first"
+      ],
+      "height": 653,
+      "repeatedItems": 4,
+      "images": 3,
+      "ctas": [
+        "Ask us about your case"
+      ],
+      "forms": [],
+      "words": 160,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 14,
+      "kind": "faq",
+      "heading": {
+        "level": 2,
+        "text": "FAQs"
+      },
+      "subheadings": [
+        "H2: FAQs"
+      ],
+      "height": 937,
+      "repeatedItems": 10,
+      "images": 1,
+      "ctas": [
+        "Ask your own question"
+      ],
+      "forms": [],
+      "words": 138,
+      "background": "rgb(247, 248, 250)",
+      "hasVideo": false
+    },
+    {
+      "index": 15,
+      "kind": "form",
+      "heading": {
+        "level": 2,
+        "text": "Know Where You Stand Before Your Deadline Arrives"
+      },
+      "subheadings": [
+        "H2: Know Where You Stand Before Your Deadline Arrives"
+      ],
+      "height": 803,
+      "repeatedItems": 3,
+      "images": 5,
+      "ctas": [
+        "🇦🇪 +971",
+        "Send enquiry"
+      ],
+      "forms": [
+        [
+          "Your name",
+          "Company name",
+          "work@email.com",
+          "50 000 0000",
+          "select-one",
+          "e.g. Zoho Books, Tally, SAP",
+          "text"
+        ]
+      ],
+      "words": 109,
+      "background": null,
+      "hasVideo": false
+    },
+    {
+      "index": 16,
+      "kind": "content",
+      "heading": {
+        "level": 2,
+        "text": "Sources and official references"
+      },
+      "subheadings": [
+        "H2: Sources and official references"
+      ],
+      "height": 306,
+      "repeatedItems": 4,
+      "images": 0,
+      "ctas": [],
+      "forms": [],
+      "words": 110,
+      "background": null,
+      "hasVideo": false
+    }
+  ],
+  "headerLinks": [
+    {
+      "label": "International Company Formation",
+      "href": "https://avyanco.com/business-setup/"
+    },
+    {
+      "label": "UAE Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/"
+    },
+    {
+      "label": "Saudi Arabia Company Formation",
+      "href": "https://avyanco.com/business-setup/saudi-arabia/"
+    },
+    {
+      "label": "Qatar Company Formation",
+      "href": "https://avyanco.com/business-setup/qatar/"
+    },
+    {
+      "label": "Kuwait Company Formation",
+      "href": "https://avyanco.com/business-setup/kuwait/"
+    },
+    {
+      "label": "Oman Company Formation",
+      "href": "https://avyanco.com/business-setup/oman/"
+    },
+    {
+      "label": "Bahrain Company Formation",
+      "href": "https://avyanco.com/business-setup/bahrain/"
+    },
+    {
+      "label": "UK Company Formation",
+      "href": "https://avyanco.com/business-setup/uk/"
+    },
+    {
+      "label": "USA (Delaware) Company Formation",
+      "href": "https://avyanco.com/business-setup/usa-delaware/"
+    },
+    {
+      "label": "Singapore Company Formation",
+      "href": "https://avyanco.com/business-setup/singapore/"
+    },
+    {
+      "label": "Hong Kong Company Formation",
+      "href": "https://avyanco.com/business-setup/hong-kong/"
+    },
+    {
+      "label": "Mauritius Company Formation",
+      "href": "https://avyanco.com/business-setup/mauritius/"
+    },
+    {
+      "label": "Business Setup in Dubai",
+      "href": "https://avyanco.com/business-setup/uae/dubai/"
+    },
+    {
+      "label": "Company Registration in Dubai",
+      "href": "https://avyanco.com/services/company-registration-in-dubai-uae/"
+    },
+    {
+      "label": "Business Setup Packages",
+      "href": "https://avyanco.com/packages/"
+    },
+    {
+      "label": "Business Setup Cost in Dubai",
+      "href": "https://avyanco.com/business-setup/uae/dubai/cost/"
+    },
+    {
+      "label": "Cost Calculator",
+      "href": "https://avyanco.com/cost-calculator/"
+    },
+    {
+      "label": "Offshore Company Formation",
+      "href": "https://avyanco.com/business-setup/offshore/"
+    },
+    {
+      "label": "UAE Offshore Company Formation",
+      "href": "https://avyanco.com/business-setup/offshore/uae/"
+    },
+    {
+      "label": "BVI Company Formation",
+      "href": "https://avyanco.com/business-setup/offshore/bvi/"
+    },
+    {
+      "label": "Cayman Islands Company Formation",
+      "href": "https://avyanco.com/business-setup/offshore/cayman-islands/"
+    },
+    {
+      "label": "Seychelles Company Formation",
+      "href": "https://avyanco.com/business-setup/offshore/seychelles/"
+    },
+    {
+      "label": "Dubai Mainland Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/dubai/mainland/"
+    },
+    {
+      "label": "Abu Dhabi Mainland Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/abu-dhabi/mainland/"
+    },
+    {
+      "label": "Sharjah Mainland Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/sharjah/mainland/"
+    },
+    {
+      "label": "Ajman Mainland Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/ajman/mainland/"
+    },
+    {
+      "label": "Ras Al Khaimah Mainland Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/ras-al-khaimah/mainland/"
+    },
+    {
+      "label": "Fujairah Mainland Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/fujairah/mainland/"
+    },
+    {
+      "label": "Umm Al Quwain Mainland Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/umm-al-quwain/mainland/"
+    },
+    {
+      "label": "Free Zone Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/"
+    },
+    {
+      "label": "DMCC Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/dmcc/"
+    },
+    {
+      "label": "IFZA Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/ifza/"
+    },
+    {
+      "label": "JAFZA Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/jafza/"
+    },
+    {
+      "label": "DAFZA Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/dafza/"
+    },
+    {
+      "label": "DIFC Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/difc/"
+    },
+    {
+      "label": "Meydan Free Zone Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/meydan/"
+    },
+    {
+      "label": "ADGM Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/abu-dhabi/free-zone/adgm/"
+    },
+    {
+      "label": "RAKEZ Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/ras-al-khaimah/free-zone/rakez/"
+    },
+    {
+      "label": "SPC Free Zone Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/sharjah/free-zone/spc/"
+    },
+    {
+      "label": "Shams Free Zone Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/sharjah/free-zone/shams/"
+    },
+    {
+      "label": "Ajman Free Zone Company Formation",
+      "href": "https://avyanco.com/business-setup/uae/ajman/free-zone/afz/"
+    },
+    {
+      "label": "Book a consultation",
+      "href": "https://avyanco.com/contact-us/"
+    },
+    {
+      "label": "Holding Company SetupGroup & asset-holding structures",
+      "href": "https://avyanco.com/corporate-and-structuring/holding-company-setup/"
+    },
+    {
+      "label": "SPV SetupSpecial purpose vehicles",
+      "href": "https://avyanco.com/corporate-and-structuring/spv-setup/"
+    },
+    {
+      "label": "Family Trust SetupTrust setup & succession",
+      "href": "https://avyanco.com/corporate-and-structuring/family-trust-setup/"
+    },
+    {
+      "label": "Wealth StructuresFamily wealth & succession",
+      "href": "https://avyanco.com/corporate-and-structuring/wealth-structures/"
+    },
+    {
+      "label": "DIFC FoundationFoundation in DIFC",
+      "href": "https://avyanco.com/corporate-and-structuring/difc-foundation/"
+    },
+    {
+      "label": "ADGM FoundationFoundation in Abu Dhabi Global Market",
+      "href": "https://avyanco.com/corporate-and-structuring/adgm-foundation/"
+    },
+    {
+      "label": "PRO ServicesGovernment liaison & approvals",
+      "href": "https://avyanco.com/pro-and-banking/pro-services/"
+    },
+    {
+      "label": "Business Bank AccountLocal, international & digital banks",
+      "href": "https://avyanco.com/pro-and-banking/business-bank-account/"
+    },
+    {
+      "label": "MoA AmendmentsActivity, capital, name & form",
+      "href": "https://avyanco.com/pro-and-banking/moa-amendments/"
+    },
+    {
+      "label": "Share TransferOwnership changes & buy-outs",
+      "href": "https://avyanco.com/pro-and-banking/share-transfer/"
+    },
+    {
+      "label": "Local Sponsorship ServicesLocal sponsor & LSA",
+      "href": "https://avyanco.com/pro-and-banking/local-sponsorship/"
+    },
+    {
+      "label": "Document ClearingTyping, notary & attestation",
+      "href": "https://avyanco.com/pro-and-banking/document-clearing/"
+    },
+    {
+      "label": "Company LiquidationClosure & deregistration",
+      "href": "https://avyanco.com/pro-and-banking/company-liquidation/"
+    },
+    {
+      "label": "Trademark RegistrationBrand registration with the MoE",
+      "href": "https://avyanco.com/pro-and-banking/trademark-registration/"
+    },
+    {
+      "label": "Company Licence RenewalAnnual DET, DED & free zone renewal",
+      "href": "https://avyanco.com/licence/company-licence-renewal/"
+    },
+    {
+      "label": "Company Trading LicenceNew trading licence applications",
+      "href": "https://avyanco.com/licence/company-trading-licence/"
+    },
+    {
+      "label": "Company Licence AmendmentChanges to your trade licence",
+      "href": "https://avyanco.com/licence/company-licence-amendment/"
+    },
+    {
+      "label": "Company Licence CancellationTrade licence cancellation",
+      "href": "https://avyanco.com/licence/company-licence-cancellation/"
+    },
+    {
+      "label": "Visa & ImmigrationResidence, investor & family visas",
+      "href": "https://avyanco.com/visa-and-residency/"
+    },
+    {
+      "label": "UAE Residence VisaEmployment & investor residency",
+      "href": "https://avyanco.com/visa-and-residency/uae-residence-visa/"
+    },
+    {
+      "label": "Golden Visa5 & 10-year residency",
+      "href": "https://avyanco.com/visa-and-residency/golden-visa/"
+    },
+    {
+      "label": "Visa RenewalResidence visa renewal",
+      "href": "https://avyanco.com/visa-and-residency/visa-renewal/"
+    },
+    {
+      "label": "Visa CancellationEmployee & investor visa cancellation",
+      "href": "https://avyanco.com/visa-and-residency/visa-cancellation/"
+    },
+    {
+      "label": "Dependent VisaSpouse, children & parents",
+      "href": "https://avyanco.com/visa-and-residency/dependent-visa/"
+    },
+    {
+      "label": "Work PermitEmployee work permits",
+      "href": "https://avyanco.com/visa-and-residency/work-permit/"
+    },
+    {
+      "label": "Book a consultation",
+      "href": "https://avyanco.com/contact-us/"
+    },
+    {
+      "label": "Corporate Tax Services0% & 9% CT advisory & planning",
+      "href": "https://avyanco.com/tax-and-compliance/corporate-tax/"
+    },
+    {
+      "label": "Corporate Tax RegistrationRegistration & TRN with the FTA",
+      "href": "https://avyanco.com/tax-and-compliance/corporate-tax-registration/"
+    },
+    {
+      "label": "Corporate Tax Return FilingAnnual Tax Return on EmaraTax",
+      "href": "https://avyanco.com/tax-and-compliance/corporate-tax-return-filing/"
+    },
+    {
+      "label": "Corporate Tax Compliance AuditReview before an FTA audit",
+      "href": "https://avyanco.com/tax-and-compliance/corporate-tax-compliance-audit/"
+    },
+    {
+      "label": "Corporate Tax DeregistrationDe-registration of TRN with FTA",
+      "href": "https://avyanco.com/tax-and-compliance/corporate-tax-deregistration/"
+    },
+    {
+      "label": "Transfer PricingArm's-length, Master & Local File",
+      "href": "https://avyanco.com/tax-and-compliance/transfer-pricing/"
+    },
+    {
+      "label": "Master File MaintenanceTP documentation upkeep",
+      "href": "https://avyanco.com/tax-and-compliance/master-file-maintenance/"
+    },
+    {
+      "label": "VAT ServicesVAT advisory & planning",
+      "href": "https://avyanco.com/tax-and-compliance/vat-services/"
+    },
+    {
+      "label": "VAT RegistrationRegistration & TRN with the FTA",
+      "href": "https://avyanco.com/tax-and-compliance/vat-registration/"
+    },
+    {
+      "label": "VAT Return FilingPeriodic returns on EmaraTax",
+      "href": "https://avyanco.com/tax-and-compliance/vat-return-filing/"
+    },
+    {
+      "label": "VAT Compliance AuditReview before an FTA audit",
+      "href": "https://avyanco.com/tax-and-compliance/vat-compliance-audit/"
+    },
+    {
+      "label": "VAT DeregistrationDe-registration of TRN with FTA",
+      "href": "https://avyanco.com/tax-and-compliance/vat-deregistration/"
+    },
+    {
+      "label": "VAT Refund ServicesVAT refund claims with the FTA",
+      "href": "https://avyanco.com/tax-and-compliance/vat-refund-services/"
+    },
+    {
+      "label": "E-InvoicingUAE e-invoicing readiness",
+      "href": "https://avyanco.com/tax-and-compliance/e-invoicing/"
+    },
+    {
+      "label": "Double Taxation AdvisoryTreaty relief & DTAA claims",
+      "href": "https://avyanco.com/tax-and-compliance/double-taxation-advisory/"
+    },
+    {
+      "label": "Foreign Tax Credit AdvisoryCredit for tax paid abroad",
+      "href": "https://avyanco.com/tax-and-compliance/foreign-tax-credit/"
+    },
+    {
+      "label": "Permanent Establishment AdvisoryPE risk & exposure review",
+      "href": "https://avyanco.com/tax-and-compliance/permanent-establishment/"
+    },
+    {
+      "label": "Global MobilityTax residency assessment",
+      "href": "https://avyanco.com/tax-and-compliance/global-mobility/"
+    },
+    {
+      "label": "Tax Residency CertificateTRC application with the FTA",
+      "href": "https://avyanco.com/tax-and-compliance/tax-residency-certificate/"
+    },
+    {
+      "label": "Customs RegistrationImporter & exporter code",
+      "href": "https://avyanco.com/tax-and-compliance/customs-registration/"
+    },
+    {
+      "label": "Customs Health CheckDuty & classification review",
+      "href": "https://avyanco.com/tax-and-compliance/customs-health-check/"
+    },
+    {
+      "label": "Customs Exemption AdvisoryDuty exemption routes",
+      "href": "https://avyanco.com/tax-and-compliance/customs-exemption-advisory/"
+    },
+    {
+      "label": "Excise Tax Health CheckReview of excise positions",
+      "href": "https://avyanco.com/tax-and-compliance/excise-tax-health-check/"
+    },
+    {
+      "label": "Excise Tax Audit AssistanceSupport during FTA audits",
+      "href": "https://avyanco.com/tax-and-compliance/excise-tax-audit/"
+    },
+    {
+      "label": "Compliance ServicesAML, UBO & filing calendar",
+      "href": "https://avyanco.com/compliance/"
+    },
+    {
+      "label": "AML ComplianceDNFBP Compliance, goAML, Screening & Risk Asse",
+      "href": "https://avyanco.com/compliance/aml-compliance/"
+    },
+    {
+      "label": "goAML RegistrationSupport with FIU portal registration and s",
+      "href": "https://avyanco.com/compliance/goaml-registration/"
+    },
+    {
+      "label": "AML/CFT Policies & ProceduresTailored policies aligned with ",
+      "href": "https://avyanco.com/compliance/aml-policy-creation/"
+    },
+    {
+      "label": "Regulatory Inspection SupportGuidance on inspections, docume",
+      "href": "https://avyanco.com/compliance/aml-inspection-assistance/"
+    },
+    {
+      "label": "AML/CFT Audit & Independent ReviewReviewing compliance contr",
+      "href": "https://avyanco.com/compliance/aml-cft-audit/"
+    },
+    {
+      "label": "UBO FilingBeneficial-ownership filing",
+      "href": "https://avyanco.com/compliance/ubo-filing/"
+    },
+    {
+      "label": "Risk AdvisoryGRC, enterprise risk & controls",
+      "href": "https://avyanco.com/compliance/risk-advisory/"
+    },
+    {
+      "label": "Trademark RegistrationBrand registration with the MoE",
+      "href": "https://avyanco.com/pro-and-banking/trademark-registration/"
+    },
+    {
+      "label": "Book a consultation",
+      "href": "https://avyanco.com/contact-us/"
+    },
+    {
+      "label": "Accounting & BookkeepingIFRS books, management accounts & VA",
+      "href": "https://avyanco.com/accounting-audit/accounting-bookkeeping/"
+    },
+    {
+      "label": "Backlog AccountingCatch-up of prior-period books",
+      "href": "https://avyanco.com/accounting-audit/backlog-accounting/"
+    },
+    {
+      "label": "CFO ServicesFractional CFO, reporting & cash flow",
+      "href": "https://avyanco.com/accounting-audit/cfo-services/"
+    },
+    {
+      "label": "Payroll & WPSSalary processing & WPS compliance",
+      "href": "https://avyanco.com/accounting-audit/payroll-wps/"
+    },
+    {
+      "label": "Audit & AssuranceMoE-registered statutory & QFZP audit",
+      "href": "https://avyanco.com/accounting-audit/audit-assurance/"
+    },
+    {
+      "label": "External (Statutory) AuditISA audit & IFRS opinion",
+      "href": "https://avyanco.com/accounting-audit/external-audit/"
+    },
+    {
+      "label": "Internal AuditRisk, controls & governance",
+      "href": "https://avyanco.com/accounting-audit/internal-audit/"
+    },
+    {
+      "label": "AUP ReportAgreed-upon procedures report",
+      "href": "https://avyanco.com/accounting-audit/aup-report/"
+    },
+    {
+      "label": "Liquidation Audit ReportAudit report for company closure",
+      "href": "https://avyanco.com/accounting-audit/liquidation-audit-report/"
+    },
+    {
+      "label": "Book a consultation",
+      "href": "https://avyanco.com/contact-us/"
+    },
+    {
+      "label": "About AvyancoOur story, leadership & credentials",
+      "href": "https://avyanco.com/about-us/"
+    },
+    {
+      "label": "Authorised PartnersOur official free-zone channel-partner ce",
+      "href": "https://avyanco.com/authorised-partners/"
+    },
+    {
+      "label": "PackagesPre-configured setup bundles",
+      "href": "https://avyanco.com/packages/"
+    },
+    {
+      "label": "Offers & PromotionsCurrent discounts and limited-time bundle",
+      "href": "https://avyanco.com/offers-promotions/"
+    },
+    {
+      "label": "CareersJoin the Avyanco team across UAE, UK & India",
+      "href": "https://avyanco.com/career/"
+    },
+    {
+      "label": "Blog & InsightsGuides, how-tos & UAE market analysis",
+      "href": "https://avyanco.com/blog/"
+    },
+    {
+      "label": "News & EventsAnnouncements, partnerships & regulatory update",
+      "href": "https://avyanco.com/news-events/"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://avyanco.com/contact-us/"
+    }
+  ],
+  "footerLinks": [
+    {
+      "label": "#909402 · Verify ↗",
+      "href": "https://app.invest.dubai.ae/dul/dul-BJ3022?bk=1"
+    },
+    {
+      "label": "+971 50 398 9000",
+      "href": "tel:+971503989000"
+    },
+    {
+      "label": "info@avyanco.com",
+      "href": "mailto:info@avyanco.com"
+    },
+    {
+      "label": ">Business Setup Dubai",
+      "href": "https://avyanco.com/business-setup/uae/dubai/"
+    },
+    {
+      "label": ">Dubai Mainland",
+      "href": "https://avyanco.com/business-setup/uae/dubai/mainland/"
+    },
+    {
+      "label": ">Abu Dhabi Mainland",
+      "href": "https://avyanco.com/business-setup/uae/abu-dhabi/mainland/"
+    },
+    {
+      "label": ">Free Zone Company",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/"
+    },
+    {
+      "label": ">Offshore Company",
+      "href": "https://avyanco.com/business-setup/offshore/uae/"
+    },
+    {
+      "label": ">DMCC Free Zone",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/dmcc/"
+    },
+    {
+      "label": ">IFZA Free Zone",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/ifza/"
+    },
+    {
+      "label": ">DIFC",
+      "href": "https://avyanco.com/business-setup/uae/dubai/free-zone/difc/"
+    },
+    {
+      "label": ">Qatar Formation",
+      "href": "https://avyanco.com/business-setup/qatar/"
+    },
+    {
+      "label": ">Saudi Arabia",
+      "href": "https://avyanco.com/business-setup/saudi-arabia/"
+    },
+    {
+      "label": ">Setup Consultants",
+      "href": "https://avyanco.com/blog/business-setup-consultants-dubai/"
+    },
+    {
+      "label": ">What Is an LLC?",
+      "href": "https://avyanco.com/blog/what-is-llc-company-uae/"
+    },
+    {
+      "label": ">What Is DIFC?",
+      "href": "https://avyanco.com/blog/what-is-difc/"
+    },
+    {
+      "label": ">What Is an FZE?",
+      "href": "https://avyanco.com/blog/what-is-fze-company/"
+    },
+    {
+      "label": ">Best UAE Free Zones",
+      "href": "https://avyanco.com/blog/best-free-zones/"
+    },
+    {
+      "label": ">IFZA vs DMCC vs Meydan",
+      "href": "https://avyanco.com/blog/ifza-vs-dmcc-vs-meydan/"
+    },
+    {
+      "label": ">Business Setup Cost",
+      "href": "https://avyanco.com/business-setup/uae/dubai/cost/"
+    },
+    {
+      "label": ">DUNS Number UAE",
+      "href": "https://avyanco.com/blog/duns-number-uae/"
+    },
+    {
+      "label": ">Trade Licence Renewal",
+      "href": "https://avyanco.com/blog/trade-license-renewal-dubai/"
+    },
+    {
+      "label": ">Corporate Tax",
+      "href": "https://avyanco.com/tax-and-compliance/corporate-tax/"
+    },
+    {
+      "label": ">Free Zone Person (QFZP)",
+      "href": "https://avyanco.com/blog/qualifying-free-zone-person-uae/"
+    },
+    {
+      "label": ">CT Registration Deadline",
+      "href": "https://avyanco.com/blog/corporate-tax-registration-deadline-uae/"
+    },
+    {
+      "label": ">VAT Registration",
+      "href": "https://avyanco.com/tax-and-compliance/vat-registration/"
+    },
+    {
+      "label": ">E-Invoicing",
+      "href": "https://avyanco.com/tax-and-compliance/e-invoicing/"
+    },
+    {
+      "label": ">Transfer Pricing",
+      "href": "https://avyanco.com/tax-and-compliance/transfer-pricing/"
+    },
+    {
+      "label": ">Audit & Assurance",
+      "href": "https://avyanco.com/accounting-audit/audit-assurance/"
+    },
+    {
+      "label": ">Internal Audit",
+      "href": "https://avyanco.com/accounting-audit/internal-audit/"
+    },
+    {
+      "label": ">External Audit",
+      "href": "https://avyanco.com/accounting-audit/external-audit/"
+    },
+    {
+      "label": ">Accounting & Bookkeeping",
+      "href": "https://avyanco.com/accounting-audit/accounting-bookkeeping/"
+    },
+    {
+      "label": ">CFO Services",
+      "href": "https://avyanco.com/accounting-audit/cfo-services/"
+    },
+    {
+      "label": ">Payroll & WPS",
+      "href": "https://avyanco.com/accounting-audit/payroll-wps/"
+    },
+    {
+      "label": ">Excise Tax Audit",
+      "href": "https://avyanco.com/tax-and-compliance/excise-tax-audit/"
+    },
+    {
+      "label": ">Excise Tax Health Check",
+      "href": "https://avyanco.com/tax-and-compliance/excise-tax-health-check/"
+    },
+    {
+      "label": ">Master File Maintenance",
+      "href": "https://avyanco.com/tax-and-compliance/master-file-maintenance/"
+    },
+    {
+      "label": ">Foreign Tax Credit",
+      "href": "https://avyanco.com/tax-and-compliance/foreign-tax-credit/"
+    },
+    {
+      "label": ">Permanent Establishment",
+      "href": "https://avyanco.com/tax-and-compliance/permanent-establishment/"
+    },
+    {
+      "label": ">Risk Advisory",
+      "href": "https://avyanco.com/compliance/risk-advisory/"
+    },
+    {
+      "label": ">AML Compliance",
+      "href": "https://avyanco.com/compliance/aml-compliance/"
+    },
+    {
+      "label": ">UBO Filing",
+      "href": "https://avyanco.com/compliance/ubo-filing/"
+    },
+    {
+      "label": ">Company Liquidation",
+      "href": "https://avyanco.com/pro-and-banking/company-liquidation/"
+    },
+    {
+      "label": ">Share Transfer",
+      "href": "https://avyanco.com/pro-and-banking/share-transfer/"
+    },
+    {
+      "label": ">MoA Amendments",
+      "href": "https://avyanco.com/pro-and-banking/moa-amendments/"
+    },
+    {
+      "label": ">Licence Amendment",
+      "href": "https://avyanco.com/blog/license-amendment-dubai/"
+    },
+    {
+      "label": ">Licence Renewal",
+      "href": "https://avyanco.com/licence/company-licence-renewal/"
+    },
+    {
+      "label": ">Annual Compliance",
+      "href": "https://avyanco.com/compliance/"
+    },
+    {
+      "label": ">Customs Health Check",
+      "href": "https://avyanco.com/tax-and-compliance/customs-health-check/"
+    },
+    {
+      "label": ">Customs Refund",
+      "href": "https://avyanco.com/tax-and-compliance/customs-refund/"
+    },
+    {
+      "label": ">Customs Exemption",
+      "href": "https://avyanco.com/tax-and-compliance/customs-exemption-advisory/"
+    },
+    {
+      "label": ">Global Mobility",
+      "href": "https://avyanco.com/tax-and-compliance/global-mobility/"
+    },
+    {
+      "label": ">Family Trust Advisory",
+      "href": "https://avyanco.com/corporate-and-structuring/family-trust-setup/"
+    },
+    {
+      "label": ">Visa & Immigration",
+      "href": "https://avyanco.com/visa-and-residency/"
+    },
+    {
+      "label": ">Golden Visa",
+      "href": "https://avyanco.com/visa-and-residency/golden-visa/"
+    },
+    {
+      "label": ">Freelance Visa",
+      "href": "https://avyanco.com/blog/freelance-visa-uae/"
+    },
+    {
+      "label": ">iLOE Insurance",
+      "href": "https://avyanco.com/blog/iloe-insurance-uae/"
+    },
+    {
+      "label": ">Emirates ID Status",
+      "href": "https://avyanco.com/blog/emirates-id-status-check/"
+    },
+    {
+      "label": ">Visa Fine Check",
+      "href": "https://avyanco.com/blog/uae-visa-fine-check/"
+    },
+    {
+      "label": ">Family Visa",
+      "href": "https://avyanco.com/blog/family-visa-uae/"
+    },
+    {
+      "label": ">UID Number",
+      "href": "https://avyanco.com/blog/uid-number-uae/"
+    },
+    {
+      "label": ">Salary Certificate",
+      "href": "https://avyanco.com/blog/salary-certificate-uae/"
+    },
+    {
+      "label": ">Police Clearance",
+      "href": "https://avyanco.com/blog/police-clearance-certificate-uae/"
+    },
+    {
+      "label": ">NOC Letter",
+      "href": "https://avyanco.com/blog/noc-letter-uae/"
+    },
+    {
+      "label": ">Open a Bank Account",
+      "href": "https://avyanco.com/blog/open-business-bank-account-dubai/"
+    },
+    {
+      "label": ">PRO Services",
+      "href": "https://avyanco.com/pro-and-banking/pro-services/"
+    },
+    {
+      "label": ">IP & Trademark",
+      "href": "https://avyanco.com/pro-and-banking/trademark-registration/"
+    },
+    {
+      "label": ">Wealth Structures",
+      "href": "https://avyanco.com/corporate-and-structuring/wealth-structures/"
+    },
+    {
+      "label": ">About Us",
+      "href": "https://avyanco.com/about-us/"
+    },
+    {
+      "label": ">Insights / Blog",
+      "href": "https://avyanco.com/blog/"
+    },
+    {
+      "label": ">Packages",
+      "href": "https://avyanco.com/packages/"
+    },
+    {
+      "label": ">Cost Calculator",
+      "href": "https://avyanco.com/cost-calculator/"
+    },
+    {
+      "label": "About",
+      "href": "https://avyanco.com/about-us/"
+    },
+    {
+      "label": "Contact",
+      "href": "https://avyanco.com/contact-us/"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "https://avyanco.com/privacy-policy/"
+    },
+    {
+      "label": "Terms of Service",
+      "href": "https://avyanco.com/terms-conditions/"
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://avyanco.com/privacy-policy/"
+    }
+  ],
+  "stickyHeader": false,
+  "floatingWidgets": 7,
+  "fonts": [
+    "inter"
+  ]
+}

@@ -16,3 +16,7 @@ vendor/
 !/scripts/output/media/manifest.csv
 /scripts/output/raw/
 /scripts/output/crawl.log
+
+# Owner-supplied WordPress uploads backup (large, kept on disk only)
+/scripts/input/
+/scripts/output/reference/*/shots/

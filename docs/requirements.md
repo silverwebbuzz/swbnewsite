@@ -25,12 +25,12 @@ These apply to every phase and are checked again at launch (Phase 6).
 - Cloudflare (already in front of the site, free plan): WAF managed rules, bot fight mode, rate limiting on `/swbadmin` and form endpoints, DDoS protection.
 
 **Forms and email (spam, abuse, spoofing)**
-- Every form: honeypot + minimum fill time + Cloudflare Turnstile (free) + per-IP rate limit + server-side validation.
+- Every form: honeypot + minimum fill time + self-hosted proof-of-work captcha (ALTCHA, open source, no third party) + per-IP rate limit + server-side validation.
 - No email header injection: user input never goes into To/From/Subject headers; reply-to validated.
 - No auto-reply to arbitrary addresses, so the site can't be used to email-bomb third parties. Confirmation only after validation, rate-limited per recipient.
 - Outbound mail through an authenticated provider via the queue. Domain protected with **SPF, DKIM, DMARC (p=quarantine → reject)**, plus MTA-STS and TLS-RPT, so nobody can spoof @silverwebbuzz.com.
 - Email addresses on the site published deliberately (one contact address; personal/Gmail addresses removed, see audit).
-- Leads stored in DB first (no loss if mail fails), with spam score and IP hash.
+- Leads stored in DB first (no loss if mail fails), with spam score and IP hash, in the **built-in CRM** (no HubSpot or other third-party lead store).
 
 ## 3. SEO and AI search
 **Classic SEO**
@@ -58,3 +58,8 @@ These apply to every phase and are checked again at launch (Phase 6).
 - Answer-first content patterns: FAQ blocks with FAQPage schema, clear definitions, comparison tables, dates ("updated on") and author bylines (E-E-A-T).
 - Entity consistency: same company name, address, phone and `sameAs` links everywhere (Organization schema, footer, Google Business Profile).
 - Bing Webmaster Tools verified (Bing data powers several AI assistants).
+
+## 4. Data ownership (owner decision, 2026-12-09)
+- Leads are managed in a **built-in CRM inside the Laravel admin**: pipeline stages, notes, follow-ups, assignment, source/UTM, CSV export. No HubSpot or other third-party CRM.
+- Avoid third-party services that receive visitor or lead data wherever practical: no HubSpot, Crisp or third-party chat; self-hosted captcha. Email still needs an outbound mail provider/SMTP.
+- Contact details (info@silverwebbuzz.com, phones, WhatsApp) are managed in admin → Settings.

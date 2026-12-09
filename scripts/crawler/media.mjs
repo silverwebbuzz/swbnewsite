@@ -116,6 +116,11 @@ for (const e of items.values()) {
   }
 }
 
+// Keep files merged from the owner's uploads backup (not reachable over HTTP, so never re-fetched here).
+for (const old of prev.values()) {
+  if (!items.has(old.url) && old.sources?.some((s) => s.startsWith('backup:'))) out.push(old);
+}
+
 writeJson(MANIFEST, { generatedAt: new Date().toISOString(), total: out.length, ok: out.filter((o) => o.ok).length, items: out });
 const csvEsc = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
 fs.writeFileSync(path.join(MEDIA, 'manifest.csv'),
