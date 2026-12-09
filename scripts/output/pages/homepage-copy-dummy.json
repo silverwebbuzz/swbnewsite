@@ -1,0 +1,3090 @@
+{
+  "url": "https://www.silverwebbuzz.com/homepage-copy-dummy/",
+  "finalUrl": "https://www.silverwebbuzz.com/homepage-copy-dummy/",
+  "slug": "homepage-copy-dummy",
+  "status": 200,
+  "redirectChain": [],
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T10:28:30.491Z",
+  "pageType": "page",
+  "wp": {
+    "id": 13755,
+    "postType": "page",
+    "template": "page-template-default",
+    "bodyClasses": [
+      "wp-singular",
+      "page-template-default",
+      "page",
+      "page-id-13755",
+      "wp-custom-logo",
+      "wp-theme-astra",
+      "wp-child-theme-silverwebbuzz",
+      "ehf-header",
+      "ehf-footer",
+      "ehf-template-astra",
+      "ehf-stylesheet-silverwebbuzz",
+      "ast-desktop",
+      "ast-page-builder-template",
+      "ast-no-sidebar",
+      "astra-4.8.0",
+      "ast-single-post",
+      "ast-replace-site-logo-transparent",
+      "ast-inherit-site-logo-transparent",
+      "ast-hfb-header",
+      "elementor-default",
+      "elementor-kit-307",
+      "elementor-page",
+      "elementor-page-13755"
+    ]
+  },
+  "lang": "en-US",
+  "title": "Homepage- Copy-dummy - SilverWebBuzz",
+  "metaDescription": null,
+  "metaRobots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "metaGooglebot": null,
+  "metaKeywords": null,
+  "canonical": "https://www.silverwebbuzz.com/homepage-copy-dummy/",
+  "prevNext": {
+    "prev": null,
+    "next": null
+  },
+  "hreflang": [],
+  "openGraph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Homepage- Copy-dummy - SilverWebBuzz",
+    "og:description": "[rev_slider alias=”charity-slider” slidertitle=”HP-SLIDER”][/rev_slider] Let us bring new life to your website with Scalable IT Solutions. Build Relationships that works & lasts. Silver Webbuzz Private Limited is proficient and seaward Web Development company having channel accomplice over the Globe. Our website design and development team ensure to design the website with engaging and eye-catching layouts. We […]",
+    "og:url": "https://www.silverwebbuzz.com/homepage-copy-dummy/",
+    "og:site_name": "SilverWebBuzz",
+    "article:modified_time": "2024-03-11T13:09:29+00:00",
+    "og:image": "https://silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "3 minutes"
+  },
+  "jsonLd": [
+    {
+      "raw": "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/homepage-copy-dummy\\/\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/homepage-copy-dummy\\/\",\"name\":\"Homepage- Copy-dummy - SilverWebBuzz\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/homepage-copy-dummy\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/homepage-copy-dummy\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/silverwebbuzz.com\\/wp-content\\/uploads\\/2023\\/08\\/silverlogobg.png\",\"datePublished\":\"2023-09-14T11:43:21+00:00\",\"dateModified\":\"2024-03-11T13:09:29+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/homepage-copy-dummy\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.silverwebbuzz.com\\/homepage-copy-dummy\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/homepage-copy-dummy\\/#primaryimage\",\"url\":\"https:\\/\\/silverwebbuzz.com\\/wp-content\\/uploads\\/2023\\/08\\/silverlogobg.png\",\"contentUrl\":\"https:\\/\\/silverwebbuzz.com\\/wp-content\\/uploads\\/2023\\/08\\/silverlogobg.png\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/homepage-copy-dummy\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.silverwebbuzz.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Homepage- Copy-dummy\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#website\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/\",\"name\":\"SilverWebBuzz\",\"description\":\"Custom Website Development Company\",\"publisher\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.silverwebbuzz.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#organization\",\"name\":\"SilverWebBuzz\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/swb_logo.svg\",\"contentUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/swb_logo.svg\",\"width\":4891,\"height\":1441,\"caption\":\"SilverWebBuzz\"},\"image\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/logo\\/image\\/\"}}]}",
+      "parsed": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.silverwebbuzz.com/homepage-copy-dummy/",
+            "url": "https://www.silverwebbuzz.com/homepage-copy-dummy/",
+            "name": "Homepage- Copy-dummy - SilverWebBuzz",
+            "isPartOf": {
+              "@id": "https://www.silverwebbuzz.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.silverwebbuzz.com/homepage-copy-dummy/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.silverwebbuzz.com/homepage-copy-dummy/#primaryimage"
+            },
+            "thumbnailUrl": "https://silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+            "datePublished": "2023-09-14T11:43:21+00:00",
+            "dateModified": "2024-03-11T13:09:29+00:00",
+            "breadcrumb": {
+              "@id": "https://www.silverwebbuzz.com/homepage-copy-dummy/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.silverwebbuzz.com/homepage-copy-dummy/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.silverwebbuzz.com/homepage-copy-dummy/#primaryimage",
+            "url": "https://silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+            "contentUrl": "https://silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.silverwebbuzz.com/homepage-copy-dummy/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.silverwebbuzz.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Homepage- Copy-dummy"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.silverwebbuzz.com/#website",
+            "url": "https://www.silverwebbuzz.com/",
+            "name": "SilverWebBuzz",
+            "description": "Custom Website Development Company",
+            "publisher": {
+              "@id": "https://www.silverwebbuzz.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.silverwebbuzz.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.silverwebbuzz.com/#organization",
+            "name": "SilverWebBuzz",
+            "url": "https://www.silverwebbuzz.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.silverwebbuzz.com/#/schema/logo/image/",
+              "url": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+              "contentUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+              "width": 4891,
+              "height": 1441,
+              "caption": "SilverWebBuzz"
+            },
+            "image": {
+              "@id": "https://www.silverwebbuzz.com/#/schema/logo/image/"
+            }
+          }
+        ]
+      },
+      "valid": true,
+      "class": "yoast-schema-graph"
+    },
+    {
+      "raw": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"url\": \"https://www.silverwebbuzz.com\",\n  \"name\": \"Website Development and Designing Company \",\n  \"description\": \"We are one of the leading and fast growing Website development and digital marketing company in India and USA.\",\n  \"address\" : \"1109, Satyamev Eminence Near Shukan Mall, Science City Rd, Sola, Ahmedabad, Gujarat 380060\",\n  \"contactPoint\": {\n    \"@type\": \"ContactPoint\",\n    \"telephone\": \"+918200455497\",\n    \"contactType\": \"Technical Support\"\n  },\n  \"logo\":\"https://www.silverwebbuzz.com/images/logo2.png\",\n  \"sameAs\":[\n      \"https://www.facebook.com/silverwebbuzz\",\n      \"https://in.linkedin.com/company/silver-webbuzz\"\n      ]\n}",
+      "parsed": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "url": "https://www.silverwebbuzz.com",
+        "name": "Website Development and Designing Company ",
+        "description": "We are one of the leading and fast growing Website development and digital marketing company in India and USA.",
+        "address": "1109, Satyamev Eminence Near Shukan Mall, Science City Rd, Sola, Ahmedabad, Gujarat 380060",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+918200455497",
+          "contactType": "Technical Support"
+        },
+        "logo": "https://www.silverwebbuzz.com/images/logo2.png",
+        "sameAs": [
+          "https://www.facebook.com/silverwebbuzz",
+          "https://in.linkedin.com/company/silver-webbuzz"
+        ]
+      },
+      "valid": true,
+      "class": null
+    }
+  ],
+  "jsonLdTypes": [
+    "WebPage",
+    "ImageObject",
+    "BreadcrumbList",
+    "WebSite",
+    "Organization"
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Let us bring new life to your website with Scalable IT Solutions. Build Relationships that works & lasts.",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Web Design & Development Company",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "our key feature",
+      "region": "main"
+    },
+    {
+      "level": 4,
+      "text": "Quality",
+      "region": "main"
+    },
+    {
+      "level": 4,
+      "text": "Agile Process",
+      "region": "main"
+    },
+    {
+      "level": 4,
+      "text": "Enhancement",
+      "region": "main"
+    },
+    {
+      "level": 4,
+      "text": "Client Centric Development",
+      "region": "main"
+    },
+    {
+      "level": 4,
+      "text": "Experience Team",
+      "region": "main"
+    },
+    {
+      "level": 4,
+      "text": "On time Delivery",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Process we follow",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "01.",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "02.",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "03.",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "04.",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "05.",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "06.",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "01.",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "07.",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Services we Offer",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "Blockchain Development services",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "Metaverse Development services",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "AI Development services",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "NFTMarketplace Development services",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "AR/VR Development services",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "ML Development services",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "Website Development services",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "Mobile App Development services",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "DevOps",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Solutions",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Clientele",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "explore our work",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Recent Posts",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "GET IN Touch",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "STEP.1",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "STEP.2",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "STEP.4",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "STEP.4",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "STEP.5",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "STEP.6",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "STEP.7",
+      "region": "main"
+    },
+    {
+      "level": 5,
+      "text": "STEP.8",
+      "region": "main"
+    },
+    {
+      "level": 6,
+      "text": "TALK TO OUR EXPERT TODAY",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "Follow us",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "CERTIFIED",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "WEBSITE DEVELOPMENT",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "WEBSITE DESIGN",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "Digital Marketing",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "MOBILE APPS",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "JAVASCRIPT",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "Case study",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "E-Commerce",
+      "region": "footer"
+    }
+  ],
+  "h1": [],
+  "contentHtml": "<!-- .entry-header -->\n<img alt=\"\" height=\"744\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png\" width=\"914\">\n<h3>Let us bring new life to your<br>\nwebsite with Scalable IT Solutions.<br>\nBuild Relationships that works &amp; lasts.</h3>\n<img alt=\"\" height=\"114\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Shape.png\" width=\"2\">\n<p>\n<strong>Silver Webbuzz Private Limited</strong> is proficient and seaward Web Development company having channel accomplice over the Globe. Our website design and development team ensure to design the website with engaging and eye-catching layouts. We create memorable brands that produce measurable results.\t\t\t\t\t\t\t\t</p>\n<img alt=\"WEB DESIGN &amp; DEVELOPMENT\" height=\"698\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/about_img.png\" width=\"738\">\n<h2>Web Design &amp; Development\nCompany</h2>\n<p>Case study</p>\n<p><strong>Silver Webbuzz Private Limited</strong> is proficient and seaward Web Development company having channel accomplice over the Globe.Our website design and development team ensure to design the website with engaging and eye-catching layouts. The colour combination of the website reflects the customer’s physiology. Therefore, designers use such colours to attract visitors. The developer makes sure to build easy navigation and add rich features to retain the visitors on the website for a longer period.</p>\n<h2>our key feature</h2>\n<p>Step Into the world of Digital Innovations</p>\n<p><strong>Services That We Deliver Makes Us Dignified As One of The Top App Development Companies.</strong> Silver Webbuzz Private Limited is proficient and seaward Web Development company having channel accomplice over the Globe.</p>\n<img alt=\"\" src=\"https://silverwebbuzz.com/wp-content/uploads/2023/08/goodfirms_icon.png\" title=\"\">\n<img alt=\"\" height=\"433\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/clutch_icon-e1704354764452.png\" width=\"400\">\n<figure><img alt=\"Quality img\" height=\"300\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quality-control-e1704354843321.png\" width=\"300\"></figure><h4>Quality</h4>\n<figure><img alt=\"Agile process img\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/agile-process.png\" width=\"512\"></figure><h4>Agile Process</h4>\n<figure><img alt=\"Enhancement img\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/enhancement.png\" width=\"512\"></figure><h4>Enhancement</h4>\n<figure><img alt=\"Client centric development img\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/client_centric-1.png\" width=\"512\"></figure><h4>Client Centric Development</h4>\n<figure><img alt=\"Experience team img\" height=\"300\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/experience-e1704354875397.png\" width=\"300\"></figure><h4>Experience Team</h4>\n<figure><img alt=\"on time delivery img\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/on-time.png\" width=\"512\"></figure><h4>On time Delivery</h4>\n<img alt=\"Process we follow img\" height=\"736\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/processfollow.png\" width=\"685\">\n<h2>Process we follow</h2>\n<p>Few more reasons to work with us!</p>\n<figure><img alt=\"Requirement img\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png\" width=\"512\"></figure><h5>01.</h5><p>Requirement Gathering</p>\n<figure><img alt=\"ui/ux design img\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png\" width=\"512\"></figure><h5>02.</h5><p>UI/UX Design​</p>\n<figure><img alt=\"prototype\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png\" width=\"512\"></figure><h5>03.</h5><p>Prototype​</p>\n<figure><img alt=\"development\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development.png\" width=\"512\"></figure><h5>04.</h5><p>Development</p>\n<figure><img alt=\"quality assurance\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png\" width=\"512\"></figure><h5>05.</h5><p>Quality Assurance</p>\n<figure><img alt=\"Deployement\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png\" width=\"512\"></figure><h5>06.</h5><p>Deployement</p>\n<figure><img alt=\"Requirement img\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png\" width=\"512\"></figure><h5>01.</h5><p>Requirement Gathering</p>\n<figure><img alt=\"Support &amp; Maintenance\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png\" width=\"512\"></figure><h5>07.</h5><p>Support &amp; Maintenance</p>\n<img alt=\"\" height=\"744\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png\" width=\"914\">\n<h2>Services we Offer</h2>\n<p>Excellent Customer Service is our Foundation</p>\n<figure><img alt=\"blockchain\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/blockchain-1.png\" width=\"512\"></figure><h5>Blockchain <br>Development services</h5>\n<p>We believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.</p>\n<a href=\"#\">\n\t\t\t\t\t\t\t\t\tRead More\n\t\t\t\t\t</a>\n<figure><img alt=\"Metaverse\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Metaverse.png\" width=\"512\"></figure><h5>Metaverse\nDevelopment services</h5>\n<p>We believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.</p>\n<a href=\"#\">\n\t\t\t\t\t\t\t\t\tRead More\n\t\t\t\t\t</a>\n<figure><img alt=\"AI-Development\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/AI-Development.png\" width=\"512\"></figure><h5>AI\nDevelopment services</h5>\n<p>We believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.</p>\n<a href=\"#\">\n\t\t\t\t\t\t\t\t\tRead More\n\t\t\t\t\t</a>\n<figure><img alt=\"NFTMarketplace\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/NFTMarketplace.png\" width=\"512\"></figure><h5>NFTMarketplace\nDevelopment services</h5>\n<p>We believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.</p>\n<a href=\"#\">\n\t\t\t\t\t\t\t\t\tRead More\n\t\t\t\t\t</a>\n<figure><img alt=\"ARVR-Development\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development.png\" width=\"512\"></figure><h5>AR/VR\nDevelopment services</h5>\n<p>We believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.</p>\n<a href=\"#\">\n\t\t\t\t\t\t\t\t\tRead More\n\t\t\t\t\t</a>\n<figure><img alt=\"ML-Development\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ML-Development.png\" width=\"512\"></figure><h5>ML\nDevelopment services</h5>\n<p>We believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.</p>\n<a href=\"#\">\n\t\t\t\t\t\t\t\t\tRead More\n\t\t\t\t\t</a>\n<figure><img alt=\"Website Development\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Website-Development.png\" width=\"512\"></figure><h5>Website\nDevelopment services</h5>\n<p>We believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.</p>\n<a href=\"#\">\n\t\t\t\t\t\t\t\t\tRead More\n\t\t\t\t\t</a>\n<figure><img alt=\"ARVR-Development\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-1.png\" width=\"512\"></figure><h5>Mobile App\nDevelopment services</h5>\n<p>We believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.</p>\n<a href=\"#\">\n\t\t\t\t\t\t\t\t\tRead More\n\t\t\t\t\t</a>\n<figure><img alt=\"DevOps\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/DevOps.png\" width=\"512\"></figure><h5>DevOps</h5>\n<p>We believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.</p>\n<a href=\"#\">\n\t\t\t\t\t\t\t\t\tRead More\n\t\t\t\t\t</a>\n<h2>Solutions</h2>\n<p>Our Solutions to our clients</p>\n<h2>Clientele</h2>\n<p>Our consistent inspiration is our clients feedback</p>\n<h2>explore our work</h2>\n<p>Our Works Define Our Success</p>\n<img alt=\"\" height=\"744\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png\" width=\"914\">\n<h2>Recent Posts</h2>\n<p>Interesting &amp; Fun Facts</p>\n<p>Check what happening inside silver Webbuzz Private Limited is proficient and seaward Web Development company having channel accomplice over the Globe. Lorem Ipsum text is here Lorem Ipsum text is hereLorem Ipsum text is hereLorem Ipsum text is hereLorem Ipsum text is hereLorem Ipsum text is hereLorem Ipsum text is here.</p>\n<img alt=\"home get in touch img\" height=\"622\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/inquiry_img.png\" width=\"675\">\n<h2>GET IN Touch</h2>\n<p>Please fill out the quick form and we will be in touch with you in lightning speed.</p>\n<figure><img alt=\"Requirement img\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png\" width=\"512\"></figure><h5>STEP.1</h5><p>Requirement Gathering</p>\n<figure><img alt=\"ui/ux design img\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png\" width=\"512\"></figure><h5>STEP.2</h5><p>UI/UX Design​</p>\n<figure><img alt=\"prototype\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png\" width=\"512\"></figure><h5>STEP.4</h5><p>Prototype​</p>\n<figure><img alt=\"development\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development.png\" width=\"512\"></figure><h5>STEP.4</h5><p>Development</p>\n<img alt=\"\" height=\"421\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/02/ASO-service.svg\" width=\"425\">\n<a href=\"#\">\n\t\t\t\t\t\t\t\t\tRequest Quote\n\t\t\t\t\t</a>\n<figure><img alt=\"quality assurance\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png\" width=\"512\"></figure><h5>STEP.5</h5><p>Quality <br>Assurance</p>\n<figure><img alt=\"Deployement\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png\" width=\"512\"></figure><h5>STEP.6</h5><p>Deployement</p>\n<figure><img alt=\"Requirement img\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png\" width=\"512\"></figure><h5>STEP.7</h5><p>Requirement Gathering</p>\n<figure><img alt=\"Support &amp; Maintenance\" height=\"512\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png\" width=\"512\"></figure><h5>STEP.8</h5><p>Support &amp; Maintenance</p>\n<!-- .entry-content .clear -->\n<!-- #post-## -->",
+  "contentMarkdown": "![](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png)\n\n### Let us bring new life to your  \nwebsite with Scalable IT Solutions.  \nBuild Relationships that works & lasts.\n\n![](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Shape.png)\n\n**Silver Webbuzz Private Limited** is proficient and seaward Web Development company having channel accomplice over the Globe. Our website design and development team ensure to design the website with engaging and eye-catching layouts. We create memorable brands that produce measurable results.\n\n![WEB DESIGN & DEVELOPMENT](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/about_img.png)\n\n## Web Design & Development Company\n\nCase study\n\n**Silver Webbuzz Private Limited** is proficient and seaward Web Development company having channel accomplice over the Globe.Our website design and development team ensure to design the website with engaging and eye-catching layouts. The colour combination of the website reflects the customer’s physiology. Therefore, designers use such colours to attract visitors. The developer makes sure to build easy navigation and add rich features to retain the visitors on the website for a longer period.\n\n## our key feature\n\nStep Into the world of Digital Innovations\n\n**Services That We Deliver Makes Us Dignified As One of The Top App Development Companies.** Silver Webbuzz Private Limited is proficient and seaward Web Development company having channel accomplice over the Globe.\n\n![](https://silverwebbuzz.com/wp-content/uploads/2023/08/goodfirms_icon.png) ![](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/clutch_icon-e1704354764452.png)\n\n![Quality img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quality-control-e1704354843321.png)\n\n#### Quality\n\n![Agile process img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/agile-process.png)\n\n#### Agile Process\n\n![Enhancement img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/enhancement.png)\n\n#### Enhancement\n\n![Client centric development img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/client_centric-1.png)\n\n#### Client Centric Development\n\n![Experience team img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/experience-e1704354875397.png)\n\n#### Experience Team\n\n![on time delivery img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/on-time.png)\n\n#### On time Delivery\n\n![Process we follow img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/processfollow.png)\n\n## Process we follow\n\nFew more reasons to work with us!\n\n![Requirement img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png)\n\n##### 01.\n\nRequirement Gathering\n\n![ui/ux design img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png)\n\n##### 02.\n\nUI/UX Design​\n\n![prototype](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png)\n\n##### 03.\n\nPrototype​\n\n![development](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development.png)\n\n##### 04.\n\nDevelopment\n\n![quality assurance](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png)\n\n##### 05.\n\nQuality Assurance\n\n![Deployement](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png)\n\n##### 06.\n\nDeployement\n\n![Requirement img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png)\n\n##### 01.\n\nRequirement Gathering\n\n![Support & Maintenance](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png)\n\n##### 07.\n\nSupport & Maintenance\n\n![](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png)\n\n## Services we Offer\n\nExcellent Customer Service is our Foundation\n\n![blockchain](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/blockchain-1.png)\n\n##### Blockchain  \nDevelopment services\n\nWe believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.\n\n[Read More](#)\n\n![Metaverse](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Metaverse.png)\n\n##### Metaverse Development services\n\nWe believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.\n\n[Read More](#)\n\n![AI-Development](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/AI-Development.png)\n\n##### AI Development services\n\nWe believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.\n\n[Read More](#)\n\n![NFTMarketplace](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/NFTMarketplace.png)\n\n##### NFTMarketplace Development services\n\nWe believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.\n\n[Read More](#)\n\n![ARVR-Development](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development.png)\n\n##### AR/VR Development services\n\nWe believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.\n\n[Read More](#)\n\n![ML-Development](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ML-Development.png)\n\n##### ML Development services\n\nWe believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.\n\n[Read More](#)\n\n![Website Development](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Website-Development.png)\n\n##### Website Development services\n\nWe believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.\n\n[Read More](#)\n\n![ARVR-Development](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-1.png)\n\n##### Mobile App Development services\n\nWe believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.\n\n[Read More](#)\n\n![DevOps](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/DevOps.png)\n\n##### DevOps\n\nWe believe in delivering quality products to our clients by assuring all their project specifications at the best industry competitive price.\n\n[Read More](#)\n\n## Solutions\n\nOur Solutions to our clients\n\n## Clientele\n\nOur consistent inspiration is our clients feedback\n\n## explore our work\n\nOur Works Define Our Success\n\n![](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png)\n\n## Recent Posts\n\nInteresting & Fun Facts\n\nCheck what happening inside silver Webbuzz Private Limited is proficient and seaward Web Development company having channel accomplice over the Globe. Lorem Ipsum text is here Lorem Ipsum text is hereLorem Ipsum text is hereLorem Ipsum text is hereLorem Ipsum text is hereLorem Ipsum text is hereLorem Ipsum text is here.\n\n![home get in touch img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/inquiry_img.png)\n\n## GET IN Touch\n\nPlease fill out the quick form and we will be in touch with you in lightning speed.\n\n![Requirement img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png)\n\n##### STEP.1\n\nRequirement Gathering\n\n![ui/ux design img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png)\n\n##### STEP.2\n\nUI/UX Design​\n\n![prototype](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png)\n\n##### STEP.4\n\nPrototype​\n\n![development](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development.png)\n\n##### STEP.4\n\nDevelopment\n\n![](https://www.silverwebbuzz.com/wp-content/uploads/2024/02/ASO-service.svg) [Request Quote](#)\n\n![quality assurance](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png)\n\n##### STEP.5\n\nQuality  \nAssurance\n\n![Deployement](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png)\n\n##### STEP.6\n\nDeployement\n\n![Requirement img](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png)\n\n##### STEP.7\n\nRequirement Gathering\n\n![Support & Maintenance](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png)\n\n##### STEP.8\n\nSupport & Maintenance",
+  "contentFlags": {
+    "mobileOnlyBlocksKept": 0,
+    "mobileDuplicatesRemoved": 0
+  },
+  "wordCount": 574,
+  "images": [
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+      "alt": "default-logo",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238-1024x576.jpg",
+      "alt": "",
+      "width": 1024,
+      "height": 576,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238.jpg 1920w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238.jpg",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1-1024x682.jpg",
+      "alt": "company img",
+      "width": 1024,
+      "height": 682,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1-1024x682.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1-300x200.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1-768x512.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1.jpg 1280w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1.jpg",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/CI.svg",
+      "alt": "CI",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/bigcommerce-icon.svg",
+      "alt": "bigcommerce logo",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-1024x906.png",
+      "alt": "header services",
+      "width": 1024,
+      "height": 906,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-1024x906.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-300x265.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-768x679.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-200x177.png 200w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp.png 1400w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp.png",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/CI.svg",
+      "alt": "CI",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/bigcommerce-icon.svg",
+      "alt": "bigcommerce logo",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/CI.svg",
+      "alt": "CI",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-1024x906.png",
+      "alt": "header services",
+      "width": 1024,
+      "height": 906,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-1024x906.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-300x265.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-768x679.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-200x177.png 200w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp.png 1400w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp.png",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-300x300.png",
+      "alt": "",
+      "width": 300,
+      "height": 300,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-1024x1024.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-768x768.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-1536x1536.png 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico.png 2000w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico.png",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151.png",
+      "alt": "",
+      "width": 1447,
+      "height": 1485,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151.png 1447w, https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151-292x300.png 292w, https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151-998x1024.png 998w, https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151-768x788.png 768w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151.png",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs-1024x432.png",
+      "alt": "header work",
+      "width": 1024,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs-1024x432.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs-300x127.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs-768x324.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs-1536x649.png 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs.png 1800w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs.png",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+      "alt": "",
+      "width": 914,
+      "height": 744,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png 914w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg-300x244.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg-768x625.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg-200x163.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+      "title": null,
+      "loading": null,
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Shape.png",
+      "alt": "",
+      "width": 2,
+      "height": 114,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/about_img.png",
+      "alt": "WEB DESIGN & DEVELOPMENT",
+      "width": 738,
+      "height": 698,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/about_img.png 738w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/about_img-300x284.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/about_img-200x189.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/about_img.png",
+      "title": null,
+      "loading": null,
+      "region": "main"
+    },
+    {
+      "src": "https://silverwebbuzz.com/wp-content/uploads/2023/08/goodfirms_icon.png",
+      "alt": "",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/clutch_icon-e1704354764452.png",
+      "alt": "",
+      "width": 400,
+      "height": 433,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quality-control-e1704354843321.png",
+      "alt": "Quality img",
+      "width": 300,
+      "height": 300,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/agile-process.png",
+      "alt": "Agile process img",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/agile-process.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/agile-process-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/agile-process-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/agile-process-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/agile-process.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/enhancement.png",
+      "alt": "Enhancement img",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/enhancement.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/enhancement-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/enhancement-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/enhancement-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/enhancement.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/client_centric-1.png",
+      "alt": "Client centric development img",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/client_centric-1.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/client_centric-1-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/client_centric-1-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/client_centric-1-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/client_centric-1.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/experience-e1704354875397.png",
+      "alt": "Experience team img",
+      "width": 300,
+      "height": 300,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/on-time.png",
+      "alt": "on time delivery img",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/on-time.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/on-time-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/on-time-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/on-time-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/on-time.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/processfollow.png",
+      "alt": "Process we follow img",
+      "width": 685,
+      "height": 736,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/processfollow.png 685w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/processfollow-279x300.png 279w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/processfollow-200x215.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/processfollow.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "alt": "Requirement img",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png",
+      "alt": "ui/ux design img",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png",
+      "alt": "prototype",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development.png",
+      "alt": "development",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png",
+      "alt": "quality assurance",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png",
+      "alt": "Deployement",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "alt": "Requirement img",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png",
+      "alt": "Support & Maintenance",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+      "alt": "",
+      "width": 914,
+      "height": 744,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png 914w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg-300x244.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg-768x625.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg-200x163.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+      "title": null,
+      "loading": null,
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/blockchain-1.png",
+      "alt": "blockchain",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/blockchain-1.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/blockchain-1-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/blockchain-1-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/blockchain-1-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/blockchain-1.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Metaverse.png",
+      "alt": "Metaverse",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Metaverse.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Metaverse-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Metaverse-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Metaverse-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Metaverse.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/AI-Development.png",
+      "alt": "AI-Development",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/AI-Development.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/AI-Development-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/AI-Development-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/AI-Development-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/AI-Development.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/NFTMarketplace.png",
+      "alt": "NFTMarketplace",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/NFTMarketplace.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/NFTMarketplace-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/NFTMarketplace-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/NFTMarketplace-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/NFTMarketplace.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development.png",
+      "alt": "ARVR-Development",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-200x200.png 200w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/elementor/thumbs/ARVR-Development-qaowfem3uttmq2kdnxm6pjkvxsm3hi5s9ss0s7uxe8.png 40w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/elementor/thumbs/ARVR-Development-qaowfem3z7p9vvdr3tpax5gq1j19cohcuz8jecwnec.png 50w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/elementor/thumbs/ARVR-Development-qaowfem47zgk7h0hzlvjcd8e8zvl314i1c5kmn03ek.png 70w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ML-Development.png",
+      "alt": "ML-Development",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ML-Development.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ML-Development-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ML-Development-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ML-Development-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ML-Development.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Website-Development.png",
+      "alt": "Website Development",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Website-Development.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Website-Development-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Website-Development-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Website-Development-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Website-Development.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-1.png",
+      "alt": "ARVR-Development",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-1.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-1-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-1-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-1-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-1.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/DevOps.png",
+      "alt": "DevOps",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/DevOps.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/DevOps-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/DevOps-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/DevOps-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/DevOps.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+      "alt": "",
+      "width": 914,
+      "height": 744,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png 914w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg-300x244.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg-768x625.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg-200x163.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+      "title": null,
+      "loading": null,
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/inquiry_img.png",
+      "alt": "home get in touch img",
+      "width": 675,
+      "height": 622,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/inquiry_img.png 675w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/inquiry_img-300x276.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/inquiry_img-200x184.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/inquiry_img.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "alt": "Requirement img",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png",
+      "alt": "ui/ux design img",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png",
+      "alt": "prototype",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development.png",
+      "alt": "development",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/development.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/02/ASO-service.svg",
+      "alt": "",
+      "width": 425,
+      "height": 421,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png",
+      "alt": "quality assurance",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png",
+      "alt": "Deployement",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "alt": "Requirement img",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png",
+      "alt": "Support & Maintenance",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png 512w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance-200x200.png 200w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+      "alt": "default-logo",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Layer-390.png",
+      "alt": "clutch",
+      "width": 108,
+      "height": 117,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/03/goodfirm.webp",
+      "alt": "",
+      "width": 293,
+      "height": 275,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/top-software-developers.png",
+      "alt": "app developers ahmedabad",
+      "width": 659,
+      "height": 462,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/top-software-developers.png 659w, https://www.silverwebbuzz.com/wp-content/uploads/2023/06/top-software-developers-300x210.png 300w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/top-software-developers.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/03/ISO-9001-LOGO-1-1-1-1.png",
+      "alt": "",
+      "width": 874,
+      "height": 850,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/03/ISO-9001-LOGO-1-1-1-1.png 874w, https://www.silverwebbuzz.com/wp-content/uploads/2024/03/ISO-9001-LOGO-1-1-1-1-300x292.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/03/ISO-9001-LOGO-1-1-1-1-768x747.png 768w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/03/ISO-9001-LOGO-1-1-1-1.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/03/clutch-reviews.webp",
+      "alt": "",
+      "width": 242,
+      "height": 69,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo.png",
+      "alt": "",
+      "width": 798,
+      "height": 384,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo.png 798w, https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo-300x144.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo-768x370.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo-150x72.png 150w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/ioslogo4-fotor.png",
+      "alt": "",
+      "width": 500,
+      "height": 453,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/ioslogo4-fotor.png 500w, https://www.silverwebbuzz.com/wp-content/uploads/2023/06/ioslogo4-fotor-300x272.png 300w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/ioslogo4-fotor.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/clutch-reviews.png",
+      "alt": "clutch-reviews",
+      "width": 242,
+      "height": 69,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/peopleperhour.png",
+      "alt": "peopleperhour",
+      "width": 300,
+      "height": 131,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/Vishnu-Prajapati-vcard.png",
+      "alt": "Vishnu Prajapati Profile QR",
+      "width": 256,
+      "height": 256,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/Vishnu-Prajapati-vcard.png 256w, https://www.silverwebbuzz.com/wp-content/uploads/2023/06/Vishnu-Prajapati-vcard-150x150.png 150w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/Vishnu-Prajapati-vcard.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/BhavikKoradiya-vCard.png",
+      "alt": "Bhavik Koradiya Profile QR",
+      "width": 256,
+      "height": 256,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/BhavikKoradiya-vCard.png 256w, https://www.silverwebbuzz.com/wp-content/uploads/2023/06/BhavikKoradiya-vCard-150x150.png 150w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/BhavikKoradiya-vCard.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://silverwebbuzz.com/wp-content/uploads/2023/08/orange-square-150x150.png",
+      "alt": null,
+      "width": null,
+      "height": null,
+      "background": true,
+      "region": "css"
+    }
+  ],
+  "links": {
+    "internal": [
+      {
+        "href": "https://www.silverwebbuzz.com/",
+        "raw": "https://www.silverwebbuzz.com/",
+        "text": "SilverWebBuzz",
+        "rel": "home",
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/gitex-month-offer/",
+        "raw": "/gitex-month-offer/",
+        "text": "Join Silver Webbuzz at GITEX Global 2023 – The Year to Imagine AI in Everything. Meet us.",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/",
+        "raw": "https://www.silverwebbuzz.com/",
+        "text": "default-logo",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/",
+        "raw": "https://www.silverwebbuzz.com/",
+        "text": "Home",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/about-us/",
+        "raw": "https://www.silverwebbuzz.com/about-us/",
+        "text": "Company",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/about-us/",
+        "raw": "/about-us/",
+        "text": "About Us",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/team/",
+        "raw": "/team/",
+        "text": "Team",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/life-silverwebuzz/",
+        "raw": "/life-silverwebuzz/",
+        "text": "Life @ Silverwebuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/career/",
+        "raw": "/career/",
+        "text": "Career",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/process/",
+        "raw": "/process/",
+        "text": "Development Process",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/engagement-model/",
+        "raw": "/engagement-model/",
+        "text": "Engagement Models",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blogs/",
+        "raw": "/blogs/",
+        "text": "Blogs",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/",
+        "raw": "https://www.silverwebbuzz.com/services/",
+        "text": "Services",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-development/",
+        "raw": "/services/website-development/",
+        "text": "Website Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/php-development/",
+        "raw": "/services/php-development/",
+        "text": "file_type_php3 PHP Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/wordpress-development-company/",
+        "raw": "/services/wordpress-development-company/",
+        "text": "WordPress Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/laravel-development/",
+        "raw": "/services/laravel-development/",
+        "text": "Laravel Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/codeigniter-development/",
+        "raw": "/services/codeigniter-development/",
+        "text": "CI (Codeigniter) Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/prestashop-development/",
+        "raw": "/services/prestashop-development/",
+        "text": "Prestashop Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ecommerce-development-services/",
+        "raw": "/services/ecommerce-development-services/",
+        "text": "E-Commerce Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/magento-development/",
+        "raw": "/services/magento-development/",
+        "text": "Magento-colorCreated with Sketch. Magento Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/shopify-development-company/",
+        "raw": "/services/shopify-development-company/",
+        "text": "Shopify-colorCreated with Sketch. Shopify Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/sitecore-development/",
+        "raw": "/services/sitecore-development/",
+        "text": "Sitecore Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/big-commerce/",
+        "raw": "/services/big-commerce/",
+        "text": "Big Commerce",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "Mobile Apps Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/android-development/",
+        "raw": "/services/android-development/",
+        "text": "Android-colorCreated with Sketch. Android Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ios-app-developmet/",
+        "raw": "/services/ios-app-developmet/",
+        "text": "IOS Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ionic-development/",
+        "raw": "/services/ionic-development/",
+        "text": "Ionic Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-native-development/",
+        "raw": "/services/react-native-development/",
+        "text": "React Native",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/flutter-development/",
+        "raw": "/services/flutter-development/",
+        "text": "Flutter",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/javascript-development/",
+        "raw": "/services/javascript-development/",
+        "text": "Javascript Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/node-js-development/",
+        "raw": "/services/node-js-development/",
+        "text": "NodeJs",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-js-development/",
+        "raw": "/services/react-js-development/",
+        "text": "ReactJs",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/angularjs-development/",
+        "raw": "https://silverwebbuzz.com/services/angularjs-development/",
+        "text": "Angular",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/express-js-development/",
+        "raw": "/services/express-js-development/",
+        "text": "Express",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "Designing",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} WebDesign",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ui-ux-development/",
+        "raw": "/services/ui-ux-development/",
+        "text": "UX/UI",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/digital-marketing-service/",
+        "raw": "/services/digital-marketing-service/",
+        "text": "Digital Marketing",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/answer-engine-optimization-service/",
+        "raw": "/services/answer-engine-optimization-service/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} AEO (Answer Engine Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/seo-company-in-india/",
+        "raw": "/services/seo-company-in-india/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} SEO (Search Engine Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/social-media-optimization-service/",
+        "raw": "/services/social-media-optimization-service/",
+        "text": "SMO (Social Media Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ppc-management-service/",
+        "raw": "/services/ppc-management-service/",
+        "text": "ppc PPC (Pay Per Click)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/aso-service/",
+        "raw": "/services/aso-service/",
+        "text": "ASO (App Store Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/artificial-intelligence-development-company/",
+        "raw": "/services/artificial-intelligence-development-company/",
+        "text": "Artificial Intelligence",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/blockchain-development/",
+        "raw": "/services/blockchain-development/",
+        "text": "BlockChain",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/metaverse-app-development/",
+        "raw": "/services/metaverse-app-development/",
+        "text": ".cls-1{fill-rule:evenodd;}virtual-reality Metaverse",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/fintech-app-development-company/",
+        "raw": "https://silverwebbuzz.com/services/fintech-app-development-company/",
+        "text": "FinTech App",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/sports-app-development-company/",
+        "raw": "https://silverwebbuzz.com/services/sports-app-development-company/",
+        "text": "Sports App",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-development/",
+        "raw": "/services/website-development/",
+        "text": "Website Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/php-development/",
+        "raw": "/services/php-development/",
+        "text": "file_type_php3 PHP Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/wordpress-development-company/",
+        "raw": "/services/wordpress-development-company/",
+        "text": "WordPress Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/laravel-development/",
+        "raw": "/services/laravel-development/",
+        "text": "Laravel Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/codeigniter-development/",
+        "raw": "/services/codeigniter-development/",
+        "text": "CI (Codeigniter) Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/prestashop-development/",
+        "raw": "/services/prestashop-development/",
+        "text": "Prestashop Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ecommerce-development-services/",
+        "raw": "/services/ecommerce-development-services/",
+        "text": "E-Commerce Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/magento-development/",
+        "raw": "/services/magento-development/",
+        "text": "Magento-colorCreated with Sketch. Magento Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/shopify-development-company/",
+        "raw": "/services/shopify-development-company/",
+        "text": "Shopify-colorCreated with Sketch. Shopify Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/sitecore-development/",
+        "raw": "/services/sitecore-development/",
+        "text": "Sitecore Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/big-commerce/",
+        "raw": "/services/big-commerce/",
+        "text": "Big Commerce",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "Mobile Apps Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/android-development/",
+        "raw": "/services/android-development/",
+        "text": "Android-colorCreated with Sketch. Android Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ios-app-developmet/",
+        "raw": "/services/ios-app-developmet/",
+        "text": "IOS Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ionic-development/",
+        "raw": "/services/ionic-development/",
+        "text": "Ionic Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-native-development/",
+        "raw": "/services/react-native-development/",
+        "text": "React Native",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/flutter-development/",
+        "raw": "/services/flutter-development/",
+        "text": "Flutter",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/javascript-development/",
+        "raw": "/services/javascript-development/",
+        "text": "Javascript Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/node-js-development/",
+        "raw": "/services/node-js-development/",
+        "text": "NodeJs",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-js-development/",
+        "raw": "/services/react-js-development/",
+        "text": "ReactJs",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/angularjs-development/",
+        "raw": "https://silverwebbuzz.com/services/angularjs-development/",
+        "text": "Angular",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/express-js-development/",
+        "raw": "/services/express-js-development/",
+        "text": "Express",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "Designing",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} WebDesign",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ui-ux-development/",
+        "raw": "/services/ui-ux-development/",
+        "text": "UX/UI",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/digital-marketing-service/",
+        "raw": "/services/digital-marketing-service/",
+        "text": "Digital Marketing",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/answer-engine-optimization-service/",
+        "raw": "/services/answer-engine-optimization-service/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} AEO (Answer Engine Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/seo-company-in-india/",
+        "raw": "/services/seo-company-in-india/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} SEO (Search Engine Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/social-media-optimization-service/",
+        "raw": "/services/social-media-optimization-service/",
+        "text": "SMO (Social Media Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ppc-management-service/",
+        "raw": "/services/ppc-management-service/",
+        "text": "ppc PPC (Pay Per Click)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/aso-service/",
+        "raw": "/services/aso-service/",
+        "text": "ASO (App Store Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/artificial-intelligence-development-company/",
+        "raw": "/services/artificial-intelligence-development-company/",
+        "text": "Artificial Intelligence",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/machine-learning-development/",
+        "raw": "/services/machine-learning-development/",
+        "text": "Machine Learning",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/generative-ai-development/",
+        "raw": "/services/generative-ai-development/",
+        "text": "Generative AI",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ai-chatbot-development-services/",
+        "raw": "/services/ai-chatbot-development-services/",
+        "text": "AI Chatbot",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "Other Service",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/blockchain-development/",
+        "raw": "/services/blockchain-development/",
+        "text": "BlockChain",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/metaverse-app-development/",
+        "raw": "/services/metaverse-app-development/",
+        "text": ".cls-1{fill-rule:evenodd;}virtual-reality Metaverse",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/fintech-app-development-company/",
+        "raw": "https://silverwebbuzz.com/services/fintech-app-development-company/",
+        "text": "FinTech App",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/sports-app-development-company/",
+        "raw": "https://silverwebbuzz.com/services/sports-app-development-company/",
+        "text": "Sports App",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-development/",
+        "raw": "/services/website-development/",
+        "text": "Front end",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/php-development/",
+        "raw": "/services/php-development/",
+        "text": "file_type_php3 PHP Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/wordpress-development/",
+        "raw": "/services/wordpress-development/",
+        "text": "WordPress Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/laravel-development/",
+        "raw": "/services/laravel-development/",
+        "text": "Laravel Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/codeigniter-development/",
+        "raw": "/services/codeigniter-development/",
+        "text": "CI (Codeigniter) Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/prestashop-development/",
+        "raw": "/services/prestashop-development/",
+        "text": "Prestashop Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "Backend",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/android-development/",
+        "raw": "/services/android-development/",
+        "text": "Android-colorCreated with Sketch. Android Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ios-app-developmet/",
+        "raw": "/services/ios-app-developmet/",
+        "text": "IOS Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ionic-development/",
+        "raw": "/services/ionic-development/",
+        "text": "Ionic Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-native-development/",
+        "raw": "/services/react-native-development/",
+        "text": "React Native",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/flutter-development/",
+        "raw": "/services/flutter-development/",
+        "text": "Flutter",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "CMS",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} WebDesign",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ui-ux-development/",
+        "raw": "/services/ui-ux-development/",
+        "text": "UX/UI",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/artificial-intelligence/",
+        "raw": "/services/artificial-intelligence/",
+        "text": "Artificial Intelligence",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/blockchain-development/",
+        "raw": "/services/blockchain-development/",
+        "text": "BlockChain",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/metaverse-app-development/",
+        "raw": "/services/metaverse-app-development/",
+        "text": ".cls-1{fill-rule:evenodd;}virtual-reality Metaverse",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-vuejs-developers/",
+        "raw": "/hire-vuejs-developers/",
+        "text": "Vue JS",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-wordpress-developers/",
+        "raw": "/hire-wordpress-developers/",
+        "text": "WordPress",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-php-developers/",
+        "raw": "/hire-php-developers/",
+        "text": "PHP",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-laravel-developers/",
+        "raw": "/hire-laravel-developers/",
+        "text": "Laravel",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-symfony-developers/",
+        "raw": "/hire-symfony-developers/",
+        "text": "Symfony",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-woocommerce-developers/",
+        "raw": "/hire-woocommerce-developers/",
+        "text": ".cls-1{fill:#D62929;}.cls-2{fill:#fff;}woocommerce WooCommerce",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-shopify-developers/",
+        "raw": "/hire-shopify-developers/",
+        "text": "Shopify",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-magento-developers/",
+        "raw": "/hire-magento-developers/",
+        "text": "Magento",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/applications/",
+        "raw": "/applications/",
+        "text": "Our Popular mobile app's packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/website-development-packages/",
+        "raw": "https://silverwebbuzz.com/website-development-packages/",
+        "text": "Website Development Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/seo-packages/",
+        "raw": "https://silverwebbuzz.com/seo-packages/",
+        "text": "SEO Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/website-seo-packages/",
+        "raw": "https://silverwebbuzz.com/website-seo-packages/",
+        "text": "Website + SEO Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/mobile-developments-packages/",
+        "raw": "https://silverwebbuzz.com/mobile-developments-packages/",
+        "text": "Mobile App Development Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/e-commerce-packages/",
+        "raw": "https://silverwebbuzz.com/e-commerce-packages/",
+        "text": "E-Commerce Development Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/custom-development-packages/",
+        "raw": "https://silverwebbuzz.com/custom-development-packages/",
+        "text": "Custom Development Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/homepage-copy-dummy/bhavik.koradiya?chat=",
+        "raw": "bhavik.koradiya?chat",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/portfolio/",
+        "raw": "https://www.silverwebbuzz.com/portfolio/",
+        "text": "Our Works",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/portfolio/",
+        "raw": "/portfolio/",
+        "text": "view our work",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/10/SilverWebbuzz-PVT-LTD-Introduction.pdf",
+        "raw": "/wp-content/uploads/2023/10/SilverWebbuzz-PVT-LTD-Introduction.pdf",
+        "text": "brochure",
+        "rel": null,
+        "target": "_blank",
+        "region": "header",
+        "isFile": true
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/casestudy-shopify/",
+        "raw": "/casestudy-shopify/",
+        "text": "E-commerce",
+        "rel": null,
+        "target": "_blank",
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/contact-us/",
+        "raw": "https://www.silverwebbuzz.com/contact-us/",
+        "text": "Contact us",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/contact-us",
+        "raw": "/contact-us",
+        "text": "Business Inquiry",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/",
+        "raw": "https://www.silverwebbuzz.com/",
+        "text": "default-logo",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blog/",
+        "raw": "https://www.silverwebbuzz.com/blog/",
+        "text": "Blog",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-development/",
+        "raw": "/services/website-development/",
+        "text": "WEBSITE DEVELOPMENT",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/php-development/",
+        "raw": "/services/php-development/",
+        "text": "Php Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/wordpress-development/",
+        "raw": "/services/wordpress-development/",
+        "text": "Wordpress Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/laravel-development/",
+        "raw": "/services/laravel-development/",
+        "text": "Laravel Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/codeigniter-development/",
+        "raw": "/services/codeigniter-development/",
+        "text": "CI (Codeigniter) Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "WEBSITE DESIGN",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "Website Designing",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services%20/ui-ux-development/",
+        "raw": "/services%20/ui-ux-development/",
+        "text": "UX/UI Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/digital-marketing/",
+        "raw": "/digital-marketing/",
+        "text": "Digital Marketing",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/answer-engine-optimization-service/",
+        "raw": "/services/answer-engine-optimization-service/",
+        "text": "Answer Engine Optimization",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/seo-service/",
+        "raw": "/services/seo-service/",
+        "text": "Search Engine Optimization",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/social-media-optimization-service/",
+        "raw": "/services/social-media-optimization-service/",
+        "text": "Social Media Optimization Service",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ppc-management-service/",
+        "raw": "/services/ppc-management-service/",
+        "text": "Pay Per Click",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/aso-service/",
+        "raw": "/services/aso-service/",
+        "text": "App Store Optimization",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "MOBILE APPS",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "Mobile Apps Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/android-development/",
+        "raw": "/services/android-development/",
+        "text": "Android Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ios-app-developmet/",
+        "raw": "/services/ios-app-developmet/",
+        "text": "iOS Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ionic-development/",
+        "raw": "/services/ionic-development/",
+        "text": "ionic Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-native-development/",
+        "raw": "/services/react-native-development/",
+        "text": "ReactNative",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/flutter-development/",
+        "raw": "/services/flutter-development/",
+        "text": "Flutter",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/javascript-development/",
+        "raw": "/services/javascript-development/",
+        "text": "JAVASCRIPT",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/angularjs-development/",
+        "raw": "https://silverwebbuzz.com/services/angularjs-development/",
+        "text": "Angular Js",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services%20/node-js-development/",
+        "raw": "/services%20/node-js-development/",
+        "text": "Node Js",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services%20/react-js-development/",
+        "raw": "/services%20/react-js-development/",
+        "text": "React Js",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/express-js-development/",
+        "raw": "/services/express-js-development/",
+        "text": "Express Js",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/case-study/",
+        "raw": "/case-study/",
+        "text": "Case study",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/e-commerce-development/",
+        "raw": "/services/e-commerce-development/",
+        "text": "E-Commerce",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/shopify-development-company/",
+        "raw": "/services/shopify-development-company/",
+        "text": "Shopify",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/magento-development/",
+        "raw": "/services/magento-development/",
+        "text": "Magento",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/wordpress-development-company/",
+        "raw": "/services/wordpress-development-company/",
+        "text": "Wordpress/Woocommerce",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/big-commerce/",
+        "raw": "/services/big-commerce/",
+        "text": "BigCommerce",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/prestashop-development/",
+        "raw": "/services/prestashop-development/",
+        "text": "Prestashop",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/platform-migration/",
+        "raw": "/platform-migration/",
+        "text": "Platform Migration",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/website-development-packages/",
+        "raw": "https://www.silverwebbuzz.com/website-development-packages/",
+        "text": "Our Website Packages",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/termsandconditions/",
+        "raw": "https://www.silverwebbuzz.com/termsandconditions/",
+        "text": "Terms and Conditions",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/refundandcancellation/",
+        "raw": "https://www.silverwebbuzz.com/refundandcancellation/",
+        "text": "Refund and Cancellation",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/918200455497",
+        "raw": "https://wa.me/918200455497",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://wa.me/918200455497",
+        "raw": "https://wa.me/918200455497",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://wa.me/918200455497",
+        "raw": "https://wa.me/918200455497",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://wa.me/918200455497",
+        "raw": "https://wa.me/918200455497",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://wa.me/918200455497",
+        "raw": "https://wa.me/918200455497",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://maps.app.goo.gl/DTHXXDHTfDfe8S1U6",
+        "raw": "https://maps.app.goo.gl/DTHXXDHTfDfe8S1U6",
+        "text": "Find us on map",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.facebook.com/silverwebbuzzpvtltd/",
+        "raw": "https://www.facebook.com/silverwebbuzzpvtltd/",
+        "text": "Facebook-f",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://twitter.com/silverwebbuzz",
+        "raw": "https://twitter.com/silverwebbuzz",
+        "text": null,
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.linkedin.com/company/silverwebbuzz/",
+        "raw": "https://www.linkedin.com/company/silverwebbuzz/",
+        "text": "Linkedin",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.instagram.com/silverwebbuzz/",
+        "raw": "https://www.instagram.com/silverwebbuzz/",
+        "text": "Instagram",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://topsoftwarecompanies.co/india/app-development/agencies/ahmedabad",
+        "raw": "https://topsoftwarecompanies.co/india/app-development/agencies/ahmedabad",
+        "text": "app developers ahmedabad",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://merchant.cashfree.com/merchants/signup?refCode=CFPSR206977&referrer=partner",
+        "raw": "https://merchant.cashfree.com/merchants/signup?referrer=partner&refCode=CFPSR206977",
+        "text": null,
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://clutch.co/profile/silver-webbuzz?utm_campaign=widget&utm_content=stars&utm_medium=1&utm_source=widget&utm_term=www.silverwebbuzz.com",
+        "raw": "https://clutch.co/profile/silver-webbuzz?utm_source=widget&utm_medium=1&utm_campaign=widget&utm_content=stars&utm_term=www.silverwebbuzz.com#reviews",
+        "text": "clutch-reviews",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.peopleperhour.com/freelancer/technology-programming/vishnu-prajapati-web-mobile-app-developer-zznqjvn?ref=hireme&rfrd=1195749.2",
+        "raw": "https://www.peopleperhour.com/freelancer/technology-programming/vishnu-prajapati-web-mobile-app-developer-zznqjvn?ref=hireme&rfrd=1195749.2",
+        "text": "peopleperhour",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      }
+    ]
+  },
+  "contact": {
+    "tel": [
+      "+918200455497",
+      "+14157921109"
+    ],
+    "mailto": [
+      "info@silverwebbuzz.com"
+    ],
+    "whatsapp": [
+      "https://wa.me/918200455497"
+    ]
+  },
+  "socialLinks": [
+    "https://wa.me/918200455497",
+    "https://www.facebook.com/silverwebbuzzpvtltd/",
+    "https://twitter.com/silverwebbuzz",
+    "https://www.linkedin.com/company/silverwebbuzz/",
+    "https://www.instagram.com/silverwebbuzz/",
+    "https://clutch.co/profile/silver-webbuzz?utm_campaign=widget&utm_content=stars&utm_medium=1&utm_source=widget&utm_term=www.silverwebbuzz.com"
+  ],
+  "forms": [
+    {
+      "index": 0,
+      "id": null,
+      "name": "Contact form",
+      "plugin": "contact-form-7",
+      "action": "/homepage-copy-dummy/#wpcf7-f1551-p13755-o1",
+      "method": "post",
+      "region": "main",
+      "submitText": "Submit",
+      "fields": [
+        {
+          "name": "_wpcf7",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_version",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_locale",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_unit_tag",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_container_post",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_posted_data_hash",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_recaptcha_response",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "your-name",
+          "type": "text",
+          "label": null,
+          "placeholder": "Name*",
+          "required": true
+        },
+        {
+          "name": "your-email",
+          "type": "email",
+          "label": null,
+          "placeholder": "Email*",
+          "required": true
+        },
+        {
+          "name": "your-message",
+          "type": "textarea",
+          "label": null,
+          "placeholder": "How can we help you?",
+          "required": false
+        },
+        {
+          "name": "cf7sr-recaptcha",
+          "type": "hidden",
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "dates": {
+    "published": "2023-09-14T11:43:21+00:00",
+    "modified": "2024-03-11T13:09:29+00:00",
+    "sitemapLastmod": "2024-03-11T13:09:29+00:00"
+  },
+  "author": null,
+  "categories": [],
+  "tags": [],
+  "sitemap": {
+    "sitemap": "https://www.silverwebbuzz.com/page-sitemap.xml",
+    "lastmod": "2024-03-11T13:09:29+00:00",
+    "images": [
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Shape.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/about_img.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/goodfirms_icon.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/clutch_icon-e1704354764452.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/quality-control-e1704354843321.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/agile-process.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/enhancement.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/client_centric-1.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/experience-e1704354875397.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/on-time.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/c1.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/c2.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Layer-398.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Layer-399.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/processfollow.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/development.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/blockchain-1.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Metaverse.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/AI-Development.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/NFTMarketplace.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/ML-Development.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Website-Development.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/ARVR-Development-1.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/DevOps.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/avtar.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/avtar.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/silverlogobg.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2024/02/Power-of-SEO-Company.jpg",
+      "https://silverwebbuzz.com/wp-content/uploads/2024/02/AI-in-Digital-Marketing.jpg",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/inquiry_img.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/ui-design.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/prototype.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/development.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2024/02/ASO-service.svg",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/quallity.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Deployement.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Requirement.png",
+      "https://silverwebbuzz.com/wp-content/uploads/2023/08/Maintenance.png"
+    ]
+  },
+  "layout": {
+    "headerHash": "47193743ed7d59f9059480fc9a4aab54e258b593",
+    "footerHash": "617eee7bd2ab8072108bc66df0f3ff4224baadd4"
+  },
+  "tracking": {
+    "gtm": [
+      "GTM-523WW79",
+      "GTM-5JQS7KXK",
+      "GTM-5QQ5KJN"
+    ],
+    "ua": [
+      "UA-9008813-1"
+    ],
+    "clarity": [
+      "kbtm7jybde"
+    ],
+    "hubspot": [
+      "246502297"
+    ],
+    "googleSiteVerification": [
+      "k-da9XWDteSqCI0hGgHzbeo0z8TgUZLc7DktMf-R1Nk"
+    ]
+  },
+  "scriptHosts": [
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "www.clarity.ms",
+    "www.silverwebbuzz.com",
+    "www.googleoptimize.com",
+    "js-na2.hs-scripts.com",
+    "www.google.com",
+    "static.cloudflareinsights.com"
+  ],
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-32x32.png",
+      "sizes": "32x32",
+      "type": null
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-192x192.png",
+      "sizes": "192x192",
+      "type": null
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-180x180.png",
+      "sizes": null,
+      "type": null
+    }
+  ],
+  "discoveredVia": "sitemap",
+  "inSitemap": true,
+  "restType": "pages",
+  "reextractedAt": "2026-12-09T11:06:24.225Z"
+}

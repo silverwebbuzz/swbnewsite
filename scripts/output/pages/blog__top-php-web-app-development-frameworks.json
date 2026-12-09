@@ -1,0 +1,2888 @@
+{
+  "url": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/",
+  "finalUrl": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/",
+  "slug": "blog/top-php-web-app-development-frameworks",
+  "status": 200,
+  "redirectChain": [],
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T10:39:13.107Z",
+  "pageType": "blog",
+  "wp": {
+    "id": 21296,
+    "postType": "blog_post",
+    "template": null,
+    "bodyClasses": [
+      "wp-singular",
+      "blog_post-template-default",
+      "single",
+      "single-blog_post",
+      "postid-21296",
+      "wp-custom-logo",
+      "wp-theme-astra",
+      "wp-child-theme-silverwebbuzz",
+      "ehf-header",
+      "ehf-footer",
+      "ehf-template-astra",
+      "ehf-stylesheet-silverwebbuzz",
+      "ast-desktop",
+      "ast-separate-container",
+      "ast-right-sidebar",
+      "astra-4.8.0",
+      "ast-blog-single-style-1",
+      "ast-custom-post-type",
+      "ast-single-post",
+      "ast-replace-site-logo-transparent",
+      "ast-inherit-site-logo-transparent",
+      "ast-hfb-header",
+      "elementor-default",
+      "elementor-kit-307"
+    ]
+  },
+  "lang": "en-US",
+  "title": "Top Hidden PHP Frameworks in 2025 for Fast Growth",
+  "metaDescription": "Discover 2025’s best-kept PHP framework secrets to build faster, smarter, and grow quickly. You don’t want to miss these hidden gems!",
+  "metaRobots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "metaGooglebot": null,
+  "metaKeywords": null,
+  "canonical": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/",
+  "prevNext": {
+    "prev": null,
+    "next": null
+  },
+  "hreflang": [],
+  "openGraph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Top Hidden PHP Frameworks in 2025 for Fast Growth",
+    "og:description": "Discover 2025’s best-kept PHP framework secrets to build faster, smarter, and grow quickly. You don’t want to miss these hidden gems!",
+    "og:url": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/",
+    "og:site_name": "SilverWebBuzz",
+    "article:modified_time": "2025-05-05T11:41:28+00:00",
+    "og:image": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development.jpg",
+    "og:image:width": "2240",
+    "og:image:height": "1260",
+    "og:image:type": "image/jpeg"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "7 minutes"
+  },
+  "jsonLd": [
+    {
+      "raw": "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/blog\\/top-php-web-app-development-frameworks\\/\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/blog\\/top-php-web-app-development-frameworks\\/\",\"name\":\"Top Hidden PHP Frameworks in 2025 for Fast Growth\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/blog\\/top-php-web-app-development-frameworks\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/blog\\/top-php-web-app-development-frameworks\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/PHP-Frameworks-For-Web-App-Development.jpg\",\"datePublished\":\"2024-01-23T06:38:19+00:00\",\"dateModified\":\"2025-05-05T11:41:28+00:00\",\"description\":\"Discover 2025’s best-kept PHP framework secrets to build faster, smarter, and grow quickly. You don’t want to miss these hidden gems!\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/blog\\/top-php-web-app-development-frameworks\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.silverwebbuzz.com\\/blog\\/top-php-web-app-development-frameworks\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/blog\\/top-php-web-app-development-frameworks\\/#primaryimage\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/PHP-Frameworks-For-Web-App-Development.jpg\",\"contentUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/PHP-Frameworks-For-Web-App-Development.jpg\",\"width\":2240,\"height\":1260,\"caption\":\"Top PHP Frsmewords for Web Development\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/blog\\/top-php-web-app-development-frameworks\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.silverwebbuzz.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Web Development\",\"item\":\"https:\\/\\/www.silverwebbuzz.com\\/web-development\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"2025’s Hidden PHP Frameworks for Rapid Growth\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#website\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/\",\"name\":\"SilverWebBuzz\",\"description\":\"Custom Website Development Company\",\"publisher\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.silverwebbuzz.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#organization\",\"name\":\"SilverWebBuzz\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/swb_logo.svg\",\"contentUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/swb_logo.svg\",\"width\":4891,\"height\":1441,\"caption\":\"SilverWebBuzz\"},\"image\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/logo\\/image\\/\"}}]}",
+      "parsed": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/",
+            "url": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/",
+            "name": "Top Hidden PHP Frameworks in 2025 for Fast Growth",
+            "isPartOf": {
+              "@id": "https://www.silverwebbuzz.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development.jpg",
+            "datePublished": "2024-01-23T06:38:19+00:00",
+            "dateModified": "2025-05-05T11:41:28+00:00",
+            "description": "Discover 2025’s best-kept PHP framework secrets to build faster, smarter, and grow quickly. You don’t want to miss these hidden gems!",
+            "breadcrumb": {
+              "@id": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/#primaryimage",
+            "url": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development.jpg",
+            "contentUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development.jpg",
+            "width": 2240,
+            "height": 1260,
+            "caption": "Top PHP Frsmewords for Web Development"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.silverwebbuzz.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Web Development",
+                "item": "https://www.silverwebbuzz.com/web-development/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "2025’s Hidden PHP Frameworks for Rapid Growth"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.silverwebbuzz.com/#website",
+            "url": "https://www.silverwebbuzz.com/",
+            "name": "SilverWebBuzz",
+            "description": "Custom Website Development Company",
+            "publisher": {
+              "@id": "https://www.silverwebbuzz.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.silverwebbuzz.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.silverwebbuzz.com/#organization",
+            "name": "SilverWebBuzz",
+            "url": "https://www.silverwebbuzz.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.silverwebbuzz.com/#/schema/logo/image/",
+              "url": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+              "contentUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+              "width": 4891,
+              "height": 1441,
+              "caption": "SilverWebBuzz"
+            },
+            "image": {
+              "@id": "https://www.silverwebbuzz.com/#/schema/logo/image/"
+            }
+          }
+        ]
+      },
+      "valid": true,
+      "class": "yoast-schema-graph"
+    },
+    {
+      "raw": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"url\": \"https://www.silverwebbuzz.com\",\n  \"name\": \"Website Development and Designing Company \",\n  \"description\": \"We are one of the leading and fast growing Website development and digital marketing company in India and USA.\",\n  \"address\" : \"1109, Satyamev Eminence Near Shukan Mall, Science City Rd, Sola, Ahmedabad, Gujarat 380060\",\n  \"contactPoint\": {\n    \"@type\": \"ContactPoint\",\n    \"telephone\": \"+918200455497\",\n    \"contactType\": \"Technical Support\"\n  },\n  \"logo\":\"https://www.silverwebbuzz.com/images/logo2.png\",\n  \"sameAs\":[\n      \"https://www.facebook.com/silverwebbuzz\",\n      \"https://in.linkedin.com/company/silver-webbuzz\"\n      ]\n}",
+      "parsed": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "url": "https://www.silverwebbuzz.com",
+        "name": "Website Development and Designing Company ",
+        "description": "We are one of the leading and fast growing Website development and digital marketing company in India and USA.",
+        "address": "1109, Satyamev Eminence Near Shukan Mall, Science City Rd, Sola, Ahmedabad, Gujarat 380060",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+918200455497",
+          "contactType": "Technical Support"
+        },
+        "logo": "https://www.silverwebbuzz.com/images/logo2.png",
+        "sameAs": [
+          "https://www.facebook.com/silverwebbuzz",
+          "https://in.linkedin.com/company/silver-webbuzz"
+        ]
+      },
+      "valid": true,
+      "class": null
+    }
+  ],
+  "jsonLdTypes": [
+    "WebPage",
+    "ImageObject",
+    "BreadcrumbList",
+    "WebSite",
+    "Organization"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "2025’s Hidden PHP Frameworks for Rapid Growth",
+      "region": "main"
+    },
+    {
+      "level": 4,
+      "text": "Share this article",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "What is PHP Frameworks?",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Top 10 PHP Frameworks for web app development in 2024",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Laravel",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Symfony",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Cake PHP",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "CodeIgniter",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Zend",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Yii 2",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Slim",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Phalcon",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Fuel PHP",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "PHPixie",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "How to Choose the Best PHP Frameworks for Your Business?",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Popularity",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Features",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Conclusion",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Elevate Your PHP Web Development with Experts",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Frequently Asked Questions",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "About Author",
+      "region": "main"
+    },
+    {
+      "level": 2,
+      "text": "Related Posts",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Top Web App Development Companies to…",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Wix vs GoDaddy: The Ultimate Comparison…",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "AI in Web Development 2025: How…",
+      "region": "main"
+    },
+    {
+      "level": 3,
+      "text": "Table of Content",
+      "region": "sidebar"
+    },
+    {
+      "level": 2,
+      "text": "Get in Touch",
+      "region": "sidebar"
+    },
+    {
+      "level": 6,
+      "text": "TALK TO OUR EXPERT TODAY",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "Follow us",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "CERTIFIED",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "WEBSITE DEVELOPMENT",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "WEBSITE DESIGN",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "Digital Marketing",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "MOBILE APPS",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "JAVASCRIPT",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "Case study",
+      "region": "footer"
+    },
+    {
+      "level": 5,
+      "text": "E-Commerce",
+      "region": "footer"
+    }
+  ],
+  "h1": [
+    "2025’s Hidden PHP Frameworks for Rapid Growth"
+  ],
+  "contentHtml": "<!-- Breadcrumb Shortcode Before Title -->\n<p>\n<a href=\"https://www.silverwebbuzz.com/\">Home</a> » <a href=\"https://www.silverwebbuzz.com/web-development/\">Web Development</a> » 2025’s Hidden PHP Frameworks for Rapid Growth             </p>\n<h1>2025’s Hidden PHP Frameworks for Rapid Growth</h1>\n<img width=\"1024\" height=\"576\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development-1024x576.jpg\" alt=\"Top PHP Frsmewords for Web Development\">\n<!-- Social Share -->\n<h4>Share this article</h4>\n<p>The web app development landscape constantly evolves, and PHP remains a chief significance. When you think of web app development for your business you need to think of several types of web app development frameworks. But firstly PHP comes to your mind for its open-source nature, and its vast community make it a top choice for designing dynamic web experiences.</p>\n<h2>What is PHP Frameworks?</h2>\n<p>Before going to part of PHP frameworks for web app development we need to understand PHP frameworks. From enhancing productivity to providing scalability, PHP frameworks offer features that convert your business into a digital web presence.</p>\n<h2>Top 10 PHP Frameworks for web app development in 2024</h2>\n<p>When you finalise PHP for your next custom web app development project it creates a situation to confirm the framework. But not to worry about that our detailed informative blog gives you ideas to select the best PHP framework for website development. So, without wasting time let’s discuss the best PHP web frameworks:</p>\n<h3>Laravel</h3>\n<p><img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Laravel-768x432.jpg\" alt=\"Laravel web development\" width=\"768\" height=\"432\"></p>\n<p><b><a href=\"https://silverwebbuzz.com/services/laravel-development/\">Laravel</a></b> is the front-end PHP web framework for creating expressive features in websites. As an open-source PHP web application framework, Laravel is the latest but has several features. Laravel PHP framework is famous for scalable, and maintainable custom web app development.</p>\n<p><strong>Features</strong>:</p>\n<ul>\n<li>High Security</li>\n<li>Template Engine</li>\n<li>MVC architecture</li>\n<li>Artisan</li>\n<li>OOP Libraries and Modular Web Apps</li>\n</ul>\n<h3>Symfony</h3>\n<p><img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Symfony-768x432.jpg\" alt=\"symfony framework\" width=\"768\" height=\"432\"></p>\n<p>Symfony is an old and popular PHP MVC framework for custom web app development, APIs and microservices. Symfony is a developer’s favourite PHP framework for building perfect websites and applications.</p>\n<p><strong>Features:</strong></p>\n<ul>\n<li>Modular Component System</li>\n<li>Multiple database support</li>\n<li>Doctrine ORM</li>\n<li>Professional Support</li>\n<li>Easy debugging</li>\n<li>Twig Templating Engine</li>\n<li>Flexible</li>\n</ul>\n<h3>Cake PHP</h3>\n<p><img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Cake-PHP-768x432.jpg\" alt=\"Cake PHP framework\" width=\"768\" height=\"432\"></p>\n<p>Cake PHP is one the most popular, free and open-source PHP frameworks that deliver rapid web applications. This framework creates many extensions that make your many tasks automated. Its focus on code clarity and rapid development makes it a perfect fit for quick custom web app development. As a leading PHP web app development company choose the Cake PHP framework.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Built-in validation and authentication</li>\n<li>Built-in ORM for database abstraction</li>\n<li>Code generation tools for faster development</li>\n<li>Convention over configuration approach for easier development</li>\n<li>Flexible and extensible architecture</li>\n<li>Active and supportive community</li>\n</ul>\n<h3>CodeIgniter</h3>\n<p><img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/CodeIgniter-768x432.jpg\" alt=\"Codeigniter Framework\" width=\"768\" height=\"432\"></p>\n<p>The open-source PHP website development framework is used for dynamic website development. <b><a href=\"https://silverwebbuzz.com/services/codeigniter-development/\">CodeIgniter</a></b> is the fastest PHP framework for small project development with minimal configuration.</p>\n<p><strong>Features</strong>:</p>\n<ul>\n<li>Speed</li>\n<li>Light Footprint</li>\n<li>Flexible – both MVC and non-MVC support</li>\n<li>Security</li>\n<li>Caching</li>\n</ul>\n<h3>Zend</h3>\n<p><img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Zend-1-768x432.jpg\" alt=\"Zend framework\" width=\"768\" height=\"432\"></p>\n<p>For enterprise-level web application development, Zend is a popular PHP framework. However, the Zend is not ideal for fast development but it’s used by experienced developers for Laminas Project.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Extensible MVC architecture</li>\n<li>Multiple database support</li>\n<li>Use-at-will architecture</li>\n<li>Supports RPC and REST services</li>\n<li>Secure</li>\n</ul>\n<h3>Yii 2</h3>\n<p><img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Yii-2-1-768x432.jpg\" alt=\"Yii Framwork\" width=\"768\" height=\"432\"></p>\n<p>Yii 2 PHP framework is an open-source and component-based MVC PHP web framework. That is famous for the fast installation of their extension. In trending security is the most common topic, hence the Yiii 2 PHP framework provides robust security to developers.</p>\n<p><strong>Features:</strong></p>\n<ul>\n<li>MVC architecture</li>\n<li>Supports Caching</li>\n<li>High performance and security</li>\n<li>Multiple database support</li>\n<li>Run third-party code</li>\n</ul>\n<h3>Slim</h3>\n<p><img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Slim-1-768x432.jpg\" alt=\"Slim framework\" width=\"768\" height=\"432\"></p>\n<p>The Micro Framework Slim is ideal for developing web Apps and APIs, easily and quickly. This framework needs minimal steps for installation which makes it faster for <b><a href=\"https://silverwebbuzz.com/services/website-development/\">custom web app development</a></b>. As a Lightweight PHP framework, Silm is used to create RESTful APIs and services.</p>\n<p><strong>Features</strong>:</p>\n<ul>\n<li>URL routing</li>\n<li>Cookie encryption</li>\n<li>Supports PSR-7</li>\n<li>Extensible first and third-party components</li>\n</ul>\n<h3>Phalcon</h3>\n<p><img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Phalcon-1-768x432.jpg\" alt=\"Phalcon framework\" width=\"768\" height=\"432\"></p>\n<p>As a full-stack PHP framework, Phalcon boosts MVC architecture. Phalcon has a unique feature of compiled C extension, so the code isn’t directly interpreted by PHP. Phalcon is the best PHP framework for developing a fast and secure web application.</p>\n<p><strong>Features:</strong></p>\n<ul>\n<li>Fast performance due to its C extension</li>\n<li>Low resource usage and efficient memory management</li>\n<li>Built-in dependency injection</li>\n<li>MVC architecture</li>\n<li>Advanced caching and templating features</li>\n</ul>\n<h3>Fuel PHP</h3>\n<p><img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Fuel-PHP-768x432.jpg\" alt=\"Fuel PHP Framework\" width=\"768\" height=\"432\"></p>\n<p>Fuel PHP is an open-source PHP framework for developing microservices, APIs and online web applications. Its comprehensive feature set and MVC architecture make it suitable for a variety of PHP web app development projects.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>MVC architecture</li>\n<li>Built-in ORM and template engine</li>\n<li>Supports HMVC architecture</li>\n<li>Built-in caching and validation</li>\n<li>Modular architecture for easy extension and customization</li>\n</ul>\n<h3>PHPixie</h3>\n<p><img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHPixie-768x432.jpg\" alt=\"PHPixie framework\" width=\"768\" height=\"432\"></p>\n<p>If you need a dynamic tool for building high-performance backends, PHPixie fills a point, ensuring your application rocks the rhythm of the web. PHPixie is a microframework for developing scalable, secure and fast web apps. PHPixie provides high-performance features to enterprise web apps as well as small applications.</p>\n<p><strong>Features:</strong></p>\n<ul>\n<li>Focuses on Page Speed &amp; Load-Time</li>\n<li>Stable &amp; Adaptable Architecture</li>\n<li>Composer Class Map Generation</li>\n<li>MongoDB Support</li>\n<li>Unit Tested</li>\n<li>Inbuilt Authentication</li>\n</ul>\n<h2>How to Choose the Best PHP Frameworks for Your Business?</h2>\n<p>When you want to develop a web application development and come to choosing a PHP framework for development, there are many things are come to your mind. Because each frameworks have unique features, pros and cons. Here are some points we have described that can easily help you choose PHP frameworks for custom web app development:</p>\n<h3>Popularity</h3>\n<p>Popularity is one of the most important things when choosing PHP frameworks. The developers choose only those frameworks that provide robust, easy and secure development features. That makes the framework popular. So first check how popular the framework is and choose after as per your requirements.</p>\n<h3>Features</h3>\n<p>Selecting a PHP framework depends on your project requirements and timeline. Each framework has unique features, but picking one framework with more features makes your task easier and your requirements easier. Outreach the framework’s features and compare it with your project which makes it easier for selection.</p>\n<blockquote><p><a href=\"https://www.silverwebbuzz.com/blog/silver-webbuzz-top-php-developer-2024/\">Silver WebBuzz Recognized as Top PHP Developer</a></p></blockquote>\n<h2>Conclusion</h2>\n<p>By understanding your needs and leveraging the strengths of these top PHP frameworks, you can develop the web application which will move your business in 2024. Hire a <b><a href=\"https://silverwebbuzz.com/services/php-development/\">Custom PHP web app development company</a></b> that navigates you easily for selecting and developing web applications with a suitable PHP framework. Curious to know which framework is perfectly converts your business ideas to a digital platform? <b><a href=\"https://silverwebbuzz.com/contact-us/\">Contact us</a></b> now! We can help you to drive your success.</p>\n<!-- CTA Button -->\n<h3>Elevate Your PHP Web Development with Experts</h3>\n<p>Experience the future of e-commerce with our Magento Magic! Seize the moment and transform your online presence with Magento Ecommerce Development. Elevate your store to new heights of functionality, aesthetics, and performance.\n</p>\n<a href=\"https://www.silverwebbuzz.com/contact-us/\">Contact Us</a>\n<!-- FAQ Section -->\n<h2> Frequently Asked Questions </h2>\n<button>\n                                    What is PHP Framework?                                    +\n                                </button>\n<p>A PHP framework is a collection of files that make your web development productive. From enhancing productivity to providing scalability, PHP frameworks offer features that convert your business into a digital web presence.</p>\n<button>\n                                    What are the different types of frameworks in PHP?                                    +\n                                </button>\n<p>There are several PHP frameworks available but here are some leading frameworks described. Laravel, Symfony, CakePHP, CodeIgniter, Zend, Yii 2, Slim, Phalcon, Fuel PHP, and PHPixie.</p>\n<button>\n                                    Which is the best framework of PHP and why?                                    +\n                                </button>\n<p>Different frameworks have different features for web app development, so it is based on your project requirements.</p>\n<button>\n                                    Which framework is better for PHP?                                    +\n                                </button>\n<p>There is no particular PHP framework that is the best. It’s all your needs and preferences because different frameworks have different key features that make them unique.</p>\n<button>\n                                    Why Symfony is better than Laravel?                                    +\n                                </button>\n<p>It’s difficult to say Symfony is better than Laravel. But Symfony is famous for its flexibility and customizable, ideal for complex enterprise applications.</p>\n<button>\n                                    Why CodeIgniter is better than Laravel?                                    +\n                                </button>\n<p>CodeIgniter’s simplicity and lightweight nature make it a preferred choice for smaller projects, offering faster performance and a shallower learning curve compared to the more feature-rich Laravel framework.</p>\n<button>\n                                    What is the most secure PHP framework?                                    +\n                                </button>\n<p>Symfony is usually considered one of the most secure PHP frameworks due to its priority on best practices, robust architecture, and proactive security measures, making it a preferred choice for building secure web applications.</p>\n<!-- Outer wrapper to center the whole section -->\n<!-- Left: Image + Icons -->\n<img src=\"https://www.silverwebbuzz.com/wp-content/uploads/2023/08/bhavik-sir.png\" alt=\"Bhavik Koradiya\">\n<!-- Right: Text -->\n<h3>About Author</h3>\n<p>\nBhavik Koradiya is the CEO / Co. Founder of Silver WebBuzz Pvt. Ltd. Having 18+ years Experience in LAMP technology. I have expert in Magento, Joomla, WordPress, Opencart, e-commerce and many other open source. Specialties: Magento, WordPress, OpenCart, Joomla, JQuery, Any Open source.\n  </p>\n<!-- Related Posts Section -->\n<h2>Related Posts</h2>\n<a href=\"https://www.silverwebbuzz.com/blog/top-web-app-development-companies/\">\n<img width=\"1024\" height=\"534\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2026/01/Top-web-app-development-companies-1-1024x534.png\" alt=\"Top web app development companies\">\n<h3>Top Web App Development Companies to…</h3>\n</a>\n<p>Introduction For entrepreneurs and startups, building…</p>\n<a href=\"https://www.silverwebbuzz.com/blog/top-web-app-development-companies/\">Read More</a>\n<a href=\"https://www.silverwebbuzz.com/blog/wix-vs-godaddy/\">\n<img width=\"1024\" height=\"534\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2025/09/Wix-vs-GoDaddy.png\" alt=\"Wix vs GoDaddy\">\n<h3>Wix vs GoDaddy: The Ultimate Comparison…</h3>\n</a>\n<p>Choosing the right website builder is…</p>\n<a href=\"https://www.silverwebbuzz.com/blog/wix-vs-godaddy/\">Read More</a>\n<a href=\"https://www.silverwebbuzz.com/blog/ai-in-web-development/\">\n<img width=\"1024\" height=\"534\" src=\"https://www.silverwebbuzz.com/wp-content/uploads/2025/11/AI-in-Web-Development.png\" alt=\"AI in Web Development\">\n<h3>AI in Web Development 2025: How…</h3>\n</a>\n<p>The web development landscape in 2025…</p>\n<a href=\"https://www.silverwebbuzz.com/blog/ai-in-web-development/\">Read More</a>",
+  "contentMarkdown": "[Home](https://www.silverwebbuzz.com/) » [Web Development](https://www.silverwebbuzz.com/web-development/) » 2025’s Hidden PHP Frameworks for Rapid Growth\n\n# 2025’s Hidden PHP Frameworks for Rapid Growth\n\n![Top PHP Frsmewords for Web Development](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development-1024x576.jpg) \n\n#### Share this article\n\nThe web app development landscape constantly evolves, and PHP remains a chief significance. When you think of web app development for your business you need to think of several types of web app development frameworks. But firstly PHP comes to your mind for its open-source nature, and its vast community make it a top choice for designing dynamic web experiences.\n\n## What is PHP Frameworks?\n\nBefore going to part of PHP frameworks for web app development we need to understand PHP frameworks. From enhancing productivity to providing scalability, PHP frameworks offer features that convert your business into a digital web presence.\n\n## Top 10 PHP Frameworks for web app development in 2024\n\nWhen you finalise PHP for your next custom web app development project it creates a situation to confirm the framework. But not to worry about that our detailed informative blog gives you ideas to select the best PHP framework for website development. So, without wasting time let’s discuss the best PHP web frameworks:\n\n### Laravel\n\n![Laravel web development](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Laravel-768x432.jpg)\n\n**[Laravel](https://silverwebbuzz.com/services/laravel-development/)** is the front-end PHP web framework for creating expressive features in websites. As an open-source PHP web application framework, Laravel is the latest but has several features. Laravel PHP framework is famous for scalable, and maintainable custom web app development.\n\n**Features**:\n\n-   High Security\n-   Template Engine\n-   MVC architecture\n-   Artisan\n-   OOP Libraries and Modular Web Apps\n\n### Symfony\n\n![symfony framework](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Symfony-768x432.jpg)\n\nSymfony is an old and popular PHP MVC framework for custom web app development, APIs and microservices. Symfony is a developer’s favourite PHP framework for building perfect websites and applications.\n\n**Features:**\n\n-   Modular Component System\n-   Multiple database support\n-   Doctrine ORM\n-   Professional Support\n-   Easy debugging\n-   Twig Templating Engine\n-   Flexible\n\n### Cake PHP\n\n![Cake PHP framework](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Cake-PHP-768x432.jpg)\n\nCake PHP is one the most popular, free and open-source PHP frameworks that deliver rapid web applications. This framework creates many extensions that make your many tasks automated. Its focus on code clarity and rapid development makes it a perfect fit for quick custom web app development. As a leading PHP web app development company choose the Cake PHP framework.\n\n**Features**\n\n-   Built-in validation and authentication\n-   Built-in ORM for database abstraction\n-   Code generation tools for faster development\n-   Convention over configuration approach for easier development\n-   Flexible and extensible architecture\n-   Active and supportive community\n\n### CodeIgniter\n\n![Codeigniter Framework](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/CodeIgniter-768x432.jpg)\n\nThe open-source PHP website development framework is used for dynamic website development. **[CodeIgniter](https://silverwebbuzz.com/services/codeigniter-development/)** is the fastest PHP framework for small project development with minimal configuration.\n\n**Features**:\n\n-   Speed\n-   Light Footprint\n-   Flexible – both MVC and non-MVC support\n-   Security\n-   Caching\n\n### Zend\n\n![Zend framework](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Zend-1-768x432.jpg)\n\nFor enterprise-level web application development, Zend is a popular PHP framework. However, the Zend is not ideal for fast development but it’s used by experienced developers for Laminas Project.\n\n**Features**\n\n-   Extensible MVC architecture\n-   Multiple database support\n-   Use-at-will architecture\n-   Supports RPC and REST services\n-   Secure\n\n### Yii 2\n\n![Yii Framwork](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Yii-2-1-768x432.jpg)\n\nYii 2 PHP framework is an open-source and component-based MVC PHP web framework. That is famous for the fast installation of their extension. In trending security is the most common topic, hence the Yiii 2 PHP framework provides robust security to developers.\n\n**Features:**\n\n-   MVC architecture\n-   Supports Caching\n-   High performance and security\n-   Multiple database support\n-   Run third-party code\n\n### Slim\n\n![Slim framework](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Slim-1-768x432.jpg)\n\nThe Micro Framework Slim is ideal for developing web Apps and APIs, easily and quickly. This framework needs minimal steps for installation which makes it faster for **[custom web app development](https://silverwebbuzz.com/services/website-development/)**. As a Lightweight PHP framework, Silm is used to create RESTful APIs and services.\n\n**Features**:\n\n-   URL routing\n-   Cookie encryption\n-   Supports PSR-7\n-   Extensible first and third-party components\n\n### Phalcon\n\n![Phalcon framework](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Phalcon-1-768x432.jpg)\n\nAs a full-stack PHP framework, Phalcon boosts MVC architecture. Phalcon has a unique feature of compiled C extension, so the code isn’t directly interpreted by PHP. Phalcon is the best PHP framework for developing a fast and secure web application.\n\n**Features:**\n\n-   Fast performance due to its C extension\n-   Low resource usage and efficient memory management\n-   Built-in dependency injection\n-   MVC architecture\n-   Advanced caching and templating features\n\n### Fuel PHP\n\n![Fuel PHP Framework](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Fuel-PHP-768x432.jpg)\n\nFuel PHP is an open-source PHP framework for developing microservices, APIs and online web applications. Its comprehensive feature set and MVC architecture make it suitable for a variety of PHP web app development projects.\n\n**Features**\n\n-   MVC architecture\n-   Built-in ORM and template engine\n-   Supports HMVC architecture\n-   Built-in caching and validation\n-   Modular architecture for easy extension and customization\n\n### PHPixie\n\n![PHPixie framework](https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHPixie-768x432.jpg)\n\nIf you need a dynamic tool for building high-performance backends, PHPixie fills a point, ensuring your application rocks the rhythm of the web. PHPixie is a microframework for developing scalable, secure and fast web apps. PHPixie provides high-performance features to enterprise web apps as well as small applications.\n\n**Features:**\n\n-   Focuses on Page Speed & Load-Time\n-   Stable & Adaptable Architecture\n-   Composer Class Map Generation\n-   MongoDB Support\n-   Unit Tested\n-   Inbuilt Authentication\n\n## How to Choose the Best PHP Frameworks for Your Business?\n\nWhen you want to develop a web application development and come to choosing a PHP framework for development, there are many things are come to your mind. Because each frameworks have unique features, pros and cons. Here are some points we have described that can easily help you choose PHP frameworks for custom web app development:\n\n### Popularity\n\nPopularity is one of the most important things when choosing PHP frameworks. The developers choose only those frameworks that provide robust, easy and secure development features. That makes the framework popular. So first check how popular the framework is and choose after as per your requirements.\n\n### Features\n\nSelecting a PHP framework depends on your project requirements and timeline. Each framework has unique features, but picking one framework with more features makes your task easier and your requirements easier. Outreach the framework’s features and compare it with your project which makes it easier for selection.\n\n> [Silver WebBuzz Recognized as Top PHP Developer](https://www.silverwebbuzz.com/blog/silver-webbuzz-top-php-developer-2024/)\n\n## Conclusion\n\nBy understanding your needs and leveraging the strengths of these top PHP frameworks, you can develop the web application which will move your business in 2024. Hire a **[Custom PHP web app development company](https://silverwebbuzz.com/services/php-development/)** that navigates you easily for selecting and developing web applications with a suitable PHP framework. Curious to know which framework is perfectly converts your business ideas to a digital platform? **[Contact us](https://silverwebbuzz.com/contact-us/)** now! We can help you to drive your success.\n\n### Elevate Your PHP Web Development with Experts\n\nExperience the future of e-commerce with our Magento Magic! Seize the moment and transform your online presence with Magento Ecommerce Development. Elevate your store to new heights of functionality, aesthetics, and performance.\n\n[Contact Us](https://www.silverwebbuzz.com/contact-us/)\n\n## Frequently Asked Questions\n\nWhat is PHP Framework? +\n\nA PHP framework is a collection of files that make your web development productive. From enhancing productivity to providing scalability, PHP frameworks offer features that convert your business into a digital web presence.\n\nWhat are the different types of frameworks in PHP? +\n\nThere are several PHP frameworks available but here are some leading frameworks described. Laravel, Symfony, CakePHP, CodeIgniter, Zend, Yii 2, Slim, Phalcon, Fuel PHP, and PHPixie.\n\nWhich is the best framework of PHP and why? +\n\nDifferent frameworks have different features for web app development, so it is based on your project requirements.\n\nWhich framework is better for PHP? +\n\nThere is no particular PHP framework that is the best. It’s all your needs and preferences because different frameworks have different key features that make them unique.\n\nWhy Symfony is better than Laravel? +\n\nIt’s difficult to say Symfony is better than Laravel. But Symfony is famous for its flexibility and customizable, ideal for complex enterprise applications.\n\nWhy CodeIgniter is better than Laravel? +\n\nCodeIgniter’s simplicity and lightweight nature make it a preferred choice for smaller projects, offering faster performance and a shallower learning curve compared to the more feature-rich Laravel framework.\n\nWhat is the most secure PHP framework? +\n\nSymfony is usually considered one of the most secure PHP frameworks due to its priority on best practices, robust architecture, and proactive security measures, making it a preferred choice for building secure web applications.\n\n![Bhavik Koradiya](https://www.silverwebbuzz.com/wp-content/uploads/2023/08/bhavik-sir.png) \n\n### About Author\n\nBhavik Koradiya is the CEO / Co. Founder of Silver WebBuzz Pvt. Ltd. Having 18+ years Experience in LAMP technology. I have expert in Magento, Joomla, WordPress, Opencart, e-commerce and many other open source. Specialties: Magento, WordPress, OpenCart, Joomla, JQuery, Any Open source.\n\n## Related Posts\n\n[![Top web app development companies](https://www.silverwebbuzz.com/wp-content/uploads/2026/01/Top-web-app-development-companies-1-1024x534.png)\n\n### Top Web App Development Companies to…\n\n](https://www.silverwebbuzz.com/blog/top-web-app-development-companies/)\n\nIntroduction For entrepreneurs and startups, building…\n\n[Read More](https://www.silverwebbuzz.com/blog/top-web-app-development-companies/) [![Wix vs GoDaddy](https://www.silverwebbuzz.com/wp-content/uploads/2025/09/Wix-vs-GoDaddy.png)\n\n### Wix vs GoDaddy: The Ultimate Comparison…\n\n](https://www.silverwebbuzz.com/blog/wix-vs-godaddy/)\n\nChoosing the right website builder is…\n\n[Read More](https://www.silverwebbuzz.com/blog/wix-vs-godaddy/) [![AI in Web Development](https://www.silverwebbuzz.com/wp-content/uploads/2025/11/AI-in-Web-Development.png)\n\n### AI in Web Development 2025: How…\n\n](https://www.silverwebbuzz.com/blog/ai-in-web-development/)\n\nThe web development landscape in 2025…\n\n[Read More](https://www.silverwebbuzz.com/blog/ai-in-web-development/)",
+  "contentFlags": {
+    "mobileOnlyBlocksKept": 0,
+    "mobileDuplicatesRemoved": 0
+  },
+  "wordCount": 1396,
+  "images": [
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+      "alt": "default-logo",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238-1024x576.jpg",
+      "alt": "",
+      "width": 1024,
+      "height": 576,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238.jpg 1920w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/1678881255238.jpg",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1-1024x682.jpg",
+      "alt": "company img",
+      "width": 1024,
+      "height": 682,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1-1024x682.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1-300x200.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1-768x512.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1.jpg 1280w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/13079801-1.jpg",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/CI.svg",
+      "alt": "CI",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/bigcommerce-icon.svg",
+      "alt": "bigcommerce logo",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-1024x906.png",
+      "alt": "header services",
+      "width": 1024,
+      "height": 906,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-1024x906.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-300x265.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-768x679.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-200x177.png 200w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp.png 1400w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp.png",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/CI.svg",
+      "alt": "CI",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/bigcommerce-icon.svg",
+      "alt": "bigcommerce logo",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/CI.svg",
+      "alt": "CI",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-1024x906.png",
+      "alt": "header services",
+      "width": 1024,
+      "height": 906,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-1024x906.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-300x265.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-768x679.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp-200x177.png 200w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp.png 1400w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/undraw_voice_interface_eckp.png",
+      "title": null,
+      "loading": null,
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-300x300.png",
+      "alt": "",
+      "width": 300,
+      "height": 300,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-300x300.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-1024x1024.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-150x150.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-768x768.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico-1536x1536.png 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico.png 2000w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/05/Code-typing-amico.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151.png",
+      "alt": "",
+      "width": 1447,
+      "height": 1485,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151.png 1447w, https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151-292x300.png 292w, https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151-998x1024.png 998w, https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151-768x788.png 768w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/10/25179151.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs-1024x432.png",
+      "alt": "header work",
+      "width": 1024,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs-1024x432.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs-300x127.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs-768x324.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs-1536x649.png 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs.png 1800w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/3-devices-black-yfobs.png",
+      "title": null,
+      "loading": "lazy",
+      "region": "header"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development-1024x576.jpg",
+      "alt": "Top PHP Frsmewords for Web Development",
+      "width": 1024,
+      "height": 576,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Laravel-768x432.jpg",
+      "alt": "Laravel web development",
+      "width": 768,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Laravel-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Laravel-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Laravel-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Laravel-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Laravel-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Laravel-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Symfony-768x432.jpg",
+      "alt": "symfony framework",
+      "width": 768,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Symfony-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Symfony-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Symfony-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Symfony-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Symfony-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Symfony-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Cake-PHP-768x432.jpg",
+      "alt": "Cake PHP framework",
+      "width": 768,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Cake-PHP-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Cake-PHP-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Cake-PHP-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Cake-PHP-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Cake-PHP-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Cake-PHP-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/CodeIgniter-768x432.jpg",
+      "alt": "Codeigniter Framework",
+      "width": 768,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/CodeIgniter-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/CodeIgniter-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/CodeIgniter-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/CodeIgniter-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/CodeIgniter-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/CodeIgniter-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Zend-1-768x432.jpg",
+      "alt": "Zend framework",
+      "width": 768,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Zend-1-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Zend-1-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Zend-1-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Zend-1-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Zend-1-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Zend-1-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Yii-2-1-768x432.jpg",
+      "alt": "Yii Framwork",
+      "width": 768,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Yii-2-1-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Yii-2-1-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Yii-2-1-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Yii-2-1-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Yii-2-1-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Yii-2-1-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Slim-1-768x432.jpg",
+      "alt": "Slim framework",
+      "width": 768,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Slim-1-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Slim-1-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Slim-1-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Slim-1-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Slim-1-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Slim-1-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Phalcon-1-768x432.jpg",
+      "alt": "Phalcon framework",
+      "width": 768,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Phalcon-1-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Phalcon-1-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Phalcon-1-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Phalcon-1-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Phalcon-1-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Phalcon-1-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Fuel-PHP-768x432.jpg",
+      "alt": "Fuel PHP Framework",
+      "width": 768,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Fuel-PHP-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Fuel-PHP-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Fuel-PHP-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Fuel-PHP-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Fuel-PHP-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Fuel-PHP-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHPixie-768x432.jpg",
+      "alt": "PHPixie framework",
+      "width": 768,
+      "height": 432,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHPixie-768x432.jpg 768w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHPixie-300x169.jpg 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHPixie-1024x576.jpg 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHPixie-1536x864.jpg 1536w, https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHPixie-2048x1152.jpg 2048w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHPixie-2048x1152.jpg",
+      "title": null,
+      "loading": "lazy",
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/bhavik-sir.png",
+      "alt": "Bhavik Koradiya",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2026/01/Top-web-app-development-companies-1-1024x534.png",
+      "alt": "Top web app development companies",
+      "width": 1024,
+      "height": 534,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2026/01/Top-web-app-development-companies-1-1024x534.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2026/01/Top-web-app-development-companies-1-300x156.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2026/01/Top-web-app-development-companies-1-768x400.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2026/01/Top-web-app-development-companies-1-150x78.png 150w, https://www.silverwebbuzz.com/wp-content/uploads/2026/01/Top-web-app-development-companies-1.png 1080w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2026/01/Top-web-app-development-companies-1.png",
+      "title": null,
+      "loading": null,
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2025/09/Wix-vs-GoDaddy.png",
+      "alt": "Wix vs GoDaddy",
+      "width": 1024,
+      "height": 534,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2025/09/Wix-vs-GoDaddy.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2025/09/Wix-vs-GoDaddy-300x156.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2025/09/Wix-vs-GoDaddy-768x401.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2025/09/Wix-vs-GoDaddy-150x78.png 150w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2025/09/Wix-vs-GoDaddy.png",
+      "title": null,
+      "loading": null,
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2025/11/AI-in-Web-Development.png",
+      "alt": "AI in Web Development",
+      "width": 1024,
+      "height": 534,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2025/11/AI-in-Web-Development.png 1024w, https://www.silverwebbuzz.com/wp-content/uploads/2025/11/AI-in-Web-Development-300x156.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2025/11/AI-in-Web-Development-768x401.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2025/11/AI-in-Web-Development-150x78.png 150w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2025/11/AI-in-Web-Development.png",
+      "title": null,
+      "loading": null,
+      "region": "main"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+      "alt": "default-logo",
+      "width": null,
+      "height": null,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/Layer-390.png",
+      "alt": "clutch",
+      "width": 108,
+      "height": 117,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/03/goodfirm.webp",
+      "alt": "",
+      "width": 293,
+      "height": 275,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/top-software-developers.png",
+      "alt": "app developers ahmedabad",
+      "width": 659,
+      "height": 462,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/top-software-developers.png 659w, https://www.silverwebbuzz.com/wp-content/uploads/2023/06/top-software-developers-300x210.png 300w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/top-software-developers.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/03/ISO-9001-LOGO-1-1-1-1.png",
+      "alt": "",
+      "width": 874,
+      "height": 850,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/03/ISO-9001-LOGO-1-1-1-1.png 874w, https://www.silverwebbuzz.com/wp-content/uploads/2024/03/ISO-9001-LOGO-1-1-1-1-300x292.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2024/03/ISO-9001-LOGO-1-1-1-1-768x747.png 768w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2024/03/ISO-9001-LOGO-1-1-1-1.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2024/03/clutch-reviews.webp",
+      "alt": "",
+      "width": 242,
+      "height": 69,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo.png",
+      "alt": "",
+      "width": 798,
+      "height": 384,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo.png 798w, https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo-300x144.png 300w, https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo-768x370.png 768w, https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo-150x72.png 150w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/Cashfree-Partner-Certificate-Logo.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/ioslogo4-fotor.png",
+      "alt": "",
+      "width": 500,
+      "height": 453,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/ioslogo4-fotor.png 500w, https://www.silverwebbuzz.com/wp-content/uploads/2023/06/ioslogo4-fotor-300x272.png 300w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/ioslogo4-fotor.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/clutch-reviews.png",
+      "alt": "clutch-reviews",
+      "width": 242,
+      "height": 69,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/peopleperhour.png",
+      "alt": "peopleperhour",
+      "width": 300,
+      "height": 131,
+      "srcset": null,
+      "largestSrcset": null,
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/Vishnu-Prajapati-vcard.png",
+      "alt": "Vishnu Prajapati Profile QR",
+      "width": 256,
+      "height": 256,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/Vishnu-Prajapati-vcard.png 256w, https://www.silverwebbuzz.com/wp-content/uploads/2023/06/Vishnu-Prajapati-vcard-150x150.png 150w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/Vishnu-Prajapati-vcard.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/BhavikKoradiya-vCard.png",
+      "alt": "Bhavik Koradiya Profile QR",
+      "width": 256,
+      "height": 256,
+      "srcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/BhavikKoradiya-vCard.png 256w, https://www.silverwebbuzz.com/wp-content/uploads/2023/06/BhavikKoradiya-vCard-150x150.png 150w",
+      "largestSrcset": "https://www.silverwebbuzz.com/wp-content/uploads/2023/06/BhavikKoradiya-vCard.png",
+      "title": null,
+      "loading": null,
+      "region": "footer"
+    },
+    {
+      "src": "https://silverwebbuzz.com/wp-content/uploads/2023/08/orange-square-150x150.png",
+      "alt": null,
+      "width": null,
+      "height": null,
+      "background": true,
+      "region": "css"
+    }
+  ],
+  "links": {
+    "internal": [
+      {
+        "href": "https://www.silverwebbuzz.com/",
+        "raw": "https://www.silverwebbuzz.com/",
+        "text": "SilverWebBuzz",
+        "rel": "home",
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/gitex-month-offer/",
+        "raw": "/gitex-month-offer/",
+        "text": "Join Silver Webbuzz at GITEX Global 2023 – The Year to Imagine AI in Everything. Meet us.",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/",
+        "raw": "https://www.silverwebbuzz.com/",
+        "text": "default-logo",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/",
+        "raw": "https://www.silverwebbuzz.com/",
+        "text": "Home",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/about-us/",
+        "raw": "https://www.silverwebbuzz.com/about-us/",
+        "text": "Company",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/about-us/",
+        "raw": "/about-us/",
+        "text": "About Us",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/team/",
+        "raw": "/team/",
+        "text": "Team",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/life-silverwebuzz/",
+        "raw": "/life-silverwebuzz/",
+        "text": "Life @ Silverwebuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/career/",
+        "raw": "/career/",
+        "text": "Career",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/process/",
+        "raw": "/process/",
+        "text": "Development Process",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/engagement-model/",
+        "raw": "/engagement-model/",
+        "text": "Engagement Models",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blogs/",
+        "raw": "/blogs/",
+        "text": "Blogs",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/",
+        "raw": "https://www.silverwebbuzz.com/services/",
+        "text": "Services",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-development/",
+        "raw": "/services/website-development/",
+        "text": "Website Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/php-development/",
+        "raw": "/services/php-development/",
+        "text": "file_type_php3 PHP Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/wordpress-development-company/",
+        "raw": "/services/wordpress-development-company/",
+        "text": "WordPress Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/laravel-development/",
+        "raw": "/services/laravel-development/",
+        "text": "Laravel Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/codeigniter-development/",
+        "raw": "/services/codeigniter-development/",
+        "text": "CI (Codeigniter) Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/prestashop-development/",
+        "raw": "/services/prestashop-development/",
+        "text": "Prestashop Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ecommerce-development-services/",
+        "raw": "/services/ecommerce-development-services/",
+        "text": "E-Commerce Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/magento-development/",
+        "raw": "/services/magento-development/",
+        "text": "Magento-colorCreated with Sketch. Magento Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/shopify-development-company/",
+        "raw": "/services/shopify-development-company/",
+        "text": "Shopify-colorCreated with Sketch. Shopify Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/sitecore-development/",
+        "raw": "/services/sitecore-development/",
+        "text": "Sitecore Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/big-commerce/",
+        "raw": "/services/big-commerce/",
+        "text": "Big Commerce",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "Mobile Apps Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/android-development/",
+        "raw": "/services/android-development/",
+        "text": "Android-colorCreated with Sketch. Android Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ios-app-developmet/",
+        "raw": "/services/ios-app-developmet/",
+        "text": "IOS Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ionic-development/",
+        "raw": "/services/ionic-development/",
+        "text": "Ionic Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-native-development/",
+        "raw": "/services/react-native-development/",
+        "text": "React Native",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/flutter-development/",
+        "raw": "/services/flutter-development/",
+        "text": "Flutter",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/javascript-development/",
+        "raw": "/services/javascript-development/",
+        "text": "Javascript Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/node-js-development/",
+        "raw": "/services/node-js-development/",
+        "text": "NodeJs",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-js-development/",
+        "raw": "/services/react-js-development/",
+        "text": "ReactJs",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/angularjs-development/",
+        "raw": "https://silverwebbuzz.com/services/angularjs-development/",
+        "text": "Angular",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/express-js-development/",
+        "raw": "/services/express-js-development/",
+        "text": "Express",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "Designing",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} WebDesign",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ui-ux-development/",
+        "raw": "/services/ui-ux-development/",
+        "text": "UX/UI",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/digital-marketing-service/",
+        "raw": "/services/digital-marketing-service/",
+        "text": "Digital Marketing",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/answer-engine-optimization-service/",
+        "raw": "/services/answer-engine-optimization-service/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} AEO (Answer Engine Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/seo-company-in-india/",
+        "raw": "/services/seo-company-in-india/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} SEO (Search Engine Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/social-media-optimization-service/",
+        "raw": "/services/social-media-optimization-service/",
+        "text": "SMO (Social Media Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ppc-management-service/",
+        "raw": "/services/ppc-management-service/",
+        "text": "ppc PPC (Pay Per Click)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/aso-service/",
+        "raw": "/services/aso-service/",
+        "text": "ASO (App Store Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/artificial-intelligence-development-company/",
+        "raw": "/services/artificial-intelligence-development-company/",
+        "text": "Artificial Intelligence",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/blockchain-development/",
+        "raw": "/services/blockchain-development/",
+        "text": "BlockChain",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/metaverse-app-development/",
+        "raw": "/services/metaverse-app-development/",
+        "text": ".cls-1{fill-rule:evenodd;}virtual-reality Metaverse",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/fintech-app-development-company/",
+        "raw": "https://silverwebbuzz.com/services/fintech-app-development-company/",
+        "text": "FinTech App",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/sports-app-development-company/",
+        "raw": "https://silverwebbuzz.com/services/sports-app-development-company/",
+        "text": "Sports App",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-development/",
+        "raw": "/services/website-development/",
+        "text": "Website Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/php-development/",
+        "raw": "/services/php-development/",
+        "text": "file_type_php3 PHP Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/wordpress-development-company/",
+        "raw": "/services/wordpress-development-company/",
+        "text": "WordPress Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/laravel-development/",
+        "raw": "/services/laravel-development/",
+        "text": "Laravel Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/codeigniter-development/",
+        "raw": "/services/codeigniter-development/",
+        "text": "CI (Codeigniter) Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/prestashop-development/",
+        "raw": "/services/prestashop-development/",
+        "text": "Prestashop Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ecommerce-development-services/",
+        "raw": "/services/ecommerce-development-services/",
+        "text": "E-Commerce Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/magento-development/",
+        "raw": "/services/magento-development/",
+        "text": "Magento-colorCreated with Sketch. Magento Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/shopify-development-company/",
+        "raw": "/services/shopify-development-company/",
+        "text": "Shopify-colorCreated with Sketch. Shopify Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/sitecore-development/",
+        "raw": "/services/sitecore-development/",
+        "text": "Sitecore Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/big-commerce/",
+        "raw": "/services/big-commerce/",
+        "text": "Big Commerce",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "Mobile Apps Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/android-development/",
+        "raw": "/services/android-development/",
+        "text": "Android-colorCreated with Sketch. Android Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ios-app-developmet/",
+        "raw": "/services/ios-app-developmet/",
+        "text": "IOS Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ionic-development/",
+        "raw": "/services/ionic-development/",
+        "text": "Ionic Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-native-development/",
+        "raw": "/services/react-native-development/",
+        "text": "React Native",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/flutter-development/",
+        "raw": "/services/flutter-development/",
+        "text": "Flutter",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/javascript-development/",
+        "raw": "/services/javascript-development/",
+        "text": "Javascript Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/node-js-development/",
+        "raw": "/services/node-js-development/",
+        "text": "NodeJs",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-js-development/",
+        "raw": "/services/react-js-development/",
+        "text": "ReactJs",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/angularjs-development/",
+        "raw": "https://silverwebbuzz.com/services/angularjs-development/",
+        "text": "Angular",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/express-js-development/",
+        "raw": "/services/express-js-development/",
+        "text": "Express",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "Designing",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} WebDesign",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ui-ux-development/",
+        "raw": "/services/ui-ux-development/",
+        "text": "UX/UI",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/digital-marketing-service/",
+        "raw": "/services/digital-marketing-service/",
+        "text": "Digital Marketing",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/answer-engine-optimization-service/",
+        "raw": "/services/answer-engine-optimization-service/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} AEO (Answer Engine Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/seo-company-in-india/",
+        "raw": "/services/seo-company-in-india/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} SEO (Search Engine Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/social-media-optimization-service/",
+        "raw": "/services/social-media-optimization-service/",
+        "text": "SMO (Social Media Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ppc-management-service/",
+        "raw": "/services/ppc-management-service/",
+        "text": "ppc PPC (Pay Per Click)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/aso-service/",
+        "raw": "/services/aso-service/",
+        "text": "ASO (App Store Optimization)",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/artificial-intelligence-development-company/",
+        "raw": "/services/artificial-intelligence-development-company/",
+        "text": "Artificial Intelligence",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/machine-learning-development/",
+        "raw": "/services/machine-learning-development/",
+        "text": "Machine Learning",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/generative-ai-development/",
+        "raw": "/services/generative-ai-development/",
+        "text": "Generative AI",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ai-chatbot-development-services/",
+        "raw": "/services/ai-chatbot-development-services/",
+        "text": "AI Chatbot",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "Other Service",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/blockchain-development/",
+        "raw": "/services/blockchain-development/",
+        "text": "BlockChain",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/metaverse-app-development/",
+        "raw": "/services/metaverse-app-development/",
+        "text": ".cls-1{fill-rule:evenodd;}virtual-reality Metaverse",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/fintech-app-development-company/",
+        "raw": "https://silverwebbuzz.com/services/fintech-app-development-company/",
+        "text": "FinTech App",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/sports-app-development-company/",
+        "raw": "https://silverwebbuzz.com/services/sports-app-development-company/",
+        "text": "Sports App",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-development/",
+        "raw": "/services/website-development/",
+        "text": "Front end",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/php-development/",
+        "raw": "/services/php-development/",
+        "text": "file_type_php3 PHP Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/wordpress-development/",
+        "raw": "/services/wordpress-development/",
+        "text": "WordPress Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/laravel-development/",
+        "raw": "/services/laravel-development/",
+        "text": "Laravel Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/codeigniter-development/",
+        "raw": "/services/codeigniter-development/",
+        "text": "CI (Codeigniter) Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/prestashop-development/",
+        "raw": "/services/prestashop-development/",
+        "text": "Prestashop Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "Backend",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/android-development/",
+        "raw": "/services/android-development/",
+        "text": "Android-colorCreated with Sketch. Android Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ios-app-developmet/",
+        "raw": "/services/ios-app-developmet/",
+        "text": "IOS Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ionic-development/",
+        "raw": "/services/ionic-development/",
+        "text": "Ionic Development",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-native-development/",
+        "raw": "/services/react-native-development/",
+        "text": "React Native",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/flutter-development/",
+        "raw": "/services/flutter-development/",
+        "text": "Flutter",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "CMS",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": ".st0{fill:#D3D9D9;} .st1{fill:#A8B2B4;} .st2{fill:#EDEDED;} .st3{fill:#D4F0FC;} .st4{fill:#FFFFFF;} .st5{fill:#7C8B8E;} .st6{fill:#FB8A8A;} .st7{fill:#FCB1B1;} .st8{fill:#F96363;} .st9{fill:#333333;} .st10{fill:#7AD1F9;} .st11{fill:#A6E1FB;} .st12{fill:#4CC3F7;} .st13{fill:#FDDD8D;} .st14{fill:#FDD267;} .st15{fill:#E8EAEA;} WebDesign",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ui-ux-development/",
+        "raw": "/services/ui-ux-development/",
+        "text": "UX/UI",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/artificial-intelligence/",
+        "raw": "/services/artificial-intelligence/",
+        "text": "Artificial Intelligence",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/blockchain-development/",
+        "raw": "/services/blockchain-development/",
+        "text": "BlockChain",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/metaverse-app-development/",
+        "raw": "/services/metaverse-app-development/",
+        "text": ".cls-1{fill-rule:evenodd;}virtual-reality Metaverse",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-vuejs-developers/",
+        "raw": "/hire-vuejs-developers/",
+        "text": "Vue JS",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-wordpress-developers/",
+        "raw": "/hire-wordpress-developers/",
+        "text": "WordPress",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-php-developers/",
+        "raw": "/hire-php-developers/",
+        "text": "PHP",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-laravel-developers/",
+        "raw": "/hire-laravel-developers/",
+        "text": "Laravel",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-symfony-developers/",
+        "raw": "/hire-symfony-developers/",
+        "text": "Symfony",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-woocommerce-developers/",
+        "raw": "/hire-woocommerce-developers/",
+        "text": ".cls-1{fill:#D62929;}.cls-2{fill:#fff;}woocommerce WooCommerce",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-shopify-developers/",
+        "raw": "/hire-shopify-developers/",
+        "text": "Shopify",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/hire-magento-developers/",
+        "raw": "/hire-magento-developers/",
+        "text": "Magento",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/applications/",
+        "raw": "/applications/",
+        "text": "Our Popular mobile app's packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/website-development-packages/",
+        "raw": "https://silverwebbuzz.com/website-development-packages/",
+        "text": "Website Development Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/seo-packages/",
+        "raw": "https://silverwebbuzz.com/seo-packages/",
+        "text": "SEO Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/website-seo-packages/",
+        "raw": "https://silverwebbuzz.com/website-seo-packages/",
+        "text": "Website + SEO Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/mobile-developments-packages/",
+        "raw": "https://silverwebbuzz.com/mobile-developments-packages/",
+        "text": "Mobile App Development Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/e-commerce-packages/",
+        "raw": "https://silverwebbuzz.com/e-commerce-packages/",
+        "text": "E-Commerce Development Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/custom-development-packages/",
+        "raw": "https://silverwebbuzz.com/custom-development-packages/",
+        "text": "Custom Development Packages",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/bhavik.koradiya?chat=",
+        "raw": "bhavik.koradiya?chat",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/portfolio/",
+        "raw": "https://www.silverwebbuzz.com/portfolio/",
+        "text": "Our Works",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/portfolio/",
+        "raw": "/portfolio/",
+        "text": "view our work",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/10/SilverWebbuzz-PVT-LTD-Introduction.pdf",
+        "raw": "/wp-content/uploads/2023/10/SilverWebbuzz-PVT-LTD-Introduction.pdf",
+        "text": "brochure",
+        "rel": null,
+        "target": "_blank",
+        "region": "header",
+        "isFile": true
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/casestudy-shopify/",
+        "raw": "/casestudy-shopify/",
+        "text": "E-commerce",
+        "rel": null,
+        "target": "_blank",
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/contact-us/",
+        "raw": "https://www.silverwebbuzz.com/contact-us/",
+        "text": "Contact us",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/contact-us",
+        "raw": "/contact-us",
+        "text": "Business Inquiry",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/",
+        "raw": "https://www.silverwebbuzz.com/",
+        "text": "Home",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/web-development/",
+        "raw": "https://www.silverwebbuzz.com/web-development/",
+        "text": "Web Development",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/laravel-development/",
+        "raw": "https://silverwebbuzz.com/services/laravel-development/",
+        "text": "Laravel",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/codeigniter-development/",
+        "raw": "https://silverwebbuzz.com/services/codeigniter-development/",
+        "text": "CodeIgniter",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-development/",
+        "raw": "https://silverwebbuzz.com/services/website-development/",
+        "text": "custom web app development",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blog/silver-webbuzz-top-php-developer-2024/",
+        "raw": "https://www.silverwebbuzz.com/blog/silver-webbuzz-top-php-developer-2024/",
+        "text": "Silver WebBuzz Recognized as Top PHP Developer",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/php-development/",
+        "raw": "https://silverwebbuzz.com/services/php-development/",
+        "text": "Custom PHP web app development company",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/contact-us/",
+        "raw": "https://silverwebbuzz.com/contact-us/",
+        "text": "Contact us",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/contact-us/",
+        "raw": "/contact-us/",
+        "text": "Contact Us",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blog/top-web-app-development-companies/",
+        "raw": "https://www.silverwebbuzz.com/blog/top-web-app-development-companies/",
+        "text": "Top Web App Development Companies to…",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blog/top-web-app-development-companies/",
+        "raw": "https://www.silverwebbuzz.com/blog/top-web-app-development-companies/",
+        "text": "Read More",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blog/wix-vs-godaddy/",
+        "raw": "https://www.silverwebbuzz.com/blog/wix-vs-godaddy/",
+        "text": "Wix vs GoDaddy: The Ultimate Comparison…",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blog/wix-vs-godaddy/",
+        "raw": "https://www.silverwebbuzz.com/blog/wix-vs-godaddy/",
+        "text": "Read More",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blog/ai-in-web-development/",
+        "raw": "https://www.silverwebbuzz.com/blog/ai-in-web-development/",
+        "text": "AI in Web Development 2025: How…",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blog/ai-in-web-development/",
+        "raw": "https://www.silverwebbuzz.com/blog/ai-in-web-development/",
+        "text": "Read More",
+        "rel": null,
+        "target": null,
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/",
+        "raw": "https://www.silverwebbuzz.com/",
+        "text": "default-logo",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/blog/",
+        "raw": "https://www.silverwebbuzz.com/blog/",
+        "text": "Blog",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-development/",
+        "raw": "/services/website-development/",
+        "text": "WEBSITE DEVELOPMENT",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/php-development/",
+        "raw": "/services/php-development/",
+        "text": "Php Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/wordpress-development/",
+        "raw": "/services/wordpress-development/",
+        "text": "Wordpress Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/laravel-development/",
+        "raw": "/services/laravel-development/",
+        "text": "Laravel Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/codeigniter-development/",
+        "raw": "/services/codeigniter-development/",
+        "text": "CI (Codeigniter) Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "WEBSITE DESIGN",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/website-designing/",
+        "raw": "/services/website-designing/",
+        "text": "Website Designing",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services%20/ui-ux-development/",
+        "raw": "/services%20/ui-ux-development/",
+        "text": "UX/UI Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/digital-marketing/",
+        "raw": "/digital-marketing/",
+        "text": "Digital Marketing",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/answer-engine-optimization-service/",
+        "raw": "/services/answer-engine-optimization-service/",
+        "text": "Answer Engine Optimization",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/seo-service/",
+        "raw": "/services/seo-service/",
+        "text": "Search Engine Optimization",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/social-media-optimization-service/",
+        "raw": "/services/social-media-optimization-service/",
+        "text": "Social Media Optimization Service",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ppc-management-service/",
+        "raw": "/services/ppc-management-service/",
+        "text": "Pay Per Click",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/aso-service/",
+        "raw": "/services/aso-service/",
+        "text": "App Store Optimization",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "MOBILE APPS",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/mobile-app-development/",
+        "raw": "/services/mobile-app-development/",
+        "text": "Mobile Apps Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/android-development/",
+        "raw": "/services/android-development/",
+        "text": "Android Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ios-app-developmet/",
+        "raw": "/services/ios-app-developmet/",
+        "text": "iOS Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/ionic-development/",
+        "raw": "/services/ionic-development/",
+        "text": "ionic Development",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/react-native-development/",
+        "raw": "/services/react-native-development/",
+        "text": "ReactNative",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/flutter-development/",
+        "raw": "/services/flutter-development/",
+        "text": "Flutter",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/javascript-development/",
+        "raw": "/services/javascript-development/",
+        "text": "JAVASCRIPT",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/angularjs-development/",
+        "raw": "https://silverwebbuzz.com/services/angularjs-development/",
+        "text": "Angular Js",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services%20/node-js-development/",
+        "raw": "/services%20/node-js-development/",
+        "text": "Node Js",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services%20/react-js-development/",
+        "raw": "/services%20/react-js-development/",
+        "text": "React Js",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/express-js-development/",
+        "raw": "/services/express-js-development/",
+        "text": "Express Js",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/case-study/",
+        "raw": "/case-study/",
+        "text": "Case study",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/e-commerce-development/",
+        "raw": "/services/e-commerce-development/",
+        "text": "E-Commerce",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/shopify-development-company/",
+        "raw": "/services/shopify-development-company/",
+        "text": "Shopify",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/magento-development/",
+        "raw": "/services/magento-development/",
+        "text": "Magento",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/wordpress-development-company/",
+        "raw": "/services/wordpress-development-company/",
+        "text": "Wordpress/Woocommerce",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/big-commerce/",
+        "raw": "/services/big-commerce/",
+        "text": "BigCommerce",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/services/prestashop-development/",
+        "raw": "/services/prestashop-development/",
+        "text": "Prestashop",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/platform-migration/",
+        "raw": "/platform-migration/",
+        "text": "Platform Migration",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/website-development-packages/",
+        "raw": "https://www.silverwebbuzz.com/website-development-packages/",
+        "text": "Our Website Packages",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/termsandconditions/",
+        "raw": "https://www.silverwebbuzz.com/termsandconditions/",
+        "text": "Terms and Conditions",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.silverwebbuzz.com/refundandcancellation/",
+        "raw": "https://www.silverwebbuzz.com/refundandcancellation/",
+        "text": "Refund and Cancellation",
+        "rel": null,
+        "target": null,
+        "region": "footer",
+        "isFile": false
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/918200455497",
+        "raw": "https://wa.me/918200455497",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://wa.me/918200455497",
+        "raw": "https://wa.me/918200455497",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://wa.me/918200455497",
+        "raw": "https://wa.me/918200455497",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://wa.me/918200455497",
+        "raw": "https://wa.me/918200455497",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://wa.me/918200455497",
+        "raw": "https://wa.me/918200455497",
+        "text": "SilverWebbuzz",
+        "rel": null,
+        "target": null,
+        "region": "header",
+        "isFile": false
+      },
+      {
+        "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.silverwebbuzz.com%2Fblog%2Ftop-php-web-app-development-frameworks%2F",
+        "raw": "https://www.facebook.com/sharer/sharer.php?u=https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/",
+        "text": null,
+        "rel": "noopener noreferrer",
+        "target": "_blank",
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.linkedin.com/sharing/share-offsite/?title=2025%E2%80%99s+Hidden+PHP+Frameworks+for+Rapid+Growth&url=https%3A%2F%2Fwww.silverwebbuzz.com%2Fblog%2Ftop-php-web-app-development-frameworks%2F",
+        "raw": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/&title=2025’s Hidden PHP Frameworks for Rapid Growth",
+        "text": null,
+        "rel": "noopener noreferrer",
+        "target": "_blank",
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://twitter.com/intent/tweet?text=2025%E2%80%99s+Hidden+PHP+Frameworks+for+Rapid+Growth&url=https%3A%2F%2Fwww.silverwebbuzz.com%2Fblog%2Ftop-php-web-app-development-frameworks%2F",
+        "raw": "https://twitter.com/intent/tweet?text=2025’s Hidden PHP Frameworks for Rapid Growth&url=https://www.silverwebbuzz.com/blog/top-php-web-app-development-frameworks/",
+        "text": null,
+        "rel": "noopener noreferrer",
+        "target": "_blank",
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://www.linkedin.com/in/bhavikkoradiya/",
+        "raw": "https://www.linkedin.com/in/bhavikkoradiya/",
+        "text": null,
+        "rel": null,
+        "target": "_blank",
+        "region": "main",
+        "isFile": false
+      },
+      {
+        "href": "https://maps.app.goo.gl/DTHXXDHTfDfe8S1U6",
+        "raw": "https://maps.app.goo.gl/DTHXXDHTfDfe8S1U6",
+        "text": "Find us on map",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.facebook.com/silverwebbuzzpvtltd/",
+        "raw": "https://www.facebook.com/silverwebbuzzpvtltd/",
+        "text": "Facebook-f",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://twitter.com/silverwebbuzz",
+        "raw": "https://twitter.com/silverwebbuzz",
+        "text": null,
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.linkedin.com/company/silverwebbuzz/",
+        "raw": "https://www.linkedin.com/company/silverwebbuzz/",
+        "text": "Linkedin",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.instagram.com/silverwebbuzz/",
+        "raw": "https://www.instagram.com/silverwebbuzz/",
+        "text": "Instagram",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://topsoftwarecompanies.co/india/app-development/agencies/ahmedabad",
+        "raw": "https://topsoftwarecompanies.co/india/app-development/agencies/ahmedabad",
+        "text": "app developers ahmedabad",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://merchant.cashfree.com/merchants/signup?refCode=CFPSR206977&referrer=partner",
+        "raw": "https://merchant.cashfree.com/merchants/signup?referrer=partner&refCode=CFPSR206977",
+        "text": null,
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://clutch.co/profile/silver-webbuzz?utm_campaign=widget&utm_content=stars&utm_medium=1&utm_source=widget&utm_term=www.silverwebbuzz.com",
+        "raw": "https://clutch.co/profile/silver-webbuzz?utm_source=widget&utm_medium=1&utm_campaign=widget&utm_content=stars&utm_term=www.silverwebbuzz.com#reviews",
+        "text": "clutch-reviews",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      },
+      {
+        "href": "https://www.peopleperhour.com/freelancer/technology-programming/vishnu-prajapati-web-mobile-app-developer-zznqjvn?ref=hireme&rfrd=1195749.2",
+        "raw": "https://www.peopleperhour.com/freelancer/technology-programming/vishnu-prajapati-web-mobile-app-developer-zznqjvn?ref=hireme&rfrd=1195749.2",
+        "text": "peopleperhour",
+        "rel": null,
+        "target": "_blank",
+        "region": "footer",
+        "isFile": false
+      }
+    ]
+  },
+  "contact": {
+    "tel": [
+      "+918200455497",
+      "+14157921109"
+    ],
+    "mailto": [
+      "info@silverwebbuzz.com",
+      "silverwebbuzz@gmail.com"
+    ],
+    "whatsapp": [
+      "https://wa.me/918200455497"
+    ]
+  },
+  "socialLinks": [
+    "https://wa.me/918200455497",
+    "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.silverwebbuzz.com%2Fblog%2Ftop-php-web-app-development-frameworks%2F",
+    "https://www.linkedin.com/sharing/share-offsite/?title=2025%E2%80%99s+Hidden+PHP+Frameworks+for+Rapid+Growth&url=https%3A%2F%2Fwww.silverwebbuzz.com%2Fblog%2Ftop-php-web-app-development-frameworks%2F",
+    "https://twitter.com/intent/tweet?text=2025%E2%80%99s+Hidden+PHP+Frameworks+for+Rapid+Growth&url=https%3A%2F%2Fwww.silverwebbuzz.com%2Fblog%2Ftop-php-web-app-development-frameworks%2F",
+    "https://www.linkedin.com/in/bhavikkoradiya/",
+    "https://www.facebook.com/silverwebbuzzpvtltd/",
+    "https://twitter.com/silverwebbuzz",
+    "https://www.linkedin.com/company/silverwebbuzz/",
+    "https://www.instagram.com/silverwebbuzz/",
+    "https://clutch.co/profile/silver-webbuzz?utm_campaign=widget&utm_content=stars&utm_medium=1&utm_source=widget&utm_term=www.silverwebbuzz.com"
+  ],
+  "forms": [
+    {
+      "index": 0,
+      "id": null,
+      "name": "Contact form",
+      "plugin": "contact-form-7",
+      "action": "/blog/top-php-web-app-development-frameworks/#wpcf7-f1551-o1",
+      "method": "post",
+      "region": "sidebar",
+      "submitText": "Submit",
+      "fields": [
+        {
+          "name": "_wpcf7",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_version",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_locale",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_unit_tag",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_container_post",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_posted_data_hash",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "_wpcf7_recaptcha_response",
+          "type": "hidden",
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "your-name",
+          "type": "text",
+          "label": null,
+          "placeholder": "Name*",
+          "required": true
+        },
+        {
+          "name": "your-email",
+          "type": "email",
+          "label": null,
+          "placeholder": "Email*",
+          "required": true
+        },
+        {
+          "name": "your-message",
+          "type": "textarea",
+          "label": null,
+          "placeholder": "How can we help you?",
+          "required": false
+        },
+        {
+          "name": "cf7sr-recaptcha",
+          "type": "hidden",
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "dates": {
+    "published": "2024-01-23T06:38:19+00:00",
+    "modified": "2025-05-05T11:41:28+00:00",
+    "sitemapLastmod": "2025-05-05T11:41:28+00:00"
+  },
+  "author": null,
+  "categories": [],
+  "tags": [],
+  "sitemap": {
+    "sitemap": "https://www.silverwebbuzz.com/blog_post-sitemap.xml",
+    "lastmod": "2025-05-05T11:41:28+00:00",
+    "images": [
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHP-Frameworks-For-Web-App-Development.jpg",
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Laravel-768x432.jpg",
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Symfony-768x432.jpg",
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Cake-PHP-768x432.jpg",
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/CodeIgniter-768x432.jpg",
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Zend-1-768x432.jpg",
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Yii-2-1-768x432.jpg",
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Slim-1-768x432.jpg",
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Phalcon-1-768x432.jpg",
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/Fuel-PHP-768x432.jpg",
+      "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/PHPixie-768x432.jpg"
+    ]
+  },
+  "layout": {
+    "headerHash": "47193743ed7d59f9059480fc9a4aab54e258b593",
+    "footerHash": "617eee7bd2ab8072108bc66df0f3ff4224baadd4"
+  },
+  "tracking": {
+    "gtm": [
+      "GTM-523WW79",
+      "GTM-5JQS7KXK",
+      "GTM-5QQ5KJN"
+    ],
+    "ua": [
+      "UA-9008813-1"
+    ],
+    "clarity": [
+      "kbtm7jybde"
+    ],
+    "hubspot": [
+      "246502297"
+    ],
+    "googleSiteVerification": [
+      "k-da9XWDteSqCI0hGgHzbeo0z8TgUZLc7DktMf-R1Nk"
+    ]
+  },
+  "scriptHosts": [
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "www.clarity.ms",
+    "www.silverwebbuzz.com",
+    "www.googleoptimize.com",
+    "js-na2.hs-scripts.com",
+    "www.google.com",
+    "static.cloudflareinsights.com"
+  ],
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-32x32.png",
+      "sizes": "32x32",
+      "type": null
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-192x192.png",
+      "sizes": "192x192",
+      "type": null
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-180x180.png",
+      "sizes": null,
+      "type": null
+    }
+  ],
+  "discoveredVia": "sitemap",
+  "inSitemap": true,
+  "restType": null,
+  "reextractedAt": "2026-12-09T11:05:57.015Z"
+}

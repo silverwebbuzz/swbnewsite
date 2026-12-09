@@ -1,0 +1,21 @@
+{
+  "url": "https://www.silverwebbuzz.com/blog/medicine-delivery-app-development/",
+  "finalUrl": "https://www.silverwebbuzz.com/blog/medicine-delivery-app-development-a-complete-guide/",
+  "slug": null,
+  "status": 301,
+  "pageType": "redirect",
+  "redirectChain": [
+    {
+      "url": "https://www.silverwebbuzz.com/blog/medicine-delivery-app-development/",
+      "status": 301,
+      "location": "https://www.silverwebbuzz.com/blog/medicine-delivery-app-development-a-complete-guide/"
+    }
+  ],
+  "finalStatus": 200,
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T11:03:36.623Z",
+  "sitemap": null,
+  "discoveredVia": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/",
+  "inSitemap": false,
+  "restType": null
+}

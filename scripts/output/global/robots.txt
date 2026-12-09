@@ -1,0 +1,22 @@
+User-agent: *
+
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+# Block search and reply-to-comment parameters
+Disallow: /?
+Disallow: /?s=
+Disallow: /*?s=
+Disallow: /*?replytocom=
+Disallow: /shopdetail
+
+# Explicitly allow services pages
+Allow: /services/
+
+# Block unwanted custom paths (if these exist)
+Disallow: /DRV-
+Disallow: /Supreme-
+Disallow: /nike-
+
+Sitemap: https://www.silverwebbuzz.com/sitemap_index.xml
+https://silverwebbuzz.com/spam-url.txt

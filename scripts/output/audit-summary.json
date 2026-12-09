@@ -1,0 +1,48 @@
+{
+  "pages": 396,
+  "ok": 378,
+  "indexable": 264,
+  "types": {
+    "page": 42,
+    "redirect": 13,
+    "category": 41,
+    "blog": 100,
+    "product": 22,
+    "portfolio": 74,
+    "service": 51,
+    "qa": 33,
+    "web-story": 20
+  },
+  "statuses": {
+    "200": 378,
+    "301": 13,
+    "404": 5
+  },
+  "issues": {
+    "Missing `<title>`": 0,
+    "Duplicate titles (groups / pages)": "6 / 12",
+    "Title > 60 chars": 39,
+    "Title < 30 chars": 12,
+    "Missing meta description": 63,
+    "Duplicate descriptions (groups / pages)": "4 / 8",
+    "Description > 160 chars": 51,
+    "Description < 70 chars": 0,
+    "No H1": 1,
+    "More than one H1": 4,
+    "Thin content (< 300 words, excl. listings)": 37,
+    "Content images without alt text (unique images)": 655,
+    "Header/footer images without alt (unique)": 9,
+    "Broken internal links (links / unique targets)": "17 / 4",
+    "Internal links pointing to a redirect (unique targets)": 13,
+    "Broken external links (unique, excl. likely bot-blocks)": 28,
+    "Media files that failed to download": 9,
+    "Canonical points elsewhere": 4,
+    "Missing canonical": 1,
+    "noindex pages": 114,
+    "Invalid JSON-LD blocks": 4,
+    "Missing og:image": 13,
+    "Indexable pages not in any sitemap": 2,
+    "Sitemap URLs that are not 200/indexable": 1,
+    "Test / duplicate-looking pages live": 2
+  }
+}

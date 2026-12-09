@@ -1,0 +1,263 @@
+{
+  "observedDuringCrawl": [
+    {
+      "from": "https://www.silverwebbuzz.com/blog/",
+      "to": "https://www.silverwebbuzz.com/blogs/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/services/digital-marketing-service/",
+      "to": "https://www.silverwebbuzz.com/services/digital-marketing-services/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/services/wordpress-development/",
+      "to": "https://www.silverwebbuzz.com/services/wordpress-development-company/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/services/artificial-intelligence/",
+      "to": "https://www.silverwebbuzz.com/services/artificial-intelligence-development-company/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/contact-us",
+      "to": "https://www.silverwebbuzz.com/contact-us/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/digital-marketing/",
+      "to": "https://www.silverwebbuzz.com/blog/digital-marketing-future-ai-aeo/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/services/seo-service/",
+      "to": "https://www.silverwebbuzz.com/services/seo-company-in-india/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/services/e-commerce-development/",
+      "to": "https://www.silverwebbuzz.com/services/ecommerce-development-services/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/services/shopify-development/",
+      "to": "https://www.silverwebbuzz.com/services/shopify-development-company/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/services/digital-marketing/",
+      "to": "https://www.silverwebbuzz.com/blog/digital-marketing-future-ai-aeo/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/answer-engine-optimization/",
+      "to": "https://www.silverwebbuzz.com/blog/answer-engine-optimization/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/blog/medicine-delivery-app-development/",
+      "to": "https://www.silverwebbuzz.com/blog/medicine-delivery-app-development-a-complete-guide/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    },
+    {
+      "from": "https://www.silverwebbuzz.com/blog/ai-in-ecommerce",
+      "to": "https://www.silverwebbuzz.com/blog/ai-in-ecommerce/",
+      "status": 301,
+      "hops": 1,
+      "finalStatus": 200
+    }
+  ],
+  "probes": [
+    {
+      "probe": "http://silverwebbuzz.com/",
+      "chain": [
+        {
+          "url": "http://silverwebbuzz.com/",
+          "status": 301,
+          "location": "https://www.silverwebbuzz.com/"
+        }
+      ],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/",
+        "status": 200
+      }
+    },
+    {
+      "probe": "http://www.silverwebbuzz.com/",
+      "chain": [
+        {
+          "url": "http://www.silverwebbuzz.com/",
+          "status": 301,
+          "location": "https://www.silverwebbuzz.com/"
+        }
+      ],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/",
+        "status": 200
+      }
+    },
+    {
+      "probe": "https://silverwebbuzz.com/",
+      "chain": [
+        {
+          "url": "https://silverwebbuzz.com/",
+          "status": 301,
+          "location": "https://www.silverwebbuzz.com/"
+        }
+      ],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/",
+        "status": 200
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/index.php",
+      "chain": [
+        {
+          "url": "https://www.silverwebbuzz.com/index.php",
+          "status": 301,
+          "location": "https://www.silverwebbuzz.com/"
+        }
+      ],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/",
+        "status": 200
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/about-us",
+      "chain": [
+        {
+          "url": "https://www.silverwebbuzz.com/about-us",
+          "status": 301,
+          "location": "https://www.silverwebbuzz.com/about-us/"
+        }
+      ],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/about-us/",
+        "status": 200
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/ABOUT-US/",
+      "chain": [],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/ABOUT-US/",
+        "status": 200
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/services/laravel-development",
+      "chain": [
+        {
+          "url": "https://www.silverwebbuzz.com/services/laravel-development",
+          "status": 301,
+          "location": "https://www.silverwebbuzz.com/services/laravel-development/"
+        }
+      ],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/services/laravel-development/",
+        "status": 200
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/?p=1",
+      "chain": [],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/?p=1",
+        "status": 404
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/swb-audit-nonexistent-page-check/",
+      "chain": [],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/swb-audit-nonexistent-page-check/",
+        "status": 404
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/sitemap.xml",
+      "chain": [
+        {
+          "url": "https://www.silverwebbuzz.com/sitemap.xml",
+          "status": 301,
+          "location": "https://www.silverwebbuzz.com/sitemap_index.xml"
+        }
+      ],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/sitemap_index.xml",
+        "status": 200
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/feed/",
+      "chain": [
+        {
+          "url": "https://www.silverwebbuzz.com/feed/",
+          "status": 302,
+          "location": "https://www.silverwebbuzz.com/"
+        }
+      ],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/",
+        "status": 200
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/wp-sitemap.xml",
+      "chain": [
+        {
+          "url": "https://www.silverwebbuzz.com/wp-sitemap.xml",
+          "status": 301,
+          "location": "https://www.silverwebbuzz.com/sitemap_index.xml"
+        }
+      ],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/sitemap_index.xml",
+        "status": 200
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/blog/page/2/",
+      "chain": [],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/blog/page/2/",
+        "status": 200
+      }
+    },
+    {
+      "probe": "https://www.silverwebbuzz.com/author/admin/",
+      "chain": [],
+      "final": {
+        "url": "https://www.silverwebbuzz.com/author/admin/",
+        "status": 404
+      }
+    }
+  ]
+}

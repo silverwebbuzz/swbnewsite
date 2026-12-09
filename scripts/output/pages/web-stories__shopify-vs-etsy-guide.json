@@ -1,0 +1,330 @@
+{
+  "url": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/",
+  "finalUrl": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/",
+  "slug": "web-stories/shopify-vs-etsy-guide",
+  "status": 200,
+  "redirectChain": [],
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T10:49:12.960Z",
+  "pageType": "web-story",
+  "wp": {
+    "id": null,
+    "postType": null,
+    "template": null,
+    "bodyClasses": []
+  },
+  "lang": "en-US",
+  "title": "Shopify vs Etsy: Full Comparison Guide - SilverWebBuzz",
+  "metaDescription": "Shopify vs Etsy: Compare features, fees, and tools to find the perfect selling platform in this quick web story.",
+  "metaRobots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "metaGooglebot": null,
+  "metaKeywords": null,
+  "canonical": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/",
+  "prevNext": {
+    "prev": "https://www.silverwebbuzz.com/web-stories/fix-importerror-attempted-relative-import-in-python/",
+    "next": "https://www.silverwebbuzz.com/web-stories/how-much-does-magento-cost-guide/"
+  },
+  "hreflang": [],
+  "openGraph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Shopify vs Etsy: Full Comparison Guide - SilverWebBuzz",
+    "og:description": "Shopify vs Etsy: Compare features, fees, and tools to find the perfect selling platform in this quick web story.",
+    "og:url": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/",
+    "og:site_name": "SilverWebBuzz",
+    "article:modified_time": "2025-05-30T11:04:19+00:00",
+    "og:image": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/cropped-Shopify-vs-Etsy-A-Comprehensive-Comparison-3.png",
+    "og:image:width": "640",
+    "og:image:height": "853",
+    "og:image:type": "image/png"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "jsonLd": [
+    {
+      "raw": "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/\"},\"author\":{\"name\":\"swb_admin_master\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/person\\/9d80394698e9c3f73ef660429945ad35\"},\"headline\":\"Shopify vs Etsy: Full Comparison Guide\",\"datePublished\":\"2025-05-30T11:03:09+00:00\",\"dateModified\":\"2025-05-30T11:04:19+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/\"},\"wordCount\":301,\"publisher\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#organization\"},\"image\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2025\\/05\\/cropped-Shopify-vs-Etsy-A-Comprehensive-Comparison-3.png\",\"inLanguage\":\"en-US\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/\",\"name\":\"Shopify vs Etsy: Full Comparison Guide - SilverWebBuzz\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2025\\/05\\/cropped-Shopify-vs-Etsy-A-Comprehensive-Comparison-3.png\",\"datePublished\":\"2025-05-30T11:03:09+00:00\",\"dateModified\":\"2025-05-30T11:04:19+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/#primaryimage\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2025\\/05\\/cropped-Shopify-vs-Etsy-A-Comprehensive-Comparison-3.png\",\"contentUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2025\\/05\\/cropped-Shopify-vs-Etsy-A-Comprehensive-Comparison-3.png\",\"width\":640,\"height\":853,\"caption\":\"Shopify vs Etsy: Full Comparison Guide\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/shopify-vs-etsy-guide\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.silverwebbuzz.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Stories\",\"item\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Shopify vs Etsy: Full Comparison Guide\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#website\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/\",\"name\":\"SilverWebBuzz\",\"description\":\"Custom Website Development Company\",\"publisher\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.silverwebbuzz.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#organization\",\"name\":\"SilverWebBuzz\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/swb_logo.svg\",\"contentUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/swb_logo.svg\",\"width\":4891,\"height\":1441,\"caption\":\"SilverWebBuzz\"},\"image\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/logo\\/image\\/\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/person\\/9d80394698e9c3f73ef660429945ad35\",\"name\":\"swb_admin_master\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/3fdcf717e58a6709201d8cdfdb945b31bdc4b3a55b6fc4ba1896d802cdc2ba32?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/3fdcf717e58a6709201d8cdfdb945b31bdc4b3a55b6fc4ba1896d802cdc2ba32?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/3fdcf717e58a6709201d8cdfdb945b31bdc4b3a55b6fc4ba1896d802cdc2ba32?s=96&d=mm&r=g\",\"caption\":\"swb_admin_master\"},\"sameAs\":[\"https:\\/\\/silverwebbuzz.com\"],\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/author\\/swb_admin_master\\/\"}]}",
+      "parsed": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/#article",
+            "isPartOf": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/"
+            },
+            "author": {
+              "name": "swb_admin_master",
+              "@id": "https://www.silverwebbuzz.com/#/schema/person/9d80394698e9c3f73ef660429945ad35"
+            },
+            "headline": "Shopify vs Etsy: Full Comparison Guide",
+            "datePublished": "2025-05-30T11:03:09+00:00",
+            "dateModified": "2025-05-30T11:04:19+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/"
+            },
+            "wordCount": 301,
+            "publisher": {
+              "@id": "https://www.silverwebbuzz.com/#organization"
+            },
+            "image": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/cropped-Shopify-vs-Etsy-A-Comprehensive-Comparison-3.png",
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/",
+            "url": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/",
+            "name": "Shopify vs Etsy: Full Comparison Guide - SilverWebBuzz",
+            "isPartOf": {
+              "@id": "https://www.silverwebbuzz.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/cropped-Shopify-vs-Etsy-A-Comprehensive-Comparison-3.png",
+            "datePublished": "2025-05-30T11:03:09+00:00",
+            "dateModified": "2025-05-30T11:04:19+00:00",
+            "breadcrumb": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/#primaryimage",
+            "url": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/cropped-Shopify-vs-Etsy-A-Comprehensive-Comparison-3.png",
+            "contentUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/cropped-Shopify-vs-Etsy-A-Comprehensive-Comparison-3.png",
+            "width": 640,
+            "height": 853,
+            "caption": "Shopify vs Etsy: Full Comparison Guide"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.silverwebbuzz.com/web-stories/shopify-vs-etsy-guide/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.silverwebbuzz.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Stories",
+                "item": "https://www.silverwebbuzz.com/web-stories/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Shopify vs Etsy: Full Comparison Guide"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.silverwebbuzz.com/#website",
+            "url": "https://www.silverwebbuzz.com/",
+            "name": "SilverWebBuzz",
+            "description": "Custom Website Development Company",
+            "publisher": {
+              "@id": "https://www.silverwebbuzz.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.silverwebbuzz.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.silverwebbuzz.com/#organization",
+            "name": "SilverWebBuzz",
+            "url": "https://www.silverwebbuzz.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.silverwebbuzz.com/#/schema/logo/image/",
+              "url": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+              "contentUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+              "width": 4891,
+              "height": 1441,
+              "caption": "SilverWebBuzz"
+            },
+            "image": {
+              "@id": "https://www.silverwebbuzz.com/#/schema/logo/image/"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.silverwebbuzz.com/#/schema/person/9d80394698e9c3f73ef660429945ad35",
+            "name": "swb_admin_master",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://secure.gravatar.com/avatar/3fdcf717e58a6709201d8cdfdb945b31bdc4b3a55b6fc4ba1896d802cdc2ba32?s=96&d=mm&r=g",
+              "url": "https://secure.gravatar.com/avatar/3fdcf717e58a6709201d8cdfdb945b31bdc4b3a55b6fc4ba1896d802cdc2ba32?s=96&d=mm&r=g",
+              "contentUrl": "https://secure.gravatar.com/avatar/3fdcf717e58a6709201d8cdfdb945b31bdc4b3a55b6fc4ba1896d802cdc2ba32?s=96&d=mm&r=g",
+              "caption": "swb_admin_master"
+            },
+            "sameAs": [
+              "https://silverwebbuzz.com"
+            ],
+            "url": "https://www.silverwebbuzz.com/author/swb_admin_master/"
+          }
+        ]
+      },
+      "valid": true,
+      "class": "yoast-schema-graph"
+    }
+  ],
+  "jsonLdTypes": [
+    "Article",
+    "WebPage",
+    "ImageObject",
+    "BreadcrumbList",
+    "WebSite",
+    "Organization",
+    "Person"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Shopify vs Etsy: A Comprehensive Comparison",
+      "region": "other"
+    },
+    {
+      "level": 2,
+      "text": "What is Shopify?",
+      "region": "other"
+    },
+    {
+      "level": 2,
+      "text": "What is Etsy?",
+      "region": "other"
+    },
+    {
+      "level": 2,
+      "text": "Shopify vs Etsy",
+      "region": "other"
+    },
+    {
+      "level": 2,
+      "text": "Shopify or Etsy: Which Platform Should You Choose?",
+      "region": "other"
+    },
+    {
+      "level": 3,
+      "text": "Both Shopify vs Etsy offer unique benefits for online sellers. If you are serious about building a brand and growing an independent eCommerce store, Shopify is the better option. Working with a Shopify development company like Silver WebBuzz can help you create a customized online store tailored to your business needs.",
+      "region": "other"
+    }
+  ],
+  "h1": [
+    "Shopify vs Etsy: A Comprehensive Comparison"
+  ],
+  "contentHtml": "<amp-story><amp-story-page><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><h1>Shopify vs Etsy: A Comprehensive Comparison</h1><p>By: Silver WebBuzz</p></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><p>The decision between Shopify Vs Etsy depends on various factors, including product type, budget, and long-term business goals. Shopify offers flexibility and growth potential, while Etsy provides an easy-to-use marketplace with immediate customer reach. This comparison will explore key differences in pricing, features, ease of use, and overall benefits to help you determine which platform best suits your business needs.</p></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><h2>What is Shopify?</h2><p>Shopify is a powerful eCommerce platform that allows businesses to create their own online stores. It provides users with full control over their website, branding, and customer experience.</p></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><h2>What is Etsy?</h2><p>Etsy is a globally recognized online marketplace that specializes in handmade, vintage, and unique products. It was founded in 2005 and has since grown into a major eCommerce platform catering to independent and small businesses.</p></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><h2>Shopify vs Etsy</h2><p>1. Customization and Branding\n2. Control and Independence\n3. Fees and Pricing\n4. Marketing and SEO\n5. Product Restrictions\n6. Scalability and Growth Potential\n7. Customer Relationship and Data Ownership</p></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><p>the best platform depends on your long-term vision, budget, and the type of products you sell. Some businesses even use both platforms simultaneously</p><h2>Shopify or Etsy: Which Platform Should You Choose?</h2></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><h3>Both Shopify vs Etsy offer unique benefits for online sellers. If you are serious about building a brand and growing an independent eCommerce store, Shopify is the better option. Working with a Shopify development company like Silver WebBuzz can help you create a customized online store tailored to your business needs.&nbsp;</h3><a href=\"https://www.silverwebbuzz.com/blog/shopify-vs-etsy/\" target=\"_blank\" rel=\"noopener\"><p>Read More</p><p>Read More</p></a></amp-story-grid-layer></amp-story-page>\n<amp-story-auto-analytics></amp-story-auto-analytics>\n<amp-story-social-share></amp-story-social-share></amp-story>",
+  "contentMarkdown": "# Shopify vs Etsy: A Comprehensive Comparison\n\nBy: Silver WebBuzz\n\nThe decision between Shopify Vs Etsy depends on various factors, including product type, budget, and long-term business goals. Shopify offers flexibility and growth potential, while Etsy provides an easy-to-use marketplace with immediate customer reach. This comparison will explore key differences in pricing, features, ease of use, and overall benefits to help you determine which platform best suits your business needs.\n\n## What is Shopify?\n\nShopify is a powerful eCommerce platform that allows businesses to create their own online stores. It provides users with full control over their website, branding, and customer experience.\n\n## What is Etsy?\n\nEtsy is a globally recognized online marketplace that specializes in handmade, vintage, and unique products. It was founded in 2005 and has since grown into a major eCommerce platform catering to independent and small businesses.\n\n## Shopify vs Etsy\n\n1\\. Customization and Branding 2. Control and Independence 3. Fees and Pricing 4. Marketing and SEO 5. Product Restrictions 6. Scalability and Growth Potential 7. Customer Relationship and Data Ownership\n\nthe best platform depends on your long-term vision, budget, and the type of products you sell. Some businesses even use both platforms simultaneously\n\n## Shopify or Etsy: Which Platform Should You Choose?\n\n### Both Shopify vs Etsy offer unique benefits for online sellers. If you are serious about building a brand and growing an independent eCommerce store, Shopify is the better option. Working with a Shopify development company like Silver WebBuzz can help you create a customized online store tailored to your business needs. \n\n[\n\nRead More\n\nRead More\n\n](https://www.silverwebbuzz.com/blog/shopify-vs-etsy/)",
+  "contentFlags": {
+    "mobileOnlyBlocksKept": 0,
+    "mobileDuplicatesRemoved": 0
+  },
+  "wordCount": 245,
+  "images": [],
+  "links": {
+    "internal": [
+      {
+        "href": "https://www.silverwebbuzz.com/blog/shopify-vs-etsy/",
+        "raw": "https://www.silverwebbuzz.com/blog/shopify-vs-etsy/",
+        "text": "Read MoreRead More",
+        "rel": "noopener",
+        "target": "_blank",
+        "region": "other",
+        "isFile": false
+      }
+    ],
+    "external": []
+  },
+  "contact": {
+    "tel": [],
+    "mailto": [],
+    "whatsapp": []
+  },
+  "socialLinks": [],
+  "forms": [],
+  "dates": {
+    "published": "2025-05-30T11:03:09+00:00",
+    "modified": "2025-05-30T11:04:19+00:00",
+    "sitemapLastmod": "2025-05-30T11:04:19+00:00"
+  },
+  "author": "swb_admin_master",
+  "categories": [],
+  "tags": [],
+  "sitemap": {
+    "sitemap": "https://www.silverwebbuzz.com/web-story-sitemap.xml",
+    "lastmod": "2025-05-30T11:04:19+00:00",
+    "images": [
+      "https://www.silverwebbuzz.com/wp-content/uploads/2025/05/cropped-Shopify-vs-Etsy-A-Comprehensive-Comparison-3.png"
+    ]
+  },
+  "layout": {
+    "headerHash": null,
+    "footerHash": null
+  },
+  "tracking": {
+    "ga4": [
+      "G-7Z2RZCQHSJ"
+    ]
+  },
+  "scriptHosts": [
+    "cdn.ampproject.org"
+  ],
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-32x32.png",
+      "sizes": "32x32",
+      "type": null
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-192x192.png",
+      "sizes": "192x192",
+      "type": null
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-180x180.png",
+      "sizes": null,
+      "type": null
+    }
+  ],
+  "discoveredVia": "sitemap",
+  "inSitemap": true,
+  "restType": null,
+  "reextractedAt": "2026-12-09T11:06:55.390Z"
+}

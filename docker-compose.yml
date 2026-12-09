@@ -1,0 +1,71 @@
+# Local development stack for silverwebbuzz.test
+#   Site + admin : http://silverwebbuzz.test:8090   (admin at /swbadmin)
+#   Mailpit      : http://localhost:8026
+#   MySQL        : 127.0.0.1:3307
+name: swb
+
+x-php: &php
+  build:
+    context: ./docker/php
+    args: { UID: "${UID:-501}", GID: "${GID:-20}" }
+  image: swb-php:dev
+  volumes:
+    - ./backend:/var/www/backend
+  depends_on:
+    mysql: { condition: service_healthy }
+    redis: { condition: service_started }
+  restart: unless-stopped
+
+services:
+  php:
+    <<: *php
+
+  queue:
+    <<: *php
+    command: php artisan queue:work --tries=3 --timeout=90
+    profiles: [workers]
+
+  scheduler:
+    <<: *php
+    command: php artisan schedule:work
+    profiles: [workers]
+
+  nginx:
+    image: nginx:1.29-alpine
+    ports: ["${HTTP_PORT:-8090}:80"]
+    volumes:
+      - ./backend:/var/www/backend:ro
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on: [php]
+    restart: unless-stopped
+
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: swb
+      MYSQL_USER: swb
+      MYSQL_PASSWORD: ${DB_PASSWORD:-swb_local_pw}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-swb_local_root}
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    ports: ["127.0.0.1:${MYSQL_PORT:-3307}:3306"]
+    volumes: [mysql-data:/var/lib/mysql]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-p${DB_ROOT_PASSWORD:-swb_local_root}"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    volumes: [redis-data:/data]
+    restart: unless-stopped
+
+  mailpit:
+    image: axllent/mailpit:latest
+    ports: ["127.0.0.1:${MAILPIT_PORT:-8026}:8025"]
+    restart: unless-stopped
+
+volumes:
+  mysql-data:
+  redis-data:

@@ -1,0 +1,21 @@
+{
+  "url": "https://www.silverwebbuzz.com/contact-us",
+  "finalUrl": "https://www.silverwebbuzz.com/contact-us/",
+  "slug": null,
+  "status": 301,
+  "pageType": "redirect",
+  "redirectChain": [
+    {
+      "url": "https://www.silverwebbuzz.com/contact-us",
+      "status": 301,
+      "location": "https://www.silverwebbuzz.com/contact-us/"
+    }
+  ],
+  "finalStatus": 200,
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T11:20:53.751Z",
+  "sitemap": null,
+  "discoveredVia": "https://www.silverwebbuzz.com/",
+  "inSitemap": false,
+  "restType": null
+}

@@ -1,0 +1,334 @@
+{
+  "category": {
+    "name": "Categories",
+    "slug": "category",
+    "description": "",
+    "types": [
+      "post",
+      "blog_post"
+    ],
+    "hierarchical": true,
+    "rest_base": "categories",
+    "rest_namespace": "wp/v2",
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "post_tag": {
+    "name": "Tags",
+    "slug": "post_tag",
+    "description": "",
+    "types": [
+      "post",
+      "blog_post"
+    ],
+    "hierarchical": false,
+    "rest_base": "tags",
+    "rest_namespace": "wp/v2",
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "nav_menu": {
+    "name": "Navigation Menus",
+    "slug": "nav_menu",
+    "description": "",
+    "types": [
+      "nav_menu_item"
+    ],
+    "hierarchical": false,
+    "rest_base": "menus",
+    "rest_namespace": "wp/v2",
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/menus"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "wp_pattern_category": {
+    "name": "Pattern Categories",
+    "slug": "wp_pattern_category",
+    "description": "",
+    "types": [
+      "wp_block"
+    ],
+    "hierarchical": false,
+    "rest_base": "wp_pattern_category",
+    "rest_namespace": "wp/v2",
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/wp_pattern_category"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "categories": {
+    "name": "categories",
+    "slug": "categories",
+    "description": "",
+    "types": [
+      "case_study"
+    ],
+    "hierarchical": true,
+    "rest_base": "categories",
+    "rest_namespace": null,
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "portfolio-category": {
+    "name": "Portfolio category",
+    "slug": "portfolio-category",
+    "description": "",
+    "types": [
+      "portfolio-new"
+    ],
+    "hierarchical": true,
+    "rest_base": "portfolio-category",
+    "rest_namespace": null,
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/portfolio-category"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "tag-casestudy": {
+    "name": "Tag Casestudy",
+    "slug": "tag-casestudy",
+    "description": "",
+    "types": [
+      "case_study"
+    ],
+    "hierarchical": false,
+    "rest_base": "tag-casestudy",
+    "rest_namespace": null,
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/tag-casestudy"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "qanda-category": {
+    "name": "Q&amp;A Category",
+    "slug": "qanda-category",
+    "description": "",
+    "types": [
+      "qa"
+    ],
+    "hierarchical": false,
+    "rest_base": "qanda-category",
+    "rest_namespace": null,
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/qanda-category"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "web_story_media_source": {
+    "name": "Source",
+    "slug": "web_story_media_source",
+    "description": "",
+    "types": [
+      "attachment"
+    ],
+    "hierarchical": false,
+    "rest_base": "web_story_media_source",
+    "rest_namespace": "web-stories/v1",
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/web-stories/v1/web_story_media_source"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "web_story_category": {
+    "name": "Categories",
+    "slug": "web_story_category",
+    "description": "",
+    "types": [
+      "web-story"
+    ],
+    "hierarchical": true,
+    "rest_base": "web_story_category",
+    "rest_namespace": "web-stories/v1",
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/web-stories/v1/web_story_category"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "web_story_tag": {
+    "name": "Tags",
+    "slug": "web_story_tag",
+    "description": "",
+    "types": [
+      "web-story"
+    ],
+    "hierarchical": false,
+    "rest_base": "web_story_tag",
+    "rest_namespace": "web-stories/v1",
+    "_links": {
+      "collection": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/wp/v2/taxonomies"
+        }
+      ],
+      "wp:items": [
+        {
+          "href": "https://www.silverwebbuzz.com/wp-json/web-stories/v1/web_story_tag"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://www.silverwebbuzz.com/digital-marketing/",
+  "finalUrl": "https://www.silverwebbuzz.com/blog/digital-marketing-future-ai-aeo/",
+  "slug": null,
+  "status": 301,
+  "pageType": "redirect",
+  "redirectChain": [
+    {
+      "url": "https://www.silverwebbuzz.com/digital-marketing/",
+      "status": 301,
+      "location": "https://www.silverwebbuzz.com/blog/digital-marketing-future-ai-aeo/"
+    }
+  ],
+  "finalStatus": 200,
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T11:02:33.635Z",
+  "sitemap": null,
+  "discoveredVia": "https://www.silverwebbuzz.com/",
+  "inSitemap": false,
+  "restType": null
+}

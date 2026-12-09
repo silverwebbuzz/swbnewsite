@@ -1,0 +1,21 @@
+{
+  "url": "https://www.silverwebbuzz.com/services/seo-service/",
+  "finalUrl": "https://www.silverwebbuzz.com/services/seo-company-in-india/",
+  "slug": null,
+  "status": 301,
+  "pageType": "redirect",
+  "redirectChain": [
+    {
+      "url": "https://www.silverwebbuzz.com/services/seo-service/",
+      "status": 301,
+      "location": "https://www.silverwebbuzz.com/services/seo-company-in-india/"
+    }
+  ],
+  "finalStatus": 200,
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T11:02:40.069Z",
+  "sitemap": null,
+  "discoveredVia": "https://www.silverwebbuzz.com/",
+  "inSitemap": false,
+  "restType": null
+}

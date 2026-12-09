@@ -1,0 +1,21 @@
+{
+  "url": "https://www.silverwebbuzz.com/services/shopify-development/",
+  "finalUrl": "https://www.silverwebbuzz.com/services/shopify-development-company/",
+  "slug": null,
+  "status": 301,
+  "pageType": "redirect",
+  "redirectChain": [
+    {
+      "url": "https://www.silverwebbuzz.com/services/shopify-development/",
+      "status": 301,
+      "location": "https://www.silverwebbuzz.com/services/shopify-development-company/"
+    }
+  ],
+  "finalStatus": 200,
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T11:03:07.704Z",
+  "sitemap": null,
+  "discoveredVia": "https://www.silverwebbuzz.com/services/",
+  "inSitemap": false,
+  "restType": null
+}

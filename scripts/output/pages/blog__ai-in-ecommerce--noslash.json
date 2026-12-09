@@ -1,0 +1,21 @@
+{
+  "url": "https://www.silverwebbuzz.com/blog/ai-in-ecommerce",
+  "finalUrl": "https://www.silverwebbuzz.com/blog/ai-in-ecommerce/",
+  "slug": null,
+  "status": 301,
+  "pageType": "redirect",
+  "redirectChain": [
+    {
+      "url": "https://www.silverwebbuzz.com/blog/ai-in-ecommerce",
+      "status": 301,
+      "location": "https://www.silverwebbuzz.com/blog/ai-in-ecommerce/"
+    }
+  ],
+  "finalStatus": 200,
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T11:21:05.918Z",
+  "sitemap": null,
+  "discoveredVia": "https://www.silverwebbuzz.com/web-stories/ai-in-ecommerce-guide/",
+  "inSitemap": false,
+  "restType": null
+}

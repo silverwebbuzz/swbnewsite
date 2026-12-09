@@ -1,0 +1,93 @@
+{
+  "fetchedAt": "2026-12-09T10:19:45.809Z",
+  "collections": {
+    "posts": {
+      "status": 200,
+      "count": 0
+    },
+    "pages": {
+      "status": 200,
+      "count": 101
+    },
+    "media": {
+      "status": 200,
+      "count": 1994
+    },
+    "elementor_library": {
+      "status": 401,
+      "count": 0
+    },
+    "elementskit-content": {
+      "status": 200,
+      "count": 7
+    },
+    "elementskit-template": {
+      "status": 200,
+      "count": 0
+    },
+    "case_study": {
+      "status": 200,
+      "count": 49
+    },
+    "qa": {
+      "status": 200,
+      "count": 32
+    },
+    "portfolio-new": {
+      "status": 200,
+      "count": 25
+    },
+    "templately_library": {
+      "status": 200,
+      "count": 0
+    },
+    "web-story": {
+      "status": 404,
+      "count": 0
+    },
+    "web-story-page": {
+      "status": 404,
+      "count": 0
+    },
+    "categories": {
+      "status": 200,
+      "count": 14
+    },
+    "tags": {
+      "status": 200,
+      "count": 8
+    },
+    "menus": {
+      "status": 401,
+      "count": 0
+    },
+    "wp_pattern_category": {
+      "status": 200,
+      "count": 0
+    },
+    "portfolio-category": {
+      "status": 200,
+      "count": 2
+    },
+    "tag-casestudy": {
+      "status": 200,
+      "count": 4
+    },
+    "qanda-category": {
+      "status": 200,
+      "count": 0
+    },
+    "web_story_media_source": {
+      "status": 404,
+      "count": 0
+    },
+    "web_story_category": {
+      "status": 404,
+      "count": 0
+    },
+    "web_story_tag": {
+      "status": 404,
+      "count": 0
+    }
+  }
+}

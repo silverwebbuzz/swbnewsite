@@ -1,0 +1,21 @@
+{
+  "url": "https://www.silverwebbuzz.com/answer-engine-optimization/",
+  "finalUrl": "https://www.silverwebbuzz.com/blog/answer-engine-optimization/",
+  "slug": null,
+  "status": 301,
+  "pageType": "redirect",
+  "redirectChain": [
+    {
+      "url": "https://www.silverwebbuzz.com/answer-engine-optimization/",
+      "status": 301,
+      "location": "https://www.silverwebbuzz.com/blog/answer-engine-optimization/"
+    }
+  ],
+  "finalStatus": 200,
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T11:03:31.272Z",
+  "sitemap": null,
+  "discoveredVia": "https://www.silverwebbuzz.com/blog/future-of-seo-is-aeo/",
+  "inSitemap": false,
+  "restType": null
+}

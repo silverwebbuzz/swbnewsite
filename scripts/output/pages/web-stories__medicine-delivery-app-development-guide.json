@@ -1,0 +1,327 @@
+{
+  "url": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/",
+  "finalUrl": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/",
+  "slug": "web-stories/medicine-delivery-app-development-guide",
+  "status": 200,
+  "redirectChain": [],
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T10:48:48.656Z",
+  "pageType": "web-story",
+  "wp": {
+    "id": null,
+    "postType": null,
+    "template": null,
+    "bodyClasses": []
+  },
+  "lang": "en-US",
+  "title": "Medicine Delivery App Development Guide - SilverWebBuzz",
+  "metaDescription": "Learn everything about Medicine Delivery App Development, from key features and technology stack to cost estimation. Build a seamless and efficient app for hassle-free medicine delivery.",
+  "metaRobots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "metaGooglebot": null,
+  "metaKeywords": null,
+  "canonical": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/",
+  "prevNext": {
+    "prev": "https://www.silverwebbuzz.com/web-stories/fix-importerror-attempted-relative-import-in-python/",
+    "next": "https://www.silverwebbuzz.com/web-stories/how-much-does-magento-cost-guide/"
+  },
+  "hreflang": [],
+  "openGraph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Medicine Delivery App Development Guide - SilverWebBuzz",
+    "og:description": "Learn everything about Medicine Delivery App Development, from key features and technology stack to cost estimation. Build a seamless and efficient app for hassle-free medicine delivery.",
+    "og:url": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/",
+    "og:site_name": "SilverWebBuzz",
+    "article:modified_time": "2025-02-21T05:43:19+00:00",
+    "og:image": "https://www.silverwebbuzz.com/wp-content/uploads/2025/02/cropped-Medicine-Delivery-App-Development-1.jpg",
+    "og:image:width": "640",
+    "og:image:height": "853",
+    "og:image:type": "image/jpeg"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "jsonLd": [
+    {
+      "raw": "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/\"},\"author\":{\"name\":\"silverwebbuzz_editor\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/person\\/74e73dca3f6c3167cac0af27a537ab39\"},\"headline\":\"Medicine Delivery App Development Guide\",\"datePublished\":\"2025-02-21T05:42:25+00:00\",\"dateModified\":\"2025-02-21T05:43:19+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/\"},\"wordCount\":240,\"publisher\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#organization\"},\"image\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2025\\/02\\/cropped-Medicine-Delivery-App-Development-1.jpg\",\"inLanguage\":\"en-US\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/\",\"name\":\"Medicine Delivery App Development Guide - SilverWebBuzz\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2025\\/02\\/cropped-Medicine-Delivery-App-Development-1.jpg\",\"datePublished\":\"2025-02-21T05:42:25+00:00\",\"dateModified\":\"2025-02-21T05:43:19+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/#primaryimage\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2025\\/02\\/cropped-Medicine-Delivery-App-Development-1.jpg\",\"contentUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2025\\/02\\/cropped-Medicine-Delivery-App-Development-1.jpg\",\"width\":640,\"height\":853,\"caption\":\"Medicine Delivery App Development Guide\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/medicine-delivery-app-development-guide\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.silverwebbuzz.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Stories\",\"item\":\"https:\\/\\/www.silverwebbuzz.com\\/web-stories\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Medicine Delivery App Development Guide\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#website\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/\",\"name\":\"SilverWebBuzz\",\"description\":\"Custom Website Development Company\",\"publisher\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.silverwebbuzz.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#organization\",\"name\":\"SilverWebBuzz\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/swb_logo.svg\",\"contentUrl\":\"https:\\/\\/www.silverwebbuzz.com\\/wp-content\\/uploads\\/2024\\/01\\/swb_logo.svg\",\"width\":4891,\"height\":1441,\"caption\":\"SilverWebBuzz\"},\"image\":{\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/logo\\/image\\/\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/www.silverwebbuzz.com\\/#\\/schema\\/person\\/74e73dca3f6c3167cac0af27a537ab39\",\"name\":\"silverwebbuzz_editor\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/cae7f091c1444f3eef3fc165b58d5ca662cf4918d28576e49af4e521b1abc83d?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/cae7f091c1444f3eef3fc165b58d5ca662cf4918d28576e49af4e521b1abc83d?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/cae7f091c1444f3eef3fc165b58d5ca662cf4918d28576e49af4e521b1abc83d?s=96&d=mm&r=g\",\"caption\":\"silverwebbuzz_editor\"},\"url\":\"https:\\/\\/www.silverwebbuzz.com\\/author\\/silverwebbuzz_editor\\/\"}]}",
+      "parsed": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/#article",
+            "isPartOf": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/"
+            },
+            "author": {
+              "name": "silverwebbuzz_editor",
+              "@id": "https://www.silverwebbuzz.com/#/schema/person/74e73dca3f6c3167cac0af27a537ab39"
+            },
+            "headline": "Medicine Delivery App Development Guide",
+            "datePublished": "2025-02-21T05:42:25+00:00",
+            "dateModified": "2025-02-21T05:43:19+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/"
+            },
+            "wordCount": 240,
+            "publisher": {
+              "@id": "https://www.silverwebbuzz.com/#organization"
+            },
+            "image": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2025/02/cropped-Medicine-Delivery-App-Development-1.jpg",
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/",
+            "url": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/",
+            "name": "Medicine Delivery App Development Guide - SilverWebBuzz",
+            "isPartOf": {
+              "@id": "https://www.silverwebbuzz.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2025/02/cropped-Medicine-Delivery-App-Development-1.jpg",
+            "datePublished": "2025-02-21T05:42:25+00:00",
+            "dateModified": "2025-02-21T05:43:19+00:00",
+            "breadcrumb": {
+              "@id": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/#primaryimage",
+            "url": "https://www.silverwebbuzz.com/wp-content/uploads/2025/02/cropped-Medicine-Delivery-App-Development-1.jpg",
+            "contentUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2025/02/cropped-Medicine-Delivery-App-Development-1.jpg",
+            "width": 640,
+            "height": 853,
+            "caption": "Medicine Delivery App Development Guide"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.silverwebbuzz.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Stories",
+                "item": "https://www.silverwebbuzz.com/web-stories/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Medicine Delivery App Development Guide"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.silverwebbuzz.com/#website",
+            "url": "https://www.silverwebbuzz.com/",
+            "name": "SilverWebBuzz",
+            "description": "Custom Website Development Company",
+            "publisher": {
+              "@id": "https://www.silverwebbuzz.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.silverwebbuzz.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.silverwebbuzz.com/#organization",
+            "name": "SilverWebBuzz",
+            "url": "https://www.silverwebbuzz.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.silverwebbuzz.com/#/schema/logo/image/",
+              "url": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+              "contentUrl": "https://www.silverwebbuzz.com/wp-content/uploads/2024/01/swb_logo.svg",
+              "width": 4891,
+              "height": 1441,
+              "caption": "SilverWebBuzz"
+            },
+            "image": {
+              "@id": "https://www.silverwebbuzz.com/#/schema/logo/image/"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.silverwebbuzz.com/#/schema/person/74e73dca3f6c3167cac0af27a537ab39",
+            "name": "silverwebbuzz_editor",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://secure.gravatar.com/avatar/cae7f091c1444f3eef3fc165b58d5ca662cf4918d28576e49af4e521b1abc83d?s=96&d=mm&r=g",
+              "url": "https://secure.gravatar.com/avatar/cae7f091c1444f3eef3fc165b58d5ca662cf4918d28576e49af4e521b1abc83d?s=96&d=mm&r=g",
+              "contentUrl": "https://secure.gravatar.com/avatar/cae7f091c1444f3eef3fc165b58d5ca662cf4918d28576e49af4e521b1abc83d?s=96&d=mm&r=g",
+              "caption": "silverwebbuzz_editor"
+            },
+            "url": "https://www.silverwebbuzz.com/author/silverwebbuzz_editor/"
+          }
+        ]
+      },
+      "valid": true,
+      "class": "yoast-schema-graph"
+    }
+  ],
+  "jsonLdTypes": [
+    "Article",
+    "WebPage",
+    "ImageObject",
+    "BreadcrumbList",
+    "WebSite",
+    "Organization",
+    "Person"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Medicine Delivery App Development",
+      "region": "other"
+    },
+    {
+      "level": 2,
+      "text": "What Are Medicine Delivery Apps?",
+      "region": "other"
+    },
+    {
+      "level": 2,
+      "text": "Business Model of Medicine Delivery Apps",
+      "region": "other"
+    },
+    {
+      "level": 2,
+      "text": "How Do Medicine Delivery Apps Work?",
+      "region": "other"
+    },
+    {
+      "level": 2,
+      "text": "The Process of Developing a Medicine Delivery App",
+      "region": "other"
+    },
+    {
+      "level": 2,
+      "text": "Cost of Developing a Medicine Delivery App",
+      "region": "other"
+    }
+  ],
+  "h1": [
+    "Medicine Delivery App Development"
+  ],
+  "contentHtml": "<amp-story><amp-story-page><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><h1>Medicine Delivery App Development</h1><p>silverwebbuzz.com</p></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><p>Medicine delivery apps are on-demand platforms that allow users to purchase prescription and over-the-counter (OTC) medications from local or online pharmacies. These apps facilitate ordering, payment, and doorstep delivery, often integrating features like teleconsultation, digital prescriptions, and medication reminders.\n</p><h2>What Are Medicine Delivery Apps?</h2></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><p>To build a successful medicine delivery app, you must choose a viable business model. Here are the most common ones:\n- Standalone Pharmacy Model\n- Aggregator Model\n- Direct-to-Consumer (D2C) Model\n- Subscription-Based Model</p><h2>Business Model of Medicine Delivery Apps</h2></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><h2>How Do Medicine Delivery Apps Work?</h2></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><p>Developing a medicine delivery app requires a structured approach to ensure seamless user experience, compliance with healthcare regulations, and robust performance. Below is a step-by-step process:\n- Market Research &amp; Planning\n- UI/UX Design\n- Development &amp; Tech Stack\n- Testing &amp; QA\n- Launch &amp; Maintenance</p><h2>The Process of Developing a Medicine Delivery App</h2></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><p>The cost of developing a medicine delivery app varies based on features, app complexity, technology stack, and development region. - Market Research &amp; Planning\n- Basic App: $15,000 – $30,000\n- Mid-Level App: $30,000 – $60,000\n- Advanced App: $60,000 – $100,000+</p><h2>Cost of Developing a Medicine Delivery App</h2></amp-story-grid-layer></amp-story-page><amp-story-page><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-animation></amp-story-animation><amp-story-grid-layer></amp-story-grid-layer><amp-story-grid-layer><a href=\"https://www.silverwebbuzz.com/blog/medicine-delivery-app-development/\" target=\"_blank\" rel=\"noopener\"><p>Read More</p></a><p>Investing in medicine delivery app development is a highly lucrative opportunity in the healthcare sector. By leveraging advanced AI-driven features, seamless UX, and a secure payment system, you can build a reliable and profitable platform.\n</p></amp-story-grid-layer></amp-story-page>\n<amp-story-auto-analytics></amp-story-auto-analytics>\n<amp-story-social-share></amp-story-social-share></amp-story>",
+  "contentMarkdown": "# Medicine Delivery App Development\n\nsilverwebbuzz.com\n\nMedicine delivery apps are on-demand platforms that allow users to purchase prescription and over-the-counter (OTC) medications from local or online pharmacies. These apps facilitate ordering, payment, and doorstep delivery, often integrating features like teleconsultation, digital prescriptions, and medication reminders.\n\n## What Are Medicine Delivery Apps?\n\nTo build a successful medicine delivery app, you must choose a viable business model. Here are the most common ones: - Standalone Pharmacy Model - Aggregator Model - Direct-to-Consumer (D2C) Model - Subscription-Based Model\n\n## Business Model of Medicine Delivery Apps\n\n## How Do Medicine Delivery Apps Work?\n\nDeveloping a medicine delivery app requires a structured approach to ensure seamless user experience, compliance with healthcare regulations, and robust performance. Below is a step-by-step process: - Market Research & Planning - UI/UX Design - Development & Tech Stack - Testing & QA - Launch & Maintenance\n\n## The Process of Developing a Medicine Delivery App\n\nThe cost of developing a medicine delivery app varies based on features, app complexity, technology stack, and development region. - Market Research & Planning - Basic App: $15,000 – $30,000 - Mid-Level App: $30,000 – $60,000 - Advanced App: $60,000 – $100,000+\n\n## Cost of Developing a Medicine Delivery App\n\n[\n\nRead More\n\n](https://www.silverwebbuzz.com/blog/medicine-delivery-app-development/)\n\nInvesting in medicine delivery app development is a highly lucrative opportunity in the healthcare sector. By leveraging advanced AI-driven features, seamless UX, and a secure payment system, you can build a reliable and profitable platform.",
+  "contentFlags": {
+    "mobileOnlyBlocksKept": 0,
+    "mobileDuplicatesRemoved": 0
+  },
+  "wordCount": 225,
+  "images": [],
+  "links": {
+    "internal": [
+      {
+        "href": "https://www.silverwebbuzz.com/blog/medicine-delivery-app-development/",
+        "raw": "https://www.silverwebbuzz.com/blog/medicine-delivery-app-development/",
+        "text": "Read More",
+        "rel": "noopener",
+        "target": "_blank",
+        "region": "other",
+        "isFile": false
+      }
+    ],
+    "external": []
+  },
+  "contact": {
+    "tel": [],
+    "mailto": [],
+    "whatsapp": []
+  },
+  "socialLinks": [],
+  "forms": [],
+  "dates": {
+    "published": "2025-02-21T05:42:25+00:00",
+    "modified": "2025-02-21T05:43:19+00:00",
+    "sitemapLastmod": "2025-02-21T05:43:19+00:00"
+  },
+  "author": "silverwebbuzz_editor",
+  "categories": [],
+  "tags": [],
+  "sitemap": {
+    "sitemap": "https://www.silverwebbuzz.com/web-story-sitemap.xml",
+    "lastmod": "2025-02-21T05:43:19+00:00",
+    "images": [
+      "https://www.silverwebbuzz.com/wp-content/uploads/2025/02/cropped-Medicine-Delivery-App-Development-1.jpg"
+    ]
+  },
+  "layout": {
+    "headerHash": null,
+    "footerHash": null
+  },
+  "tracking": {
+    "ga4": [
+      "G-7Z2RZCQHSJ"
+    ]
+  },
+  "scriptHosts": [
+    "cdn.ampproject.org"
+  ],
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-32x32.png",
+      "sizes": "32x32",
+      "type": null
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-192x192.png",
+      "sizes": "192x192",
+      "type": null
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.silverwebbuzz.com/wp-content/uploads/2023/08/cropped-android-icon-144x144-1-180x180.png",
+      "sizes": null,
+      "type": null
+    }
+  ],
+  "discoveredVia": "sitemap",
+  "inSitemap": true,
+  "restType": null,
+  "reextractedAt": "2026-12-09T11:06:55.069Z"
+}

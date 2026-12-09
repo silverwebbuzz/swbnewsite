@@ -1,0 +1,21 @@
+{
+  "url": "https://www.silverwebbuzz.com/services/digital-marketing-service/",
+  "finalUrl": "https://www.silverwebbuzz.com/services/digital-marketing-services/",
+  "slug": null,
+  "status": 301,
+  "pageType": "redirect",
+  "redirectChain": [
+    {
+      "url": "https://www.silverwebbuzz.com/services/digital-marketing-service/",
+      "status": 301,
+      "location": "https://www.silverwebbuzz.com/services/digital-marketing-services/"
+    }
+  ],
+  "finalStatus": 200,
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T11:02:07.903Z",
+  "sitemap": null,
+  "discoveredVia": "https://www.silverwebbuzz.com/",
+  "inSitemap": false,
+  "restType": null
+}

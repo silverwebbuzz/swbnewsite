@@ -1,0 +1,45 @@
+11:07:40 sitemaps: 259 URLs from 7 files
+11:07:41 REST seeds: 242
+11:07:41 [10] queue=371 last=https://www.silverwebbuzz.com/education-applications/ status=200 type=product
+11:07:41 [20] queue=361 last=https://www.silverwebbuzz.com/property-applications/ status=200 type=product
+11:07:41 [30] queue=352 last=https://www.silverwebbuzz.com/services/ status=200 type=service
+11:07:41 [40] queue=342 last=https://www.silverwebbuzz.com/hire-symfony-developers/ status=200 type=service
+11:07:41 [50] queue=332 last=https://www.silverwebbuzz.com/web-stories/ status=200 type=category
+11:07:41 [60] queue=322 last=https://www.silverwebbuzz.com/casestudy-shopify/ status=200 type=page
+11:07:41 [70] queue=312 last=https://www.silverwebbuzz.com/services/prestashop-development/ status=200 type=service
+11:07:41 [80] queue=302 last=https://www.silverwebbuzz.com/services/react-js-development/ status=200 type=service
+11:07:41 [90] queue=292 last=https://www.silverwebbuzz.com/hire-shopify-developers/ status=200 type=service
+11:07:41 [100] queue=282 last=https://www.silverwebbuzz.com/growth/ status=200 type=page
+11:07:41 [110] queue=275 last=https://www.silverwebbuzz.com/qanda/zsh-command-not-found-yarn/ status=200 type=qa
+11:07:41 [120] queue=265 last=https://www.silverwebbuzz.com/qanda/shopify-cli/ status=200 type=qa
+11:07:42 [130] queue=255 last=https://www.silverwebbuzz.com/qanda/how-to-delete-a-conda-environment/ status=200 type=qa
+11:07:42 [140] queue=245 last=https://www.silverwebbuzz.com/blog/fintech-app-development-guide/ status=200 type=blog
+11:07:42 [150] queue=235 last=https://www.silverwebbuzz.com/blog/shopify-erp-integration/ status=200 type=blog
+11:07:42 [160] queue=226 last=https://www.silverwebbuzz.com/blog/answer-engine-optimization/ status=200 type=blog
+11:07:42 [170] queue=217 last=https://www.silverwebbuzz.com/blog/shopify-invoice-generator/ status=200 type=blog
+11:07:42 [180] queue=207 last=https://www.silverwebbuzz.com/blog/ai-integration/ status=200 type=blog
+11:07:42 [190] queue=197 last=https://www.silverwebbuzz.com/blog/wix-vs-wordpress/ status=200 type=blog
+11:07:42 [200] queue=187 last=https://www.silverwebbuzz.com/blog/shopify-vs-shopify-plus/ status=200 type=blog
+11:07:42 [210] queue=177 last=https://www.silverwebbuzz.com/blog/how-generative-ai-transforming-industries/ status=200 type=blog
+11:07:42 [220] queue=167 last=https://www.silverwebbuzz.com/blog/shopify-vs-ebay/ status=200 type=blog
+11:07:42 [230] queue=157 last=https://www.silverwebbuzz.com/blog/optimize-shopify-for-ai-overview/ status=200 type=blog
+11:07:42 [240] queue=148 last=https://www.silverwebbuzz.com/web-stories/medicine-delivery-app-development-guide/ status=200 type=web-story
+11:07:42 [250] queue=138 last=https://www.silverwebbuzz.com/web-stories/top-shopify-alternatives/ status=200 type=web-story
+11:07:42 [260] queue=131 last=https://www.silverwebbuzz.com/case-study/ai-powered-document-summarization/ status=200 type=portfolio
+11:07:42 [270] queue=121 last=https://www.silverwebbuzz.com/case-study/mordekai/ status=200 type=portfolio
+11:07:42 [280] queue=111 last=https://www.silverwebbuzz.com/case-study/hello-ride-delivery-driver-app/ status=200 type=portfolio
+11:07:42 [290] queue=101 last=https://www.silverwebbuzz.com/case-study/syngenta/ status=200 type=portfolio
+11:07:42 [300] queue=91 last=https://www.silverwebbuzz.com/case-study/e-zone/ status=200 type=portfolio
+11:07:42 [310] queue=81 last=https://www.silverwebbuzz.com/data-analysis/ status=200 type=category
+11:07:42 [320] queue=71 last=https://www.silverwebbuzz.com/website-designing/ status=404 type=page
+11:07:42 [330] queue=62 last=https://www.silverwebbuzz.com/reamai-swb/ status=200 type=page
+11:07:42 [340] queue=55 last=https://www.silverwebbuzz.com/portfolio-new/fountainhead/ status=200 type=portfolio
+11:07:42 [350] queue=45 last=https://www.silverwebbuzz.com/portfolio-new/vadolibero/ status=200 type=portfolio
+11:07:42 [360] queue=36 last=https://www.silverwebbuzz.com/tag-casestudy/restaurants/ status=200 type=category
+11:07:42 [370] queue=26 last=https://www.silverwebbuzz.com/services/digital-marketing-service/ status=301 type=redirect
+11:07:42 [380] queue=16 last=https://www.silverwebbuzz.com/Restaurant-Management-Applications/ status=200 type=product
+11:07:42 [390] queue=6 last=https://www.silverwebbuzz.com/categories/shopify/page/2/ status=200 type=category
+11:07:42 [396] queue=0 last=https://www.silverwebbuzz.com/tag-casestudy/fashion/page/2/ status=200 type=category
+11:07:42 collecting globals …
+11:07:42 probing redirect behaviour …
+11:08:28 done: 396 pages, 11 redirects, 0 errors, 357 query URLs skipped, 0 robots-blocked

@@ -1,0 +1,25 @@
+{
+  "url": "https://www.silverwebbuzz.com/blog/",
+  "finalUrl": "https://www.silverwebbuzz.com/blogs/",
+  "slug": null,
+  "status": 301,
+  "pageType": "redirect",
+  "redirectChain": [
+    {
+      "url": "https://www.silverwebbuzz.com/blog/",
+      "status": 301,
+      "location": "https://www.silverwebbuzz.com/blogs/"
+    }
+  ],
+  "finalStatus": 200,
+  "fetchedWith": "playwright",
+  "fetchedAt": "2026-12-09T10:37:29.732Z",
+  "sitemap": {
+    "sitemap": "https://www.silverwebbuzz.com/blog_post-sitemap.xml",
+    "lastmod": "2026-07-09T16:25:08+00:00",
+    "images": []
+  },
+  "discoveredVia": "sitemap",
+  "inSitemap": true,
+  "restType": null
+}

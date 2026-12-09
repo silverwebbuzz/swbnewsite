@@ -1,0 +1,18 @@
+# dependencies / builds
+node_modules/
+.next/
+out/
+vendor/
+/backend/storage/*.key
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Large scraped binaries are kept on disk (never deleted) but not committed.
+# JSON page data, REST dumps, globals and manifests ARE committed.
+/scripts/output/media/**
+!/scripts/output/media/manifest.json
+!/scripts/output/media/manifest.csv
+/scripts/output/raw/
+/scripts/output/crawl.log

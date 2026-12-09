@@ -1,0 +1,26 @@
+# Changelog
+
+## Phase 1: Crawl and audit (2026-12-09)
+- Monorepo skeleton: `/frontend`, `/backend`, `/scripts`, `/docs`.
+- `scripts/crawler`: WordPress REST dump, Playwright crawler (cheerio fallback), media downloader, audit generator.
+- Crawled the live site; output in `scripts/output/`.
+- `docs/seo-audit.md`, `docs/page-inventory.csv`, `docs/url-map.csv`, `docs/content-model.md`.
+
+### Notes for later phases (from owner, 2026-12-09)
+- Laravel + Filament: latest stable versions, pinned at the start of Phase 3.
+- Database: MySQL 8.4 LTS (confirmed).
+- Local dev: Docker only, local domain `silverwebbuzz.test` (confirmed).
+- Admin panel at `/swbadmin` on the same domain as the site.
+- Keep the current logo unchanged.
+
+## Phase 3 foundation (started early at owner's request, 2026-12-09)
+- Docker stack: PHP 8.5-FPM (gd with WebP/AVIF, imagick, redis), nginx 1.29, MySQL 8.4, Redis 7, Mailpit; queue + scheduler under the `workers` profile. Site on http://silverwebbuzz.test:8090.
+- Laravel 13.46 + Filament 5.12 admin at `/swbadmin`, using the current SVG logo (unchanged) and favicon.
+- Security: Filament app-based 2FA with recovery codes (required, `ADMIN_REQUIRE_MFA`), password reset, profile page, strong-password policy (12+ chars, mixed case, numbers, symbols; breached-password check in production), built-in login throttling, login and failed-login audit via spatie/laravel-activitylog.
+- Roles via spatie/laravel-permission: Super admin, Editor, Author (`RolesAndAdminSeeder`, idempotent). Super admin bypasses permission checks.
+- Sanctum API scaffolding; API guests get JSON 401.
+- Laravel Boost (dev) guidelines + skills installed; its MCP server is skipped because PHP runs only in Docker.
+- Feature tests: `AdminAccessTest` (10 passing).
+- Content models (pages, blocks, blog, SEO, redirects, leads) are deliberately not built yet; they wait for approval of `docs/content-model.md`.
+
+- Owner requirements recorded in `docs/requirements.md`: responsive/fast, secure (including email/form abuse), SEO + AI search + sitemaps.
