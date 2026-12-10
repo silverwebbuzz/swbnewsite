@@ -14,58 +14,60 @@ export async function SiteFooter() {
         Site footer
       </h2>
       <Container className="pt-16 pb-10 md:pt-20">
-        <div className="grid gap-12 lg:grid-cols-[1.3fr_2fr]">
+        <div className="grid gap-10 border-b border-white/10 pb-12 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <Link href="/" aria-label={`${site.name} home`} className="inline-block">
               <Image src="/brand/swb-logo-on-dark.svg" alt="" width={site.logo.width} height={site.logo.height} className="h-9 w-auto" />
             </Link>
-            <p className="mt-6 max-w-sm text-[0.9375rem] text-ink-300">
-              UAE business setup guidance and web, ecommerce and IT services, from one team based in {site.address}.
+            <p className="mt-6 max-w-xl text-[0.9375rem] text-ink-300">
+              UAE company setup, visas, PRO, tax and accounting guidance, plus websites, apps and software: one team for founders worldwide, based in {site.address}.
             </p>
-            <ul className="mt-8 space-y-3 text-[0.9375rem]">
-              {site.phones.map((p) => (
-                <li key={p.href}>
-                  <a href={p.href} className="inline-flex items-center gap-3 hover:text-white">
-                    <Icon name="phone" className="size-4 text-brand-300" />
-                    <span>
-                      <span className="text-ink-300">{p.label}:</span> {p.value}
-                    </span>
-                  </a>
-                </li>
-              ))}
-              <li>
-                <a href={`mailto:${site.email}`} className="inline-flex items-center gap-3 hover:text-white">
-                  <Icon name="mail" className="size-4 text-brand-300" />
-                  {site.email}
+          </div>
+          <ul className="flex flex-wrap gap-x-8 gap-y-3 text-[0.9375rem]">
+            {site.phones.map((p) => (
+              <li key={p.href}>
+                <a href={p.href} className="inline-flex items-center gap-2.5 hover:text-white">
+                  <Icon name="phone" className="size-4 text-brand-300" />
+                  <span>
+                    <span className="text-ink-300">{p.label}:</span> {p.value}
+                  </span>
                 </a>
               </li>
-              {site.whatsapp ? (
-                <li>
-                  <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 hover:text-white">
-                    <Icon name="whatsapp" className="size-4 text-brand-300" />
-                    WhatsApp us
-                  </a>
-                </li>
-              ) : null}
-            </ul>
-          </div>
-          <nav aria-label="Footer" className="grid gap-10 sm:grid-cols-3">
-            {footerMenu.map((col) => (
-              <div key={col.title}>
-                <h3 className="text-xs font-semibold tracking-[0.14em] text-white uppercase">{col.title}</h3>
-                <ul className="mt-5 space-y-3 text-[0.9375rem]">
-                  {col.links.map((l) => (
-                    <li key={l.href}>
-                      <Link href={l.href} className="hover:text-white">
-                        {l.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
             ))}
-          </nav>
+            <li>
+              <a href={`mailto:${site.email}`} className="inline-flex items-center gap-2.5 hover:text-white">
+                <Icon name="mail" className="size-4 text-brand-300" />
+                {site.email}
+              </a>
+            </li>
+            {site.whatsapp ? (
+              <li>
+                <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2.5 hover:text-white">
+                  <Icon name="whatsapp" className="size-4 text-brand-300" />
+                  WhatsApp us
+                </a>
+              </li>
+            ) : null}
+          </ul>
         </div>
+
+        <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-10 pt-12 md:grid-cols-3 lg:grid-cols-5">
+          {footerMenu.map((col) => (
+            <div key={col.title}>
+              <h3 className="text-xs font-semibold tracking-[0.14em] text-[#ff6b73] uppercase">{col.title}</h3>
+              <ul className="mt-5 space-y-2.5 text-[0.9375rem]">
+                {col.links.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href} className="group inline-flex items-start gap-2 hover:text-white">
+                      <Icon name="chevron-down" className="mt-1 size-3.5 shrink-0 -rotate-90 text-ink-400 group-hover:text-white" />
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </nav>
 
         <p className="mt-14 border-t border-white/10 pt-8 text-sm leading-relaxed text-ink-300">{site.disclaimer}</p>
 

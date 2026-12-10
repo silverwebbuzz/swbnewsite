@@ -4,6 +4,7 @@ import { Calculator } from './Calculator';
 import { ComparisonTable } from './ComparisonTable';
 import { ContactForm } from './ContactForm';
 import { CtaBanner } from './CtaBanner';
+import { Directory } from './Directory';
 import { Faq } from './Faq';
 import { Gallery } from './Gallery';
 import { Hero } from './Hero';
@@ -34,6 +35,8 @@ export function BlockRenderer({ blocks }: { blocks: PageBlock[] }) {
         return <ServiceGrid key={block.id} {...block} number={number} />;
       case 'steps':
         return <Steps key={block.id} {...block} number={number} />;
+      case 'directory':
+        return <Directory key={block.id} {...block} number={number} />;
       case 'stats':
         return <Stats key={block.id} {...block} number={number} />;
       case 'comparisonTable':

@@ -62,8 +62,8 @@ export function MainNav({ items, cta }: { items: MenuItem[]; cta?: ReactNode }) 
 
   return (
     <>
-      <nav ref={navRef} aria-label="Main" className="hidden flex-1 lg:block">
-        <ul className="flex items-center gap-1">
+      <nav ref={navRef} aria-label="Main" className="hidden flex-1 xl:block">
+        <ul className="flex items-center gap-0.5">
           {items.map((item, idx) => {
             const key = String(idx);
             const panelId = `${baseId}-panel-${key}`;
@@ -76,7 +76,7 @@ export function MainNav({ items, cta }: { items: MenuItem[]; cta?: ReactNode }) 
                   <Link
                     href={item.href}
                     aria-current={isActive(item.href) ? 'page' : undefined}
-                    className="flex rounded-full px-3.5 py-2 text-[0.9375rem] font-medium text-ink-200 transition-colors hover:text-white aria-[current=page]:text-white"
+                    className="flex rounded-full px-3 py-2 text-[0.9375rem] font-medium text-ink-200 transition-colors hover:text-white aria-[current=page]:text-white"
                   >
                     {item.label}
                   </Link>
@@ -93,7 +93,7 @@ export function MainNav({ items, cta }: { items: MenuItem[]; cta?: ReactNode }) 
                   onClick={() => setOpen(expanded ? null : key)}
                   onMouseEnter={() => setOpen(key)}
                   className={cn(
-                    'flex items-center gap-1 rounded-full px-3.5 py-2 text-[0.9375rem] font-medium transition-colors hover:text-white',
+                    'flex items-center gap-1 rounded-full px-3 py-2 text-[0.9375rem] font-medium transition-colors hover:text-white',
                     expanded || isActive(item.href) ? 'text-white' : 'text-ink-200',
                   )}
                 >
@@ -121,7 +121,7 @@ export function MainNav({ items, cta }: { items: MenuItem[]; cta?: ReactNode }) 
 
       <button
         type="button"
-        className="-mr-2 grid size-11 place-items-center rounded-full text-white hover:bg-white/10 lg:hidden"
+        className="-mr-2 grid size-11 place-items-center rounded-full text-white hover:bg-white/10 xl:hidden"
         aria-expanded={drawer}
         aria-controls={`${baseId}-drawer`}
         onClick={() => setDrawer((d) => !d)}
@@ -133,7 +133,7 @@ export function MainNav({ items, cta }: { items: MenuItem[]; cta?: ReactNode }) 
       <div
         id={`${baseId}-drawer`}
         hidden={!drawer}
-        className="fixed inset-x-0 top-[4.5rem] bottom-0 z-40 overflow-y-auto border-t border-white/10 bg-ink-950 px-5 pt-4 pb-10 lg:hidden"
+        className="fixed inset-x-0 top-[4.5rem] bottom-0 z-40 overflow-y-auto border-t border-white/10 bg-ink-950 px-5 pt-4 pb-10 xl:hidden"
       >
         <nav aria-label="Main mobile">
           <ul className="divide-y divide-white/10">
@@ -160,8 +160,8 @@ export function MainNav({ items, cta }: { items: MenuItem[]; cta?: ReactNode }) 
                           </ul>
                         </div>
                       ))}
-                      <Link href={item.href} className="inline-flex items-center gap-1.5 font-semibold text-brand-300">
-                        {item.featured?.cta ?? `All ${item.label.toLowerCase()}`}
+                      <Link href={item.footer?.cta.href ?? item.href} className="inline-flex items-center gap-1.5 font-semibold text-brand-300">
+                        {item.footer?.cta.label ?? item.featured?.cta ?? `All ${item.label.toLowerCase()}`}
                         <Icon name="arrow-right" className="size-4" />
                       </Link>
                     </div>
@@ -197,21 +197,23 @@ export function MainNav({ items, cta }: { items: MenuItem[]; cta?: ReactNode }) 
   );
 }
 
+const panelCols = ['grid-cols-1', 'grid-cols-1', 'grid-cols-2', 'grid-cols-3', 'grid-cols-4', 'grid-cols-5'] as const;
+
 function MegaPanel({ item }: { item: MenuItem }) {
   const groups = item.groups ?? [];
   return (
     <div className="overflow-hidden rounded-xl border border-line bg-white text-ink-850 shadow-lift">
       <div className={cn('grid', item.featured && 'grid-cols-[1fr_15rem]')}>
-        <div className={cn('grid gap-8 p-7', groups.length > 2 ? 'grid-cols-4' : groups.length === 2 ? 'grid-cols-2' : 'grid-cols-1')}>
+        <div className={cn('grid max-h-[calc(100vh-11rem)] gap-x-8 gap-y-6 overflow-y-auto p-7', panelCols[Math.min(groups.length, 5)])}>
           {groups.map((g) => (
             <div key={g.title}>
-              <p className="mb-3 text-xs font-semibold tracking-[0.12em] text-ink-500 uppercase">{g.title}</p>
+              <p className="mb-3 border-b border-line pb-2.5 text-xs font-semibold tracking-[0.12em] text-[#b3121d] uppercase">{g.title}</p>
               <ul className="space-y-0.5">
                 {g.links.map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href} className="-mx-2 block rounded-md px-2 py-1.5 text-[0.9375rem] text-ink-700 hover:bg-surface-muted hover:text-brand-700">
+                    <Link href={l.href} className="-mx-2 block rounded-md px-2 py-1.5 text-[0.9375rem] leading-snug text-ink-700 hover:bg-surface-muted hover:text-brand-700">
                       <span className="font-medium">{l.label}</span>
-                      {l.description ? <span className="mt-0.5 block text-sm text-ink-500">{l.description}</span> : null}
+                      {l.description ? <span className="mt-0.5 block text-[0.8125rem] text-ink-500">{l.description}</span> : null}
                     </Link>
                   </li>
                 ))}
@@ -230,6 +232,14 @@ function MegaPanel({ item }: { item: MenuItem }) {
           </div>
         ) : null}
       </div>
+      {item.footer ? (
+        <div className="flex items-center justify-between gap-6 border-t border-line bg-surface-muted px-7 py-4">
+          <p className="text-sm text-ink-600">{item.footer.text}</p>
+          <ButtonLink href={item.footer.cta.href} size="sm">
+            {item.footer.cta.label}
+          </ButtonLink>
+        </div>
+      ) : null}
     </div>
   );
 }

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-10: Phase 2 revision 4 (A to Z home, full header and footer)
+
+- Header: six mega menus (Company setup, Visas & PRO, Tax & accounting, IT services, Resources, Company) with up to 5 columns, link descriptions and a bottom prompt strip with a call to action. The desktop menu shows from 1280px; the hamburger menu is used below that.
+- Footer: five link columns (Company setup; Visas, PRO and banking; Tax and accounting; IT services; Company), contacts row, disclaimer unchanged.
+- Home: 8 practice-area cards, "45+ free zones" directory by emirate (new `directory` block), six-step process, A to Z grid (38 services in 4 groups), 12 sectors, 10 FAQs.
+- Free zone directory carries a note that we are not an authorised partner of any free zone.
+- Planned Phase 5 URLs listed in docs/uae-sitemap.md.
+
 ## Phase 1: Crawl and audit (2026-12-09)
 - Monorepo skeleton: `/frontend`, `/backend`, `/scripts`, `/docs`.
 - `scripts/crawler`: WordPress REST dump, Playwright crawler (cheerio fallback), media downloader, audit generator.

@@ -121,7 +121,7 @@ export function ServiceGrid({ id, data, settings, number }: Props) {
             <li key={item.title}>
               <article
                 className={cn(
-                  'group relative h-full rounded-xl border p-7 transition-[border-color,box-shadow] duration-200',
+                  'group relative flex h-full flex-col rounded-xl border p-7 transition-[border-color,box-shadow] duration-200',
                   dark ? 'border-white/12 bg-white/[0.03] hover:border-white/30' : 'border-line bg-white hover:border-ink-200 hover:shadow-card',
                 )}
               >
@@ -136,7 +136,7 @@ export function ServiceGrid({ id, data, settings, number }: Props) {
                   </span>
                 ) : null}
                 <h3 className="text-lg leading-snug font-semibold tracking-[-0.015em]">
-                  {item.href ? (
+                  {item.href && !item.links?.length ? (
                     <Link href={item.href} className="after:absolute after:inset-0 after:rounded-xl">
                       {item.title}
                     </Link>
@@ -145,7 +145,24 @@ export function ServiceGrid({ id, data, settings, number }: Props) {
                   )}
                 </h3>
                 {item.text ? <p className={cn('mt-2.5 text-[0.9375rem]', dark ? 'text-ink-300' : 'text-ink-600')}>{item.text}</p> : null}
-                {item.href ? (
+                {item.links?.length ? (
+                  <ul className={cn('mt-5 space-y-2 border-t pt-5', dark ? 'border-white/12' : 'border-line')}>
+                    {item.links.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className={cn('group/l inline-flex items-start gap-2 text-[0.9375rem]', dark ? 'text-ink-100 hover:text-white' : 'text-ink-700 hover:text-brand-600')}>
+                          <Icon name="chevron-down" className="mt-1 size-3.5 shrink-0 -rotate-90 text-[#b3121d]" />
+                          {l.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+                {item.href && item.links?.length ? (
+                  <Link href={item.href} className={cn('mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-semibold tracking-[0.08em] uppercase', dark ? 'text-white hover:text-brand-300' : 'text-ink-850 hover:text-brand-600')}>
+                    Explore<span className="sr-only"> {item.title.toLowerCase()}</span>
+                    <Icon name="arrow-right" className="size-4" />
+                  </Link>
+                ) : item.href ? (
                   <Icon name="arrow-up-right" className="absolute top-7 right-7 size-4 text-ink-400 transition group-hover:text-brand-600" />
                 ) : null}
               </article>
