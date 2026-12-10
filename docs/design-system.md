@@ -29,7 +29,7 @@ The section flow follows the layout patterns noted in `docs/reference-sites.md` 
 
 ## Blocks (`frontend/components/blocks`)
 
-The CMS (Phase 3) stores each page as an ordered list of blocks: `{ id, type, data, settings }`. The types are in `frontend/lib/types.ts`. `BlockRenderer` maps each block to its component and numbers the sections where `settings.numbered` is set.
+The CMS stores each page as an ordered list of blocks: `{ id, type, data, settings }`. The types are in `frontend/lib/types.ts`. `BlockRenderer` maps each block to its component and numbers the sections where `settings.numbered` is set.
 
 | Block | Notes |
 |---|---|
@@ -48,7 +48,7 @@ The CMS (Phase 3) stores each page as an ordered list of blocks: `{ id, type, da
 | Gallery | Image grid with captions |
 | PortfolioGrid | Browser-framed screenshots with phone overlay |
 | BlogList | Three latest posts, no thumbnails (keeps the page light) |
-| ContactForm | Dark section with contact rows and a lead form (honeypot field, server validation in Phase 3) |
+| ContactForm | Dark section with contact rows and a lead form (honeypot field, proof-of-work spam check, server validation against the CMS form definition) |
 | Calculator | Placeholder for the Phase 5 UAE cost calculator |
 
 ## Layout (`frontend/components/layout`)
@@ -60,7 +60,7 @@ The CMS (Phase 3) stores each page as an ordered list of blocks: `{ id, type, da
 ## Routing and status codes
 
 - URLs keep the trailing slash, as on the old site (`trailingSlash: true`).
-- `proxy.ts` checks each page URL against the known path list before rendering starts. Unknown URLs get a **real 404** (not a "soft 404"). Removed old URLs get **410** from nginx (Phase 3).
+- `proxy.ts` checks each page URL against the known path list before rendering starts. Unknown URLs get a **real 404** (not a "soft 404"). Removed old URLs get **410** from nginx (`docker/nginx/gone.map`).
 - `robots.ts` allows AI search bots and blocks AI training bots (owner decision, `docs/requirements.md` §3).
 
 ## Quality checks (production build, 2026-12-09)
@@ -76,5 +76,5 @@ The CMS (Phase 3) stores each page as an ordered list of blocks: `{ id, type, da
 
 ## Sample content
 
-- `frontend/lib/sample/` holds the Phase 2 sample pages. Text comes from the live site, with only spelling and grammar fixed. Anything marked **[PLACEHOLDER]** needs facts from the owner.
+- The Phase 2 pages are seeded into the CMS from `backend/database/seeders/data/`. Text comes from the live site, with only spelling and grammar fixed. Anything marked **[PLACEHOLDER]** needs facts from the owner.
 - `/design-system/` is noindex and shows the blocks that the two sample pages don't use.

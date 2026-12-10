@@ -1,22 +1,42 @@
 'use client';
 
-import { useActionState } from 'react';
+import { useActionState, useRef } from 'react';
 import { Button } from '@/components/ui/Button';
 import { Field } from '@/components/ui/Field';
 import { Icon } from '@/components/ui/Icon';
+import { solveAltcha } from '@/lib/altcha';
 import type { FormField } from '@/lib/types';
 
 type State = { status: 'idle' | 'sent' | 'error'; message?: string; errors?: Record<string, string> };
 
 /**
- * Lead form. Posts to the Laravel CRM endpoint (`/api/forms/{formKey}`, built in Phase 3), which
- * validates again server-side, rate-limits, checks the honeypot and proof-of-work captcha and stores the lead.
- * Browser validation runs first so most mistakes never leave the page.
+ * Lead form. Posts to the Laravel CRM endpoint (`/api/v1/forms/{formKey}`), which validates again
+ * server-side, rate-limits, checks the honeypot and the proof-of-work answer, stores the lead and
+ * emails the team. Browser validation runs first so most mistakes never leave the page.
  */
+const UTM_KEYS = ['source', 'medium', 'campaign', 'term', 'content'] as const;
 export function LeadForm({ formKey, fields, submitLabel, consent }: { formKey: string; fields: FormField[]; submitLabel: string; consent?: string }) {
+  const proof = useRef<Promise<string> | null>(null);
+  const startProof = () => {
+    proof.current ??= solveAltcha().catch((e: unknown) => {
+      proof.current = null;
+      throw e;
+    });
+  };
+
   const [state, action, pending] = useActionState<State, FormData>(async (_prev, formData) => {
     try {
-      const res = await fetch(`/api/forms/${encodeURIComponent(formKey)}`, {
+      startProof();
+      formData.set('altcha', await proof.current!);
+      proof.current = null; // each answer works once
+      formData.set('page_url', window.location.href);
+      if (document.referrer) formData.set('referrer', document.referrer);
+      const query = new URLSearchParams(window.location.search);
+      for (const k of UTM_KEYS) {
+        const v = query.get(`utm_${k}`);
+        if (v) formData.set(`utm[${k}]`, v);
+      }
+      const res = await fetch(`/api/v1/forms/${encodeURIComponent(formKey)}`, {
         method: 'POST',
         headers: { Accept: 'application/json' },
         body: formData,
@@ -25,6 +45,7 @@ export function LeadForm({ formKey, fields, submitLabel, consent }: { formKey: s
       if (res.status === 422) {
         const body = (await res.json()) as { errors?: Record<string, string[]> };
         const errors = Object.fromEntries(Object.entries(body.errors ?? {}).map(([k, v]) => [k, v[0]]));
+        if (errors.altcha) return { status: 'error', message: errors.altcha };
         return { status: 'error', message: 'Please check the highlighted fields.', errors };
       }
       if (res.status === 429) return { status: 'error', message: 'Too many attempts. Please wait a minute and try again.' };
@@ -47,7 +68,7 @@ export function LeadForm({ formKey, fields, submitLabel, consent }: { formKey: s
   }
 
   return (
-    <form action={action} className="relative grid gap-5 sm:grid-cols-2">
+    <form action={action} onFocus={startProof} className="relative grid gap-5 sm:grid-cols-2">
       {fields.map((f) => (
         <Field key={f.name} field={f} error={state.errors?.[f.name]} />
       ))}

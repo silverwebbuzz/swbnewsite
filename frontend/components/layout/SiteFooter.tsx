@@ -3,11 +3,12 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Container } from '@/components/ui/Section';
 import { Icon } from '@/components/ui/Icon';
-import { footerMenu, legalLinks, site } from '@/lib/sample/settings';
+import { getSite } from '@/lib/site';
 
 export async function SiteFooter() {
   'use cache';
   cacheLife('days');
+  const { settings: site, menus } = await getSite();
   return (
     <footer className="dark-tone bg-ink-950 text-ink-200" aria-labelledby="footer-title">
       <h2 id="footer-title" className="sr-only">
@@ -52,7 +53,7 @@ export async function SiteFooter() {
         </div>
 
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-10 pt-12 md:grid-cols-3 lg:grid-cols-5">
-          {footerMenu.map((col) => (
+          {menus.footer.map((col) => (
             <div key={col.title}>
               <h3 className="text-xs font-semibold tracking-[0.14em] text-[#ff6b73] uppercase">{col.title}</h3>
               <ul className="mt-5 space-y-2.5 text-[0.9375rem]">
@@ -76,7 +77,7 @@ export async function SiteFooter() {
             © {new Date().getFullYear()} {site.legalName}. All rights reserved.
           </p>
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
-            {legalLinks.map((l) => (
+            {menus.legal.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className="hover:text-white">
                   {l.label}

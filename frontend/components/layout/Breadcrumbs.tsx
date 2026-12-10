@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { cn } from '@/lib/cn';
-import { site } from '@/lib/sample/settings';
+import { SITE_URL } from '@/lib/config';
 
 type Crumb = { label: string; href?: string };
 
@@ -33,7 +33,7 @@ export function Breadcrumbs({ items, dark, className }: { items: Crumb[]; dark?:
             '@type': 'ListItem',
             position: i + 1,
             name: c.label,
-            ...(c.href ? { item: new URL(c.href, site.url).toString() } : {}),
+            ...(c.href ? { item: new URL(c.href, SITE_URL).toString() } : {}),
           })),
         }}
       />

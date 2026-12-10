@@ -3,6 +3,7 @@ node_modules/
 .next/
 out/
 vendor/
+!/backend/public/vendor/
 /backend/storage/*.key
 .env
 .env.*

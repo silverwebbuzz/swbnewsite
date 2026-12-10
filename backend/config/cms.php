@@ -14,4 +14,24 @@ return [
     'frontend_url' => env('FRONTEND_URL', 'http://silverwebbuzz.test:8090'),
     'frontend_revalidate_secret' => env('FRONTEND_REVALIDATE_SECRET'),
 
+    /*
+    | Where Laravel reaches the Next.js server directly (not through nginx) to revalidate pages.
+    */
+    'frontend_internal_url' => env('FRONTEND_INTERNAL_URL', 'http://frontend:3000'),
+
+    /*
+    | Lead notifications go here when a form has no address of its own.
+    */
+    'lead_notify_email' => env('LEAD_NOTIFY_EMAIL', 'info@silverwebbuzz.com'),
+
+    /*
+    | Proof-of-work spam check on public forms (ALTCHA protocol, self-hosted).
+    | max_number sets the work: about 0.5-1.5 s on a phone at 50,000.
+    */
+    'altcha' => [
+        'enabled' => env('ALTCHA_ENABLED', true),
+        'max_number' => (int) env('ALTCHA_MAX_NUMBER', 50000),
+        'ttl' => 1200,
+    ],
+
 ];

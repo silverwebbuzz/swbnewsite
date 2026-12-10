@@ -1,24 +1,45 @@
 import { cacheLife, cacheTag } from 'next/cache';
+import { cmsGet } from '@/lib/cms';
 import type { Page } from '@/lib/types';
-import { samplePages } from '@/lib/sample/pages';
 
 /**
- * Content access. Phase 2 reads the sample pages; Phase 3 swaps the body for a fetch to the
- * Laravel API (`GET /api/pages?path=…`). Cached with a per-page tag so the CMS can revalidate
- * a single page on publish (POST /api/revalidate → revalidateTag(`page:${path}`)).
+ * Content access. Each page is cached with its own tag; when an editor saves it in /swbadmin,
+ * Laravel calls POST /revalidate and only that page (plus the path list) is rebuilt.
  */
 export async function getPage(path: string): Promise<Page | null> {
   'use cache';
-  cacheTag('pages', `page:${path}`);
+  const p = normalizePath(path);
+  cacheTag('pages', `page:${p}`);
   cacheLife('max');
-  return samplePages[normalizePath(path)] ?? null;
+  return cmsGet<Page>('content', { path: p });
 }
+
+/** Draft preview: never cached. The token is issued by the admin's Preview button. */
+export async function getPreviewPage(path: string, token: string): Promise<Page | null> {
+  return cmsGet<Page>('content', { path: normalizePath(path), preview: token });
+}
+
+export type PathEntry = { path: string; type: 'page' | 'post' | 'caseStudy' | 'question' };
+
+/** Content types that have a template in this app. Posts, case studies and Q&A arrive in Phase 4. */
+export const RENDERED_TYPES = new Set<PathEntry['type']>(['page']);
 
 export async function listPagePaths(): Promise<string[]> {
   'use cache';
-  cacheTag('pages');
+  cacheTag('paths');
   cacheLife('max');
-  return Object.keys(samplePages);
+  const entries = (await cmsGet<PathEntry[]>('paths')) ?? [];
+  return entries.filter((e) => RENDERED_TYPES.has(e.type)).map((e) => e.path);
+}
+
+export type SitemapEntry = PathEntry & { lastModified: string | null };
+
+export async function listSitemapEntries(): Promise<SitemapEntry[]> {
+  'use cache';
+  cacheTag('sitemap');
+  cacheLife('max');
+  const entries = (await cmsGet<SitemapEntry[]>('sitemap')) ?? [];
+  return entries.filter((e) => RENDERED_TYPES.has(e.type));
 }
 
 /** Site URLs always end in a slash (matches the old WordPress URLs, so rankings carry over). */

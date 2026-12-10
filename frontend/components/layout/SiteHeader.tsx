@@ -1,10 +1,11 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { ButtonLink } from '@/components/ui/Button';
-import { mainMenu, site } from '@/lib/sample/settings';
+import { getSite } from '@/lib/site';
 import { MainNav } from './MainNav';
 
-export function SiteHeader() {
+export async function SiteHeader() {
+  const { settings: site, menus } = await getSite();
   return (
     <header className="dark-tone sticky top-0 z-50 border-b border-white/10 bg-ink-950 text-white">
       <a
@@ -18,7 +19,8 @@ export function SiteHeader() {
           <Image src="/brand/swb-logo-on-dark.svg" alt="" width={site.logo.width} height={site.logo.height} priority className="h-8 w-auto md:h-9" />
         </Link>
         <MainNav
-          items={mainMenu}
+          items={menus.header}
+          contacts={{ phones: site.phones, email: site.email, cta: site.primaryCta }}
           cta={
             <ButtonLink href={site.primaryCta.href} size="sm">
               {site.primaryCta.label}

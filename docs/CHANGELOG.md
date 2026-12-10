@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-10: Phase 3 (Laravel CMS, Filament admin, built-in CRM)
+
+- Content models: pages (with kind), blog posts, categories, tags, case studies, Q&A, testimonials, media, menus, settings, forms, leads, lead notes, revisions. One shared URL namespace (no two records can use the same path).
+- Admin at /swbadmin: page builder with all 18 blocks, preview links, history with restore, scheduling, SEO fields with length counters, media library with alt-text file names, menus, settings (incl. "Prices as published on" date), users and roles (Super admin, Editor, Author).
+- CRM: leads from every site form, pipeline status, owner, notes, email/WhatsApp reply, CSV export, dashboard stats, new-lead badge and email alerts.
+- API v1 for the Next.js server; per-page cache tags; Laravel refreshes changed pages within seconds through a queued call.
+- Next.js now reads content, settings and menus from the CMS (lib/sample removed; Phase 2 content moved to backend/database/seeders/data). Added sitemap.xml, llms.txt and /preview.
+- Forms: server validation per form, self-hosted proof-of-work spam check, honeypot, rate limits, hashed IPs.
+- nginx: 410 Gone for 99 removed URLs and /wp-* paths, /media served with 1-year caching, revalidation hook blocked publicly, Livewire 4 asset path fixed.
+- Queue worker and scheduler now start with the stack.
+- 35 automated tests (API, forms, spam check, admin screens, roles, save round-trip, revisions, uploads).
+
 ## 2026-12-10: Phase 2 revision 4 (A to Z home, full header and footer)
 
 - Header: six mega menus (Company setup, Visas & PRO, Tax & accounting, IT services, Resources, Company) with up to 5 columns, link descriptions and a bottom prompt strip with a call to action. The desktop menu shows from 1280px; the hamburger menu is used below that.
