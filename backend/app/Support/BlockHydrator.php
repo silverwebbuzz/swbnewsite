@@ -22,12 +22,16 @@ class BlockHydrator
     /** @var Collection<int, Media> */
     private Collection $media;
 
+    /** Page number for contentList blocks (/blogs/page/2/). */
+    private int $listPage = 1;
+
     /**
      * @param  list<array<string, mixed>>|null  $blocks
      * @return list<array<string, mixed>>
      */
-    public function hydrate(?array $blocks): array
+    public function hydrate(?array $blocks, int $listPage = 1): array
     {
+        $this->listPage = max(1, $listPage);
         $blocks = array_values($blocks ?? []);
         $this->media = Media::query()->whereKey($this->collectMediaIds($blocks))->get()->keyBy('id');
 
@@ -47,6 +51,7 @@ class BlockHydrator
             'testimonials' => $this->withTestimonials($data),
             'pricingCards' => [...$data, 'publishedOn' => ($data['publishedOn'] ?? null) ?: Setting::read('pricesPublishedOn')],
             'richText' => [...$data, 'html' => Str::sanitizeHtml((string) ($data['html'] ?? ''))],
+            'contentList' => $this->withContentList($data),
             default => $data,
         };
 
@@ -114,6 +119,27 @@ class BlockHydrator
             'company' => $t->company,
             'rating' => $t->rating,
         ]))->values()->all()], 'testimonial_ids');
+    }
+
+    /**
+     * Listing of published posts, case studies or Q&A, one page at a time.
+     *
+     * @param  array<string, mixed>  $data
+     * @return array<string, mixed>
+     */
+    private function withContentList(array $data): array
+    {
+        $perPage = max(1, min(48, (int) ($data['perPage'] ?? 12)));
+        $source = array_key_exists((string) ($data['source'] ?? ''), ContentCards::SOURCES) ? (string) $data['source'] : 'post';
+        $paginator = ContentCards::paginate($source, $perPage, $this->listPage,
+            isset($data['category_id']) ? (int) $data['category_id'] : null, isset($data['tag_id']) ? (int) $data['tag_id'] : null);
+
+        return [
+            ...Arr::except($data, ['category_id', 'tag_id']),
+            'source' => $source,
+            'items' => $paginator->getCollection()->map(fn ($item): array => ContentCards::card($item))->values()->all(),
+            'pagination' => ['page' => $paginator->currentPage(), 'lastPage' => $paginator->lastPage(), 'total' => $paginator->total()],
+        ];
     }
 
     /**

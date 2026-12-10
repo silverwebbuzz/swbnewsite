@@ -25,7 +25,7 @@ export function Faq({ id, data, settings, number }: FaqBlock & { number?: number
                 </span>
               </summary>
               <div className="max-w-[44rem] pb-7 text-ink-600">
-                <p>{item.answer}</p>
+                <p className="whitespace-pre-line">{item.answer}</p>
               </div>
             </details>
           ))}

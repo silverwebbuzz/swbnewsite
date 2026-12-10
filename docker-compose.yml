@@ -11,6 +11,8 @@ x-php: &php
   image: swb-php:dev
   volumes:
     - ./backend:/var/www/backend
+    # Phase 4: the crawl of the old site, read-only, for `php artisan cms:import-legacy`.
+    - ./scripts/output:/var/www/import:ro
   depends_on:
     mysql: { condition: service_healthy }
     redis: { condition: service_started }

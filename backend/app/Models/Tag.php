@@ -10,9 +10,9 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
 /**
- * Blog tag with its own archive path.
+ * Tag with its own archive path. scope 'post' = blog, 'case_study' = case studies.
  */
-#[Fillable(['name', 'slug', 'path'])]
+#[Fillable(['scope', 'name', 'slug', 'path', 'description', 'seo'])]
 class Tag extends Model
 {
     /** @use HasFactory<TagFactory> */
@@ -26,10 +26,26 @@ class Tag extends Model
     }
 
     /**
+     * @return array<string, string>
+     */
+    protected function casts(): array
+    {
+        return ['seo' => 'array'];
+    }
+
+    /**
      * @return BelongsToMany<Post, $this>
      */
     public function posts(): BelongsToMany
     {
         return $this->belongsToMany(Post::class);
+    }
+
+    /**
+     * @return BelongsToMany<CaseStudy, $this>
+     */
+    public function caseStudies(): BelongsToMany
+    {
+        return $this->belongsToMany(CaseStudy::class);
     }
 }

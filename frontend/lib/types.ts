@@ -181,6 +181,30 @@ export type BlogListBlock = Block<'blogList', {
   cta?: Cta;
 }>;
 
+/** A post, case study or Q&A as a listing card (contentList block, related lists). */
+export type ContentCard = {
+  title: string;
+  href: string;
+  excerpt?: string;
+  date?: string;
+  image?: ImageRef;
+  /** Category, industry or topic. */
+  label?: string;
+  readingMinutes?: number;
+};
+
+export type ContentSource = 'post' | 'caseStudy' | 'question';
+
+/** Automatic, paginated list (listing pages and archives). Page N lives at <path>page/N/. */
+export type ContentListBlock = Block<'contentList', {
+  title?: string;
+  intro?: string;
+  source: ContentSource;
+  perPage: number;
+  items: ContentCard[];
+  pagination: { page: number; lastPage: number; total: number };
+}>;
+
 export type FormField = {
   name: string;
   label: string;
@@ -226,6 +250,7 @@ export type PageBlock =
   | GalleryBlock
   | PortfolioGridBlock
   | BlogListBlock
+  | ContentListBlock
   | ContactFormBlock
   | CalculatorBlock;
 
@@ -237,12 +262,35 @@ export type Seo = {
   ogImage?: ImageRef;
 };
 
+export type ContentType = 'page' | 'post' | 'caseStudy' | 'question' | 'archive';
+
+export type TermLink = { name: string; path: string };
+
+export type ContentMeta = {
+  categories?: TermLink[];
+  tags?: TermLink[];
+  readingMinutes?: number;
+  author?: string;
+  topic?: string;
+  client?: string;
+  industry?: string;
+  technologies?: string[];
+  facts?: { label: string; value: string }[];
+  websiteUrl?: string;
+};
+
 export type Page = {
+  type: ContentType;
   path: string;
   title: string;
+  excerpt?: string | null;
   seo: Seo;
   blocks: PageBlock[];
-  updatedAt?: string;
+  featuredImage?: ImageRef | null;
+  meta?: ContentMeta | null;
+  related?: ContentCard[];
+  publishedAt?: string | null;
+  updatedAt?: string | null;
 };
 
 export type MenuItem = {

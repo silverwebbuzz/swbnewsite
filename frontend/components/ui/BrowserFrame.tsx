@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import { CmsImage as Image } from '@/components/ui/CmsImage';
 import { cn } from '@/lib/cn';
 import type { ImageRef } from '@/lib/types';
 

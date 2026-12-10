@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import { CmsImage as Image } from '@/components/ui/CmsImage';
 import { Container } from '@/components/ui/Section';
 import { cn } from '@/lib/cn';
 import type { LogoStripBlock } from '@/lib/types';

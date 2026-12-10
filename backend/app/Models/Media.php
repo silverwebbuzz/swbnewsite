@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Support\MediaVariants;
 use Database\Factories\MediaFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -12,7 +13,7 @@ use Illuminate\Support\Facades\Storage;
  * Uploaded file. Stored on the public disk under media/{yyyy}/{mm}/ and
  * served by nginx at /media/... with long-lived cache headers.
  */
-#[Fillable(['disk', 'path', 'filename', 'mime_type', 'size', 'width', 'height', 'alt', 'title', 'caption', 'legacy_url', 'uploaded_by'])]
+#[Fillable(['disk', 'path', 'filename', 'mime_type', 'size', 'sha256', 'width', 'height', 'variants', 'alt', 'title', 'caption', 'legacy_url', 'uploaded_by'])]
 class Media extends Model
 {
     /** @use HasFactory<MediaFactory> */
@@ -24,7 +25,16 @@ class Media extends Model
     {
         static::deleted(function (self $media): void {
             Storage::disk($media->disk)->delete($media->path);
+            app(MediaVariants::class)->delete($media);
         });
+    }
+
+    /**
+     * @return array<string, string>
+     */
+    protected function casts(): array
+    {
+        return ['variants' => 'array'];
     }
 
     /**

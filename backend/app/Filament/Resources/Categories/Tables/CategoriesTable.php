@@ -15,7 +15,9 @@ class CategoriesTable
         return $table
             ->columns([
                 TextColumn::make('name')->searchable()->sortable()->description(fn ($record): string => $record->path),
+                TextColumn::make('scope')->label('Used for')->badge()->formatStateUsing(fn (string $state): string => $state === 'case_study' ? 'Case studies' : 'Blog')->sortable(),
                 TextColumn::make('posts_count')->counts('posts')->label('Posts')->sortable(),
+                TextColumn::make('case_studies_count')->counts('caseStudies')->label('Case studies')->sortable(),
             ])
             ->defaultSort('name')
             ->recordActions([EditAction::make()])

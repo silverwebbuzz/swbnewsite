@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import { CmsImage as Image } from '@/components/ui/CmsImage';
 import { Section, SectionHeading } from '@/components/ui/Section';
 import type { GalleryBlock } from '@/lib/types';
 

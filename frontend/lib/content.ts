@@ -1,6 +1,6 @@
 import { cacheLife, cacheTag } from 'next/cache';
 import { cmsGet } from '@/lib/cms';
-import type { Page } from '@/lib/types';
+import type { ContentType, Page } from '@/lib/types';
 
 /**
  * Content access. Each page is cached with its own tag; when an editor saves it in /swbadmin,
@@ -19,10 +19,16 @@ export async function getPreviewPage(path: string, token: string): Promise<Page 
   return cmsGet<Page>('content', { path: normalizePath(path), preview: token });
 }
 
-export type PathEntry = { path: string; type: 'page' | 'post' | 'caseStudy' | 'question' };
+export type PathEntry = { path: string; type: ContentType };
 
-/** Content types that have a template in this app. Posts, case studies and Q&A arrive in Phase 4. */
-export const RENDERED_TYPES = new Set<PathEntry['type']>(['page']);
+/** Content types that have a template in this app (components/templates/ContentView.tsx). */
+export const RENDERED_TYPES = new Set<PathEntry['type']>(['page', 'post', 'caseStudy', 'question', 'archive']);
+
+/** /blogs/page/3/ → 3; null for any other path (page 1 is the list's own URL). */
+export function listPageNumber(path: string): number | null {
+  const m = /\/page\/(\d{1,4})\/$/.exec(path);
+  return m && Number(m[1]) >= 2 ? Number(m[1]) : null;
+}
 
 export async function listPagePaths(): Promise<string[]> {
   'use cache';
@@ -32,7 +38,7 @@ export async function listPagePaths(): Promise<string[]> {
   return entries.filter((e) => RENDERED_TYPES.has(e.type)).map((e) => e.path);
 }
 
-export type SitemapEntry = PathEntry & { lastModified: string | null };
+export type SitemapEntry = PathEntry & { title: string; description: string; lastModified: string | null };
 
 export async function listSitemapEntries(): Promise<SitemapEntry[]> {
   'use cache';

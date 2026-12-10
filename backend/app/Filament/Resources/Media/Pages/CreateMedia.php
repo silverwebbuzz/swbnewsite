@@ -3,6 +3,7 @@
 namespace App\Filament\Resources\Media\Pages;
 
 use App\Filament\Resources\Media\MediaResource;
+use App\Support\MediaVariants;
 use Filament\Resources\Pages\CreateRecord;
 use Illuminate\Support\Facades\Storage;
 
@@ -30,7 +31,16 @@ class CreateMedia extends CreateRecord
             'size' => $disk->size($path),
             'width' => $size[0],
             'height' => $size[1],
+            'sha256' => hash_file('sha256', $disk->path($path)),
             'uploaded_by' => auth()->id(),
         ];
+    }
+
+    /**
+     * Resized WebP copies for the front end's srcset.
+     */
+    protected function afterCreate(): void
+    {
+        app(MediaVariants::class)->generate($this->record);
     }
 }

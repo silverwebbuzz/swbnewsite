@@ -1,5 +1,5 @@
 import { cmsGet } from '@/lib/cms';
-import { RENDERED_TYPES, type PathEntry } from '@/lib/content';
+import { listPageNumber, RENDERED_TYPES, type PathEntry } from '@/lib/content';
 
 /** Routes that exist in the app itself rather than in the CMS. */
 const APP_ROUTES = new Set<string>(['/', '/preview/']);
@@ -20,8 +20,10 @@ export function forgetKnownPaths() {
  * through, so an outage shows an error page instead of 404s that search engines would act on.
  */
 export async function isKnownPath(pathname: string): Promise<boolean> {
-  const p = pathname.endsWith('/') ? pathname : `${pathname}/`;
+  let p = pathname.endsWith('/') ? pathname : `${pathname}/`;
   if (APP_ROUTES.has(p)) return true;
+  // Later pages of a list (/blogs/page/2/) pass when the list exists; the page itself 404s past the last page.
+  if (listPageNumber(p)) p = p.replace(/page\/\d+\/$/, '');
   const cached = store.__swbPaths;
   if (cached && Date.now() - cached.at < TTL_MS) return cached.paths.has(p);
   try {
