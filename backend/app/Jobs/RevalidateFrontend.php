@@ -2,9 +2,11 @@
 
 namespace App\Jobs;
 
+use App\Http\Controllers\Api\V1\ContentController;
 use Illuminate\Contracts\Queue\ShouldBeUnique;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Queue\Queueable;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
 
@@ -40,6 +42,11 @@ class RevalidateFrontend implements ShouldBeUnique, ShouldQueue
 
     public function handle(): void
     {
+        // The CMS's own cached sitemap list goes first, so the site rebuilds from fresh data.
+        if (in_array('sitemap', $this->tags, true)) {
+            Cache::forget(ContentController::SITEMAP_CACHE_KEY);
+        }
+
         $secret = config('cms.frontend_revalidate_secret');
 
         if (! $secret) {

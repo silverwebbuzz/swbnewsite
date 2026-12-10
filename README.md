@@ -26,3 +26,14 @@ Port 8090 is used because another local project already uses port 80; set `HTTP_
 
 Run artisan/composer inside the container: `docker compose exec php php artisan …`, `docker compose exec php composer …`.
 Tests: `docker compose exec php php artisan test --compact`.
+
+## Production
+
+Production runs the same stack from `docker-compose.prod.yml` (prebuilt images, TLS behind Cloudflare, security headers, no bind mounts). Everything needed is in **docs/launch.md**:
+- server setup and first install;
+- moving the content from this machine;
+- Cloudflare and email DNS settings;
+- deploys and rollbacks: `scripts/ops/deploy.sh`;
+- daily backups: `scripts/ops/backup.sh`, restored with `scripts/ops/restore.sh`.
+
+CI (`.github/workflows/ci.yml`) runs the backend tests and code style, frontend types and lint, both dependency audits and an nginx config check on every push. Dependabot proposes weekly dependency updates.

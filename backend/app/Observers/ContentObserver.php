@@ -2,6 +2,8 @@
 
 namespace App\Observers;
 
+use App\Enums\ContentStatus;
+use App\Jobs\PingIndexNow;
 use App\Jobs\RevalidateFrontend;
 use App\Models\Author;
 use App\Models\CaseStudy;
@@ -54,5 +56,30 @@ class ContentObserver
         };
 
         RevalidateFrontend::dispatch($tags)->afterCommit();
+        $this->pingSearchEngines($model);
+    }
+
+    /**
+     * Pages, posts, case studies and Q&A that are (or were) public: tell IndexNow so the
+     * change is recrawled. Delayed a minute so the front end has refreshed first.
+     */
+    private function pingSearchEngines(Model $model): void
+    {
+        if (! config('cms.indexnow.key') || ! method_exists($model, 'isLive')) {
+            return;
+        }
+
+        $wasPublic = $model->getOriginal('status') === ContentStatus::Published || $model->getOriginal('status') === ContentStatus::Published->value;
+
+        if (! $model->isLive() && ! $wasPublic) {
+            return;
+        }
+
+        $paths = array_values(array_unique(array_filter([
+            $model->getAttribute('path'),
+            $model->wasChanged('path') ? $model->getOriginal('path') : null,
+        ])));
+
+        PingIndexNow::dispatch($paths)->afterCommit()->delay(now()->addMinute());
     }
 }

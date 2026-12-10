@@ -20,6 +20,16 @@ return [
     'frontend_internal_url' => env('FRONTEND_INTERNAL_URL', 'http://frontend:3000'),
 
     /*
+    | IndexNow: on publish, changed URLs are sent to search engines that support it.
+    | Off unless INDEXNOW_KEY is set (production only). The key is served at /indexnow.txt.
+    */
+    'indexnow' => [
+        'key' => env('INDEXNOW_KEY'),
+        'site_url' => env('SITE_URL', 'https://www.silverwebbuzz.com'),
+        'endpoint' => env('INDEXNOW_ENDPOINT', 'https://api.indexnow.org/indexnow'),
+    ],
+
+    /*
     | Lead notifications go here when a form has no address of its own.
     */
     'lead_notify_email' => env('LEAD_NOTIFY_EMAIL', 'info@silverwebbuzz.com'),

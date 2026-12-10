@@ -1,5 +1,32 @@
 # Changelog
 
+## 2026-12-10: Phase 6 (launch readiness)
+
+- Production setup (docs/launch.md): Docker images for the CMS, nginx and the site; `docker-compose.prod.yml`; templates `.env.production.example` and `backend/.env.production.example`.
+  - nginx sits behind Cloudflare: origin certificate, real visitor IPs, apex → www and http → https redirects, a branded 503 page, and login and form rate limits.
+  - Security headers on every response: a Content-Security-Policy, HSTS and others. The admin gets its own policy.
+- Deploys (`scripts/ops/deploy.sh`): images, then migrations, then the backend, then the site is built into a new release folder while the old one keeps serving. The switch takes a second or two. The last 3 releases are kept for rollback. Build workers are capped (`NEXT_BUILD_CPUS`, default 2) so prerendering never overloads the CMS.
+- Backups (`scripts/ops/backup.sh`, `restore.sh`): daily database dump plus media, kept 14 days, with an optional off-server copy (rclone). A restore was rehearsed from the dev data.
+- Sitemaps: `/sitemap.xml` is now an index of seven sitemaps (pages, UAE, services, blog, case studies, Q&A, categories) with image entries. Cached and cleared on publish.
+- Search engines:
+  - IndexNow tells Bing, Yandex and others about each published or changed URL a minute after saving (set `INDEXNOW_KEY`).
+  - Scheduled posts now refresh the site when their time comes.
+- robots.txt: closed (`Disallow: /`) until `ROBOTS_ALLOW_INDEXING=true` at launch. AI training and AI search bot lists and extra disallowed paths are editable in Settings.
+- Share previews: a default 1200×630 share image, Open Graph site name and type, and Twitter cards. Structured data adds WebSite and Service.
+- Wrong-case or messy URLs (for example `/UAE/Company-Setup/`) redirect (301) to the real page. Other unknown URLs answer 404 and are recorded in the new **Site → 404 log** screen (hits, last referrer; trimmed after 90 days) so editors can add redirects.
+- Site search at `/search/` (not indexed); the 404 page now offers search and a link to UAE business setup.
+- Quality tooling: `scripts/qa/site-check.mjs` crawls the sitemap. It checks status codes, one h1, unique titles and descriptions, canonical tags, share images, structured data, internal links and images.
+- GitHub: CI workflow (code style, tests, type check, lint, dependency audits, nginx config test) and Dependabot.
+- Fixes found by the launch crawl:
+  - The header and footer "Insights and articles" links pointed to `/blog/` (410); they now go to `/blogs/`.
+  - Page 2 of three kept archives (Shopify, WordPress, fashion case studies) answered 410 because the old-site removal list held their old URLs. The 410 generator now spares pagination of any kept archive.
+  - A missing file (`/anything.pdf`, `/favicon.ico`) answered "200 + error page". It now gets a real 404 and appears in the 404 log.
+  - The portfolio PDF link had been lowercased with a slash added on import. The importer now keeps file links as they are, and the link now points to the old URL `/portfolio/Silver-Webbuzz-Portfolio.pdf`. The PDF itself still needs adding at `frontend/public/portfolio/` (the old server kept dropping the download).
+  - Meta descriptions added to the Q&A and case-study archives.
+  - Admin avatars are drawn locally. Filament's default sent admin names to ui-avatars.com, and the admin CSP blocked it.
+- Production rehearsal on this machine: built, migrated, restored from a dev backup and deployed over HTTPS. All 357 sitemap pages and 2,702 media files return 200. Headers, CSP (no console errors on the site), robots, sitemaps, redirects, 404 log, search, the enquiry form and the admin login with 2FA all work. The site prerenders 376 pages in about a minute.
+- Checks: 56 tests pass; composer and npm audits report no known vulnerabilities.
+
 ## 2026-12-10: Phase 5 (UAE services)
 
 - 74 original UAE pages are published:

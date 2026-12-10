@@ -16,6 +16,7 @@ use App\Support\PreviewToken;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Cache;
 
 /**
  * Read-only content API used by the Next.js server (never by browsers directly).
@@ -172,19 +173,35 @@ class ContentController extends Controller
      */
     public function sitemap(): JsonResponse
     {
+        // Built from every published record (with images), so it is cached until content changes
+        // (ContentObserver forgets it). The front end also caches it, by the "sitemap" tag.
+        return response()->json(['data' => Cache::rememberForever(self::SITEMAP_CACHE_KEY, fn (): array => $this->sitemapEntries())]);
+    }
+
+    /** Cache key of the sitemap entry list. */
+    public const SITEMAP_CACHE_KEY = 'api:v1:sitemap';
+
+    /**
+     * @return list<array<string, mixed>>
+     */
+    private function sitemapEntries(): array
+    {
         $entries = [];
 
         foreach (self::CONTENT_MODELS as $class) {
             $type = ContentResource::typeOf(new $class);
-            $class::query()->published()->where('show_in_sitemap', true)->get(['path', 'title', 'excerpt', 'seo', 'updated_at'])
+            $columns = ['path', 'title', 'excerpt', 'seo', 'blocks', 'featured_media_id', 'updated_at', ...($class === Page::class ? ['kind'] : [])];
+            $class::query()->published()->where('show_in_sitemap', true)->with('featuredMedia')->get($columns)
                 ->reject(fn (Model $record): bool => ! empty($record->seo['noindex']))
                 ->each(function (Model $record) use (&$entries, $type): void {
                     $entries[] = [
                         'path' => $record->path,
                         'type' => $type,
+                        'kind' => $record instanceof Page ? $record->kind->value : null,
                         'title' => $record->title,
                         'description' => $record->seo['description'] ?? $record->excerpt ?? '',
                         'lastModified' => $record->updated_at?->toAtomString(),
+                        'images' => $this->sitemapImages($record),
                     ];
                 });
         }
@@ -195,6 +212,58 @@ class ContentController extends Controller
             }
         }
 
-        return response()->json(['data' => $entries]);
+        return $entries;
+    }
+
+    /**
+     * Images for the image sitemap: the featured image plus images inside rich text (posts and
+     * case studies), as site-relative /media/ URLs.
+     *
+     * @return list<string>
+     */
+    private function sitemapImages(Model $record): array
+    {
+        $images = $record->featuredMedia ? [$record->featuredMedia->toImageRef()['src'] ?? null] : [];
+
+        foreach ($record->blocks ?? [] as $block) {
+            if (($block['type'] ?? null) === 'richText' && preg_match_all('#<img[^>]+src="(/media/[^"]+)"#', (string) ($block['data']['html'] ?? ''), $matches)) {
+                array_push($images, ...$matches[1]);
+            }
+        }
+
+        return array_values(array_unique(array_filter($images, fn (?string $src): bool => $src !== null && ! str_ends_with($src, '.svg'))));
+    }
+
+    /**
+     * GET /api/v1/search?q=…: published pages, posts, case studies and Q&A whose title or
+     * description contains every word of the query. Titles that match rank first.
+     */
+    public function search(Request $request): JsonResponse
+    {
+        $request->validate(['q' => ['required', 'string', 'min:2', 'max:100']]);
+        $words = array_slice(array_filter(preg_split('/\s+/', mb_strtolower($request->string('q')->trim()->toString())) ?: [], fn (string $word): bool => mb_strlen($word) >= 2), 0, 6);
+        $labels = [Page::class => 'Page', Post::class => 'Blog', CaseStudy::class => 'Case study', Question::class => 'Q&A'];
+        $results = collect();
+
+        foreach (self::CONTENT_MODELS as $class) {
+            $query = $class::query()->published()->where('show_in_sitemap', true);
+            foreach ($words as $word) {
+                $like = '%'.addcslashes($word, '%_\\').'%';
+                $query->where(fn ($q) => $q->whereRaw('LOWER(title) LIKE ?', [$like])->orWhereRaw('LOWER(excerpt) LIKE ?', [$like])->orWhereRaw('LOWER(seo) LIKE ?', [$like]));
+            }
+            $query->limit(40)->get(['path', 'title', 'excerpt', 'seo', ...($class === Page::class ? ['kind'] : [])])
+                ->each(function (Model $record) use ($results, $labels, $words): void {
+                    $title = mb_strtolower($record->title);
+                    $results->push([
+                        'title' => $record->title,
+                        'href' => $record->path,
+                        'excerpt' => $record->seo['description'] ?? $record->excerpt,
+                        'label' => $record instanceof Page ? $record->kind->label() : $labels[$record::class],
+                        'score' => count(array_filter($words, fn (string $word): bool => str_contains($title, $word))),
+                    ]);
+                });
+        }
+
+        return response()->json(['data' => $results->sortByDesc('score')->take(20)->map(fn (array $item): array => array_filter(array_diff_key($item, ['score' => 1])))->values()]);
     }
 }

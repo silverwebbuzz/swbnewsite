@@ -8,6 +8,7 @@ vendor/
 .env
 .env.*
 !.env.example
+!.env.production.example
 .DS_Store
 
 # Large scraped binaries are kept on disk (never deleted) but not committed.
@@ -25,3 +26,9 @@ vendor/
 # QA run output (Lighthouse JSON etc.)
 /scripts/qa/reports/
 /frontend/cache/
+
+# Production: TLS certificates, backups and the knowledge graph output stay on the machine.
+/certs/
+/backups/
+/frontend/builds/
+graphify-out/

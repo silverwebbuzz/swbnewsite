@@ -310,6 +310,8 @@ export type ContentMeta = {
 
 export type Page = {
   type: ContentType;
+  /** Page kind from the CMS (page, service, hire, uae, legal); null for other types. */
+  kind?: 'page' | 'service' | 'hire' | 'uae' | 'legal' | null;
   path: string;
   title: string;
   excerpt?: string | null;
@@ -333,6 +335,10 @@ export type MenuItem = {
 };
 
 export type SiteSettings = {
+  /** robots.txt lists, edited in admin Settings. */
+  robotsAiBlocked?: string[];
+  robotsAiAllowed?: string[];
+  robotsDisallow?: string[];
   name: string;
   legalName: string;
   url: string;
@@ -390,4 +396,5 @@ export type IconName =
   | 'megaphone'
   | 'gem'
   | 'plane'
-  | 'map-pin';
+  | 'map-pin'
+  | 'search';

@@ -17,6 +17,12 @@ use Illuminate\Support\Arr;
  */
 class ContentSeeder extends Seeder
 {
+    /** robots.txt defaults (docs/requirements.md §3, owner decision 2026-12-09): block AI training crawlers. */
+    private const AI_TRAINING_BOTS = ['GPTBot', 'ClaudeBot', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Meta-ExternalAgent', 'Bytespider', 'Amazonbot', 'cohere-training-data-crawler', 'Diffbot'];
+
+    /** ...and allow AI search and user-triggered fetchers. */
+    private const AI_SEARCH_BOTS = ['OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User'];
+
     public function run(): void
     {
         $site = $this->json('site.json');
@@ -27,6 +33,9 @@ class ContentSeeder extends Seeder
 
         Setting::query()->firstOrCreate(['key' => 'pricesPublishedOn'], ['value' => '2026-12-09']);
         Setting::query()->firstOrCreate(['key' => 'leadNotifyEmail'], ['value' => $site['settings']['email']]);
+        Setting::query()->firstOrCreate(['key' => 'robotsAiBlocked'], ['value' => self::AI_TRAINING_BOTS]);
+        Setting::query()->firstOrCreate(['key' => 'robotsAiAllowed'], ['value' => self::AI_SEARCH_BOTS]);
+        Setting::query()->firstOrCreate(['key' => 'robotsDisallow'], ['value' => ['/design-system/']]);
 
         $menuNames = ['header' => 'Header (main menu)', 'footer' => 'Footer columns', 'legal' => 'Footer legal links'];
         foreach ($site['menus'] as $location => $items) {
