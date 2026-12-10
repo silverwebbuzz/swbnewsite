@@ -1,4 +1,6 @@
 import Image from 'next/image';
+import Link from 'next/link';
+import { Icon } from '@/components/ui/Icon';
 import { CtaGroup } from '@/components/ui/Button';
 import { Container, Eyebrow } from '@/components/ui/Section';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
@@ -10,6 +12,8 @@ export function Hero({ data, settings }: HeroBlock) {
   const dark = (settings?.tone ?? 'dark') === 'dark';
   const showcase = data.media?.kind === 'showcase' ? data.media.images : null;
   const image = data.media?.kind === 'image' ? data.media.image : null;
+  const paths = data.media?.kind === 'paths' ? data.media : null;
+  const side = Boolean(image || paths);
 
   return (
     <section
@@ -17,8 +21,15 @@ export function Hero({ data, settings }: HeroBlock) {
       aria-labelledby="page-title"
     >
       {showcase ? <Showcase images={showcase} /> : null}
+      {paths ? (
+        // Soft brand glow as plain gradients (cheaper to paint than blur filters).
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(40rem_32rem_at_85%_10%,rgb(47_98_216/0.28),transparent_70%),radial-gradient(30rem_24rem_at_0%_100%,rgb(254_103_38/0.10),transparent_70%)]"
+        />
+      ) : null}
 
-      <Container className={cn('relative pt-14 pb-16 md:pt-24 md:pb-24', image && 'grid items-center gap-12 lg:grid-cols-[1.1fr_1fr]')}>
+      <Container className={cn('relative pt-14 pb-16 md:pt-24 md:pb-24', side && 'grid items-center gap-12 lg:grid-cols-[1.15fr_1fr] lg:gap-16')}>
         <div className={cn(showcase && 'max-w-[40rem]')}>
           {data.breadcrumbs?.length ? <Breadcrumbs items={data.breadcrumbs} dark={dark} className="mb-8" /> : null}
           {settings?.eyebrow ? (
@@ -48,12 +59,39 @@ export function Hero({ data, settings }: HeroBlock) {
           </div>
         ) : null}
 
+        {paths ? (
+          <nav aria-labelledby="paths-title" className="rounded-2xl bg-white p-6 text-ink-850 shadow-lift sm:p-8">
+            <h2 id="paths-title" className="text-xl font-semibold tracking-[-0.015em] text-ink-850">
+              {paths.title}
+            </h2>
+            <ul className="mt-5 divide-y divide-line border-t border-line">
+              {paths.items.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="group -mx-3 flex items-center gap-4 rounded-lg px-3 py-4 transition-colors hover:bg-surface-muted">
+                    <span className="grid size-11 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-600">
+                      <Icon name={item.icon} className="size-5" />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="flex flex-wrap items-center gap-2 font-semibold text-ink-850 group-hover:text-brand-700">
+                        {item.label}
+                        {item.badge ? <span className="rounded-full bg-[#c8101b] px-2 py-0.5 text-[0.6875rem] font-semibold tracking-wide text-white uppercase">{item.badge}</span> : null}
+                      </span>
+                      <span className="mt-0.5 block text-sm text-ink-500">{item.text}</span>
+                    </span>
+                    <Icon name="arrow-right" className="size-4 shrink-0 text-ink-400 transition-transform group-hover:translate-x-0.5 group-hover:text-brand-600" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ) : null}
+
         {data.stats?.length ? (
           <dl
             className={cn(
               'mt-14 grid max-w-[51rem] grid-cols-2 gap-x-6 gap-y-8 border-t pt-8 sm:grid-cols-4',
               dark ? 'border-white/12' : 'border-line',
-              image && 'lg:col-span-2',
+              side && 'mt-4 lg:col-span-2 lg:mt-6',
             )}
           >
             {data.stats.map((s) => (

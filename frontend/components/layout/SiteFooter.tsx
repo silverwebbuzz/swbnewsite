@@ -20,7 +20,7 @@ export async function SiteFooter() {
               <Image src="/brand/swb-logo-on-dark.svg" alt="" width={site.logo.width} height={site.logo.height} className="h-9 w-auto" />
             </Link>
             <p className="mt-6 max-w-sm text-[0.9375rem] text-ink-300">
-              Web development and ecommerce partner for brands, enterprises and agencies. Based in {site.address}.
+              UAE business setup guidance and web, ecommerce and IT services, from one team based in {site.address}.
             </p>
             <ul className="mt-8 space-y-3 text-[0.9375rem]">
               {site.phones.map((p) => (

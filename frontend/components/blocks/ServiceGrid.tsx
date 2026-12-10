@@ -105,6 +105,11 @@ export function ServiceGrid({ id, data, settings, number }: Props) {
                     <Icon name={item.icon} className="size-5" />
                   </span>
                 ) : null}
+                {item.badge ? (
+                  <span className={cn('mb-3 inline-block rounded-full px-2.5 py-0.5 text-xs font-semibold', item.badge.startsWith('UAE') ? 'bg-logo-red/10 text-[#b3121d]' : dark ? 'bg-white/10 text-ink-100' : 'bg-surface-subtle text-ink-600')}>
+                    {item.badge}
+                  </span>
+                ) : null}
                 <h3 className="text-lg leading-snug font-semibold tracking-[-0.015em]">
                   {item.href ? (
                     <Link href={item.href} className="after:absolute after:inset-0 after:rounded-xl">

@@ -34,7 +34,7 @@ for (const [vp, width, height] of [['desktop', 1440, 900], ['mobile', 390, 844]]
   }
   await page.goto(base + paths[0], { waitUntil: 'networkidle' });
   if (vp === 'desktop') {
-    await page.getByRole('button', { name: 'Services' }).click();
+    await page.getByRole('button', { name: 'IT services' }).click();
     await audit(page, `${vp} ${paths[0]} (mega menu open)`);
   } else {
     await page.getByRole('button', { name: 'Open menu' }).click();

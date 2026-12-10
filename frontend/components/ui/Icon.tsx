@@ -24,6 +24,8 @@ const paths: Record<IconName, string> = {
   layers: 'm12 4 9 4.5-9 4.5-9-4.5Zm-9 9 9 4.5 9-4.5',
   workflow: 'M4 5h6v5H4zM14 14h6v5h-6zM7 10v4a2 2 0 0 0 2 2h5M17 14v-4a2 2 0 0 0-2-2h-5',
   building: 'M4 21V6l8-3v18M12 9h8v12M8 8h.01M8 12h.01M8 16h.01M16 13h.01M16 17h.01M3 21h18',
+  document: 'M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6',
+  wallet: 'M4 7a2 2 0 0 1 2-2h12v4M4 7v11a2 2 0 0 0 2 2h14V9H6a2 2 0 0 1-2-2Zm12 7h.01',
 };
 
 type Props = { name: IconName; className?: string; title?: string; strokeWidth?: number };
