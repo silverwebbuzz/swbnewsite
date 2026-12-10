@@ -2,50 +2,51 @@ import type { Page } from '@/lib/types';
 import { contactAside, testimonials, work } from './work';
 
 /**
- * Sample home page (revision 2, 2026-12-10): UAE business setup is the lead offer, with web and IT
- * services alongside it. Wording follows the Phase 5 legal rules: we are an India-based advisory and
- * referral service; registration is carried out by licensed partners and the free zone authority.
+ * Sample home page (revision 3, 2026-12-10): UAE business setup is the lead offer for a worldwide
+ * audience, presented as a one-stop solution with visas, software and IT services. Wording follows the Phase 5 legal rules: we are an India-based advisory and
+ * referral service; registration is carried out by licensed partners and the relevant authorities.
  * Copy for the IT side comes from the live site; [PLACEHOLDER] marks facts the owner must supply.
  */
-const UAE_SETUP = '/uae/company-setup-for-indian-founders/';
+const UAE_SETUP = '/uae/company-setup/';
+const UAE_VISAS = '/uae/visas/';
 const UAE_SOFTWARE = '/uae/free-zone-software/';
 
 export const homePage: Page = {
   path: '/',
   title: 'Home',
   seo: {
-    title: 'UAE Business Setup Guidance and Web Development | Silver WebBuzz',
+    title: 'UAE Business Setup, Visas and IT Services | Silver WebBuzz',
     description:
-      'Plan your UAE company with free zone comparison, cost planning and documentation support, with registration by licensed partners. Then launch online with our web, ecommerce and IT team.',
+      'Start your UAE business from anywhere in the world: company setup guidance, visas, banking, setup software, websites and apps from one partner. Registrations by licensed UAE partners.',
   },
   blocks: [
     {
       id: 'hero',
       type: 'hero',
-      settings: { tone: 'dark', eyebrow: 'UAE business setup · Web and IT services' },
+      settings: { tone: 'dark', eyebrow: 'UAE business setup · Visas · Software · IT' },
       data: {
-        title: 'Start your UAE business with the right guidance. Grow it with one team.',
-        lead: 'We help you choose a free zone, plan your costs and prepare your documents, with registration carried out by licensed UAE partners. Then our development team builds your website, online store and software.',
+        title: 'Launch and grow your UAE business, from anywhere in the world.',
+        lead: 'Company setup, visas, banking and the technology to run it, all through one partner. We guide you at every step, and licensed UAE partners carry out the registrations.',
         ctas: [
-          { label: 'Get a free zone recommendation', href: `${UAE_SETUP}#recommendation`, variant: 'light' },
-          { label: 'Explore IT services', href: '#it-services', variant: 'outline-light' },
+          { label: 'Start your UAE business', href: `${UAE_SETUP}#recommendation`, variant: 'light' },
+          { label: 'Explore all services', href: '#services', variant: 'outline-light' },
         ],
         note: 'Free first consultation. 100% confidential.',
         media: {
           kind: 'paths',
           title: 'What do you need help with?',
           items: [
-            { label: 'Set up a UAE company', text: 'Free zone choice, costs and documents', href: UAE_SETUP, icon: 'building', badge: 'Popular' },
+            { label: 'Set up a UAE company', text: 'Free zone, mainland or offshore', href: UAE_SETUP, icon: 'building', badge: 'Popular' },
+            { label: 'UAE visas', text: 'Investor, employment, family and golden visas', href: UAE_VISAS, icon: 'id-card' },
             { label: 'Software for free zones', text: 'Automate formation, visas and renewals', href: UAE_SOFTWARE, icon: 'workflow' },
-            { label: 'Website or online store', text: 'Shopify, WordPress and custom builds', href: '/services/website-development/', icon: 'cart' },
-            { label: 'Apps, AI and automation', text: 'Mobile apps, AI chatbots and integrations', href: '/services/mobile-app-development/', icon: 'spark' },
+            { label: 'Websites, apps and IT', text: 'Shopify, WordPress, mobile apps and AI', href: '#technology', icon: 'code' },
           ],
         },
         stats: [
           { value: '15', label: 'Years of web & IT industry experience' },
+          { value: '28', label: 'Services for starting, running and growing a business' },
           { value: '100+', label: 'WordPress websites delivered' },
           { value: '8+', label: 'Years of Shopify & Shopify Plus development' },
-          { value: '8+', label: 'Years of WordPress development' },
         ],
       },
     },
@@ -54,20 +55,53 @@ export const homePage: Page = {
       type: 'serviceGrid',
       settings: { eyebrow: 'What we do', numbered: true, anchor: 'services' },
       data: {
-        title: 'From your UAE licence to your first online sale.',
-        intro: 'Most founders need the same things in the same order: the right company setup, then a website, a store and the tools to run the business. We bring both together.',
-        variant: 'cards',
-        columns: 4,
-        items: [
-          { title: 'UAE company setup guidance', badge: 'UAE setup', icon: 'building', href: UAE_SETUP, text: 'Free zone comparison, cost planning and documentation support for founders, including from India.' },
-          { title: 'Free zone and setup software', badge: 'UAE setup', icon: 'workflow', href: UAE_SOFTWARE, text: 'A platform for free zones and consultancies: formation, licences, visas, renewals and a partner portal.' },
-          { title: 'Cost planning', badge: 'UAE setup', icon: 'wallet', href: `${UAE_SETUP}#calculator`, text: 'A clear first-year budget for licence, visas and setup, with prices as published by each free zone.' },
-          { title: 'Documentation support', badge: 'UAE setup', icon: 'document', href: `${UAE_SETUP}#how-it-works`, text: 'Checklists and help preparing your documents before they go to the licensed partner.' },
-          { title: 'Website development', badge: 'IT services', icon: 'code', href: '/services/website-development/', text: 'Fast, secure company websites on WordPress, Laravel or custom code.' },
-          { title: 'Shopify and ecommerce', badge: 'IT services', icon: 'cart', href: '/services/shopify-development-company/', text: 'Shopify, Shopify Plus and WooCommerce stores, built and continuously improved.' },
-          { title: 'Mobile apps and AI', badge: 'IT services', icon: 'mobile', href: '/services/mobile-app-development/', text: 'iOS, Android and Flutter apps, AI chatbots and business process automation.' },
-          { title: 'SEO and digital marketing', badge: 'IT services', icon: 'chart', href: '/services/seo-company-in-india/', text: 'Search, answer engine optimisation, PPC and social media to bring in customers.' },
+        title: 'Everything you need to start, run and grow in the UAE.',
+        intro: 'One partner from company setup and visas to websites, apps and marketing. Choose what you need today and add more as you grow.',
+        variant: 'tiles',
+        items: [],
+        groups: [
+          {
+            title: 'Business setup in the UAE',
+            tone: 'brand',
+            items: [
+              { title: 'Free zone company setup', icon: 'building', href: `${UAE_SETUP}#free-zone`, text: 'The right free zone for your activity and budget' },
+              { title: 'Mainland company setup', icon: 'office', href: `${UAE_SETUP}#mainland`, text: 'For businesses trading across the UAE market' },
+              { title: 'Offshore company setup', icon: 'globe', href: `${UAE_SETUP}#offshore`, text: 'Holding and international structures' },
+              { title: 'Licence and activity selection', icon: 'document', href: `${UAE_SETUP}#licences`, text: 'Pick the activities your licence must cover' },
+              { title: 'Setup cost planning', icon: 'wallet', href: `${UAE_SETUP}#costs`, text: 'A clear first-year budget, prices as published' },
+              { title: 'Investor and partner visas', icon: 'id-card', href: `${UAE_VISAS}#investor`, text: 'Residence visas for owners and partners' },
+              { title: 'Employment visas', icon: 'briefcase', href: `${UAE_VISAS}#employment`, text: 'Visas and work permits for your team' },
+              { title: 'Family visas', icon: 'users', href: `${UAE_VISAS}#family`, text: 'Sponsor your spouse, children and parents' },
+              { title: 'Golden visa guidance', icon: 'star', href: `${UAE_VISAS}#golden`, text: 'Long-term residence options and eligibility' },
+              { title: 'Corporate bank account', icon: 'bank', href: `${UAE_SETUP}#banking`, text: 'Guidance and introductions for business banking' },
+              { title: 'VAT and corporate tax', icon: 'receipt', href: `${UAE_SETUP}#tax`, text: 'Registration support through tax partners' },
+              { title: 'Accounting and bookkeeping', icon: 'chart', href: `${UAE_SETUP}#accounting`, text: 'Monthly books and reports through partner firms' },
+              { title: 'Office space and flexi-desks', icon: 'office', href: `${UAE_SETUP}#office`, text: 'Workspace options that meet licence rules' },
+              { title: 'Documents and PRO support', icon: 'document', href: `${UAE_SETUP}#documents`, text: 'Preparation, attestation and translation help' },
+              { title: 'Licence and visa renewals', icon: 'refresh', href: `${UAE_SETUP}#renewals`, text: 'Reminders and support so nothing lapses' },
+              { title: 'Free zone and setup software', icon: 'workflow', href: UAE_SOFTWARE, text: 'For free zones and setup consultancies' },
+            ],
+          },
+          {
+            title: 'Technology for your business',
+            tone: 'neutral',
+            items: [
+              { title: 'Website development', icon: 'code', href: '/services/website-development/', text: 'Fast, secure company websites' },
+              { title: 'Shopify and ecommerce', icon: 'cart', href: '/services/shopify-development-company/', text: 'Online stores that sell worldwide' },
+              { title: 'WordPress development', icon: 'layers', href: '/services/wordpress-development-company/', text: 'Custom themes, plugins and WooCommerce' },
+              { title: 'Mobile app development', icon: 'mobile', href: '/services/mobile-app-development/', text: 'iOS, Android and Flutter apps' },
+              { title: 'AI chatbots and automation', icon: 'spark', href: '/services/ai-chatbot-development-services/', text: 'Answer customers and automate busywork' },
+              { title: 'CRM and business software', icon: 'database', href: '/services/full-stack-development/', text: 'Custom tools built around your process' },
+              { title: 'UI/UX and website design', icon: 'palette', href: '/services/ui-ux-development/', text: 'Clear, modern design that converts' },
+              { title: 'SEO and answer engines', icon: 'chart', href: '/services/seo-company-in-india/', text: 'Be found on Google and AI assistants' },
+              { title: 'PPC and social media', icon: 'globe', href: '/services/ppc-management-service/', text: 'Paid campaigns and social growth' },
+              { title: 'Business email and domains', icon: 'mail', text: 'Professional email set up on your domain' },
+              { title: 'Hire dedicated developers', icon: 'users', href: '/hire-dedicated-developers/', text: 'Full-time or part-time developers for your team' },
+              { title: 'Maintenance and support', icon: 'headset', text: 'Updates, security and fixes after launch' },
+            ],
+          },
         ],
+        note: 'Silver WebBuzz is an advisory and referral service for UAE setup. Company registrations, licences and visas are processed by licensed partners and the relevant authorities.',
       },
     },
     {
@@ -76,12 +110,12 @@ export const homePage: Page = {
       settings: { tone: 'dark', eyebrow: 'UAE setup: how it works', numbered: true, anchor: 'how-it-works' },
       data: {
         title: 'Four steps from idea to UAE licence.',
-        intro: 'We guide and prepare; licensed UAE partners and the relevant free zone authority carry out the registration.',
+        intro: 'We guide and prepare; licensed UAE partners and the relevant authorities carry out the registration.',
         steps: [
           { title: 'Tell us about your business', text: 'Your business activity, number of visas, budget and timeline. A short call or WhatsApp chat is enough.' },
           { title: 'Get your free zone recommendation', text: 'We compare suitable free zones and give you a cost plan, with prices as published on the date we check them.' },
           { title: 'Prepare your documents', text: 'You get a checklist and our help preparing everything the licensed partner will ask for.' },
-          { title: 'Registration by a licensed partner', text: 'We introduce you to a licensed UAE partner, who files with the free zone authority. We stay with you for what comes next.' },
+          { title: 'Registration by a licensed partner', text: 'We introduce you to a licensed UAE partner, who files with the relevant authority. We stay with you for what comes next.' },
         ],
       },
     },
@@ -101,7 +135,7 @@ export const homePage: Page = {
           { label: 'Introduction to a licensed UAE partner', values: ['Find one yourself', true] },
           { label: 'Website, email and online store after setup', values: ['Separate supplier', 'Same team'] },
         ],
-        note: 'Silver WebBuzz is an advisory and referral service. Registration is carried out by licensed partners and the relevant free zone authority.',
+        note: 'Silver WebBuzz is an advisory and referral service. Registration is carried out by licensed partners and the relevant authorities.',
       },
     },
     {
@@ -149,7 +183,7 @@ export const homePage: Page = {
     {
       id: 'it-services',
       type: 'serviceGrid',
-      settings: { eyebrow: 'IT services', numbered: true, anchor: 'it-services' },
+      settings: { eyebrow: 'IT services', numbered: true, anchor: 'technology' },
       data: {
         title: 'Web, ecommerce and IT services.',
         intro: '15 years of web and IT experience. Every service is delivered by developers who specialise in the platform.',
@@ -231,7 +265,7 @@ export const homePage: Page = {
           {
             question: 'Do you register UAE companies yourselves?',
             answer:
-              'No. Silver WebBuzz is an advisory and referral service based in India. We help you compare free zones, plan costs and prepare documents; registration is carried out by licensed partners and the relevant free zone authority.',
+              'No. Silver WebBuzz is an advisory and referral service based in India. We help you compare free zones, plan costs and prepare documents; registration is carried out by licensed partners and the relevant authorities.',
           },
           {
             question: 'Which free zone is right for my business?',
@@ -239,9 +273,13 @@ export const homePage: Page = {
               'It depends on your business activity, how many visas you need, your budget and whether you need office space. Tell us these four things and we will send you a free zone recommendation with a cost plan.',
           },
           {
-            question: 'Can I set up a UAE company from India?',
+            question: 'Do you help with UAE visas?',
             answer:
-              'Many free zones allow the setup process to start remotely. We help you prepare the documents first, and the licensed partner confirms what has to be done in person, if anything. [PLACEHOLDER: confirm wording with your licensed partners.]',
+              'Yes. We guide you on investor, employment, family and golden visa options and help you prepare the documents. Visa applications are processed by licensed partners and the relevant authorities.',
+          },
+          {
+            question: 'Do you work with clients outside India?',
+            answer: 'Yes. We work with founders and companies worldwide, and every service, from the first consultation to your website launch, can be handled online.',
           },
           {
             question: 'Can you build my website and online store after setup?',
@@ -275,7 +313,8 @@ export const homePage: Page = {
             required: true,
             half: true,
             options: [
-              'UAE company setup guidance',
+              'UAE company setup',
+              'UAE visas',
               'Free zone / setup software',
               'Website development',
               'Shopify / ecommerce store',

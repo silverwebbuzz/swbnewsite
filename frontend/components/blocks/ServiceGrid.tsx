@@ -3,7 +3,7 @@ import { CtaGroup } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
 import { Section, SectionHeading } from '@/components/ui/Section';
 import { cn } from '@/lib/cn';
-import type { ServiceGridBlock } from '@/lib/types';
+import type { ServiceGridBlock, ServiceGridItem } from '@/lib/types';
 
 type Props = ServiceGridBlock & { number?: number };
 
@@ -14,6 +14,7 @@ const colClasses = { 2: 'md:grid-cols-2', 3: 'md:grid-cols-2 lg:grid-cols-3', 4:
  * - cards: bordered card grid with icon (portfolio "expertise" cards)
  * - lists: hairline-divided columns with link lists (portfolio "services" section)
  * - feature: two large panels with badge and CTAs (used for the UAE offers)
+ * - tiles: compact one-stop grid, optionally in headed groups (home "What we do")
  */
 export function ServiceGrid({ id, data, settings, number }: Props) {
   const tone = settings?.tone ?? 'light';
@@ -25,7 +26,31 @@ export function ServiceGrid({ id, data, settings, number }: Props) {
     <Section tone={tone} id={settings?.anchor} labelledBy={headingId}>
       <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} intro={data.intro} dark={dark} layout="split" />
 
-      {variant === 'lists' ? (
+      {variant === 'tiles' ? (
+        <div className="space-y-12 md:space-y-16">
+          {(data.groups?.length ? data.groups : [{ title: '', items: data.items, tone: 'brand' as const }]).map((g) => (
+            <div key={g.title || 'all'}>
+              {g.title ? (
+                <div className={cn('mb-6 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b pb-4', dark ? 'border-white/12' : 'border-line')}>
+                  <h3 className="flex items-center gap-3 text-xl font-semibold tracking-[-0.015em] md:text-2xl">
+                    <span aria-hidden className={cn('h-5 w-1 rounded-full', g.tone === 'neutral' ? 'bg-brand-600' : 'bg-logo-red')} />
+                    {g.title}
+                    <span className={cn('text-sm font-medium tabular-nums', dark ? 'text-ink-300' : 'text-ink-500')}>{g.items.length} services</span>
+                  </h3>
+                  {g.intro ? <p className={cn('text-[0.9375rem]', dark ? 'text-ink-300' : 'text-ink-600')}>{g.intro}</p> : null}
+                </div>
+              ) : null}
+              <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                {g.items.map((item) => (
+                  <li key={item.title}>
+                    <Tile item={item} dark={dark} accent={g.tone === 'neutral' ? 'brand' : 'red'} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      ) : variant === 'lists' ? (
         <div className={cn('grid border-t', dark ? 'border-white/12' : 'border-line', colClasses[data.columns ?? 4])}>
           {data.items.map((item, i) => (
             <div
@@ -128,6 +153,41 @@ export function ServiceGrid({ id, data, settings, number }: Props) {
           ))}
         </ul>
       )}
+      {data.note ? <p className={cn('mt-8 text-sm', dark ? 'text-ink-300' : 'text-ink-500')}>{data.note}</p> : null}
     </Section>
+  );
+}
+
+/** Compact service tile: icon, title, one line. The whole tile is the link. */
+function Tile({ item, dark, accent }: { item: ServiceGridItem; dark: boolean; accent: 'red' | 'brand' }) {
+  const body = (
+    <>
+      {item.icon ? (
+        <span
+          className={cn(
+            'grid size-10 shrink-0 place-items-center rounded-lg',
+            accent === 'red' ? 'bg-logo-red/10 text-[#b3121d]' : dark ? 'bg-brand-600/20 text-brand-300' : 'bg-brand-50 text-brand-600',
+          )}
+        >
+          <Icon name={item.icon} className="size-5" />
+        </span>
+      ) : null}
+      <span className="min-w-0">
+        <span className={cn('block font-semibold leading-snug', dark ? 'text-white' : 'text-ink-850')}>{item.title}</span>
+        {item.text ? <span className={cn('mt-1 block text-sm leading-snug', dark ? 'text-ink-300' : 'text-ink-500')}>{item.text}</span> : null}
+      </span>
+    </>
+  );
+  const cls = cn(
+    'flex h-full items-start gap-3.5 rounded-xl border p-4 transition-[border-color,box-shadow] duration-200',
+    dark ? 'border-white/12 bg-white/[0.03]' : 'border-line bg-white',
+    item.href && (dark ? 'hover:border-white/30' : 'hover:border-ink-200 hover:shadow-card'),
+  );
+  return item.href ? (
+    <Link href={item.href} className={cls}>
+      {body}
+    </Link>
+  ) : (
+    <div className={cls}>{body}</div>
   );
 }

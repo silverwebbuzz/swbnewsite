@@ -45,3 +45,5 @@ Software side (Free zone and business-setup software), aimed at free zones and c
 - Tax, visa and banking topics need a clear "general information, not legal or tax advice" note and a review date.
 - Any fee or price must be shown "as published on <date>", with the date set in the admin.
 - Add these articles only after the owner confirms the facts (marked [PLACEHOLDER] in drafts).
+
+> **Update 2026-12-10:** the owner set a worldwide audience (marketing starts with India). Keep the Indian-founder articles as one series, and write the rest of the list for founders anywhere.

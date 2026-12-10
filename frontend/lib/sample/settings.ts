@@ -37,28 +37,17 @@ export const mainMenu: MenuItem[] = [
       {
         title: 'UAE business setup',
         links: [
-          {
-            label: 'UAE company setup for Indian founders',
-            href: '/uae/company-setup-for-indian-founders/',
-            description: 'Free zone comparison, cost planning and documentation support.',
-          },
-          {
-            label: 'Free zone recommendation',
-            href: '/uae/company-setup-for-indian-founders/#recommendation',
-            description: 'Suitable free zones and a cost plan for your activity.',
-          },
-          {
-            label: 'Free zone and business-setup software',
-            href: '/uae/free-zone-software/',
-            description: 'Automation for free zones and setup consultancies.',
-          },
+          { label: 'UAE company setup', href: '/uae/company-setup/', description: 'Free zone, mainland and offshore companies.' },
+          { label: 'UAE visas', href: '/uae/visas/', description: 'Investor, employment, family and golden visas.' },
+          { label: 'Banking, tax and accounting', href: '/uae/company-setup/#banking', description: 'Bank account, VAT and bookkeeping support.' },
+          { label: 'Free zone and setup software', href: '/uae/free-zone-software/', description: 'Automation for free zones and consultancies.' },
         ],
       },
     ],
     featured: {
       title: 'Free zone recommendation',
       text: 'Tell us your activity, visas, budget and timeline. We reply with suitable free zones and a cost plan.',
-      href: '/uae/company-setup-for-indian-founders/#recommendation',
+      href: '/uae/company-setup/#recommendation',
       cta: 'Get my recommendation',
     },
   },
@@ -165,8 +154,10 @@ export const footerMenu: { title: string; links: { label: string; href: string }
   {
     title: 'UAE business setup',
     links: [
+      { label: 'UAE company setup', href: '/uae/company-setup/' },
+      { label: 'UAE visas', href: '/uae/visas/' },
+      { label: 'Banking, tax and accounting', href: '/uae/company-setup/#banking' },
       { label: 'Free zone software', href: '/uae/free-zone-software/' },
-      { label: 'Company setup for Indian founders', href: '/uae/company-setup-for-indian-founders/' },
     ],
   },
   {
