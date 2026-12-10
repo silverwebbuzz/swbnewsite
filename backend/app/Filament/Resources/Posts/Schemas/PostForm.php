@@ -15,6 +15,7 @@ class PostForm
         return ContentForm::configure($schema, [
             Select::make('categories')->relationship('categories', 'name', fn (Builder $query) => $query->where('scope', 'post'))->multiple()->preload(),
             Select::make('tags')->relationship('tags', 'name', fn (Builder $query) => $query->where('scope', 'post'))->multiple()->preload(),
+            Select::make('author_profile_id')->label('Author (shown on the article)')->relationship('authorProfile', 'name')->searchable()->preload(),
             TextInput::make('reading_minutes')->label('Reading time (minutes)')->numeric()->minValue(1)->maxValue(120),
         ], '/blog/');
     }

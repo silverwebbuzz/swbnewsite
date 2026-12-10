@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-10: Phase 4 follow-up (owner answers)
+
+- All 80 migrated pages (services, packages, hire, company and legal pages) are published.
+- Migrated page bodies now read as one centred column. Decorative icons are removed, client logos sit in one row, images have a height cap, and heading levels are sequential (axe: 0 violations).
+- Author profiles: new Content → Authors screen. Posts and Q&A show "By Bhavik Koradiya" with a photo, an "About the author" box (role, short bio, LinkedIn) and Person structured data.
+- Footer: social media icon buttons (LinkedIn, Facebook, Instagram, X; YouTube and GitHub supported), picked from the links in Settings.
+- 410 list: 14 empty archives added. Fixed two generator bugs that wrongly answered 410 for kept pages: `/contact-us/` and `/blog/ai-in-ecommerce/` (a removed variant of the same URL without the slash), and `/restaurant-management-applications/` (nginx matched a removed upper-case variant case-insensitively).
+- `--refresh` now ignores JSON key order and publishing, and it keeps each record's status.
+- Email: production SMTP settings documented in `backend/.env.example`; `php artisan cms:mail-test` sends a test email.
+- `docs/media-alt-review.csv`: images whose alt text came from a file name. The 52 featured images and the author photo are fixed; 408 are listed for review.
+
 ## 2026-12-10: Phase 4 (content import)
 
 - `php artisan cms:import-legacy` imports the kept content from the old-site crawl (docs/content-import.md). It never overwrites, `--refresh` skips anything edited in the admin, `--dry-run` writes nothing, and every record keeps its origin in `legacy`.

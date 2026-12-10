@@ -266,11 +266,19 @@ export type ContentType = 'page' | 'post' | 'caseStudy' | 'question' | 'archive'
 
 export type TermLink = { name: string; path: string };
 
+export type AuthorProfile = {
+  name: string;
+  jobTitle?: string;
+  bio?: string;
+  photo?: ImageRef;
+  links?: { label: string; url: string }[];
+};
+
 export type ContentMeta = {
   categories?: TermLink[];
   tags?: TermLink[];
   readingMinutes?: number;
-  author?: string;
+  author?: AuthorProfile;
   topic?: string;
   client?: string;
   industry?: string;

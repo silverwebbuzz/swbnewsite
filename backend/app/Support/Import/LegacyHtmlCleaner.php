@@ -82,6 +82,11 @@ class LegacyHtmlCleaner
         $this->rewriteImages($resolveImage);
         $this->rewriteLinks($resolveLink);
         $this->removeEmpty();
+        $this->normalizeHeadingLevels();
+
+        if ($profile === 'page') {
+            $this->groupImageRuns();
+        }
 
         $result->html = trim(preg_replace("/\n{2,}/", "\n", $this->body->innerHTML) ?? '');
         $result->words = str_word_count(strip_tags($result->html.' '.collect($result->faq)->flatten()->implode(' ')));
@@ -403,14 +408,44 @@ class LegacyHtmlCleaner
         return preg_replace('/(-\d+x\d+|-scaled)(?=\.[a-z0-9]+$)/i', '', strtok($url, '?') ?: $url) ?? $url;
     }
 
-    /** Page-builder icons and badges (no alt text and small) carry no content. */
+    /** Page-builder icons, badges and dividers: the old editors marked them decorative with an empty alt. */
     private function removeDecorativeImages(): void
     {
         foreach (iterator_to_array($this->body->querySelectorAll('img')) as $img) {
-            if (trim((string) $img->getAttribute('alt')) === '' && (int) $img->getAttribute('width') < 400) {
+            if (trim((string) $img->getAttribute('alt')) === '') {
                 $img->remove();
             }
         }
+    }
+
+    /**
+     * Four or more images in a row (client logo walls) become one paragraph: the prose styles
+     * show a paragraph of several images as a compact row of logos.
+     */
+    private function groupImageRuns(): void
+    {
+        $run = [];
+        $flush = function () use (&$run): void {
+            if (count($run) >= 4) {
+                $row = $this->doc->createElement('p');
+                $run[0]->before($row);
+                foreach ($run as $p) {
+                    $row->append(...iterator_to_array($p->childNodes));
+                    $p->remove();
+                }
+            }
+            $run = [];
+        };
+
+        foreach (iterator_to_array($this->body->children) as $el) {
+            $onlyImage = $el->tagName === 'P' && $el->querySelectorAll('img')->length === 1 && trim($el->textContent) === '';
+            if ($onlyImage) {
+                $run[] = $el;
+            } else {
+                $flush();
+            }
+        }
+        $flush();
     }
 
     /**
@@ -482,6 +517,28 @@ class LegacyHtmlCleaner
             if (trim($el->textContent) === '' && $el->querySelector('img') === null) {
                 $el->remove();
             }
+        }
+    }
+
+    /**
+     * Page builders picked heading tags for their looks (h2 followed by h4, h5 …). Screen-reader
+     * users navigate by heading level, so levels may only go one step deeper at a time. The page
+     * template supplies the h1, so the body starts at h2. Wording is untouched.
+     */
+    private function normalizeHeadingLevels(): void
+    {
+        $previous = 1;
+
+        foreach (iterator_to_array($this->body->querySelectorAll('h1, h2, h3, h4, h5, h6')) as $heading) {
+            $level = max(2, min((int) $heading->tagName[1], $previous + 1));
+
+            if ($level !== (int) $heading->tagName[1]) {
+                $replacement = $this->doc->createElement('h'.$level);
+                $replacement->append(...iterator_to_array($heading->childNodes));
+                $heading->replaceWith($replacement);
+            }
+
+            $previous = $level;
         }
     }
 

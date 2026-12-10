@@ -4,6 +4,7 @@ namespace App\Support\Import;
 
 use App\Enums\ContentStatus;
 use App\Enums\PageKind;
+use App\Models\Author;
 use App\Models\CaseStudy;
 use App\Models\Category;
 use App\Models\Media;
@@ -37,8 +38,22 @@ class LegacyContentImporter
 
     private const LEGAL_PATHS = ['/termsandconditions/', '/refundandcancellation/'];
 
+    /**
+     * Author profiles for the by-lines found on the old site. The bio is rewritten from the facts in
+     * the old author box (role, experience, specialities); editors can change it under Content → Authors.
+     */
+    private const AUTHORS = [
+        'Bhavik Koradiya' => [
+            'slug' => 'bhavik-koradiya',
+            'job_title' => 'Co-founder and CEO, Silver WebBuzz',
+            'bio' => 'Bhavik Koradiya co-founded Silver WebBuzz and leads it as CEO. He has more than 18 years of hands-on experience building websites and online stores with open-source technology, with deep expertise in Magento, WordPress, OpenCart and custom PHP development.',
+            'photo' => 'https://www.silverwebbuzz.com/wp-content/uploads/2023/08/bhavik-sir.png',
+            'links' => [['label' => 'LinkedIn', 'url' => 'https://www.linkedin.com/in/bhavikkoradiya/']],
+        ],
+    ];
+
     /** @var array<string, list<string>> */
-    public array $report = ['created' => [], 'refreshed' => [], 'skipped' => [], 'notes' => []];
+    public array $report = ['created' => [], 'refreshed' => [], 'skipped' => [], 'notes' => [], 'emptyArchives' => []];
 
     /** @var array<string, true>|null */
     private ?array $removed = null;
@@ -82,7 +97,44 @@ class LegacyContentImporter
         $imported = [...Category::query()->pluck('path')->all(), ...Tag::query()->pluck('path')->all(),
             ...array_map(fn (string $line): string => Str::after($line, ' '), $this->report['created'])];
         foreach (array_diff($kept, $imported, ['/qanda/']) as $path) {
-            $this->report['notes'][] = "Archive {$path} not created: no posts are linked to it in the old site's data.";
+            $this->report['emptyArchives'][] = $path;
+        }
+    }
+
+    /**
+     * Creates the author profiles (never changes existing ones) and links imported posts and Q&A
+     * that have no author yet to the profile named in their legacy by-line.
+     */
+    public function importAuthors(): void
+    {
+        foreach (self::AUTHORS as $name => $profile) {
+            $author = Author::query()->where('slug', $profile['slug'])->first();
+
+            if ($author === null && ! $this->dryRun) {
+                $photo = $this->media->import($profile['photo'], $name);
+                $author = Author::query()->create([
+                    'name' => $name,
+                    'slug' => $profile['slug'],
+                    'job_title' => $profile['job_title'],
+                    'bio' => $profile['bio'],
+                    'photo_media_id' => $photo?->id,
+                    'links' => $profile['links'],
+                ]);
+                $this->report['created'][] = "Author {$name}";
+            } elseif ($author) {
+                $this->report['skipped'][] = "Author {$name}";
+            }
+
+            if ($author === null) {
+                continue;
+            }
+
+            foreach ([Post::class, Question::class] as $class) {
+                $linked = $class::query()->whereNull('author_profile_id')->where('legacy->author', $name)->update(['author_profile_id' => $author->id]);
+                if ($linked > 0) {
+                    $this->report['notes'][] = "Linked {$linked} ".class_basename($class)." record(s) to author {$name}.";
+                }
+            }
         }
     }
 
@@ -338,7 +390,9 @@ class LegacyContentImporter
 
         if ($record) {
             $stored = $record->legacy['checksum'] ?? null;
-            if (! $this->refresh || $stored === null || $stored !== $this->checksum($record->only(array_keys($attributes)))) {
+            // Publishing or unpublishing is not a content edit: compare as if the status were still the imported one.
+            $current = [...$record->only(array_keys($attributes)), ...array_intersect_key($attributes, ['status' => true])];
+            if (! $this->refresh || $stored === null || $stored !== $this->checksum($current)) {
                 $this->report['skipped'][] = $label.($this->refresh && $stored ? ' (edited in the admin)' : '');
 
                 return null;
@@ -356,9 +410,11 @@ class LegacyContentImporter
         }
 
         $dates = $page['dates'] ?? [];
+        // A refresh keeps the record's current status (an editor may have published it).
+        $fill = $record ? array_diff_key($attributes, ['status' => true]) : $attributes;
         $record ??= new $class(['path' => $path]);
         $record->fill([
-            ...$attributes,
+            ...$fill,
             'published_at' => isset($dates['published']) ? Carbon::parse($dates['published']) : null,
             'legacy' => array_filter([
                 'url' => $row['url'] ?? null,
@@ -392,10 +448,30 @@ class LegacyContentImporter
      */
     private function checksum(array $attributes): string
     {
-        $normal = array_map(fn (mixed $value): mixed => $value instanceof \BackedEnum ? $value->value : $value, $attributes);
-        ksort($normal);
+        return md5((string) json_encode(self::canonical($attributes)));
+    }
 
-        return md5((string) json_encode($normal));
+    /**
+     * Enums as values and object keys sorted at every level: MySQL JSON columns re-order keys,
+     * so the checksum must not depend on key order.
+     */
+    private static function canonical(mixed $value): mixed
+    {
+        if ($value instanceof \BackedEnum) {
+            return $value->value;
+        }
+
+        if (! is_array($value)) {
+            return $value;
+        }
+
+        $value = array_map(fn (mixed $item): mixed => self::canonical($item), $value);
+
+        if (! array_is_list($value)) {
+            ksort($value);
+        }
+
+        return $value;
     }
 
     /**

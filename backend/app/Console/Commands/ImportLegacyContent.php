@@ -19,7 +19,7 @@ use RuntimeException;
  * Never overwrites: existing paths are skipped (see LegacyContentImporter for --refresh).
  */
 #[Signature('cms:import-legacy
-    {--only=* : Limit to some steps: taxonomies, posts, questions, case-studies, pages, listings}
+    {--only=* : Limit to some steps: taxonomies, posts, questions, case-studies, pages, listings, authors}
     {--limit= : Import at most this many records per step (for trying it out)}
     {--source= : Crawl folder (default: config cms.import.path)}
     {--refresh : Re-import records nobody has edited since their import}
@@ -27,7 +27,7 @@ use RuntimeException;
 #[Description('Import kept pages, posts, case studies, Q&A, categories and media from the old site crawl')]
 class ImportLegacyContent extends Command
 {
-    private const STEPS = ['taxonomies', 'posts', 'questions', 'case-studies', 'pages', 'listings'];
+    private const STEPS = ['taxonomies', 'posts', 'questions', 'case-studies', 'pages', 'listings', 'authors'];
 
     public function handle(MediaVariants $variants, LegacyHtmlCleaner $cleaner): int
     {
@@ -63,6 +63,7 @@ class ImportLegacyContent extends Command
                     'case-studies' => $importer->importCaseStudies($limit),
                     'pages' => $importer->importPages($limit),
                     'listings' => $importer->importListings(),
+                    'authors' => $importer->importAuthors(),
                 });
             }
         } finally {
@@ -85,6 +86,15 @@ class ImportLegacyContent extends Command
             foreach (['created', 'refreshed', 'skipped'] as $key) {
                 foreach ($report[$key] as $line) {
                     $this->line("  {$key}: {$line}");
+                }
+            }
+        }
+
+        if ($report['emptyArchives'] !== []) {
+            $this->components->twoColumnDetail('Archives with no posts (not created, 410 on the site)', (string) count($report['emptyArchives']));
+            if ($this->output->isVerbose()) {
+                foreach ($report['emptyArchives'] as $path) {
+                    $this->line("  empty archive: {$path}");
                 }
             }
         }
