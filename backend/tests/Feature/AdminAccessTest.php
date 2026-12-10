@@ -64,9 +64,9 @@ class AdminAccessTest extends TestCase
         }
     }
 
-    public function test_api_guest_gets_json_401_not_a_redirect(): void
+    public function test_api_errors_are_json_not_an_admin_redirect(): void
     {
-        $this->get('/api/user')->assertUnauthorized()->assertJson(['message' => 'Unauthenticated.']);
+        $this->get('/api/v1/nope')->assertNotFound()->assertJsonStructure(['message']);
     }
 
     public function test_seeder_is_idempotent(): void

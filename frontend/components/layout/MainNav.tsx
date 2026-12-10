@@ -6,8 +6,7 @@ import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { ButtonLink } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
 import { cn } from '@/lib/cn';
-import { site } from '@/lib/sample/settings';
-import type { MenuItem } from '@/lib/types';
+import type { Cta, MenuItem, SiteSettings } from '@/lib/types';
 
 /**
  * Main navigation. Desktop: disclosure buttons that open mega panels (not an ARIA "menu", which
@@ -15,7 +14,9 @@ import type { MenuItem } from '@/lib/types';
  * Mobile: a full-height drawer with nested <details> groups.
  * All links are real <a href> in the server HTML, so crawlers see the full menu.
  */
-export function MainNav({ items, cta }: { items: MenuItem[]; cta?: ReactNode }) {
+type Contacts = { phones: SiteSettings['phones']; email: string; cta: Cta };
+
+export function MainNav({ items, cta, contacts }: { items: MenuItem[]; cta?: ReactNode; contacts: Contacts }) {
   const [open, setOpen] = useState<string | null>(null);
   const [drawer, setDrawer] = useState(false);
   const pathname = usePathname();
@@ -174,11 +175,11 @@ export function MainNav({ items, cta }: { items: MenuItem[]; cta?: ReactNode }) 
               </li>
             ))}
           </ul>
-          <ButtonLink href={site.primaryCta.href} size="lg" className="mt-8 w-full">
-            {site.primaryCta.label}
+          <ButtonLink href={contacts.cta.href} size="lg" className="mt-8 w-full">
+            {contacts.cta.label}
           </ButtonLink>
           <ul className="mt-8 space-y-2 text-sm text-ink-300">
-            {site.phones.map((p) => (
+            {contacts.phones.map((p) => (
               <li key={p.href}>
                 <a href={p.href} className="hover:text-white">
                   {p.label}: {p.value}
@@ -186,8 +187,8 @@ export function MainNav({ items, cta }: { items: MenuItem[]; cta?: ReactNode }) 
               </li>
             ))}
             <li>
-              <a href={`mailto:${site.email}`} className="hover:text-white">
-                {site.email}
+              <a href={`mailto:${contacts.email}`} className="hover:text-white">
+                {contacts.email}
               </a>
             </li>
           </ul>

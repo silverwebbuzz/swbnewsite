@@ -1,15 +1,35 @@
-import { samplePages } from '@/lib/sample/pages';
+import { cmsGet } from '@/lib/cms';
+import { RENDERED_TYPES, type PathEntry } from '@/lib/content';
 
 /** Routes that exist in the app itself rather than in the CMS. */
-const APP_ROUTES = new Set<string>(['/']);
+const APP_ROUTES = new Set<string>(['/', '/preview/']);
+
+const TTL_MS = 60_000;
+type PathCache = { paths: Set<string>; at: number };
+const store = globalThis as typeof globalThis & { __swbPaths?: PathCache };
+
+/** Called by POST /revalidate so a newly published page is known immediately. */
+export function forgetKnownPaths() {
+  store.__swbPaths = undefined;
+}
 
 /**
- * Is this a page we serve? Phase 2 checks the sample pages. Phase 3 replaces the lookup with the
- * CMS path list (GET /api/paths), held in memory for a short TTL and refreshed by the publish webhook,
- * so the check stays a fast Set lookup and never loads page content.
+ * Is this a page we serve? Used by proxy.ts before rendering, so unknown URLs get a real 404.
+ * The CMS path list is held in memory for a minute (and dropped on every publish), so the check
+ * is a Set lookup that never loads page content. If the CMS is unreachable we let the request
+ * through, so an outage shows an error page instead of 404s that search engines would act on.
  */
 export async function isKnownPath(pathname: string): Promise<boolean> {
   const p = pathname.endsWith('/') ? pathname : `${pathname}/`;
-  if (APP_ROUTES.has(pathname) || APP_ROUTES.has(p)) return true;
-  return p in samplePages;
+  if (APP_ROUTES.has(p)) return true;
+  const cached = store.__swbPaths;
+  if (cached && Date.now() - cached.at < TTL_MS) return cached.paths.has(p);
+  try {
+    const entries = (await cmsGet<PathEntry[]>('paths')) ?? [];
+    const paths = new Set(entries.filter((e) => RENDERED_TYPES.has(e.type)).map((e) => e.path));
+    store.__swbPaths = { paths, at: Date.now() };
+    return paths.has(p);
+  } catch {
+    return true;
+  }
 }

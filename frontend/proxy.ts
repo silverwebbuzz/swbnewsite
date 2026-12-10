@@ -16,5 +16,5 @@ export async function proxy(request: NextRequest) {
 
 export const config = {
   // Page URLs only: skip Next internals, files with an extension, and paths nginx sends to Laravel.
-  matcher: ['/((?!_next/|api/|swbadmin|livewire/|sanctum/|storage/|media/|.*\\.[a-zA-Z0-9]+$).*)'],
+  matcher: ['/((?!_next/|api/|revalidate|swbadmin|livewire|sanctum/|storage/|media/|.*\\.[a-zA-Z0-9]+$).*)'],
 };

@@ -1,0 +1,59 @@
+# CMS (Phase 3)
+
+Laravel 13 + Filament 5 admin at **/swbadmin** (2FA required). The Next.js site reads everything from the CMS API; nothing is hard-coded in the front end any more.
+
+## What editors can manage
+
+| Admin menu | What it controls |
+|---|---|
+| CRM → Leads | Every enquiry from the site's forms: status (New → Contacted → Qualified → Proposal sent → Won/Lost, or Spam), owner, notes, reply by email or WhatsApp, CSV export. A badge shows new leads |
+| CRM → Forms | Form fields, where lead emails go, thank-you message. Contact form sections pick a form by key |
+| Content → Pages | Home, service, hire, UAE and legal pages, built from sections (the 18 blocks of the design system) |
+| Content → Blog posts, Case studies, Q&A, Categories, Tags | Ready for the Phase 4 import (their front-end templates arrive with it) |
+| Content → Testimonials | Reusable quotes, picked into Testimonials sections |
+| Content → Media library | Uploads (JPEG, PNG, WebP, AVIF, GIF, PDF; no SVG). Alt text is required and names the file: `/media/2026/12/dubai-skyline-3fa9c1.jpg` |
+| Site → Menus | Header mega menus (columns, descriptions, bottom strip), footer columns, legal links |
+| Site → Settings | Contact details, header button, footer disclaimer, **"Prices as published on" date**, lead email address |
+| Admin → Users | Super admin only. Roles: Super admin (everything), Editor (all content, CRM, settings), Author (blog posts, categories, tags, media) |
+
+Every page has **Preview** (drafts, signed link valid 1 hour), **View live**, and **History** (each save keeps the previous version; Restore puts it back). Publishing with a future date schedules the page. Saving anything refreshes the live site within seconds.
+
+## How it fits together
+
+```
+Browser ──► nginx :8090 ──► /swbadmin, /api, /livewire-*, /storage ──► Laravel (php-fpm)
+                       ├──► /media/*  (uploads, served directly, cached 1 year)
+                       ├──► 99 removed URLs + /wp-*  ──► 410 Gone   (docker/nginx/gone.map)
+                       └──► everything else ──► Next.js :3000
+
+Next.js server ──► GET /api/v1/{site,content,paths,sitemap}   (cached per page with tags)
+Laravel queue  ──► POST frontend:3000/revalidate/ {tags}       (after every save)
+Browser form   ──► GET /api/v1/altcha, POST /api/v1/forms/{key}
+```
+
+## API (v1)
+
+| Endpoint | Used by | Notes |
+|---|---|---|
+| `GET /api/v1/site` | Next.js server | Settings + menus |
+| `GET /api/v1/content?path=/x/` | Next.js server | Published page with blocks hydrated (media → image refs, form fields, testimonials, prices date, sanitised HTML). `&preview=token` for drafts |
+| `GET /api/v1/paths` | proxy.ts (404 check) | Live paths with type |
+| `GET /api/v1/sitemap` | sitemap.xml, llms.txt | Indexable paths with last-modified |
+| `GET /api/v1/altcha` | Browser | Proof-of-work challenge (30/min per IP) |
+| `POST /api/v1/forms/{key}` | Browser | Lead submission (5/min, 30/day per IP) |
+
+## Form security
+- Server validates every field against the form definition; unknown fields are dropped.
+- Self-hosted proof-of-work (ALTCHA protocol, no third party, no cookies): the browser spends about a second finding a hash; each answer works once and expires after 20 minutes.
+- Hidden honeypot field: bots that fill it are stored as Spam and never emailed.
+- Rate limits per IP; IPs are stored only as a keyed hash.
+- Lead emails are queued; Reply-To is the visitor. CSV export neutralises spreadsheet formulas.
+
+## Local commands
+```
+docker compose up -d                                   # site, admin, queue, scheduler, mail
+docker compose exec php php artisan migrate --seed     # tables + roles + Phase 2 content (never overwrites edits)
+docker compose exec php php artisan test               # 35 tests
+node scripts/cms/build-gone-map.mjs                    # rebuild the 410 list after editing docs/content-plan.csv
+```
+Emails go to Mailpit locally: http://localhost:8026. `REVALIDATE_SECRET` in `.env` must equal `FRONTEND_REVALIDATE_SECRET` in `backend/.env`.
