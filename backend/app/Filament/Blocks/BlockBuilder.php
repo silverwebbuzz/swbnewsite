@@ -509,8 +509,27 @@ class BlockBuilder
 
     private static function calculator(): Block
     {
-        return self::block('calculator', 'Cost calculator (placeholder)', 'heroicon-o-calculator', [
+        $routeOptions = ['freezone' => 'Free zone', 'mainland' => 'Mainland', 'offshore' => 'Offshore'];
+        $officeOptions = ['flexi' => 'Flexi or shared desk', 'office' => 'Private office'];
+
+        return self::block('calculator', 'Cost calculator', 'heroicon-o-calculator', [
             self::title(), self::intro(), Textarea::make('note')->rows(2)->columnSpanFull(),
+            TextInput::make('currency')->default('AED')->maxLength(5),
+            TextInput::make('formAnchor')->label('Quote form anchor')->default('recommendation')->helperText('The id of the contact form on this page.'),
+            DatePicker::make('publishedOn')->label('Amounts as published on')->native(false)
+                ->helperText('Shown with any amount. Leave empty to use the site-wide date from Settings.'),
+            Repeater::make('routes')->label('Route choices')->schema([TextInput::make('key')->required(), TextInput::make('label')->required()])
+                ->columns(2)->collapsible()->collapsed()->columnSpanFull(),
+            Repeater::make('offices')->label('Office choices')->schema([TextInput::make('key')->required(), TextInput::make('label')->required()])
+                ->columns(2)->collapsible()->collapsed()->columnSpanFull(),
+            Repeater::make('lines')->label('Cost items')->schema([
+                TextInput::make('label')->required()->columnSpan(2),
+                Select::make('per')->options(['company' => 'Once per company', 'visa' => 'Per visa'])->default('company')->required(),
+                TextInput::make('amount')->numeric()->minValue(0)->helperText('Only a fee you hold with its publication date. Empty shows "In your quote".'),
+                Select::make('routes')->label('Applies to routes')->multiple()->options($routeOptions),
+                Select::make('offices')->label('Only with office')->multiple()->options($officeOptions),
+                Toggle::make('visasOnly')->label('Only when visas are chosen')->inline(false),
+            ])->columns(4)->itemLabel(fn (array $state): ?string => $state['label'] ?? null)->collapsible()->collapsed()->columnSpanFull(),
         ]);
     }
 }

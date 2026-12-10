@@ -1,0 +1,572 @@
+[
+  {
+    "path": "/uae/company-setup/",
+    "nav": "UAE business setup",
+    "title": "Company setup in the UAE",
+    "heading": "Set up your UAE company with one partner from first question to first invoice.",
+    "summary": "Free zone, mainland or offshore: the right structure, a clear cost plan and every step coordinated.",
+    "eyebrow": "UAE company setup",
+    "lead": "We help you choose between free zone, mainland and offshore, plan your first-year costs, prepare your documents and coordinate visas, banking and tax registrations. Licensed UAE partners carry out the registration.",
+    "seo": {
+      "title": "UAE Company Setup: Free Zone, Mainland and Offshore",
+      "description": "Plan your UAE company setup with one advisor: free zone, mainland or offshore, first-year cost plan, documents, visas, bank account and tax registrations."
+    },
+    "intro": {
+      "title": "Three routes, one decision that shapes everything after it.",
+      "body": [
+        "Where you register decides where you can trade, how many visas you can sponsor, what kind of office you need and how your company is taxed. Most founders compare prices first; we start with what you plan to sell, to whom and from where, and work back to the structure that fits.",
+        "You keep the decision. We give you a written comparison of the routes that suit your activity, with the costs as published by each authority on the date we checked them, and we explain the trade-offs in plain language."
+      ]
+    },
+    "points": {
+      "title": "Free zone, mainland or offshore?",
+      "intro": "Each route has a different purpose. Pick a card to read the full guide.",
+      "items": [
+        ["Free zone company", "Full foreign ownership within a designated zone. Popular with consultants, traders, ecommerce brands and tech firms serving clients outside the UAE or other free zone companies.", "building", "/uae/free-zone/"],
+        ["Mainland company", "Licensed by an emirate's economic department, so you can trade anywhere in the UAE, bid for government work and open shops or offices in the city.", "map-pin", "/uae/mainland/"],
+        ["Offshore company", "A holding or asset-owning company with no trading activity in the UAE and no residence visas. Often used for international ownership structures.", "globe", "/uae/offshore/"]
+      ]
+    },
+    "blocks": [
+      {
+        "id": "office",
+        "type": "serviceGrid",
+        "settings": { "eyebrow": "Office options", "anchor": "office" },
+        "data": {
+          "title": "Your office affects your visa allowance.",
+          "intro": "Every UAE company needs a registered address. The type you choose usually decides how many visas you can apply for.",
+          "variant": "cards",
+          "columns": 3,
+          "items": [
+            { "title": "Flexi desk or shared desk", "text": "A registered address with occasional desk access. The lowest-cost option, usually with a small visa allowance.", "icon": "office" },
+            { "title": "Serviced or private office", "text": "A lockable office inside a business centre or free zone building. Needed by many companies that plan to hire.", "icon": "building" },
+            { "title": "Warehouse or industrial unit", "text": "For storage, light manufacturing or logistics. Available in specific free zones and industrial areas.", "icon": "factory" }
+          ]
+        }
+      },
+      {
+        "id": "free-zones",
+        "type": "directory",
+        "settings": { "tone": "dark", "eyebrow": "Free zones and emirates" },
+        "data": {
+          "title": "Free zones in every emirate, compared for your activity.",
+          "intro": "Costs, permitted activities, visa allowances and office rules differ from zone to zone. We shortlist the ones that fit you.",
+          "groups": [
+            { "title": "Dubai", "items": [{ "label": "DMCC", "href": "/uae/free-zones/dmcc/" }, { "label": "IFZA", "href": "/uae/free-zones/ifza/" }, { "label": "Meydan Free Zone", "href": "/uae/free-zones/meydan/" }, { "label": "DAFZA and JAFZA", "href": "/uae/free-zones/dafza-jafza/" }, { "label": "DIFC", "href": "/uae/free-zones/difc-adgm/" }] },
+            { "title": "Abu Dhabi", "items": [{ "label": "ADGM", "href": "/uae/free-zones/difc-adgm/" }, { "label": "KEZAD" }, { "label": "Masdar City Free Zone" }, { "label": "twofour54" }] },
+            { "title": "Sharjah", "items": [{ "label": "SPC Free Zone", "href": "/uae/free-zones/spc/" }, { "label": "Shams", "href": "/uae/free-zones/shams/" }, { "label": "SAIF Zone" }, { "label": "Hamriyah Free Zone" }] },
+            { "title": "Northern emirates", "items": [{ "label": "RAKEZ", "href": "/uae/free-zones/rakez/" }, { "label": "Ajman Free Zone", "href": "/uae/free-zones/ajman/" }, { "label": "Fujairah Free Zone" }, { "label": "UAQ Free Trade Zone" }] }
+          ],
+          "note": "Free zone names are listed for information. Silver WebBuzz is not an authorised partner of any free zone or government entity.",
+          "ctas": [{ "label": "Compare all free zones", "href": "/uae/free-zones/", "variant": "light" }]
+        }
+      }
+    ],
+    "steps": {
+      "title": "From first call to an operating company.",
+      "items": [
+        ["Free consultation", "We learn about your business, ownership, visa needs, budget and timeline."],
+        ["Route and shortlist", "We compare the free zones or emirates that fit your activity and explain the differences."],
+        ["Written cost plan", "A first-year budget with each fee as published on the date we checked it, plus a document checklist."],
+        ["Submission by a licensed partner", "A licensed UAE partner files your application with the authority. We track every step for you."],
+        ["Licence, visas and Emirates ID", "We coordinate investor and staff visas, medical tests and biometrics once the licence is issued."],
+        ["Bank, tax and launch", "Bank account introductions, corporate tax and VAT registration, and your website and email from our own team."]
+      ]
+    },
+    "checklist": {
+      "title": "What founders usually prepare.",
+      "items": [
+        "Passport copies for every shareholder and manager",
+        "A recent passport-style photo",
+        "Proposed company names (three options)",
+        "A short description of your planned business activities",
+        "Proof of address in your home country",
+        "Corporate documents if a company will be the shareholder (often attested)"
+      ]
+    },
+    "faq": [
+      ["Can I own 100% of a UAE company?", "Free zone companies allow full foreign ownership. Most mainland activities also allow it today, although some strategic activities still have conditions. We check your activity before you choose."],
+      ["Do I need to be in the UAE to set up?", "It depends on the authority and on the visa steps. Some stages need you in person, such as the medical test and biometrics for a residence visa. We tell you which steps apply to your case."],
+      ["How much does a UAE company cost?", "Costs depend on the route, the authority, your activities, office type and number of visas. Use our cost calculator for the cost items, then ask for a written plan with current published fees."],
+      ["Is Silver WebBuzz a licensed company formation agent?", "No. We are an advisory and referral service based in India. Registration is carried out by licensed UAE partners and the relevant free zone or government authority."]
+    ],
+    "related": ["/uae/cost-calculator/", "/uae/packages/", "/uae/how-to-start-a-business/", "/uae/visas/", "/uae/bank-account/", "/uae/tax-accounting/"],
+    "form": {
+      "anchor": "recommendation",
+      "eyebrow": "Free recommendation",
+      "title": "Get your free zone or mainland recommendation.",
+      "intro": "Tell us your activity, how many visas you need and where your customers are. We reply with a shortlist and the trade-offs of each option.",
+      "submitLabel": "Get my recommendation"
+    }
+  },
+  {
+    "path": "/uae/free-zone/",
+    "nav": "Free zone company setup",
+    "title": "Free zone company setup in the UAE",
+    "summary": "Full foreign ownership, simple setup and a zone matched to your activity.",
+    "eyebrow": "Free zone setup",
+    "lead": "A free zone company is the most common starting point for international founders. We help you pick the zone that suits your activity, office needs and visa plans, then coordinate the setup through licensed partners.",
+    "seo": {
+      "title": "Free Zone Company Setup in the UAE",
+      "description": "Set up a UAE free zone company: choose the right zone for your activity, compare office and visa options, and get a written first-year cost plan."
+    },
+    "secondaryCta": { "label": "Compare free zones", "href": "/uae/free-zones/" },
+    "intro": {
+      "title": "What a free zone company gives you.",
+      "body": [
+        "Free zones are designated areas with their own authority, rules and fee schedule. A company registered in one can be fully foreign-owned and is licensed for the activities that zone allows.",
+        "Free zone companies trade freely outside the UAE and with other free zone companies. Selling directly to customers on the mainland may need a distributor, a mainland branch or specific permissions, so we look at where your customers are before recommending a zone."
+      ]
+    },
+    "points": {
+      "title": "How we help you choose a zone.",
+      "items": [
+        ["Activity check", "Not every zone licenses every activity. We match your plans to zones that offer them.", "document"],
+        ["Visa planning", "Visa allowances depend on the package and office. We size them to your hiring plans.", "id-card"],
+        ["Office fit", "Flexi desk, serviced office or warehouse: we compare the options each zone offers.", "office"],
+        ["Cost comparison", "Licence, registration, establishment card and visa costs side by side, as published.", "wallet"],
+        ["Location and reputation", "Some clients and banks look at where you are registered. We explain the practical effect.", "map-pin"],
+        ["Tax position", "Qualifying free zone persons can benefit from a 0% corporate tax rate on qualifying income. We explain the conditions.", "receipt"]
+      ]
+    },
+    "steps": {
+      "title": "Free zone setup, step by step.",
+      "items": [
+        ["Choose zone and activity", "We shortlist zones and confirm your activities are available."],
+        ["Reserve the name", "Your preferred trade names are checked against the zone's naming rules."],
+        ["Submit the application", "A licensed partner files the application and shareholder documents."],
+        ["Sign and pay", "You sign the incorporation documents and pay the zone's fees directly or through the partner."],
+        ["Receive the licence", "The zone issues your licence, certificate of incorporation and company documents."],
+        ["Visas and bank", "Establishment card, residence visas, then bank account introductions."]
+      ]
+    },
+    "table": {
+      "title": "Free zone or mainland at a glance.",
+      "columns": ["Free zone", "Mainland"],
+      "rows": [
+        ["Foreign ownership", "Full ownership", "Full ownership for most activities"],
+        ["Where you can trade", "Outside the UAE and with free zone companies", "Anywhere in the UAE and abroad"],
+        ["Licensing authority", "The free zone authority", "The emirate's economic department"],
+        ["Office", "Within the zone", "Anywhere in the emirate, subject to rules"],
+        ["Government contracts", "Usually not eligible", "Eligible"]
+      ],
+      "note": "A general comparison. Rules differ between authorities and change over time; we confirm them for your activity."
+    },
+    "faq": [
+      ["Which free zone is the cheapest?", "Published starting prices change often and depend on the package. The cheapest licence is not always the cheapest first year once visas and office are included, so we compare the full first-year cost."],
+      ["Can a free zone company open a bank account?", "Yes. Banks review each application on its own merits, including the business activity, shareholders and expected transactions. We help you prepare and introduce you to suitable banks."],
+      ["Can I change zones later?", "Moving to another zone usually means setting up a new company or following a transfer process where available. Choosing well at the start saves time and fees."]
+    ],
+    "related": ["/uae/free-zones/", "/uae/mainland/", "/uae/cost-calculator/", "/uae/corporate-tax/free-zone/"]
+  },
+  {
+    "path": "/uae/mainland/",
+    "nav": "Mainland company setup",
+    "title": "Mainland company setup in the UAE",
+    "summary": "Trade anywhere in the UAE with a licence from an emirate's economic department.",
+    "eyebrow": "Mainland setup",
+    "lead": "A mainland company can sell to any customer in the UAE, open shops and offices in the city and bid for government contracts. We guide you through the emirate, activity and office choices and coordinate the licensing through licensed partners.",
+    "seo": {
+      "title": "Mainland Company Setup in the UAE",
+      "description": "Set up a UAE mainland company in Dubai, Abu Dhabi, Sharjah or another emirate. Activity checks, office planning, local service agent guidance and visas."
+    },
+    "secondaryCta": { "label": "Compare emirates", "href": "#points" },
+    "intro": {
+      "title": "When mainland makes sense.",
+      "body": [
+        "Choose mainland when your customers are in the UAE: retail, restaurants, contracting, local services, healthcare, or selling directly to UAE businesses and government. Mainland companies are licensed by the economic department of the emirate where they are registered.",
+        "Most mainland activities can now be fully foreign-owned. Some professional licences held by individuals need a UAE national as local service agent, and a few strategic activities have extra conditions. We check this before you commit."
+      ]
+    },
+    "points": {
+      "anchor": "points",
+      "title": "Mainland setup in every emirate.",
+      "intro": "Each emirate has its own department, fee schedule and office rules.",
+      "items": [
+        ["Dubai", "The largest market and the widest choice of offices and activities.", "building", "/uae/mainland/dubai/"],
+        ["Abu Dhabi", "The capital, with strong government, energy and industrial demand.", "building", "/uae/mainland/abu-dhabi/"],
+        ["Sharjah", "Lower office costs and a strong trading and manufacturing base.", "building", "/uae/mainland/sharjah/"],
+        ["Ajman", "A compact, cost-conscious option for small companies.", "building", "/uae/mainland/ajman/"],
+        ["Ras Al Khaimah", "Industrial land, tourism and a growing business community.", "building", "/uae/mainland/ras-al-khaimah/"],
+        ["Fujairah and Umm Al Quwain", "Port access on the east coast and smaller, quieter markets.", "building", "/uae/mainland/fujairah-umm-al-quwain/"]
+      ]
+    },
+    "steps": {
+      "title": "Mainland licensing, step by step.",
+      "items": [
+        ["Activity and legal form", "We confirm your activities and the right legal form, such as an LLC or a sole establishment."],
+        ["Trade name and initial approval", "Your trade name is reserved and the department gives initial approval."],
+        ["Office and tenancy", "You lease a suitable office; the tenancy contract is registered as the emirate requires."],
+        ["Memorandum of association", "The company's articles are prepared and signed before a notary where needed."],
+        ["Licence issued", "The department issues your trade licence after any external approvals."],
+        ["Visas, bank and tax", "Establishment card, visas, bank account and tax registrations follow."]
+      ]
+    },
+    "checklist": {
+      "title": "Documents for a mainland company.",
+      "items": [
+        "Passport copies and photos of shareholders and managers",
+        "Trade name options and a description of activities",
+        "Tenancy contract for the office (registered where required)",
+        "Signed memorandum of association",
+        "Corporate shareholder documents, attested, if a company is a shareholder",
+        "Any external approvals your activity needs"
+      ]
+    },
+    "faq": [
+      ["Do I need a local sponsor on the mainland?", "For most activities a UAE national shareholder is no longer required. Professional licences for individuals in some emirates use a local service agent instead, who holds no shares. See our local service agent guide."],
+      ["Do I need a physical office?", "Mainland companies need an office address that meets the emirate's rules, which affects how many visas you can apply for. Some emirates offer business-centre options for small companies."],
+      ["Can a mainland company work in other emirates?", "A mainland company can sell across the UAE. Opening a branch or office in another emirate usually needs a branch licence there."]
+    ],
+    "related": ["/uae/mainland/dubai/", "/uae/local-service-agent/", "/uae/free-zone/", "/uae/business-activities/"]
+  },
+  {
+    "path": "/uae/offshore/",
+    "nav": "UAE offshore company",
+    "title": "Offshore company formation in the UAE",
+    "summary": "A non-trading company for holding assets and international ownership.",
+    "eyebrow": "Offshore companies",
+    "lead": "A UAE offshore company can hold shares, property in permitted areas and intellectual property, and trade outside the UAE. It cannot trade inside the UAE or sponsor residence visas. We explain when it is the right tool and coordinate formation through licensed registered agents.",
+    "seo": {
+      "title": "UAE Offshore Company Formation",
+      "description": "When a UAE offshore company makes sense: holding shares and assets, international trade and ownership structures. What it can and cannot do, and how to form one."
+    },
+    "secondaryCta": { "label": "See holding companies", "href": "/uae/holding-company/" },
+    "intro": {
+      "title": "What an offshore company is for.",
+      "body": [
+        "Offshore companies are registered with an offshore registry such as RAK ICC, JAFZA Offshore or Ajman Offshore. They are formed through a registered agent and have no physical office requirement beyond a registered address.",
+        "They suit holding structures, asset ownership and international trading where no UAE operations or residence visas are needed. If you need to work, hire or sell in the UAE, a free zone or mainland company fits better."
+      ]
+    },
+    "points": {
+      "title": "Common uses.",
+      "items": [
+        ["Holding shares", "Owning subsidiaries in the UAE or abroad from one parent company.", "layers"],
+        ["Owning property", "Holding real estate in areas where offshore companies are allowed to own it.", "home"],
+        ["Intellectual property", "Owning trademarks or software licensed to operating companies.", "shield"],
+        ["International trade", "Contracting with clients outside the UAE without a UAE operation.", "globe"]
+      ]
+    },
+    "table": {
+      "title": "Offshore compared with a free zone company.",
+      "columns": ["Offshore", "Free zone"],
+      "rows": [
+        ["Trading inside the UAE", false, "Within the zone and with other free zone companies"],
+        ["Residence visas", false, true],
+        ["Physical office", "Registered address only", "Office in the zone"],
+        ["Typical use", "Holding and asset ownership", "Operating business"]
+      ]
+    },
+    "faq": [
+      ["Is an offshore company tax-free?", "UAE corporate tax applies to UAE companies, and offshore companies may be within scope depending on their income and management. We explain how corporate tax affects your structure before you form it."],
+      ["Can an offshore company open a UAE bank account?", "Some banks accept offshore companies, with careful due diligence. Expect detailed questions on ownership, source of funds and purpose."]
+    ],
+    "related": ["/uae/holding-company/", "/uae/spv/", "/uae/foundation/", "/uae/corporate-tax/registration/"]
+  },
+  {
+    "path": "/uae/packages/",
+    "nav": "Setup packages",
+    "title": "UAE company setup packages",
+    "summary": "Three ways to work with us, each quoted in writing with current published fees.",
+    "eyebrow": "Packages",
+    "lead": "Every authority sets its own fees, so we quote each setup in writing with the fees as published on the date we checked them. These packages describe the advisory and coordination we include.",
+    "seo": {
+      "title": "UAE Company Setup Packages",
+      "description": "UAE company setup packages for free zone, mainland and holding structures. What each package covers, with a written quote based on current published fees."
+    },
+    "intro": {
+      "title": "Why we quote in writing.",
+      "body": [
+        "Authority fees, visa costs and office rents change during the year, and promotions come and go. A price list on a website is out of date quickly. We prefer to send you a written plan showing each fee, who it is paid to and the date we confirmed it."
+      ]
+    },
+    "blocks": [
+      {
+        "id": "plans",
+        "type": "pricingCards",
+        "settings": { "eyebrow": "Packages" },
+        "data": {
+          "title": "Pick the level of support you need.",
+          "intro": "Each package is quoted for your activity, authority and number of visas.",
+          "plans": [
+            {
+              "name": "Free zone starter",
+              "description": "For consultants, freelancers and small trading companies.",
+              "features": ["Free zone shortlist and recommendation", "Written first-year cost plan", "Document checklist and review", "Application coordinated with a licensed partner", "Investor visa coordination", "Bank account introductions"],
+              "cta": { "label": "Ask for a quote", "href": "#contact" }
+            },
+            {
+              "name": "Mainland company",
+              "description": "For businesses selling to customers across the UAE.",
+              "features": ["Emirate and legal form advice", "Activity and approval checks", "Office and tenancy guidance", "Licensing coordinated with a licensed partner", "Investor and staff visa coordination", "Corporate tax and VAT registration"],
+              "cta": { "label": "Ask for a quote", "href": "#contact" },
+              "featured": true
+            },
+            {
+              "name": "Holding and structuring",
+              "description": "For groups, investors and family structures.",
+              "features": ["Structure review with your advisers", "Offshore, holding, SPV or foundation options", "Formation coordinated with registered agents", "UBO and economic substance guidance", "Bank account introductions", "Ongoing compliance calendar"],
+              "cta": { "label": "Ask for a quote", "href": "#contact" }
+            }
+          ],
+          "disclaimer": "Government and authority fees are quoted at cost with the date they were checked. Silver WebBuzz is an advisory and referral service; registration is carried out by licensed partners and the relevant authority."
+        }
+      }
+    ],
+    "faq": [
+      ["Why are there no prices on this page?", "Fees vary by authority, activity, office and number of visas, and they change. We would rather give you a written quote that is accurate on the day than a headline price that is not."],
+      ["Are government fees included in the package?", "Your quote lists authority and government fees separately from our advisory fee, so you can see exactly what you pay and to whom."]
+    ],
+    "related": ["/uae/cost-calculator/", "/uae/free-zone/", "/uae/mainland/", "/uae/holding-company/"]
+  },
+  {
+    "path": "/uae/cost-calculator/",
+    "nav": "Setup cost calculator",
+    "title": "UAE company setup cost calculator",
+    "summary": "See every cost item for your route, office and visas, then get a written quote.",
+    "eyebrow": "Cost calculator",
+    "lead": "Choose your route, office and number of visas to see the items that make up your first-year cost. Where we hold a recently published fee, it is shown with its date; everything else is confirmed in your written quote.",
+    "seo": {
+      "title": "UAE Company Setup Cost Calculator",
+      "description": "Work out what goes into your UAE company setup cost: licence, registration, office, establishment card, visas and Emirates ID, for free zone, mainland or offshore."
+    },
+    "secondaryCta": { "label": "See packages", "href": "/uae/packages/" },
+    "blocks": [
+      {
+        "at": "start",
+        "id": "calculator",
+        "type": "calculator",
+        "settings": { "eyebrow": "Your setup", "anchor": "calculator" },
+        "data": {
+          "title": "Build your first-year cost list.",
+          "intro": "Answer three questions. The list updates as you go.",
+          "currency": "AED",
+          "formAnchor": "recommendation",
+          "routes": [
+            { "key": "freezone", "label": "Free zone" },
+            { "key": "mainland", "label": "Mainland" },
+            { "key": "offshore", "label": "Offshore" }
+          ],
+          "offices": [
+            { "key": "flexi", "label": "Flexi or shared desk" },
+            { "key": "office", "label": "Private office" }
+          ],
+          "lines": [
+            { "label": "Trade licence fee", "routes": ["freezone", "mainland"], "per": "company" },
+            { "label": "Registration or incorporation fee", "routes": ["freezone", "mainland", "offshore"], "per": "company" },
+            { "label": "Trade name reservation and initial approval", "routes": ["mainland"], "per": "company" },
+            { "label": "Memorandum of association and notarisation", "routes": ["mainland"], "per": "company" },
+            { "label": "Registered agent and registry fees", "routes": ["offshore"], "per": "company" },
+            { "label": "Flexi or shared desk", "routes": ["freezone", "mainland"], "offices": ["flexi"], "per": "company" },
+            { "label": "Office rent and tenancy registration", "routes": ["freezone", "mainland"], "offices": ["office"], "per": "company" },
+            { "label": "Establishment card (immigration file)", "routes": ["freezone", "mainland"], "per": "company", "visasOnly": true },
+            { "label": "Entry permit and residence visa", "routes": ["freezone", "mainland"], "per": "visa" },
+            { "label": "Medical fitness test", "routes": ["freezone", "mainland"], "per": "visa" },
+            { "label": "Emirates ID", "routes": ["freezone", "mainland"], "per": "visa" },
+            { "label": "Our advisory and coordination fee", "routes": ["freezone", "mainland", "offshore"], "per": "company" }
+          ],
+          "note": "Amounts are shown only where we hold a fee with its publication date. All other items are confirmed in your written quote. Silver WebBuzz is an advisory and referral service."
+        }
+      }
+    ],
+    "intro": {
+      "title": "What drives the cost of a UAE company.",
+      "body": [
+        "Five things decide most of your first-year cost: the authority you register with, your business activities, the office you choose, how many residence visas you need, and any approvals your activity requires.",
+        "Watch for costs that are easy to miss: the establishment card, visa medicals and Emirates ID, tenancy registration on the mainland, and renewal fees in year two. Our written quote lists every item with the date we confirmed it."
+      ]
+    },
+    "faq": [
+      ["Why does the calculator not show a total?", "We only show amounts we can date, because authority fees change during the year. For anything else we confirm the current published fee in your written quote."],
+      ["Are renewal costs the same as setup costs?", "Usually not. Some setup fees are one-off, while licence, office and visa costs recur. Your quote separates the two."]
+    ],
+    "related": ["/uae/packages/", "/uae/company-setup/", "/uae/visas/", "/uae/licence-renewal/"],
+    "form": {
+      "anchor": "recommendation",
+      "eyebrow": "Written quote",
+      "title": "Get a written quote for your setup.",
+      "intro": "Tell us the route, office and number of visas you picked. We reply with each fee as published and the date we checked it.",
+      "submitLabel": "Request my quote"
+    }
+  },
+  {
+    "path": "/uae/how-to-start-a-business/",
+    "nav": "How to start a business in the UAE",
+    "title": "How to start a business in the UAE",
+    "heading": "How to start a business in the UAE: a plain-language guide.",
+    "summary": "The decisions, documents and steps involved, in the order you will meet them.",
+    "eyebrow": "Guide",
+    "lead": "Starting a company in the UAE is a sequence of decisions: what you will do, where you will register, who will own it and how many people will live and work there. This guide walks you through each one.",
+    "seo": {
+      "title": "How to Start a Business in the UAE (Step-by-Step Guide)",
+      "description": "A plain-language guide to starting a business in the UAE: choosing an activity and jurisdiction, ownership, office, documents, licence, visas, bank account and tax."
+    },
+    "secondaryCta": { "label": "Estimate your cost", "href": "/uae/cost-calculator/" },
+    "intro": {
+      "title": "Before you begin.",
+      "body": [
+        "Write down three things: what you will sell, who your customers are and where they are. These answers decide most of what follows, including whether a free zone or mainland company fits and which authority can license you.",
+        "Then think about people. How many shareholders, who will manage the company, and how many residence visas you need in the first year. Visas drive office size, and office size drives cost."
+      ]
+    },
+    "steps": {
+      "title": "Ten steps to a working UAE company.",
+      "intro": "The order can vary slightly between authorities.",
+      "items": [
+        ["Define your activities", "Pick activities from the authority's list that match what you will actually do."],
+        ["Choose the jurisdiction", "Free zone, mainland or offshore, and which zone or emirate."],
+        ["Decide the legal form and owners", "Sole owner, several shareholders, or a corporate shareholder."],
+        ["Choose a trade name", "Follow the naming rules: no restricted words, no offensive terms."],
+        ["Select an office", "From a flexi desk to a warehouse, sized to your visa needs."],
+        ["Prepare documents", "Passports, photos, address proof and, for companies, attested corporate documents."],
+        ["Apply and pay", "A licensed partner files your application; you pay the authority's fees."],
+        ["Receive your licence", "With the certificate of incorporation and company documents."],
+        ["Visas and Emirates ID", "Establishment card, entry permits, medicals and biometrics."],
+        ["Bank account and tax", "Open a business account, then register for corporate tax and, if required, VAT."]
+      ]
+    },
+    "points": {
+      "title": "Decisions that are hard to change later.",
+      "items": [
+        ["Jurisdiction", "Moving from a free zone to mainland usually means a new company.", "map-pin"],
+        ["Shareholders", "Adding or removing owners later needs a share transfer and amendments.", "users"],
+        ["Activities", "Some activity changes need new approvals or a different licence type.", "document"]
+      ]
+    },
+    "faq": [
+      ["How long does it take to start a business in the UAE?", "Timelines vary by authority, activity and how quickly documents are ready. Activities needing external approvals take longer. We give you a realistic timeline for your case."],
+      ["Can a foreigner start a business in the UAE?", "Yes. Free zones allow full foreign ownership, and most mainland activities do too."],
+      ["Do I need a UAE bank account to start?", "Some authorities ask for capital confirmation; many do not. A business bank account is needed to operate, and banks review each application individually."]
+    ],
+    "related": ["/uae/company-setup/", "/uae/business-activities/", "/uae/trade-licence/", "/uae/faq/"]
+  },
+  {
+    "path": "/uae/trade-licence/",
+    "nav": "Trade licence guide",
+    "title": "UAE trade licence guide",
+    "summary": "Commercial, professional and industrial licences explained.",
+    "eyebrow": "Trade licence",
+    "lead": "Your trade licence lists who you are and what you are allowed to do. Choosing the right licence type and activities at the start avoids amendments, extra approvals and delays later.",
+    "seo": {
+      "title": "UAE Trade Licence: Types, Activities and Renewal",
+      "description": "UAE trade licences explained: commercial, professional and industrial licences, choosing activities, approvals, renewal and amendments, free zone and mainland."
+    },
+    "intro": {
+      "title": "What a trade licence covers.",
+      "body": [
+        "A UAE trade licence is issued by a free zone authority or an emirate's economic department. It names the company, its legal form, its owners or manager and the activities it may carry out, and it must be renewed every year.",
+        "Banks, landlords, customers and other authorities all ask to see it, so keeping it accurate and current matters as much as getting it in the first place."
+      ]
+    },
+    "points": {
+      "title": "Main licence types.",
+      "items": [
+        ["Commercial licence", "Trading activities: buying, selling, import and export, and general trading.", "cart"],
+        ["Professional licence", "Services based on skills or qualifications: consulting, design, IT and similar.", "briefcase"],
+        ["Industrial licence", "Manufacturing, processing and assembly, usually with land or factory requirements.", "factory"],
+        ["Ecommerce and specialised licences", "Online selling and activities with their own licence categories.", "globe", "/uae/ecommerce-licence/"]
+      ]
+    },
+    "faq": [
+      ["Can I have more than one activity on my licence?", "Usually yes, within limits set by the authority. Activities often need to be in related groups, and some carry extra approvals or fees."],
+      ["What happens if my licence expires?", "Late renewal can lead to fines, blocked visa services and problems with your bank. See our licence renewal service."]
+    ],
+    "related": ["/uae/business-activities/", "/uae/licence-renewal/", "/uae/licence-amendment/", "/uae/ecommerce-licence/"]
+  },
+  {
+    "path": "/uae/ecommerce-licence/",
+    "nav": "Ecommerce licence",
+    "title": "Ecommerce licence in the UAE",
+    "summary": "Sell online from the UAE with the right licence, then the store to go with it.",
+    "eyebrow": "Ecommerce licence",
+    "lead": "Selling online from the UAE needs a licence that covers ecommerce. We help you pick the right authority and activities, then our own team can build the Shopify or WooCommerce store, payments and shipping to go with it.",
+    "seo": {
+      "title": "UAE Ecommerce Licence and Online Store Setup",
+      "description": "Get a UAE ecommerce licence through a free zone or mainland authority, then launch your online store with payments, shipping and VAT-ready invoicing."
+    },
+    "secondaryCta": { "label": "See ecommerce development", "href": "/services/shopify-development-company/" },
+    "intro": {
+      "title": "Licence first, then the store.",
+      "body": [
+        "Free zones and mainland departments both offer ecommerce activities, with different rules for where you can hold stock, whether you can sell to UAE consumers and which payment providers will accept you.",
+        "Because we also build online stores, we look at the full picture: the licence, the payment gateway, delivery partners, VAT registration and the store itself."
+      ]
+    },
+    "points": {
+      "title": "What we help with.",
+      "items": [
+        ["Licence and activities", "The right ecommerce activities for what and where you sell.", "document"],
+        ["Payment gateway", "Applications to card payment providers that accept your licence.", "wallet", "/uae/payment-gateway/"],
+        ["Store build", "Shopify, WooCommerce or custom, built by our own developers.", "cart"],
+        ["Shipping and fulfilment", "Courier and warehouse integrations for UAE and GCC delivery.", "truck"],
+        ["VAT and invoicing", "Registration when you reach the threshold and compliant invoices.", "receipt", "/uae/vat/registration/"],
+        ["Marketing", "SEO and campaigns to bring the first customers in.", "megaphone"]
+      ]
+    },
+    "faq": [
+      ["Can a free zone ecommerce company sell to UAE customers?", "It depends on the zone and how goods are delivered. Some setups need a mainland presence or a distributor for local sales. We check this against your plans."],
+      ["Do I need a warehouse?", "Not always. Many online sellers start with a third-party fulfilment provider."]
+    ],
+    "related": ["/uae/payment-gateway/", "/uae/vat/registration/", "/uae/trade-licence/", "/uae/bank-account/"]
+  },
+  {
+    "path": "/uae/business-activities/",
+    "nav": "Business activities",
+    "title": "Choosing business activities for your UAE licence",
+    "summary": "Match what you do to the authority's activity list, and spot approvals early.",
+    "eyebrow": "Business activities",
+    "lead": "Every UAE licence lists approved activities. Getting them right decides what you can invoice for, which approvals you need and sometimes which authority can license you.",
+    "seo": {
+      "title": "UAE Business Activities: Choosing the Right Ones",
+      "description": "How to choose business activities for a UAE trade licence: activity lists, grouping rules, activities that need external approval, and adding activities later."
+    },
+    "intro": {
+      "title": "Why activity choice matters.",
+      "body": [
+        "Each authority publishes its own activity list. The wording you choose appears on your licence, and banks and customers read it. If an activity is missing, you may not be able to invoice for that work or get the permits it needs.",
+        "Some activities need approval from another government body, for example in healthcare, education, food, financial services or media. We flag these early so they are planned into your timeline."
+      ]
+    },
+    "points": {
+      "title": "How we help.",
+      "items": [
+        ["Activity mapping", "We translate what you actually do into the authority's activity codes.", "document"],
+        ["Approval check", "We identify activities that need external approvals.", "shield"],
+        ["Grouping rules", "We check which activities can sit together on one licence.", "layers"]
+      ]
+    },
+    "faq": [
+      ["Can I add activities later?", "Yes, through a licence amendment, subject to the authority's rules and any new approvals."],
+      ["Does adding activities cost more?", "Some authorities charge per activity or per group. We show this in your quote."]
+    ],
+    "related": ["/uae/trade-licence/", "/uae/licence-amendment/", "/uae/company-setup/"]
+  },
+  {
+    "path": "/uae/faq/",
+    "nav": "UAE setup FAQ",
+    "title": "UAE company setup FAQ",
+    "summary": "Straight answers to the questions founders ask us most.",
+    "eyebrow": "FAQ",
+    "lead": "Answers to the questions we hear most about UAE company setup, visas, banking and tax. If yours is not here, ask us.",
+    "seo": {
+      "title": "UAE Company Setup FAQ",
+      "description": "Answers to common questions on UAE company setup: free zone or mainland, ownership, costs, visas, bank accounts, corporate tax and VAT, and how we work."
+    },
+    "faqTitle": "Company setup, visas, banking and tax.",
+    "faq": [
+      ["What is the difference between a free zone and a mainland company?", "A free zone company is licensed by a free zone authority and mainly trades outside the UAE or with other free zone companies. A mainland company is licensed by an emirate's economic department and can trade anywhere in the UAE."],
+      ["Can foreigners fully own a UAE company?", "Yes, in free zones, and for most mainland activities. A few activities still have ownership conditions."],
+      ["How many visas can my company get?", "It depends on your authority, package and office space. Larger offices usually allow more visas."],
+      ["Do I need to live in the UAE to own a company there?", "No. Owners can live abroad. If you want UAE residence, you can apply for an investor or partner visa through your company."],
+      ["How long does setup take?", "It varies with the authority, activity and how quickly documents are ready. We give you a timeline for your case."],
+      ["Do I need to register for corporate tax?", "UAE companies generally need to register for corporate tax, even if they expect to pay none. We help you register on time."],
+      ["When must I register for VAT?", "Registration is mandatory once taxable supplies and imports exceed AED 375,000 over the past 12 months, or are expected to in the next 30 days. Voluntary registration is possible from AED 187,500."],
+      ["What is the corporate tax rate?", "The standard rate is 9% on taxable income above AED 375,000, and 0% up to that amount. Qualifying free zone persons may pay 0% on qualifying income."],
+      ["Can I open a bank account before arriving in the UAE?", "Practice varies by bank. Many ask to meet a signatory, and most want to see a complete set of company documents."],
+      ["Do you register companies yourselves?", "No. Silver WebBuzz is an advisory and referral service based in India. Registration is carried out by licensed partners and the relevant free zone or government authority."],
+      ["Do you also build websites and software?", "Yes. Our own team builds websites, online stores, apps and the software some free zones and setup firms use."]
+    ],
+    "related": ["/uae/how-to-start-a-business/", "/uae/company-setup/", "/uae/visas/", "/uae/tax-accounting/"]
+  }
+]

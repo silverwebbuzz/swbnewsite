@@ -1,0 +1,312 @@
+[
+  {
+    "path": "/uae/tax-accounting/",
+    "nav": "Tax and accounting",
+    "title": "UAE tax and accounting services",
+    "heading": "Corporate tax, VAT and accounting for UAE companies.",
+    "summary": "Registrations, returns and monthly books, coordinated with licensed tax agents and auditors.",
+    "eyebrow": "Tax and accounting",
+    "lead": "UAE companies now deal with corporate tax, VAT, e-invoicing and record-keeping rules. We keep your books, prepare your registrations and returns, and work with licensed tax agents and auditors where the law requires them.",
+    "seo": {
+      "title": "UAE Tax and Accounting: Corporate Tax, VAT and Bookkeeping",
+      "description": "UAE corporate tax and VAT registration and returns, bookkeeping, payroll, e-invoicing readiness and audit support for free zone and mainland companies."
+    },
+    "secondaryCta": { "label": "See the compliance calendar", "href": "/uae/compliance-calendar/" },
+    "intro": {
+      "title": "The main obligations at a glance.",
+      "body": [
+        "Corporate tax applies to most UAE companies at 0% on taxable income up to AED 375,000 and 9% above it, with a 0% rate on qualifying income for qualifying free zone persons. Companies generally must register, even if they expect to pay nothing.",
+        "VAT is charged at 5%. Registration is mandatory once taxable supplies exceed AED 375,000 in 12 months and voluntary from AED 187,500. E-invoicing becomes mandatory in phases from 2027.",
+        "Figures checked on 10 December 2026. Tax rules change; we confirm the current position for your company."
+      ]
+    },
+    "points": {
+      "title": "Our tax and accounting services.",
+      "columns": 3,
+      "items": [
+        ["Corporate tax registration", "Get your tax number on time.", "receipt", "/uae/corporate-tax/registration/"],
+        ["Corporate tax returns", "Annual return, prepared and filed.", "document", "/uae/corporate-tax/return-filing/"],
+        ["Free zone tax status", "Qualifying free zone person guidance.", "building", "/uae/corporate-tax/free-zone/"],
+        ["VAT registration", "When and how to register.", "receipt", "/uae/vat/registration/"],
+        ["VAT returns", "Quarterly or monthly returns.", "document", "/uae/vat/return-filing/"],
+        ["E-invoicing readiness", "Systems ready for the new rules.", "workflow", "/uae/e-invoicing/"],
+        ["Bookkeeping", "Monthly books and reports.", "chart", "/uae/accounting/"],
+        ["Payroll and WPS", "Salaries paid the compliant way.", "users", "/uae/payroll-wps/"],
+        ["Audit support", "Ready for your licensed auditor.", "shield", "/uae/audit-support/"]
+      ],
+      "note": "Where UAE law requires a registered tax agent or licensed auditor, the work is carried out by one of our licensed partners."
+    },
+    "related": ["/uae/compliance-calendar/", "/uae/cfo-services/", "/uae/transfer-pricing/", "/uae/tax-residency-certificate/"]
+  },
+  {
+    "path": "/uae/corporate-tax/registration/",
+    "nav": "Corporate tax registration",
+    "title": "UAE corporate tax registration",
+    "summary": "Get your corporate tax number on time and avoid late penalties.",
+    "eyebrow": "Corporate tax",
+    "parent": "/uae/tax-accounting/",
+    "lead": "Most UAE companies must register for corporate tax with the Federal Tax Authority through EmaraTax, including free zone companies and those expecting to pay no tax. We prepare and submit your registration and track the deadline for you.",
+    "seo": {
+      "title": "UAE Corporate Tax Registration",
+      "description": "Register your UAE company for corporate tax on EmaraTax: who must register, deadlines, documents, late registration penalties and how we help."
+    },
+    "intro": {
+      "title": "Who must register.",
+      "body": [
+        "UAE companies, including free zone companies, generally must register for corporate tax. Some individuals running a business and some foreign companies with a UAE presence must register too.",
+        "The FTA sets registration deadlines, for new companies typically linked to when the licence was issued. Missing the deadline carries an administrative penalty, so we register you early."
+      ]
+    },
+    "checklist": {
+      "title": "What we need from you.",
+      "items": [
+        "Trade licence and memorandum of association",
+        "Passport and Emirates ID of the authorised signatory",
+        "Contact details and address",
+        "Financial year end",
+        "Details of shareholders and any group companies"
+      ]
+    },
+    "faq": [
+      ["My company has no income. Do I still need to register?", "Usually yes. Registration is required for most companies regardless of income. Your return may show no tax due."],
+      ["What is Small Business Relief?", "Resident businesses with revenue of AED 3 million or less in the current and all previous tax periods can elect to be treated as having no taxable income. It has been extended to tax periods ending on or before 31 December 2029. It must be elected in the return, and some businesses cannot use it."]
+    ],
+    "related": ["/uae/corporate-tax/return-filing/", "/uae/corporate-tax/free-zone/", "/uae/vat/registration/"]
+  },
+  {
+    "path": "/uae/corporate-tax/return-filing/",
+    "nav": "Corporate tax return filing",
+    "title": "UAE corporate tax return filing",
+    "summary": "Your annual return, prepared from clean books and filed on time.",
+    "eyebrow": "Corporate tax",
+    "parent": "/uae/tax-accounting/",
+    "lead": "Corporate tax returns are filed once a year, within nine months of the end of your tax period. We prepare the return from your accounts, apply the reliefs you qualify for and file it through EmaraTax with a registered tax agent where needed.",
+    "seo": {
+      "title": "UAE Corporate Tax Return Filing",
+      "description": "Prepare and file your UAE corporate tax return: financial statements, adjustments, Small Business Relief, free zone rules, deadlines and payment."
+    },
+    "steps": {
+      "title": "From books to filed return.",
+      "items": [
+        ["Close the books", "Year-end accounts prepared in line with accounting standards."],
+        ["Tax adjustments", "Non-deductible expenses, exempt income and reliefs applied."],
+        ["Elections", "Small Business Relief or other elections where you qualify."],
+        ["Review and approve", "You review the return and our working papers."],
+        ["File and pay", "Return filed and any tax paid by the deadline."]
+      ]
+    },
+    "faq": [
+      ["When is the corporate tax return due?", "Within nine months of the end of your tax period. For a calendar-year company, that is 30 September of the following year."],
+      ["Do I need audited accounts?", "Some companies must have audited financial statements, including qualifying free zone persons and companies above a revenue threshold. We tell you if this applies."]
+    ],
+    "related": ["/uae/accounting/", "/uae/audit-support/", "/uae/transfer-pricing/"]
+  },
+  {
+    "path": "/uae/corporate-tax/free-zone/",
+    "nav": "Free zone tax status",
+    "title": "Corporate tax for free zone companies",
+    "summary": "Qualifying free zone person status and the 0% rate, explained.",
+    "eyebrow": "Free zone tax",
+    "parent": "/uae/tax-accounting/",
+    "lead": "Free zone companies can benefit from a 0% corporate tax rate on qualifying income if they meet the conditions to be a qualifying free zone person. We explain the conditions and help you stay within them, with licensed tax agents where needed.",
+    "seo": {
+      "title": "UAE Free Zone Corporate Tax: Qualifying Free Zone Person",
+      "description": "How UAE corporate tax applies to free zone companies: qualifying free zone person conditions, qualifying income, de minimis rules, substance and audits."
+    },
+    "intro": {
+      "title": "The conditions in brief.",
+      "body": [
+        "To be a qualifying free zone person, a company must have adequate substance in the free zone, earn qualifying income, not elect to be taxed at the standard rate, meet transfer pricing rules and keep audited financial statements, among other conditions.",
+        "Income that does not qualify, above a de minimis limit, can cost the company its status for several years. Planning your contracts and customers around the rules matters."
+      ]
+    },
+    "points": {
+      "title": "Where we help.",
+      "items": [
+        ["Status review", "Do your activities and income qualify?", "shield"],
+        ["Income mapping", "Which revenue is qualifying and which is not.", "chart"],
+        ["Substance", "People, premises and decisions in the free zone.", "building"],
+        ["Audit and filing", "Audited accounts and the annual return.", "document"]
+      ]
+    },
+    "related": ["/uae/corporate-tax/return-filing/", "/uae/audit-support/", "/uae/free-zone/"]
+  },
+  {
+    "path": "/uae/tax-residency-certificate/",
+    "nav": "Tax residency certificate",
+    "title": "UAE tax residency certificate",
+    "summary": "Prove your UAE tax residence to claim treaty benefits abroad.",
+    "eyebrow": "Tax residency",
+    "parent": "/uae/tax-accounting/",
+    "lead": "A UAE tax residency certificate shows other countries that you or your company are resident in the UAE for tax, so you can use the UAE's tax treaties. We prepare and submit the application through EmaraTax.",
+    "seo": {
+      "title": "UAE Tax Residency Certificate",
+      "description": "Apply for a UAE tax residency certificate for a company or individual: eligibility, documents and how it helps with double tax treaties."
+    },
+    "checklist": {
+      "title": "Typically requested.",
+      "items": [
+        "Trade licence or residence visa and Emirates ID",
+        "Proof of address in the UAE",
+        "Audited financial statements or bank statements",
+        "Evidence of time spent in the UAE, for individuals"
+      ]
+    },
+    "related": ["/uae/tax-accounting/", "/uae/corporate-tax/registration/", "/uae/holding-company/"]
+  },
+  {
+    "path": "/uae/transfer-pricing/",
+    "nav": "Transfer pricing",
+    "title": "Transfer pricing for UAE companies",
+    "summary": "Related-party pricing and documentation that stand up to review.",
+    "eyebrow": "Transfer pricing",
+    "parent": "/uae/tax-accounting/",
+    "lead": "UAE corporate tax requires transactions with related parties and connected persons to be priced at arm's length. We help you identify these transactions, prepare the disclosures and coordinate documentation with licensed tax advisers.",
+    "seo": {
+      "title": "UAE Transfer Pricing Documentation and Disclosure",
+      "description": "UAE transfer pricing: arm's length principle, related parties and connected persons, disclosure form, master file and local file, and how we help."
+    },
+    "intro": {
+      "title": "What the rules cover.",
+      "body": [
+        "Sales, services, loans, royalties and cost sharing between group companies, and payments to owners and their relatives, are within scope. Prices must match what independent parties would agree.",
+        "Many companies must file a transfer pricing disclosure with their return. Larger groups must also keep a master file and local file."
+      ]
+    },
+    "related": ["/uae/corporate-tax/return-filing/", "/uae/holding-company/", "/uae/cfo-services/"]
+  },
+  {
+    "path": "/uae/vat/registration/",
+    "nav": "VAT registration",
+    "title": "UAE VAT registration",
+    "summary": "When you must register for VAT, and how.",
+    "eyebrow": "VAT",
+    "parent": "/uae/tax-accounting/",
+    "lead": "UAE businesses must register for VAT once their taxable supplies and imports pass AED 375,000 over 12 months, and can register voluntarily from AED 187,500. We check your position and submit your registration through EmaraTax.",
+    "seo": {
+      "title": "UAE VAT Registration: Thresholds and Process",
+      "description": "UAE VAT registration explained: the AED 375,000 mandatory and AED 187,500 voluntary thresholds, documents, timelines and how we register you."
+    },
+    "intro": {
+      "title": "Do you need to register?",
+      "body": [
+        "Registration is mandatory if your taxable supplies and imports exceeded AED 375,000 in the past 12 months, or will exceed it in the next 30 days. You must apply within 30 days of crossing the threshold.",
+        "Voluntary registration is possible if supplies or expenses exceed AED 187,500. It lets you recover VAT on your costs, but brings filing obligations.",
+        "Thresholds checked on 10 December 2026."
+      ]
+    },
+    "checklist": {
+      "title": "What we need from you.",
+      "items": [
+        "Trade licence and memorandum of association",
+        "Passport and Emirates ID of the authorised signatory",
+        "Turnover for the last 12 months and a forecast",
+        "Bank account details",
+        "Customs registration, if you import or export"
+      ]
+    },
+    "related": ["/uae/vat/return-filing/", "/uae/e-invoicing/", "/uae/accounting/"]
+  },
+  {
+    "path": "/uae/vat/return-filing/",
+    "nav": "VAT return filing",
+    "title": "UAE VAT return filing",
+    "summary": "Quarterly or monthly VAT returns, prepared and filed on time.",
+    "eyebrow": "VAT",
+    "parent": "/uae/tax-accounting/",
+    "lead": "VAT returns are due within 28 days of the end of each tax period, usually quarterly. We prepare them from your books, reconcile input and output VAT and file through EmaraTax.",
+    "seo": {
+      "title": "UAE VAT Return Filing",
+      "description": "Prepare and file UAE VAT returns: tax periods, the 28-day deadline, input tax recovery, reverse charge, corrections and penalties."
+    },
+    "points": {
+      "title": "What is included.",
+      "items": [
+        ["Reconciliation", "Sales, purchases and VAT accounts agreed to your books.", "chart"],
+        ["Input tax review", "Recoverable and blocked input VAT checked.", "receipt"],
+        ["Reverse charge", "Imports and foreign services reported correctly.", "globe"],
+        ["Filing and payment", "Return filed and VAT paid by the deadline.", "document"]
+      ]
+    },
+    "related": ["/uae/vat/refunds/", "/uae/accounting/", "/uae/e-invoicing/"]
+  },
+  {
+    "path": "/uae/vat/refunds/",
+    "nav": "VAT refunds",
+    "title": "UAE VAT refunds",
+    "summary": "Claim back excess input VAT.",
+    "eyebrow": "VAT",
+    "parent": "/uae/tax-accounting/",
+    "lead": "If your input VAT is higher than your output VAT, you can carry the excess forward or apply for a refund. We prepare the refund application and the supporting records the FTA asks for.",
+    "seo": {
+      "title": "UAE VAT Refund Applications",
+      "description": "Claim a UAE VAT refund for excess input tax: when to apply, supporting documents, FTA review and time limits."
+    },
+    "intro": {
+      "title": "Before you apply.",
+      "body": [
+        "The FTA reviews refund applications and often asks for invoices, contracts and proof of payment. Clean records make the review faster.",
+        "Refunds are subject to time limits, so old credits should not be left unclaimed. We check what you can still claim."
+      ]
+    },
+    "related": ["/uae/vat/return-filing/", "/uae/accounting/"]
+  },
+  {
+    "path": "/uae/vat/deregistration/",
+    "nav": "VAT deregistration",
+    "title": "UAE VAT deregistration",
+    "summary": "Close your VAT number correctly when you stop trading or fall below the threshold.",
+    "eyebrow": "VAT",
+    "parent": "/uae/tax-accounting/",
+    "lead": "You must apply to deregister for VAT if you stop making taxable supplies, and you may apply if your turnover falls below the voluntary threshold. Late applications carry penalties. We prepare the application and final return.",
+    "seo": {
+      "title": "UAE VAT Deregistration",
+      "description": "Deregister for UAE VAT: when it is mandatory or optional, deadlines, final return and penalties, and closing your VAT number correctly."
+    },
+    "steps": {
+      "title": "Deregistration, step by step.",
+      "items": [
+        ["Check eligibility", "Mandatory or voluntary deregistration."],
+        ["Apply in time", "Application filed through EmaraTax within the deadline."],
+        ["Final return", "Final VAT return filed and any VAT paid."],
+        ["Approval", "The FTA confirms deregistration."]
+      ]
+    },
+    "related": ["/uae/licence-cancellation/", "/uae/vat/return-filing/"]
+  },
+  {
+    "path": "/uae/e-invoicing/",
+    "nav": "E-invoicing readiness",
+    "title": "UAE e-invoicing readiness",
+    "summary": "Prepare your systems and processes for mandatory e-invoicing.",
+    "eyebrow": "E-invoicing",
+    "parent": "/uae/tax-accounting/",
+    "lead": "The UAE is introducing mandatory e-invoicing for business-to-business and business-to-government transactions, starting with large businesses. Invoices will be exchanged in a structured format through accredited service providers. We help you get your systems and processes ready.",
+    "seo": {
+      "title": "UAE E-Invoicing: Timeline and Readiness",
+      "description": "UAE e-invoicing timeline and requirements: phases from 2027, accredited service providers, data fields, and getting your accounting systems ready."
+    },
+    "intro": {
+      "title": "The published timeline.",
+      "body": [
+        "As published by the Ministry of Finance and checked on 10 December 2026:",
+        [
+          "Businesses with revenue of AED 50 million or more: appoint an accredited service provider by 30 October 2026, with e-invoicing mandatory from 1 January 2027.",
+          "Businesses with revenue below AED 50 million: appoint a provider by 31 March 2027, with e-invoicing mandatory from 1 July 2027.",
+          "Government entities: mandatory from 1 October 2027."
+        ],
+        "Dates can be amended by ministerial decision. We check the latest position with you before planning."
+      ]
+    },
+    "points": {
+      "title": "How we help you get ready.",
+      "items": [
+        ["Gap review", "Your current invoicing against the required data fields.", "document"],
+        ["System changes", "Accounting and ERP settings, or custom integrations by our developers.", "code"],
+        ["Provider selection", "Shortlisting accredited service providers for your volume.", "workflow"],
+        ["Testing and training", "Testing invoice flows and training your team.", "users"]
+      ]
+    },
+    "related": ["/uae/accounting-software/", "/uae/vat/return-filing/", "/uae/free-zone-software/"]
+  }
+]

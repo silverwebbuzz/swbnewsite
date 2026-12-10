@@ -12,6 +12,7 @@ use App\Models\Page;
 use App\Models\Post;
 use App\Models\Question;
 use App\Models\Tag;
+use App\Support\ContentChecksum;
 use App\Support\Paths;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Carbon;
@@ -448,30 +449,7 @@ class LegacyContentImporter
      */
     private function checksum(array $attributes): string
     {
-        return md5((string) json_encode(self::canonical($attributes)));
-    }
-
-    /**
-     * Enums as values and object keys sorted at every level: MySQL JSON columns re-order keys,
-     * so the checksum must not depend on key order.
-     */
-    private static function canonical(mixed $value): mixed
-    {
-        if ($value instanceof \BackedEnum) {
-            return $value->value;
-        }
-
-        if (! is_array($value)) {
-            return $value;
-        }
-
-        $value = array_map(fn (mixed $item): mixed => self::canonical($item), $value);
-
-        if (! array_is_list($value)) {
-            ksort($value);
-        }
-
-        return $value;
+        return ContentChecksum::make($attributes);
     }
 
     /**

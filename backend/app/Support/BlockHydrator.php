@@ -49,7 +49,8 @@ class BlockHydrator
         $data = match ($block['type'] ?? null) {
             'contactForm' => $this->withFormFields($data),
             'testimonials' => $this->withTestimonials($data),
-            'pricingCards' => [...$data, 'publishedOn' => ($data['publishedOn'] ?? null) ?: Setting::read('pricesPublishedOn')],
+            'pricingCards' => $this->withPriceDate($data, array_filter(array_column($data['plans'] ?? [], 'price'), fn (mixed $price): bool => filled($price)) !== []),
+            'calculator' => $this->withPriceDate($data, array_filter(array_column($data['lines'] ?? [], 'amount'), fn (mixed $amount): bool => is_numeric($amount)) !== []),
             'richText' => [...$data, 'html' => Str::sanitizeHtml((string) ($data['html'] ?? ''))],
             'contentList' => $this->withContentList($data),
             default => $data,
@@ -85,6 +86,20 @@ class BlockHydrator
         }
 
         return $data;
+    }
+
+    /**
+     * Prices are only shown with their "as published on" date: the block's own date, else the
+     * site-wide one from Settings. Blocks with no prices get no date.
+     *
+     * @param  array<string, mixed>  $data
+     * @return array<string, mixed>
+     */
+    private function withPriceDate(array $data, bool $hasPrices): array
+    {
+        $date = $hasPrices ? (($data['publishedOn'] ?? null) ?: Setting::read('pricesPublishedOn')) : null;
+
+        return [...array_diff_key($data, ['publishedOn' => true]), ...($date ? ['publishedOn' => $date] : [])];
     }
 
     /**

@@ -54,8 +54,9 @@ Browser form   ──► GET /api/v1/altcha, POST /api/v1/forms/{key}
 docker compose up -d                                   # site, admin, queue, scheduler, mail
 docker compose exec php php artisan migrate --seed     # tables + roles + Phase 2 content (never overwrites edits)
 docker compose exec php php artisan cms:import-legacy  # Phase 4 import from the old-site crawl (docs/content-import.md)
+docker compose exec php php artisan cms:uae-pages      # Phase 5 UAE pages from data/uae/*.json (docs/uae-pages.md)
 docker compose exec php php artisan cms:mail-test you@example.com  # check outgoing email (SMTP) on a server
-docker compose exec php php artisan test               # 47 tests
+docker compose exec php php artisan test               # 50 tests
 node scripts/cms/build-gone-map.mjs                    # rebuild the 410 list after editing docs/content-plan.csv
 ```
 If the PHP container is recreated (`docker compose up -d php`), restart nginx too (`docker compose restart nginx`). Otherwise nginx keeps the old container address and answers 502.

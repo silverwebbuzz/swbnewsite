@@ -1,0 +1,249 @@
+[
+  {
+    "path": "/uae/pro-services/",
+    "nav": "PRO services",
+    "title": "PRO services in the UAE",
+    "summary": "Government paperwork for your company, handled and tracked.",
+    "eyebrow": "PRO services",
+    "lead": "Licences, visas, labour cards, attestations and approvals all involve government paperwork. We coordinate it through licensed PRO partners and keep you updated, so you can focus on running the business.",
+    "seo": {
+      "title": "PRO Services in the UAE for Companies",
+      "description": "UAE PRO services for free zone and mainland companies: licence renewals, visas, labour and immigration paperwork, attestation and approvals, tracked for you."
+    },
+    "intro": {
+      "title": "What PRO means.",
+      "body": [
+        "PRO stands for public relations officer: the person who takes a company's paperwork to government departments. Many companies outsource it rather than employ a full-time PRO.",
+        "We coordinate the work through licensed PRO partners, keep a calendar of your renewal dates and tell you in advance what is coming up."
+      ]
+    },
+    "points": {
+      "title": "What we coordinate.",
+      "columns": 3,
+      "items": [
+        ["Licence renewals and amendments", "Yearly renewals and changes to activities, name or partners.", "refresh", "/uae/licence-renewal/"],
+        ["Immigration paperwork", "Establishment cards, visas, renewals and cancellations.", "id-card", "/uae/visas/"],
+        ["Labour paperwork", "Work permits, contracts and labour cards.", "users", "/uae/visas/employment/"],
+        ["Attestation", "Educational, personal and corporate documents.", "document", "/uae/document-attestation/"],
+        ["Translation", "Legal translation into Arabic for filings.", "globe", "/uae/legal-translation/"],
+        ["Approvals", "External approvals for regulated activities.", "shield"]
+      ]
+    },
+    "related": ["/uae/compliance-calendar/", "/uae/visas/renewal/", "/uae/licence-renewal/"]
+  },
+  {
+    "path": "/uae/document-attestation/",
+    "nav": "Document attestation",
+    "title": "Document attestation for the UAE",
+    "summary": "Degrees, certificates and corporate documents, attested for UAE use.",
+    "eyebrow": "Attestation",
+    "lead": "Documents issued outside the UAE usually need attestation before UAE authorities accept them. We explain the chain for your country and coordinate it with authorised attestation providers.",
+    "seo": {
+      "title": "Document Attestation for the UAE",
+      "description": "Attest degrees, marriage and birth certificates and corporate documents for UAE visas and company setup: the attestation chain, Apostille and how we help."
+    },
+    "intro": {
+      "title": "How attestation works.",
+      "body": [
+        "Attestation confirms that a document is genuine. For documents from many countries, the chain runs through the issuing authority, the home country's foreign ministry, the UAE embassy or consulate there, and the UAE Ministry of Foreign Affairs.",
+        "The exact chain depends on the country and the type of document. We confirm it before you start, so nothing has to be repeated."
+      ]
+    },
+    "points": {
+      "title": "Documents we often help with.",
+      "items": [
+        ["Educational", "Degrees and transcripts, for employment and golden visas.", "graduation"],
+        ["Personal", "Marriage and birth certificates, for family visas.", "heart"],
+        ["Corporate", "Certificates of incorporation, board resolutions and powers of attorney.", "building"],
+        ["Commercial", "Invoices and certificates of origin.", "receipt"]
+      ]
+    },
+    "related": ["/uae/legal-translation/", "/uae/visas/family/", "/uae/branch-office/"]
+  },
+  {
+    "path": "/uae/legal-translation/",
+    "nav": "Legal translation",
+    "title": "Legal translation for UAE filings",
+    "summary": "Translation into Arabic by legal translators, for authorities and courts.",
+    "eyebrow": "Legal translation",
+    "lead": "Many UAE authorities need documents in Arabic, translated by a legal translator licensed in the UAE. We coordinate translation with licensed translators and check it fits the filing it is for.",
+    "seo": {
+      "title": "Legal Translation for UAE Company and Visa Filings",
+      "description": "Legal translation into Arabic for UAE company setup, visas, courts and notary filings, coordinated with licensed legal translators."
+    },
+    "intro": {
+      "title": "When you need it.",
+      "body": [
+        "Mainland memoranda of association, powers of attorney, foreign corporate documents and personal certificates often need certified Arabic translation. Free zones may accept English for many filings, but not all.",
+        "We tell you which documents need translation for your filing and coordinate it with licensed legal translators."
+      ]
+    },
+    "related": ["/uae/document-attestation/", "/uae/moa-amendment/", "/uae/branch-office/"]
+  },
+  {
+    "path": "/uae/moa-amendment/",
+    "nav": "MoA amendments",
+    "title": "Memorandum of association amendments",
+    "summary": "Change activities, capital, managers, name or shareholders.",
+    "eyebrow": "MoA amendments",
+    "lead": "Your memorandum of association sets out who owns and runs your company. Changes to shareholders, managers, capital, name or activities usually need an amendment. We prepare and coordinate it through licensed partners.",
+    "seo": {
+      "title": "MoA Amendment for UAE Companies",
+      "description": "Amend your UAE company's memorandum of association: shareholders, managers, capital, name or activities, with notarisation and licence updates."
+    },
+    "points": {
+      "title": "Common amendments.",
+      "items": [
+        ["Shareholders", "Adding, removing or changing shareholdings.", "users", "/uae/share-transfer/"],
+        ["Managers", "Appointing or removing a manager.", "briefcase"],
+        ["Capital", "Increasing or reducing share capital.", "wallet"],
+        ["Name and activities", "New trade name or activity changes.", "document", "/uae/licence-amendment/"]
+      ]
+    },
+    "steps": {
+      "title": "How an amendment works.",
+      "items": [
+        ["Resolution", "Shareholders approve the change."],
+        ["Draft amendment", "The amended MoA or addendum is prepared."],
+        ["Signing and notarisation", "Signed before a notary where the authority requires it."],
+        ["Authority approval", "The licensing authority records the change."],
+        ["Update records", "Licence, UBO register, bank and tax records are updated."]
+      ]
+    },
+    "related": ["/uae/share-transfer/", "/uae/licence-amendment/", "/uae/ubo-filing/"]
+  },
+  {
+    "path": "/uae/share-transfer/",
+    "nav": "Share transfer",
+    "title": "Share transfer for UAE companies",
+    "summary": "Ownership changes, new partners and buy-outs.",
+    "eyebrow": "Share transfer",
+    "lead": "Bringing in a partner, buying one out or restructuring ownership needs a share transfer approved by your licensing authority. We prepare the documents and coordinate the process through licensed partners.",
+    "seo": {
+      "title": "Share Transfer for UAE Companies",
+      "description": "Transfer shares in a UAE free zone or mainland company: new partners, buy-outs, group restructuring, documents, notarisation and record updates."
+    },
+    "intro": {
+      "title": "What changes with a share transfer.",
+      "body": [
+        "A share transfer changes the memorandum of association and, often, the licence. Visas linked to the outgoing shareholder may need cancelling, and the new shareholder may apply for one.",
+        "After the transfer, update your UBO register, bank mandate and tax registration details."
+      ]
+    },
+    "related": ["/uae/moa-amendment/", "/uae/ubo-filing/", "/uae/visas/investor/"]
+  },
+  {
+    "path": "/uae/trademark-registration/",
+    "nav": "Trademark registration",
+    "title": "Trademark registration in the UAE",
+    "summary": "Protect your brand name and logo in the UAE.",
+    "eyebrow": "Trademarks",
+    "lead": "A registered UAE trademark gives you the right to stop others using your brand in the UAE. We help you check availability and coordinate the filing with licensed trademark agents.",
+    "seo": {
+      "title": "UAE Trademark Registration",
+      "description": "Register your brand name or logo as a UAE trademark: availability search, classes, filing with the Ministry of Economy, publication and protection."
+    },
+    "steps": {
+      "title": "How UAE trademark registration works.",
+      "items": [
+        ["Search", "Check that your mark is available in the right classes."],
+        ["Application", "File with the Ministry of Economy for each class."],
+        ["Examination", "The ministry reviews the application."],
+        ["Publication", "The accepted mark is published for opposition."],
+        ["Registration", "The mark is registered and protected for an initial term, then renewable."]
+      ]
+    },
+    "faq": [
+      ["Does my trade name protect my brand?", "Not fully. A trade name on your licence is different from a registered trademark. Registering the trademark gives broader protection."]
+    ],
+    "related": ["/uae/company-setup/", "/uae/ecommerce-licence/"]
+  },
+  {
+    "path": "/uae/licence-renewal/",
+    "nav": "Licence renewal",
+    "title": "UAE trade licence renewal",
+    "summary": "Renew your licence every year without lapses.",
+    "eyebrow": "Licence renewal",
+    "lead": "Your trade licence must be renewed every year. Late renewal can bring fines and block visa services and banking. We track your date and coordinate the renewal through licensed partners.",
+    "seo": {
+      "title": "UAE Trade Licence Renewal",
+      "description": "Renew your UAE trade licence on time: what renewal involves, tenancy and approvals, avoiding fines, and how we track and coordinate it for you."
+    },
+    "points": {
+      "title": "What renewal involves.",
+      "items": [
+        ["Tenancy or office", "A valid lease or office agreement is usually needed.", "office"],
+        ["Approvals", "Any external approvals must still be valid.", "shield"],
+        ["Fees", "Authority renewal fees for the coming year.", "wallet"],
+        ["Linked records", "Establishment card and visas renewed when due.", "id-card"]
+      ]
+    },
+    "related": ["/uae/licence-amendment/", "/uae/compliance-calendar/", "/uae/pro-services/"]
+  },
+  {
+    "path": "/uae/licence-amendment/",
+    "nav": "Licence amendment",
+    "title": "UAE trade licence amendment",
+    "summary": "Add or change activities, name, address or partners.",
+    "eyebrow": "Licence amendment",
+    "lead": "When your business changes, your licence must too: new activities, a new trade name, a new address or new partners. We coordinate the amendment and the records that follow.",
+    "seo": {
+      "title": "UAE Trade Licence Amendment",
+      "description": "Amend your UAE trade licence: add or remove activities, change trade name, address, manager or partners, and update linked records."
+    },
+    "points": {
+      "title": "Common changes.",
+      "items": [
+        ["Activities", "Adding or removing activities.", "document", "/uae/business-activities/"],
+        ["Trade name", "Changing the company name.", "spark"],
+        ["Address", "Moving office within the jurisdiction.", "map-pin"],
+        ["Partners and managers", "Changes in ownership or management.", "users", "/uae/share-transfer/"]
+      ]
+    },
+    "related": ["/uae/moa-amendment/", "/uae/business-activities/", "/uae/licence-renewal/"]
+  },
+  {
+    "path": "/uae/licence-cancellation/",
+    "nav": "Licence cancellation",
+    "title": "UAE trade licence cancellation",
+    "summary": "Close a licence properly, without leaving obligations behind.",
+    "eyebrow": "Licence cancellation",
+    "lead": "Closing a company is more than stopping the licence renewal. Visas, tax registrations and bank accounts must be closed in the right order. We coordinate the steps through licensed partners.",
+    "seo": {
+      "title": "UAE Trade Licence Cancellation",
+      "description": "Cancel a UAE trade licence correctly: visas, establishment card, VAT and corporate tax deregistration, bank account and clearance certificates."
+    },
+    "steps": {
+      "title": "Closing in the right order.",
+      "items": [
+        ["Decide and resolve", "Shareholders resolve to close the company."],
+        ["Cancel visas", "Employee and investor visas, then the establishment card."],
+        ["Tax deregistration", "VAT and corporate tax deregistration with final returns."],
+        ["Clearances", "Clearance letters from relevant departments."],
+        ["Cancel the licence", "The authority cancels the licence and registration."],
+        ["Close the bank account", "Once all payments are settled."]
+      ]
+    },
+    "related": ["/uae/company-liquidation/", "/uae/vat/deregistration/", "/uae/visas/renewal/"]
+  },
+  {
+    "path": "/uae/company-liquidation/",
+    "nav": "Company liquidation",
+    "title": "Company liquidation in the UAE",
+    "summary": "Wind up a UAE company formally and deregister it.",
+    "eyebrow": "Liquidation",
+    "lead": "Liquidation formally winds up a company: a liquidator is appointed, creditors are notified and paid, and the company is removed from the register. We explain the process and coordinate with licensed liquidators.",
+    "seo": {
+      "title": "Company Liquidation in the UAE",
+      "description": "Voluntary liquidation of a UAE company: appointing a liquidator, creditor notice, final accounts, tax deregistration and removing the company from the register."
+    },
+    "intro": {
+      "title": "Liquidation or simple cancellation?",
+      "body": [
+        "Some authorities allow a simpler deregistration for companies with no debts or activity. Others, and most mainland companies, need a formal liquidation with a licensed liquidator, a public notice to creditors and final liquidation accounts.",
+        "We tell you which route applies and plan the visa, tax and bank closures around it."
+      ]
+    },
+    "related": ["/uae/licence-cancellation/", "/uae/vat/deregistration/", "/uae/audit-support/"]
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "path": "/uae/free-zones/",
+    "nav": "Compare UAE free zones",
+    "title": "Compare UAE free zones",
+    "heading": "UAE free zones compared, for your activity and budget.",
+    "summary": "A practical comparison of the free zones founders ask us about most.",
+    "eyebrow": "Free zones",
+    "parent": "/uae/free-zone/",
+    "lead": "There are dozens of free zones across the seven emirates, each with its own activities, packages, office rules and reputation. Here is how the most-asked-about ones differ, and how we help you choose.",
+    "seo": {
+      "title": "Compare UAE Free Zones: DMCC, IFZA, Meydan, RAKEZ and More",
+      "description": "Compare UAE free zones by emirate, focus, office options and typical clients: DMCC, IFZA, Meydan, RAKEZ, SPC, Shams, Ajman, DAFZA, JAFZA, DIFC and ADGM."
+    },
+    "intro": {
+      "title": "How to compare free zones.",
+      "body": [
+        "Start with activities: a zone that does not license what you do is not an option, however good its price. Then look at visas and office, because they drive cost. Finally consider location, reputation and any industry clusters that matter to your clients or bank.",
+        "Published package prices change often, so we compare them in a written plan on the date you ask, not on this page."
+      ]
+    },
+    "table": {
+      "title": "The most-asked-about free zones.",
+      "intro": "A general guide to focus and fit. Always confirm activities and current packages before choosing.",
+      "columns": ["Emirate", "Often chosen by"],
+      "rows": [
+        ["DMCC", "Dubai", "Commodity traders, consultancies and established international firms"],
+        ["IFZA", "Dubai", "Consultants, service businesses and small trading companies"],
+        ["Meydan Free Zone", "Dubai", "Startups, consultants and online businesses"],
+        ["DAFZA", "Dubai", "Aviation, logistics and companies needing airport access"],
+        ["JAFZA", "Dubai", "Logistics, manufacturing and import-export with port access"],
+        ["DIFC", "Dubai", "Financial services, holding companies and professional firms"],
+        ["ADGM", "Abu Dhabi", "Financial services, funds, SPVs and holding structures"],
+        ["RAKEZ", "Ras Al Khaimah", "Industrial, trading and service companies watching costs"],
+        ["SPC Free Zone", "Sharjah", "Media, publishing, consulting and general businesses"],
+        ["Shams", "Sharjah", "Creative, media and freelance businesses"],
+        ["Ajman Free Zone", "Ajman", "Small trading, industrial and service companies"]
+      ],
+      "note": "Silver WebBuzz is not an authorised partner of any free zone. Names are listed for information."
+    },
+    "points": {
+      "title": "Read our free zone guides.",
+      "columns": 3,
+      "items": [
+        ["DMCC", "Dubai's commodities and business hub in Jumeirah Lakes Towers.", "building", "/uae/free-zones/dmcc/"],
+        ["IFZA", "A popular choice for service businesses in Dubai.", "building", "/uae/free-zones/ifza/"],
+        ["Meydan Free Zone", "A Dubai option often chosen by startups and online businesses.", "building", "/uae/free-zones/meydan/"],
+        ["RAKEZ", "Ras Al Khaimah's economic zone for trade and industry.", "factory", "/uae/free-zones/rakez/"],
+        ["SPC Free Zone", "Sharjah Publishing City, for media and general business.", "building", "/uae/free-zones/spc/"],
+        ["Shams", "Sharjah Media City, for creative and media companies.", "palette", "/uae/free-zones/shams/"],
+        ["Ajman Free Zone", "A cost-conscious option in Ajman.", "building", "/uae/free-zones/ajman/"],
+        ["DAFZA and JAFZA", "Dubai's airport and port free zones.", "plane", "/uae/free-zones/dafza-jafza/"],
+        ["DIFC and ADGM", "The UAE's financial free zones with their own courts.", "bank", "/uae/free-zones/difc-adgm/"]
+      ]
+    },
+    "faq": [
+      ["Which is the best free zone in the UAE?", "There is no single best zone. The right one depends on your activity, visa needs, office, budget and who your clients are. We give you a shortlist with reasons."],
+      ["Are free zone prices negotiable?", "Zones publish packages and sometimes run promotions. We compare current published offers when we prepare your plan."]
+    ],
+    "related": ["/uae/free-zone/", "/uae/cost-calculator/", "/uae/corporate-tax/free-zone/"],
+    "form": { "anchor": "contact", "title": "Get your free zone shortlist.", "submitLabel": "Get my shortlist" }
+  },
+  {
+    "path": "/uae/free-zones/dmcc/",
+    "nav": "DMCC",
+    "title": "DMCC company setup",
+    "summary": "Dubai's commodities and business hub in Jumeirah Lakes Towers.",
+    "eyebrow": "Free zone guide",
+    "parent": "/uae/free-zones/",
+    "lead": "DMCC is one of Dubai's best-known free zones, based in Jumeirah Lakes Towers, with a strong commodities heritage and a large international business community. We help you decide whether it fits and coordinate the setup through licensed partners.",
+    "seo": {
+      "title": "DMCC Company Setup Guide",
+      "description": "Is DMCC right for your company? Activities, office options, visas and who DMCC suits, plus how we coordinate your DMCC setup through licensed partners."
+    },
+    "intro": {
+      "title": "Who DMCC suits.",
+      "body": [
+        "DMCC began as a hub for commodities such as gold, diamonds and tea and has grown into a broad business district. It suits trading companies, consultancies, technology firms and international groups that want a well-known Dubai address.",
+        "Its community of offices in Jumeirah Lakes Towers gives easy access to the metro and to Dubai Marina. Package prices tend to sit above some newer zones, so we compare the full first-year cost against alternatives."
+      ]
+    },
+    "points": {
+      "title": "What to consider.",
+      "items": [
+        ["Activities", "A wide list, including commodities and many professional services.", "document"],
+        ["Office", "Flexi desks through to large offices in JLT towers.", "office"],
+        ["Reputation", "A recognised name with clients and banks.", "star"],
+        ["Cost", "Usually higher than some newer zones; compare on a full first-year basis.", "wallet"]
+      ]
+    },
+    "faq": [
+      ["Is DMCC good for a small consultancy?", "It can be, especially if the address matters to your clients. A small consultancy may find a lower-cost zone that meets the same needs. We show you both."]
+    ],
+    "related": ["/uae/free-zones/ifza/", "/uae/free-zones/meydan/", "/uae/free-zones/", "/uae/visas/investor/"]
+  },
+  {
+    "path": "/uae/free-zones/ifza/",
+    "nav": "IFZA",
+    "title": "IFZA company setup",
+    "summary": "A popular Dubai free zone for service businesses and small trading companies.",
+    "eyebrow": "Free zone guide",
+    "parent": "/uae/free-zones/",
+    "lead": "IFZA is a Dubai free zone widely used by consultants, service businesses and small trading companies. We help you check activities and visa needs and coordinate the setup through licensed partners.",
+    "seo": {
+      "title": "IFZA Company Setup Guide",
+      "description": "Is IFZA right for your company? Who it suits, activities, office and visa considerations, and how we coordinate your IFZA setup through licensed partners."
+    },
+    "intro": {
+      "title": "Who IFZA suits.",
+      "body": [
+        "IFZA is often shortlisted by founders who want a Dubai free zone licence with flexible packages and a broad activity list. It is common for consulting, marketing, IT and general trading companies.",
+        "As with any zone, the package you choose sets your visa allowance, so we size it to your hiring plans for the first two years."
+      ]
+    },
+    "points": {
+      "title": "What to consider.",
+      "items": [
+        ["Activities", "A broad list of professional and commercial activities.", "document"],
+        ["Packages", "Packages differ by number of visas and activities.", "layers"],
+        ["Office", "Flexi desk options suit many small companies.", "office"],
+        ["Banking", "Banks look at your business, not only the zone. We help you prepare.", "bank"]
+      ]
+    },
+    "faq": [
+      ["Can I add visas to an IFZA package later?", "Usually yes, subject to your package and office. Upgrading can cost more than choosing the right package at the start."]
+    ],
+    "related": ["/uae/free-zones/dmcc/", "/uae/free-zones/meydan/", "/uae/free-zones/", "/uae/bank-account/"]
+  },
+  {
+    "path": "/uae/free-zones/meydan/",
+    "nav": "Meydan Free Zone",
+    "title": "Meydan Free Zone company setup",
+    "summary": "A Dubai free zone often chosen by startups, consultants and online businesses.",
+    "eyebrow": "Free zone guide",
+    "parent": "/uae/free-zones/",
+    "lead": "Meydan Free Zone offers a Dubai address with packages aimed at startups, consultants and online businesses. We help you decide whether it fits and coordinate the setup through licensed partners.",
+    "seo": {
+      "title": "Meydan Free Zone Company Setup Guide",
+      "description": "Is Meydan Free Zone right for you? Who it suits, activities, office and visa options, and how we coordinate your Meydan setup through licensed partners."
+    },
+    "intro": {
+      "title": "Who Meydan suits.",
+      "body": [
+        "Meydan Free Zone is based in the Meydan area of Dubai. Founders often shortlist it for a Dubai licence with a straightforward setup and a broad activity list, especially for consulting, ecommerce and digital businesses.",
+        "We compare it with other Dubai zones on activities, visa allowance and the full first-year cost before you decide."
+      ]
+    },
+    "points": {
+      "title": "What to consider.",
+      "items": [
+        ["Activities", "Many service, trading and digital activities, with combinations allowed.", "document"],
+        ["Startup friendly", "Packages often suit solo founders and small teams.", "spark"],
+        ["Dubai address", "A Dubai licence without the cost of a large office.", "map-pin"],
+        ["Visas", "Allowances depend on the package; plan for growth.", "id-card"]
+      ]
+    },
+    "faq": [
+      ["Is Meydan suitable for ecommerce?", "Ecommerce activities are commonly licensed there. Check how you will deliver to UAE customers and which payment gateways accept your licence."]
+    ],
+    "related": ["/uae/free-zones/ifza/", "/uae/ecommerce-licence/", "/uae/free-zones/", "/uae/payment-gateway/"]
+  },
+  {
+    "path": "/uae/free-zones/rakez/",
+    "nav": "RAKEZ",
+    "title": "RAKEZ company setup",
+    "summary": "Ras Al Khaimah's economic zone for trading, industrial and service companies.",
+    "eyebrow": "Free zone guide",
+    "parent": "/uae/free-zones/",
+    "lead": "RAKEZ is Ras Al Khaimah's economic zone, covering trading, services, education, media and industry, with land and warehouses for manufacturers. We help you weigh it against Dubai and Sharjah options and coordinate the setup.",
+    "seo": {
+      "title": "RAKEZ Company Setup Guide",
+      "description": "Is RAKEZ right for your company? Industrial land, warehouses and business licences in Ras Al Khaimah, who it suits, and how we coordinate your setup."
+    },
+    "intro": {
+      "title": "Who RAKEZ suits.",
+      "body": [
+        "RAKEZ attracts companies that want lower running costs and room to grow, and manufacturers that need land, warehouses or factory units. It also licenses many service and trading activities for smaller companies.",
+        "If your customers and team are in Dubai, factor in travel time. For industrial businesses, RAKEZ's facilities can outweigh that."
+      ]
+    },
+    "points": {
+      "title": "What to consider.",
+      "items": [
+        ["Industrial options", "Land, warehouses and factory units for manufacturing.", "factory"],
+        ["Cost", "Often lower than Dubai zones for comparable packages.", "wallet"],
+        ["Location", "Around an hour from Dubai by road.", "map-pin"],
+        ["Activities", "Commercial, service, industrial and more.", "document"]
+      ]
+    },
+    "faq": [
+      ["Can a RAKEZ company work with clients in Dubai?", "A free zone company can serve clients outside its zone in many ways, but selling directly into the mainland market may need extra arrangements. We check your model."]
+    ],
+    "related": ["/uae/mainland/ras-al-khaimah/", "/uae/free-zones/ajman/", "/uae/free-zones/", "/uae/customs-registration/"]
+  },
+  {
+    "path": "/uae/free-zones/spc/",
+    "nav": "SPC Free Zone",
+    "title": "SPC Free Zone company setup",
+    "summary": "Sharjah Publishing City, for media, publishing and general business.",
+    "eyebrow": "Free zone guide",
+    "parent": "/uae/free-zones/",
+    "lead": "SPC Free Zone, Sharjah Publishing City, was created for the publishing industry and now licenses a wide range of businesses. We help you decide whether it fits and coordinate the setup through licensed partners.",
+    "seo": {
+      "title": "SPC Free Zone (Sharjah Publishing City) Setup Guide",
+      "description": "Is SPC Free Zone right for you? Who Sharjah Publishing City suits, activities, office and visa options, and how we coordinate your setup."
+    },
+    "intro": {
+      "title": "Who SPC suits.",
+      "body": [
+        "SPC is a natural home for publishers, printers and media businesses, and it also licenses consulting, trading and many other activities. Sharjah's location next to Dubai makes it practical for teams living in either emirate.",
+        "We compare its packages and visa allowances with other Sharjah and northern emirates zones."
+      ]
+    },
+    "points": {
+      "title": "What to consider.",
+      "items": [
+        ["Publishing and media", "A specialist focus with a broad general activity list.", "document"],
+        ["Location", "In Sharjah, close to Dubai.", "map-pin"],
+        ["Packages", "Options for solo founders and growing teams.", "layers"],
+        ["Visas", "Allowance depends on package and office.", "id-card"]
+      ]
+    },
+    "faq": [
+      ["Do I need to be a publisher to use SPC?", "No. SPC licenses many non-publishing activities. Check that yours is on the list."]
+    ],
+    "related": ["/uae/free-zones/shams/", "/uae/mainland/sharjah/", "/uae/free-zones/", "/uae/trademark-registration/"]
+  },
+  {
+    "path": "/uae/free-zones/shams/",
+    "nav": "Shams",
+    "title": "Shams (Sharjah Media City) company setup",
+    "summary": "Sharjah Media City, for creative, media and freelance businesses.",
+    "eyebrow": "Free zone guide",
+    "parent": "/uae/free-zones/",
+    "lead": "Shams, Sharjah Media City, focuses on media and creative businesses and offers licences for freelancers and small companies. We help you decide whether it fits and coordinate the setup through licensed partners.",
+    "seo": {
+      "title": "Shams (Sharjah Media City) Company Setup Guide",
+      "description": "Is Shams right for you? Who Sharjah Media City suits, creative and media activities, freelancer options, visas and how we coordinate your setup."
+    },
+    "intro": {
+      "title": "Who Shams suits.",
+      "body": [
+        "Shams is popular with designers, content creators, marketing agencies, media producers and other creative professionals. It also licenses a range of general business activities.",
+        "If you mainly work alone, compare a Shams licence with a freelance permit: they differ in what you can do, how you invoice and how you hold your visa."
+      ]
+    },
+    "points": {
+      "title": "What to consider.",
+      "items": [
+        ["Creative focus", "Media, design, marketing and content activities.", "palette"],
+        ["Freelancers", "Options suited to individuals and small teams.", "users", "/uae/freelance-permit/"],
+        ["Location", "Sharjah, near Dubai.", "map-pin"],
+        ["Visas", "Allowance depends on package.", "id-card"]
+      ]
+    },
+    "faq": [
+      ["Is Shams only for media companies?", "No. Media and creative activities are its focus, but many general activities are available too."]
+    ],
+    "related": ["/uae/free-zones/spc/", "/uae/freelance-permit/", "/uae/free-zones/", "/uae/visas/freelance/"]
+  },
+  {
+    "path": "/uae/free-zones/ajman/",
+    "nav": "Ajman Free Zone",
+    "title": "Ajman Free Zone company setup",
+    "summary": "A cost-conscious free zone for trading, industrial and service companies.",
+    "eyebrow": "Free zone guide",
+    "parent": "/uae/free-zones/",
+    "lead": "Ajman Free Zone is one of the UAE's established free zones, used by trading, light industrial and service companies that want to keep costs under control. We help you compare it and coordinate the setup.",
+    "seo": {
+      "title": "Ajman Free Zone Company Setup Guide",
+      "description": "Is Ajman Free Zone right for you? Who it suits, activities, warehouses and offices, visas, and how we coordinate your Ajman Free Zone setup."
+    },
+    "intro": {
+      "title": "Who Ajman Free Zone suits.",
+      "body": [
+        "Ajman Free Zone offers offices, warehouses and industrial units, and licenses commercial, service and industrial activities. Founders often shortlist it when budget matters more than a Dubai address.",
+        "We compare it with Ajman mainland and with Sharjah and Ras Al Khaimah options, based on your customers and team location."
+      ]
+    },
+    "points": {
+      "title": "What to consider.",
+      "items": [
+        ["Cost", "Often competitive packages for small companies.", "wallet"],
+        ["Facilities", "Offices, warehouses and industrial units.", "factory"],
+        ["Location", "Ajman, next to Sharjah.", "map-pin"],
+        ["Activities", "Commercial, service and industrial.", "document"]
+      ]
+    },
+    "faq": [
+      ["Ajman Free Zone or Ajman mainland?", "Choose mainland if you will sell directly to customers in the UAE; free zone if most clients are abroad or other free zone companies."]
+    ],
+    "related": ["/uae/mainland/ajman/", "/uae/free-zones/rakez/", "/uae/free-zones/", "/uae/cost-calculator/"]
+  },
+  {
+    "path": "/uae/free-zones/dafza-jafza/",
+    "nav": "DAFZA and JAFZA",
+    "title": "DAFZA and JAFZA company setup",
+    "summary": "Dubai's airport and port free zones for logistics, trade and industry.",
+    "eyebrow": "Free zone guide",
+    "parent": "/uae/free-zones/",
+    "lead": "DAFZA sits next to Dubai International Airport; JAFZA sits beside Jebel Ali Port. Both suit companies that move goods or need to be close to air or sea freight. We help you choose and coordinate the setup.",
+    "seo": {
+      "title": "DAFZA and JAFZA Company Setup Guide",
+      "description": "DAFZA (Dubai Airport Freezone) or JAFZA (Jebel Ali): who each suits, logistics and warehousing, offices, visas, and how we coordinate your setup."
+    },
+    "intro": {
+      "title": "Airport or port?",
+      "body": [
+        "DAFZA is close to Dubai International Airport and suits aviation, high-value goods, technology and regional head offices that need quick air access.",
+        "JAFZA is next to Jebel Ali Port, one of the region's largest, and suits logistics, distribution, manufacturing and import-export businesses that need warehouses and sea freight."
+      ]
+    },
+    "table": {
+      "title": "DAFZA and JAFZA side by side.",
+      "columns": ["DAFZA", "JAFZA"],
+      "rows": [
+        ["Nearby hub", "Dubai International Airport", "Jebel Ali Port"],
+        ["Often chosen by", "Aviation, technology, regional offices", "Logistics, trading, manufacturing"],
+        ["Warehousing", "Available", "Extensive"]
+      ],
+      "note": "A general guide. Confirm current facilities and activities with us before choosing."
+    },
+    "faq": [
+      ["Do I need a warehouse in JAFZA?", "Only if your activity needs it. JAFZA also offers offices for trading and service companies."]
+    ],
+    "related": ["/uae/customs-registration/", "/uae/free-zones/", "/uae/offshore/", "/uae/free-zones/dmcc/"]
+  },
+  {
+    "path": "/uae/free-zones/difc-adgm/",
+    "nav": "DIFC and ADGM",
+    "title": "DIFC and ADGM company setup",
+    "summary": "The UAE's financial free zones, with their own laws, courts and regulators.",
+    "eyebrow": "Free zone guide",
+    "parent": "/uae/free-zones/",
+    "lead": "DIFC in Dubai and ADGM in Abu Dhabi are financial free zones with their own civil and commercial laws based on common law, their own courts and their own financial regulators. We help you decide whether one fits and coordinate with licensed providers.",
+    "seo": {
+      "title": "DIFC and ADGM Company Setup Guide",
+      "description": "DIFC or ADGM? Financial services, holding companies, SPVs and foundations in the UAE's common-law financial free zones, and how we coordinate your setup."
+    },
+    "intro": {
+      "title": "Why founders choose a financial free zone.",
+      "body": [
+        "Both zones operate legal frameworks based on English common law, with their own courts. This is familiar to international investors and lenders and makes them popular for holding companies, SPVs, funds and family structures.",
+        "Regulated financial services need a licence from the zone's financial regulator: the DFSA in DIFC and the FSRA in ADGM. Non-financial and holding entities are registered with the zone's registrar and are often simpler."
+      ]
+    },
+    "table": {
+      "title": "DIFC and ADGM side by side.",
+      "columns": ["DIFC", "ADGM"],
+      "rows": [
+        ["Emirate", "Dubai", "Abu Dhabi"],
+        ["Financial regulator", "DFSA", "FSRA"],
+        ["Legal system", "Common-law based", "Common law applied directly"],
+        ["Popular for", "Banks, wealth managers, family offices, holding companies", "Funds, SPVs, holding and fintech companies"]
+      ]
+    },
+    "faq": [
+      ["Do I need a financial licence for a DIFC or ADGM holding company?", "Not usually. Holding companies and SPVs that do not carry out regulated activities are registered without a financial services licence."]
+    ],
+    "related": ["/uae/spv/", "/uae/foundation/", "/uae/holding-company/", "/uae/free-zones/"]
+  }
+]

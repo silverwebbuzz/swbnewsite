@@ -227,10 +227,31 @@ export type ContactFormBlock = Block<'contactForm', {
   aside?: { label: string; value: string; href?: string }[];
 }>;
 
+export type CalculatorOption = { key: string; label: string };
+
+/** One cost item. "amount" is set only when the admin holds a fee with its publication date. */
+export type CalculatorLine = {
+  label: string;
+  routes?: string[];
+  offices?: string[];
+  per: 'company' | 'visa';
+  amount?: number;
+  /** Only when at least one visa is chosen (e.g. the establishment card). */
+  visasOnly?: boolean;
+};
+
 export type CalculatorBlock = Block<'calculator', {
   title: string;
   intro?: string;
   note?: string;
+  currency?: string;
+  /** ISO date the amounts were published; set from Settings when any line has an amount. */
+  publishedOn?: string;
+  /** Anchor of the quote form on the same page. */
+  formAnchor?: string;
+  routes?: CalculatorOption[];
+  offices?: CalculatorOption[];
+  lines?: CalculatorLine[];
 }>;
 
 export type PageBlock =

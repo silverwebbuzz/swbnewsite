@@ -76,7 +76,7 @@ class ContentApiTest extends TestCase
         Page::factory()->create(['path' => '/x/', 'blocks' => [
             ['id' => 'f', 'type' => 'contactForm', 'data' => ['title' => 'Contact', 'formKey' => 'contact', 'submitLabel' => 'Send']],
             ['id' => 'i', 'type' => 'imageText', 'data' => ['title' => 'Us', 'body' => [], 'image' => $media->id]],
-            ['id' => 'p', 'type' => 'pricingCards', 'data' => ['title' => 'Prices', 'plans' => []]],
+            ['id' => 'p', 'type' => 'pricingCards', 'data' => ['title' => 'Prices', 'plans' => [['name' => 'Basic', 'price' => '499', 'features' => [], 'cta' => ['label' => 'Go', 'href' => '#']]]]],
             ['id' => 'r', 'type' => 'richText', 'data' => ['html' => '<p>Hi</p><script>alert(1)</script>']],
         ]]);
 
