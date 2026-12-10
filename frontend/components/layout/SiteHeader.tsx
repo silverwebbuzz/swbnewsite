@@ -13,7 +13,7 @@ export function SiteHeader() {
       >
         Skip to content
       </a>
-      <div className="relative mx-auto flex h-[4.5rem] max-w-[calc(var(--container-site)+4rem)] items-center gap-3 px-5 lg:gap-8 sm:px-8">
+      <div className="relative mx-auto flex h-[4.5rem] max-w-[calc(var(--container-site)+4rem)] items-center gap-3 px-5 xl:gap-6 sm:px-8">
         <Link href="/" className="shrink-0" aria-label={`${site.name} home`}>
           <Image src="/brand/swb-logo-on-dark.svg" alt="" width={site.logo.width} height={site.logo.height} priority className="h-8 w-auto md:h-9" />
         </Link>

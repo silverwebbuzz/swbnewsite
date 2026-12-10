@@ -73,6 +73,16 @@ export type ServiceGridItem = {
     ctas?: Cta[];
 };
 
+/** Directory of places (e.g. UAE free zones by emirate) with headline figures. */
+export type DirectoryBlock = Block<'directory', {
+  title: string;
+  intro?: string;
+  stats?: { value: string; label: string }[];
+  groups: { title: string; items: { label: string; href?: string }[] }[];
+  note?: string;
+  ctas?: Cta[];
+}>;
+
 export type StepsBlock = Block<'steps', {
   title: string;
   intro?: string;
@@ -204,6 +214,7 @@ export type PageBlock =
   | LogoStripBlock
   | ServiceGridBlock
   | StepsBlock
+  | DirectoryBlock
   | StatsBlock
   | ComparisonTableBlock
   | PricingCardsBlock
@@ -240,6 +251,8 @@ export type MenuItem = {
   description?: string;
   groups?: { title: string; links: { label: string; href: string; description?: string }[] }[];
   featured?: { title: string; text: string; href: string; cta: string };
+  /** Strip along the bottom of a mega panel: a short prompt and one call to action. */
+  footer?: { text: string; cta: Cta };
 };
 
 export type SiteSettings = {
@@ -290,4 +303,14 @@ export type IconName =
   | 'office'
   | 'headset'
   | 'palette'
-  | 'database';
+  | 'database'
+  | 'truck'
+  | 'home'
+  | 'heart'
+  | 'utensils'
+  | 'graduation'
+  | 'factory'
+  | 'megaphone'
+  | 'gem'
+  | 'plane'
+  | 'map-pin';
