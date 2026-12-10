@@ -1,8 +1,8 @@
-import { cmsGet } from '@/lib/cms';
+import { CMS_BASE, cmsGet } from '@/lib/cms';
 import { listPageNumber, RENDERED_TYPES, type PathEntry } from '@/lib/content';
 
 /** Routes that exist in the app itself rather than in the CMS. */
-const APP_ROUTES = new Set<string>(['/', '/preview/']);
+const APP_ROUTES = new Set<string>(['/', '/preview/', '/search/']);
 
 const TTL_MS = 60_000;
 type PathCache = { paths: Set<string>; at: number };
@@ -33,5 +33,43 @@ export async function isKnownPath(pathname: string): Promise<boolean> {
     return paths.has(p);
   } catch {
     return true;
+  }
+}
+
+/**
+ * The real page an unknown URL is a variant of, if any: capitals, trailing spaces or %20 in a
+ * segment, doubled slashes or a missing trailing slash. Returns null when there is no such page.
+ */
+export async function canonicalRedirect(pathname: string): Promise<string | null> {
+  let decoded: string;
+  try {
+    decoded = decodeURIComponent(pathname);
+  } catch {
+    return null;
+  }
+  const cleaned = `/${decoded
+    .split('/')
+    .map((segment) => segment.trim())
+    .filter(Boolean)
+    .join('/')}/`.replace(/^\/\/$/, '/');
+  for (const candidate of new Set([cleaned, cleaned.toLowerCase()])) {
+    if (candidate !== pathname && !/\s/.test(candidate) && (await isKnownPath(candidate))) return encodeURI(candidate);
+  }
+  return null;
+}
+
+/** Records a 404 in the admin's 404 log. Best effort: never delays or breaks the response. */
+export async function reportNotFound(path: string, referrer: string | null): Promise<void> {
+  const secret = process.env.REVALIDATE_SECRET;
+  if (!secret || path.length > 500) return;
+  try {
+    await fetch(`${CMS_BASE}/not-found`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-Revalidate-Secret': secret },
+      body: JSON.stringify({ path, referrer: referrer?.slice(0, 500) ?? null }),
+      signal: AbortSignal.timeout(3000),
+    });
+  } catch {
+    // The log is a convenience; a failure here must not affect visitors.
   }
 }

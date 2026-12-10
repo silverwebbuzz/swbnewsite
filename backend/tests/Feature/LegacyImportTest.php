@@ -64,6 +64,7 @@ class LegacyImportTest extends TestCase
         // Links: old-site links become relative, links to removed pages are unwrapped.
         $this->assertStringContainsString('<a href="/blog/other-post/">other post</a>', $html);
         $this->assertStringNotContainsString('href="/old-landing/"', $html);
+        $this->assertStringContainsString('<a href="/portfolio/Our-Portfolio.pdf">Portfolio</a>', $html);
         $this->assertStringContainsString('removed page', $html);
 
         // Images point at the media library's WebP copies.
@@ -197,7 +198,7 @@ class LegacyImportTest extends TestCase
             <p>Intro paragraph that is long enough to be used as an excerpt for the listing card on the new site.</p>
             <h2>First section</h2>
             <h4>Deep heading</h4>
-            <p>See the <a href="https://www.silverwebbuzz.com/blog/other-post/" target="_blank">other post</a> and the <a href="https://www.silverwebbuzz.com/old-landing/">removed page</a>.</p>
+            <p>See the <a href="https://www.silverwebbuzz.com/blog/other-post/" target="_blank">other post</a> and the <a href="https://www.silverwebbuzz.com/old-landing/">removed page</a>. <a href="https://www.silverwebbuzz.com/portfolio/Our-Portfolio.pdf">Portfolio</a></p>
             <img src="https://www.silverwebbuzz.com/wp-content/uploads/2024/12/inline.png" alt="Inline chart" width="800" height="400">
             <h2>Frequently Asked Questions</h2>
             <button> What is it? + </button>

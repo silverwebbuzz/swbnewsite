@@ -2,6 +2,7 @@
 
 namespace App\Providers\Filament;
 
+use App\Filament\InitialsAvatarProvider;
 use Filament\Auth\MultiFactor\App\AppAuthentication;
 use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
@@ -34,6 +35,7 @@ class AdminPanelProvider extends PanelProvider
                 [AppAuthentication::make()->recoverable()],
                 isRequired: (bool) config('cms.admin_require_mfa'),
             )
+            ->defaultAvatarProvider(InitialsAvatarProvider::class)
             ->brandName('Silver WebBuzz CMS')
             ->brandLogo(asset('vendor/swb/swb-logo.svg'))
             ->brandLogoHeight('2.25rem')

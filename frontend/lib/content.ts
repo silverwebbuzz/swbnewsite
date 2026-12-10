@@ -38,7 +38,15 @@ export async function listPagePaths(): Promise<string[]> {
   return entries.filter((e) => RENDERED_TYPES.has(e.type)).map((e) => e.path);
 }
 
-export type SitemapEntry = PathEntry & { title: string; description: string; lastModified: string | null };
+export type SitemapEntry = PathEntry & {
+  title: string;
+  description: string;
+  lastModified: string | null;
+  /** Page kind (service, uae, hire, legal, page); null for other types. */
+  kind?: string | null;
+  /** Site-relative image URLs for the image sitemap. */
+  images?: string[];
+};
 
 export async function listSitemapEntries(): Promise<SitemapEntry[]> {
   'use cache';

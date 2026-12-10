@@ -362,6 +362,11 @@ class LegacyContentImporter
             return $media?->url();
         }
 
+        // A file (".pdf" …) keeps its exact name: file URLs are case-sensitive and take no slash.
+        if (preg_match('#/[^/]+\.[a-z0-9]{2,5}$#i', $path) === 1) {
+            return $path.(isset($parts['fragment']) ? '#'.$parts['fragment'] : '');
+        }
+
         $path = Paths::normalize($path);
         $this->removed ??= $this->source->removedPaths();
 

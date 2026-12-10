@@ -1,34 +1,30 @@
 import type { MetadataRoute } from 'next';
 import { SITE_URL } from '@/lib/config';
+import { getSite } from '@/lib/site';
 
 /**
- * robots.txt. Owner decision 2026-12-09 (docs/requirements.md §3): allow AI search and
- * user-triggered fetchers, block AI training crawlers.
- * Until launch, a non-production deployment must disallow everything (handled in Phase 6 via env).
+ * robots.txt. Bot lists are edited in /swbadmin → Settings (owner decision 2026-12-09,
+ * docs/requirements.md §3: allow AI search and user-triggered fetchers, block AI training crawlers).
+ * Any deployment without ROBOTS_ALLOW_INDEXING=true (staging, previews, local) blocks all crawling.
  */
-const AI_TRAINING_BOTS = [
-  'GPTBot',
-  'ClaudeBot',
-  'Google-Extended',
-  'Applebot-Extended',
-  'CCBot',
-  'Meta-ExternalAgent',
-  'Bytespider',
-  'Amazonbot',
-  'cohere-training-data-crawler',
-  'Diffbot',
-];
+const ALWAYS_PRIVATE = ['/swbadmin', '/api/', '/preview/', '/revalidate', '/search/'];
 
-const AI_SEARCH_BOTS = ['OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User'];
+export default async function robots(): Promise<MetadataRoute.Robots> {
+  if (process.env.ROBOTS_ALLOW_INDEXING !== 'true') {
+    return { rules: [{ userAgent: '*', disallow: '/' }] };
+  }
 
-const PRIVATE = ['/swbadmin', '/api/', '/design-system/', '/preview/', '/revalidate'];
+  const { settings } = await getSite();
+  const list = (value: unknown): string[] => (Array.isArray(value) ? value.filter((v): v is string => typeof v === 'string' && v.trim() !== '').map((v) => v.trim()) : []);
+  const blocked = list(settings.robotsAiBlocked);
+  const allowed = list(settings.robotsAiAllowed);
+  const disallow = [...ALWAYS_PRIVATE, ...list(settings.robotsDisallow)];
 
-export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: AI_TRAINING_BOTS, disallow: '/' },
-      { userAgent: AI_SEARCH_BOTS, allow: '/', disallow: PRIVATE },
-      { userAgent: '*', allow: '/', disallow: PRIVATE },
+      ...(blocked.length ? [{ userAgent: blocked, disallow: '/' }] : []),
+      ...(allowed.length ? [{ userAgent: allowed, allow: '/', disallow }] : []),
+      { userAgent: '*', allow: '/', disallow },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,
   };

@@ -633,14 +633,14 @@
       },
       {
         "label": "Resources",
-        "href": "/blog/",
+        "href": "/blogs/",
         "groups": [
           {
             "title": "Guides and tools",
             "links": [
               {
                 "label": "Insights and articles",
-                "href": "/blog/"
+                "href": "/blogs/"
               },
               {
                 "label": "UAE setup cost calculator",
@@ -944,7 +944,7 @@
           },
           {
             "label": "Insights",
-            "href": "/blog/"
+            "href": "/blogs/"
           },
           {
             "label": "UAE setup FAQ",

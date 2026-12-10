@@ -38,7 +38,9 @@ Browser form   ──► GET /api/v1/altcha, POST /api/v1/forms/{key}
 | `GET /api/v1/site` | Next.js server | Settings + menus |
 | `GET /api/v1/content?path=/x/` | Next.js server | Published page, post, case study, Q&A or archive. Blocks are hydrated: media become image refs; forms bring their fields; testimonials, the prices date and sanitised HTML are filled in; `contentList` brings its cards and pagination. Articles also carry `meta` (categories, author, reading time, facts …) and `related`. `/x/page/N/` returns page N of a list. `&preview=token` for drafts |
 | `GET /api/v1/paths` | proxy.ts (404 check) | Live paths with type (`page`, `post`, `caseStudy`, `question`, `archive`) |
-| `GET /api/v1/sitemap` | sitemap.xml, llms.txt | Indexable paths with last-modified |
+| `GET /api/v1/sitemap` | sitemap.xml, llms.txt | Indexable paths with last-modified, kind and images (cached in Redis; cleared on every publish) |
+| `GET /api/v1/search?q=` | /search/ page | Published pages matching every word (title, excerpt, SEO fields); max 20 |
+| `POST /api/v1/not-found` | proxy.ts | Records a 404 for the admin's 404 log; needs the revalidate secret, blocked at the public nginx |
 | `GET /api/v1/altcha` | Browser | Proof-of-work challenge (30/min per IP) |
 | `POST /api/v1/forms/{key}` | Browser | Lead submission (5/min, 30/day per IP) |
 
@@ -56,9 +58,13 @@ docker compose exec php php artisan migrate --seed     # tables + roles + Phase 
 docker compose exec php php artisan cms:import-legacy  # Phase 4 import from the old-site crawl (docs/content-import.md)
 docker compose exec php php artisan cms:uae-pages      # Phase 5 UAE pages from data/uae/*.json (docs/uae-pages.md)
 docker compose exec php php artisan cms:mail-test you@example.com  # check outgoing email (SMTP) on a server
-docker compose exec php php artisan test               # 50 tests
+docker compose exec php php artisan test               # 56 tests
 node scripts/cms/build-gone-map.mjs                    # rebuild the 410 list after editing docs/content-plan.csv
+node scripts/qa/site-check.mjs http://silverwebbuzz.test:8090  # crawl the sitemap: status, titles, h1, canonical, links, images
 ```
+
+Production deploys, backups and restores: see docs/launch.md.
+
 If the PHP container is recreated (`docker compose up -d php`), restart nginx too (`docker compose restart nginx`). Otherwise nginx keeps the old container address and answers 502.
 
 Emails go to Mailpit locally: http://localhost:8026. `REVALIDATE_SECRET` in `.env` must equal `FRONTEND_REVALIDATE_SECRET` in `backend/.env`.

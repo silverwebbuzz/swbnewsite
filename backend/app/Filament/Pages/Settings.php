@@ -8,6 +8,7 @@ use App\Models\Setting;
 use BackedEnum;
 use Filament\Forms\Components\DatePicker;
 use Filament\Forms\Components\Repeater;
+use Filament\Forms\Components\TagsInput;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Notifications\Notification;
@@ -38,7 +39,7 @@ class Settings extends Page
     protected static ?int $navigationSort = 2;
 
     /** Keys edited on this page; everything else (logo, url) is kept as is. */
-    private const KEYS = ['name', 'legalName', 'email', 'phones', 'whatsapp', 'address', 'social', 'disclaimer', 'primaryCta', 'pricesPublishedOn', 'leadNotifyEmail'];
+    private const KEYS = ['name', 'legalName', 'email', 'phones', 'whatsapp', 'address', 'social', 'disclaimer', 'primaryCta', 'pricesPublishedOn', 'leadNotifyEmail', 'robotsAiBlocked', 'robotsAiAllowed', 'robotsDisallow'];
 
     /** @var array<string, mixed> */
     public array $data = [];
@@ -79,6 +80,16 @@ class Settings extends Page
                 DatePicker::make('pricesPublishedOn')->label('Prices as published on')->native(false)->required()
                     ->helperText('Shown with every price as "Prices as published on <date>". Update it whenever you recheck prices.'),
             ]),
+            Section::make('Search engines and AI crawlers (robots.txt)')
+                ->description('Regular search engines (Google, Bing, Apple) can always crawl the public site. robots.txt is a request that well-behaved bots follow; Cloudflare can enforce the AI training block at the edge.')
+                ->schema([
+                    TagsInput::make('robotsAiBlocked')->label('AI training crawlers to block')->placeholder('Add a user agent, e.g. GPTBot')
+                        ->helperText('Owner decision 2026-12-09: block bots that collect training data.'),
+                    TagsInput::make('robotsAiAllowed')->label('AI search and assistant bots to allow')->placeholder('Add a user agent, e.g. OAI-SearchBot')
+                        ->helperText('Bots that fetch pages to answer a user or show search results.'),
+                    TagsInput::make('robotsDisallow')->label('Paths no bot should crawl')->placeholder('/path/')
+                        ->helperText('The admin, API, preview and search pages are always excluded.'),
+                ]),
             Section::make('Leads')->schema([
                 TextInput::make('leadNotifyEmail')->label('Default address for new-lead emails')->email()->required(),
             ]),
