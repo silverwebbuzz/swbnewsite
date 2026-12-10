@@ -3,6 +3,7 @@
 namespace App\Observers;
 
 use App\Jobs\RevalidateFrontend;
+use App\Models\Author;
 use App\Models\CaseStudy;
 use App\Models\Category;
 use App\Models\Form;
@@ -43,6 +44,7 @@ class ContentObserver
             // Articles and terms appear in listings, archives and "related" lists on other pages.
             $model instanceof Post, $model instanceof CaseStudy, $model instanceof Question,
             $model instanceof Category, $model instanceof Tag => ['pages', 'paths', 'sitemap'],
+            $model instanceof Author => ['pages'],
             default => array_values(array_unique(array_filter([
                 'paths',
                 'sitemap',

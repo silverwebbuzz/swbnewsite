@@ -54,6 +54,8 @@ class LegacyImportTest extends TestCase
 
         // Theme furniture is gone, the article text stays.
         $this->assertStringContainsString('<h2>First section</h2>', $html);
+        // h2 → h4 in the old markup becomes h2 → h3.
+        $this->assertStringContainsString('<h3>Deep heading</h3>', $html);
         $this->assertStringNotContainsString('Share this article', $html);
         $this->assertStringNotContainsString('About Author', $html);
         $this->assertStringNotContainsString('Related Posts', $html);
@@ -128,6 +130,28 @@ class LegacyImportTest extends TestCase
         $this->assertSame(1, Post::query()->count());
     }
 
+    public function test_refresh_updates_a_published_but_unedited_page_and_keeps_it_published(): void
+    {
+        $this->artisan('cms:import-legacy', ['--source' => $this->root])->assertSuccessful();
+        $page = Page::query()->where('path', '/about-us/')->firstOrFail();
+        $page->update(['status' => ContentStatus::Published]);
+        $page->forceFill(['blocks' => [['id' => 'x', 'type' => 'richText', 'data' => ['html' => '<p>old</p>'], 'settings' => []]]])->saveQuietly();
+        $page->forceFill(['legacy' => [...$page->legacy, 'checksum' => md5('stale')]])->saveQuietly();
+
+        // Edited (checksum no longer matches): left alone.
+        $this->artisan('cms:import-legacy', ['--source' => $this->root, '--only' => ['pages'], '--refresh' => true])->assertSuccessful();
+        $this->assertSame('<p>old</p>', $page->fresh()->blocks[0]['data']['html']);
+
+        // Unedited apart from publishing: refreshed, still published.
+        Page::query()->whereKey($page->id)->delete();
+        $this->artisan('cms:import-legacy', ['--source' => $this->root, '--only' => ['pages']])->assertSuccessful();
+        Page::query()->where('path', '/about-us/')->firstOrFail()->update(['status' => ContentStatus::Published]);
+        $this->artisan('cms:import-legacy', ['--source' => $this->root, '--only' => ['pages'], '--refresh' => true])->assertSuccessful();
+
+        $this->assertSame(ContentStatus::Published, Page::query()->where('path', '/about-us/')->value('status'));
+        $this->assertSame(1, Page::query()->where('path', '/about-us/')->count());
+    }
+
     public function test_dry_run_writes_nothing(): void
     {
         $this->artisan('cms:import-legacy', ['--source' => $this->root, '--dry-run' => true])->assertSuccessful();
@@ -172,6 +196,7 @@ class LegacyImportTest extends TestCase
             <h4>Share this article</h4>
             <p>Intro paragraph that is long enough to be used as an excerpt for the listing card on the new site.</p>
             <h2>First section</h2>
+            <h4>Deep heading</h4>
             <p>See the <a href="https://www.silverwebbuzz.com/blog/other-post/" target="_blank">other post</a> and the <a href="https://www.silverwebbuzz.com/old-landing/">removed page</a>.</p>
             <img src="https://www.silverwebbuzz.com/wp-content/uploads/2024/12/inline.png" alt="Inline chart" width="800" height="400">
             <h2>Frequently Asked Questions</h2>

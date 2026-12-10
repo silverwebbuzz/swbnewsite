@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use App\Enums\UserRole;
+use App\Models\Author;
 use App\Models\CaseStudy;
 use App\Models\Category;
 use App\Models\Form;
@@ -48,7 +49,7 @@ class AppServiceProvider extends ServiceProvider
 
         $this->configureRateLimits();
 
-        foreach ([Page::class, Post::class, CaseStudy::class, Question::class, Category::class, Tag::class, Menu::class, Setting::class, Form::class] as $model) {
+        foreach ([Page::class, Post::class, CaseStudy::class, Question::class, Category::class, Tag::class, Author::class, Menu::class, Setting::class, Form::class] as $model) {
             $model::observe(ContentObserver::class);
         }
 

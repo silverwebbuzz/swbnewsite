@@ -126,7 +126,11 @@
   .prose-swb ul { @apply list-disc space-y-2 pl-5 marker:text-brand-600; }
   .prose-swb ol { @apply list-decimal space-y-2 pl-5 marker:text-ink-500; }
   .prose-swb blockquote { @apply border-l-2 border-brand-600 pl-5 text-lg text-ink-850; }
-  .prose-swb img { @apply h-auto max-w-full rounded-lg border border-line; }
+  /* Height cap: imported page-builder icons and badges must not fill the screen. */
+  .prose-swb img { @apply h-auto max-h-[26rem] w-auto max-w-full rounded-lg border border-line object-contain; }
+  /* A paragraph of several images (client logo walls on migrated pages): one compact row. */
+  .prose-swb p:has(> img + img) { @apply flex flex-wrap items-center gap-x-8 gap-y-5; }
+  .prose-swb p:has(> img + img) > img { @apply max-h-12 w-auto max-w-[9rem] rounded-none border-0; }
   .prose-swb h5, .prose-swb h6 { @apply mt-8 text-base font-semibold text-ink-850; }
   .prose-swb strong { @apply font-semibold text-ink-850; }
   .prose-swb li > p { @apply mt-2; }

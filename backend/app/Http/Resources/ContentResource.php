@@ -57,7 +57,9 @@ class ContentResource extends JsonResource
     private function meta(): ?array
     {
         $terms = fn (iterable $terms): array => collect($terms)->map(fn ($term): array => ['name' => $term->name, 'path' => $term->path])->values()->all();
-        $author = $this->legacy['author'] ?? null;
+        $author = $this->resource instanceof Post || $this->resource instanceof Question
+            ? ($this->authorProfile?->toProfile() ?? (isset($this->legacy['author']) ? ['name' => $this->legacy['author']] : null))
+            : null;
 
         return match (true) {
             $this->resource instanceof Post => array_filter([

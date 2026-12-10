@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Enums\ContentStatus;
+use App\Models\Author;
 use App\Models\CaseStudy;
 use App\Models\Category;
 use App\Models\Page;
@@ -85,10 +86,23 @@ class ContentListingTest extends TestCase
             ->assertOk()
             ->assertJsonPath('data.type', 'post')
             ->assertJsonPath('data.meta.readingMinutes', 6)
-            ->assertJsonPath('data.meta.author', 'Bhavik Koradiya')
+            ->assertJsonPath('data.meta.author', ['name' => 'Bhavik Koradiya'])
             ->assertJsonPath('data.meta.categories.0.path', '/marketing/')
             ->assertJsonCount(3, 'data.related')
             ->assertJsonPath('data.related.0.href', '/blog/sibling/');
+    }
+
+    public function test_author_profile_replaces_the_legacy_by_line(): void
+    {
+        $author = Author::factory()->create(['name' => 'Bhavik Koradiya', 'job_title' => 'Co-founder and CEO', 'bio' => 'Builds online stores.']);
+        Post::factory()->create(['path' => '/blog/aeo/', 'author_profile_id' => $author->id, 'legacy' => ['author' => 'Someone else']]);
+
+        $this->getJson('/api/v1/content?path=/blog/aeo/')
+            ->assertOk()
+            ->assertJsonPath('data.meta.author.name', 'Bhavik Koradiya')
+            ->assertJsonPath('data.meta.author.jobTitle', 'Co-founder and CEO')
+            ->assertJsonPath('data.meta.author.bio', 'Builds online stores.')
+            ->assertJsonPath('data.meta.author.links.0.label', 'LinkedIn');
     }
 
     private function listingPage(): void
