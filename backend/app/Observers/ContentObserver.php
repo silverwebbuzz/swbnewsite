@@ -3,9 +3,14 @@
 namespace App\Observers;
 
 use App\Jobs\RevalidateFrontend;
+use App\Models\CaseStudy;
+use App\Models\Category;
 use App\Models\Form;
 use App\Models\Menu;
+use App\Models\Post;
+use App\Models\Question;
 use App\Models\Setting;
+use App\Models\Tag;
 use Illuminate\Database\Eloquent\Model;
 
 /**
@@ -13,6 +18,9 @@ use Illuminate\Database\Eloquent\Model;
  */
 class ContentObserver
 {
+    /** Bulk jobs (the legacy import) switch this on and revalidate once at the end. */
+    public static bool $muted = false;
+
     public function saved(Model $model): void
     {
         $this->revalidate($model);
@@ -25,9 +33,16 @@ class ContentObserver
 
     private function revalidate(Model $model): void
     {
+        if (self::$muted) {
+            return;
+        }
+
         $tags = match (true) {
             $model instanceof Menu, $model instanceof Setting => ['site'],
             $model instanceof Form => ['pages'],
+            // Articles and terms appear in listings, archives and "related" lists on other pages.
+            $model instanceof Post, $model instanceof CaseStudy, $model instanceof Question,
+            $model instanceof Category, $model instanceof Tag => ['pages', 'paths', 'sitemap'],
             default => array_values(array_unique(array_filter([
                 'paths',
                 'sitemap',

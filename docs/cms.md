@@ -36,8 +36,8 @@ Browser form   ──► GET /api/v1/altcha, POST /api/v1/forms/{key}
 | Endpoint | Used by | Notes |
 |---|---|---|
 | `GET /api/v1/site` | Next.js server | Settings + menus |
-| `GET /api/v1/content?path=/x/` | Next.js server | Published page with blocks hydrated (media → image refs, form fields, testimonials, prices date, sanitised HTML). `&preview=token` for drafts |
-| `GET /api/v1/paths` | proxy.ts (404 check) | Live paths with type |
+| `GET /api/v1/content?path=/x/` | Next.js server | Published page, post, case study, Q&A or archive. Blocks are hydrated: media become image refs; forms bring their fields; testimonials, the prices date and sanitised HTML are filled in; `contentList` brings its cards and pagination. Articles also carry `meta` (categories, author, reading time, facts …) and `related`. `/x/page/N/` returns page N of a list. `&preview=token` for drafts |
+| `GET /api/v1/paths` | proxy.ts (404 check) | Live paths with type (`page`, `post`, `caseStudy`, `question`, `archive`) |
 | `GET /api/v1/sitemap` | sitemap.xml, llms.txt | Indexable paths with last-modified |
 | `GET /api/v1/altcha` | Browser | Proof-of-work challenge (30/min per IP) |
 | `POST /api/v1/forms/{key}` | Browser | Lead submission (5/min, 30/day per IP) |
@@ -53,7 +53,10 @@ Browser form   ──► GET /api/v1/altcha, POST /api/v1/forms/{key}
 ```
 docker compose up -d                                   # site, admin, queue, scheduler, mail
 docker compose exec php php artisan migrate --seed     # tables + roles + Phase 2 content (never overwrites edits)
-docker compose exec php php artisan test               # 35 tests
+docker compose exec php php artisan cms:import-legacy  # Phase 4 import from the old-site crawl (docs/content-import.md)
+docker compose exec php php artisan test               # 45 tests
 node scripts/cms/build-gone-map.mjs                    # rebuild the 410 list after editing docs/content-plan.csv
 ```
+If the PHP container is recreated (`docker compose up -d php`), restart nginx too (`docker compose restart nginx`). Otherwise nginx keeps the old container address and answers 502.
+
 Emails go to Mailpit locally: http://localhost:8026. `REVALIDATE_SECRET` in `.env` must equal `FRONTEND_REVALIDATE_SECRET` in `backend/.env`.

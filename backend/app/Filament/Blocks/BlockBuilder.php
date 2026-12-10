@@ -49,7 +49,7 @@ class BlockBuilder
             ->blocks([
                 self::hero(), self::serviceGrid(), self::steps(), self::stats(), self::directory(), self::comparisonTable(),
                 self::pricingCards(), self::testimonials(), self::faq(), self::ctaBanner(), self::richText(), self::imageText(),
-                self::gallery(), self::portfolioGrid(), self::blogList(), self::contactForm(), self::logoStrip(), self::calculator(),
+                self::gallery(), self::portfolioGrid(), self::blogList(), self::contentList(), self::contactForm(), self::logoStrip(), self::calculator(),
             ])
             ->collapsed()
             ->cloneable()
@@ -472,6 +472,17 @@ class BlockBuilder
                 TextInput::make('readingMinutes')->numeric(), Textarea::make('excerpt')->rows(2)->columnSpanFull(),
             ])->columns(5)->itemLabel(fn (array $state): ?string => $state['title'] ?? null)->collapsible()->collapsed()->columnSpanFull(),
             Section::make('Button')->schema(self::ctaFields(false))->statePath('cta')->compact()->columns(3)->columnSpanFull(),
+        ]);
+    }
+
+    private static function contentList(): Block
+    {
+        return self::block('contentList', 'Automatic list (blog, case studies, Q&A)', 'heroicon-o-queue-list', [
+            self::title(false), self::intro(),
+            Select::make('source')->label('Show')->required()->default('post')
+                ->options(['post' => 'Blog posts', 'caseStudy' => 'Case studies', 'question' => 'Q&A']),
+            TextInput::make('perPage')->label('Items per page')->numeric()->minValue(3)->maxValue(48)->default(12)
+                ->helperText('Newest first. Further pages are at /page/2/, /page/3/ …'),
         ]);
     }
 

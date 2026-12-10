@@ -34,4 +34,13 @@ return [
         'ttl' => 1200,
     ],
 
+    /*
+    | Crawl of the old WordPress site (scripts/output, mounted read-only in Docker), read by
+    | `php artisan cms:import-legacy`. legacy_host is the old site's origin, rewritten to relative links.
+    */
+    'import' => [
+        'path' => env('CMS_IMPORT_PATH', '/var/www/import'),
+        'legacy_hosts' => ['www.silverwebbuzz.com', 'silverwebbuzz.com'],
+    ],
+
 ];

@@ -12,5 +12,5 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function HomePage() {
   const page = await getPage('/');
   if (!page) notFound();
-  return <BlockRenderer blocks={page.blocks} />;
+  return <BlockRenderer blocks={page.blocks} path="/" />;
 }

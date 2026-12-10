@@ -4,12 +4,14 @@ namespace App\Providers;
 
 use App\Enums\UserRole;
 use App\Models\CaseStudy;
+use App\Models\Category;
 use App\Models\Form;
 use App\Models\Menu;
 use App\Models\Page;
 use App\Models\Post;
 use App\Models\Question;
 use App\Models\Setting;
+use App\Models\Tag;
 use App\Models\User;
 use App\Observers\ContentObserver;
 use Illuminate\Auth\Events\Failed;
@@ -46,7 +48,7 @@ class AppServiceProvider extends ServiceProvider
 
         $this->configureRateLimits();
 
-        foreach ([Page::class, Post::class, CaseStudy::class, Question::class, Menu::class, Setting::class, Form::class] as $model) {
+        foreach ([Page::class, Post::class, CaseStudy::class, Question::class, Category::class, Tag::class, Menu::class, Setting::class, Form::class] as $model) {
             $model::observe(ContentObserver::class);
         }
 

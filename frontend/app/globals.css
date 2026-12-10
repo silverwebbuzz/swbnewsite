@@ -126,11 +126,15 @@
   .prose-swb ul { @apply list-disc space-y-2 pl-5 marker:text-brand-600; }
   .prose-swb ol { @apply list-decimal space-y-2 pl-5 marker:text-ink-500; }
   .prose-swb blockquote { @apply border-l-2 border-brand-600 pl-5 text-lg text-ink-850; }
-  .prose-swb img { @apply rounded-lg border border-line; }
+  .prose-swb img { @apply h-auto max-w-full rounded-lg border border-line; }
+  .prose-swb h5, .prose-swb h6 { @apply mt-8 text-base font-semibold text-ink-850; }
+  .prose-swb strong { @apply font-semibold text-ink-850; }
+  .prose-swb li > p { @apply mt-2; }
   .prose-swb code { @apply rounded bg-surface-subtle px-1.5 py-0.5 font-mono text-[0.875em] text-ink-850; }
   .prose-swb pre { @apply overflow-x-auto rounded-lg bg-ink-900 p-5 text-sm text-ink-100; }
   .prose-swb pre code { @apply bg-transparent p-0 text-inherit; }
-  .prose-swb table { @apply w-full border-collapse text-sm; }
+  /* Wide tables scroll sideways on small screens instead of stretching the page. */
+  .prose-swb table { @apply block w-full overflow-x-auto border-collapse text-sm md:table; }
   .prose-swb th, .prose-swb td { @apply border-b border-line px-3 py-2.5 text-left align-top; }
   .prose-swb th { @apply font-semibold text-ink-850; }
 }

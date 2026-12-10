@@ -1,6 +1,7 @@
 import type { PageBlock } from '@/lib/types';
 import { BlogList } from './BlogList';
 import { Calculator } from './Calculator';
+import { ContentList } from './ContentList';
 import { ComparisonTable } from './ComparisonTable';
 import { ContactForm } from './ContactForm';
 import { CtaBanner } from './CtaBanner';
@@ -22,7 +23,7 @@ import { Testimonials } from './Testimonials';
  * Renders a page's ordered blocks. Sections with `settings.numbered` get a running number
  * ("01 | About", "02 | Services" …) in page order, like the portfolio page.
  */
-export function BlockRenderer({ blocks }: { blocks: PageBlock[] }) {
+export function BlockRenderer({ blocks, path = '/' }: { blocks: PageBlock[]; /** Page path, for list pagination links. */ path?: string }) {
   let n = 0;
   return blocks.map((block) => {
     const number = block.settings?.numbered ? ++n : undefined;
@@ -59,6 +60,8 @@ export function BlockRenderer({ blocks }: { blocks: PageBlock[] }) {
         return <PortfolioGrid key={block.id} {...block} number={number} />;
       case 'blogList':
         return <BlogList key={block.id} {...block} number={number} />;
+      case 'contentList':
+        return <ContentList key={block.id} {...block} number={number} basePath={path} />;
       case 'contactForm':
         return <ContactForm key={block.id} {...block} number={number} />;
       case 'calculator':

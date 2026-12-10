@@ -1,5 +1,5 @@
 import { SITE_URL } from '@/lib/config';
-import { getPage, listSitemapEntries } from '@/lib/content';
+import { listSitemapEntries } from '@/lib/content';
 import { getSite } from '@/lib/site';
 
 /**
@@ -8,22 +8,26 @@ import { getSite } from '@/lib/site';
  */
 export async function GET() {
   const [{ settings }, entries] = await Promise.all([getSite(), listSitemapEntries()]);
-  const pages = (await Promise.all(entries.map((e) => getPage(e.path)))).filter((p) => p !== null);
-  const home = pages.find((p) => p.path === '/');
+  // One request for the whole list (title + description per page), not one per page.
+  const home = entries.find((e) => e.path === '/');
+  const section = (title: string, type: string) => {
+    const items = entries.filter((e) => e.type === type);
+    return items.length ? [`## ${title}`, '', ...items.map((e) => `- [${e.title}](${SITE_URL}${e.path}): ${e.description}`), ''] : [];
+  };
 
   const lines = [
     `# ${settings.name}`,
     '',
-    `> ${home?.seo.description ?? ''}`,
+    `> ${home?.description ?? ''}`,
     '',
     settings.disclaimer,
     '',
     `Contact: ${settings.email}${settings.phones.map((p) => `, ${p.label} ${p.value}`).join('')}`,
     '',
-    '## Pages',
-    '',
-    ...pages.map((p) => `- [${p.seo.title}](${SITE_URL}${p.path}): ${p.seo.description}`),
-    '',
+    ...section('Pages', 'page'),
+    ...section('Case studies', 'caseStudy'),
+    ...section('Blog', 'post'),
+    ...section('Developer Q&A', 'question'),
   ];
 
   return new Response(lines.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

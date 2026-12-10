@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import { BlockRenderer } from '@/components/blocks/BlockRenderer';
+import { ContentView } from '@/components/templates/ContentView';
 import { Container } from '@/components/ui/Section';
 import { getPreviewPage } from '@/lib/content';
 
@@ -29,7 +29,7 @@ async function Preview({ searchParams }: Pick<PageProps<'/preview'>, 'searchPara
       <p role="status" className="bg-amber-100 py-2 text-center text-sm font-medium text-amber-900">
         Preview of {page.path}. Unpublished changes are shown; visitors don’t see this page.
       </p>
-      <BlockRenderer blocks={page.blocks} />
+      <ContentView page={page} />
     </>
   );
 }

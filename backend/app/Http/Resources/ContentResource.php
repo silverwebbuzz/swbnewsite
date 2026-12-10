@@ -8,6 +8,7 @@ use App\Models\Page;
 use App\Models\Post;
 use App\Models\Question;
 use App\Support\BlockHydrator;
+use App\Support\ContentCards;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
 
@@ -39,11 +40,44 @@ class ContentResource extends JsonResource
                 'robots' => ! empty($seo['noindex']) ? ['index' => false, 'follow' => true] : null,
                 'ogImage' => $ogImage?->toImageRef(),
             ], fn (mixed $value): bool => $value !== null),
-            'blocks' => app(BlockHydrator::class)->hydrate($this->blocks),
+            'blocks' => app(BlockHydrator::class)->hydrate($this->blocks, (int) $request->attributes->get('listPage', 1)),
             'featuredImage' => $this->featuredMedia?->toImageRef(),
+            'meta' => $this->meta(),
+            'related' => $this->resource instanceof Page ? [] : ContentCards::related($this->resource),
             'publishedAt' => $this->published_at?->toAtomString(),
             'updatedAt' => $this->updated_at?->toAtomString(),
         ];
+    }
+
+    /**
+     * Type-specific facts shown by the article and case-study templates.
+     *
+     * @return array<string, mixed>|null
+     */
+    private function meta(): ?array
+    {
+        $terms = fn (iterable $terms): array => collect($terms)->map(fn ($term): array => ['name' => $term->name, 'path' => $term->path])->values()->all();
+        $author = $this->legacy['author'] ?? null;
+
+        return match (true) {
+            $this->resource instanceof Post => array_filter([
+                'categories' => $terms($this->categories),
+                'tags' => $terms($this->tags),
+                'readingMinutes' => $this->reading_minutes,
+                'author' => $author,
+            ]),
+            $this->resource instanceof CaseStudy => array_filter([
+                'client' => $this->client,
+                'industry' => $this->industry,
+                'technologies' => $this->technologies,
+                'facts' => $this->facts,
+                'websiteUrl' => $this->website_url,
+                'categories' => $terms($this->categories),
+                'tags' => $terms($this->tags),
+            ]),
+            $this->resource instanceof Question => array_filter(['topic' => $this->topic, 'author' => $author]),
+            default => null,
+        };
     }
 
     public static function typeOf(object $model): string

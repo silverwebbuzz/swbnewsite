@@ -10,6 +10,7 @@ RUN install-php-extensions pdo_mysql mysqli intl zip gd exif bcmath opcache pcnt
 
 COPY --from=composer:2 /usr/bin/composer /usr/local/bin/composer
 COPY php.ini /usr/local/etc/php/conf.d/zz-app.ini
+COPY zz-pool.conf /usr/local/etc/php-fpm.d/zz-pool.conf
 
 # Run as the host user's uid so bind-mounted files stay owned by you.
 RUN addgroup -g ${GID} app 2>/dev/null || true \

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { BlockRenderer } from '@/components/blocks/BlockRenderer';
-import { getPage, listPagePaths, normalizePath } from '@/lib/content';
+import { ContentView } from '@/components/templates/ContentView';
+import { getPage, listPageNumber, listPagePaths, normalizePath } from '@/lib/content';
 import { pageMetadata } from '@/lib/seo';
 
 /**
@@ -21,13 +21,18 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<'/[...slug]'>): Promise<Metadata> {
   const { slug } = await params;
-  const page = await getPage(normalizePath(slug.join('/')));
-  return page ? pageMetadata(page) : {};
+  const path = normalizePath(slug.join('/'));
+  const page = await getPage(path);
+  if (!page) return {};
+  // /blogs/page/2/ etc.: own canonical and a numbered title, so each page of a list is distinct.
+  const listPage = listPageNumber(path);
+  return listPage ? pageMetadata({ ...page, path, seo: { ...page.seo, title: `${page.seo.title}, page ${listPage}`, canonical: path } }) : pageMetadata(page);
 }
 
 export default async function CmsPage({ params }: PageProps<'/[...slug]'>) {
   const { slug } = await params;
-  const page = await getPage(normalizePath(slug.join('/')));
+  const path = normalizePath(slug.join('/'));
+  const page = await getPage(path);
   if (!page) notFound();
-  return <BlockRenderer blocks={page.blocks} />;
+  return <ContentView page={page} path={page.path} />;
 }

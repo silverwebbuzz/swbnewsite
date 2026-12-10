@@ -10,9 +10,9 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
 /**
- * Blog category with its own archive path.
+ * Category with its own archive path. scope 'post' = blog, 'case_study' = case studies.
  */
-#[Fillable(['name', 'slug', 'path', 'description', 'seo'])]
+#[Fillable(['scope', 'name', 'slug', 'path', 'description', 'seo'])]
 class Category extends Model
 {
     /** @use HasFactory<CategoryFactory> */
@@ -39,5 +39,13 @@ class Category extends Model
     public function posts(): BelongsToMany
     {
         return $this->belongsToMany(Post::class);
+    }
+
+    /**
+     * @return BelongsToMany<CaseStudy, $this>
+     */
+    public function caseStudies(): BelongsToMany
+    {
+        return $this->belongsToMany(CaseStudy::class);
     }
 }

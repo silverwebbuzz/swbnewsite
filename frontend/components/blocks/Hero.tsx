@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import { CmsImage as Image } from '@/components/ui/CmsImage';
 import Link from 'next/link';
 import { Icon } from '@/components/ui/Icon';
 import { CtaGroup } from '@/components/ui/Button';

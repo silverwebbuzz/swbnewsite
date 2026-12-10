@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-10: Phase 4 (content import)
+
+- `php artisan cms:import-legacy` imports the kept content from the old-site crawl (docs/content-import.md). It never overwrites, `--refresh` skips anything edited in the admin, `--dry-run` writes nothing, and every record keeps its origin in `legacy`.
+- Imported and published: 100 blog posts, 32 Q&A and 48 case studies. Case studies are now indexable and carry facts (industry, team, duration, country …), technologies, categories and tags. Blog and Q&A FAQ sections became FAQ blocks with FAQPage data.
+- Imported as drafts, as the starting point for the planned rewrite: 80 pages (60 services and packages, 10 hire pages, 8 pages, 2 legal). They stay offline until published in /swbadmin.
+- Taxonomies: 9 blog categories, 5 case-study categories and 4 case-study tags, each with a generated archive page. Categories and tags now have a scope (blog or case studies).
+- Media: 1,095 files imported under `/media/yyyy/mm/` (459 MB). Every raster image has resized WebP copies (480, 768, 1200 and 1600 px), and admin uploads get them too. The front end builds `srcset` from them with no image server at runtime.
+- New front end: article template (blog and Q&A) with author, dates, reading time, related items and BlogPosting/TechArticle data; case-study template with facts and technologies; listing pages `/blogs/`, `/case-study/` and `/qanda/` with pagination at `/page/2/`; category and tag archives. New admin block "Automatic list".
+- Links to the old domain are now relative. Links to removed (410) pages are unwrapped.
+- Performance: PHP-FPM runs a fixed pool of 16 workers, and opcache can hold all 15,000 PHP files. `llms.txt` uses one API call. The production build prerenders 214 pages in about 25 seconds.
+- Checks: 45 tests; axe shows 0 violations on the new templates; Lighthouse (mobile): blog post 99/100/96/100, case study 99/100/96/100, blog listing 99/100/96/100, Q&A 97/100/96/100.
+
 ## 2026-12-10: Phase 3 (Laravel CMS, Filament admin, built-in CRM)
 
 - Content models: pages (with kind), blog posts, categories, tags, case studies, Q&A, testimonials, media, menus, settings, forms, leads, lead notes, revisions. One shared URL namespace (no two records can use the same path).
