@@ -25,13 +25,45 @@ export const site: SiteSettings = {
   // Wording fixed by the brief (Phase 5 legal rules). Editable in the admin from Phase 3.
   disclaimer:
     'Silver WebBuzz is an advisory and referral service based in India. UAE company registration is carried out by licensed partners and the relevant free zone authority. We are not a government entity.',
-  primaryCta: { label: 'Get a free quote', href: '/contact-us/' },
+  primaryCta: { label: 'Free consultation', href: '/contact-us/' },
 };
 
 /** Main menu. Links only to URLs kept in docs/content-plan.csv, plus the new UAE pages (Phase 5). */
 export const mainMenu: MenuItem[] = [
   {
-    label: 'Services',
+    label: 'UAE business setup',
+    href: '/uae/',
+    groups: [
+      {
+        title: 'UAE business setup',
+        links: [
+          {
+            label: 'UAE company setup for Indian founders',
+            href: '/uae/company-setup-for-indian-founders/',
+            description: 'Free zone comparison, cost planning and documentation support.',
+          },
+          {
+            label: 'Free zone recommendation',
+            href: '/uae/company-setup-for-indian-founders/#recommendation',
+            description: 'Suitable free zones and a cost plan for your activity.',
+          },
+          {
+            label: 'Free zone and business-setup software',
+            href: '/uae/free-zone-software/',
+            description: 'Automation for free zones and setup consultancies.',
+          },
+        ],
+      },
+    ],
+    featured: {
+      title: 'Free zone recommendation',
+      text: 'Tell us your activity, visas, budget and timeline. We reply with suitable free zones and a cost plan.',
+      href: '/uae/company-setup-for-indian-founders/#recommendation',
+      cta: 'Get my recommendation',
+    },
+  },
+  {
+    label: 'IT services',
     href: '/services/',
     groups: [
       {
@@ -109,27 +141,6 @@ export const mainMenu: MenuItem[] = [
       cta: 'How hiring works',
     },
   },
-  {
-    label: 'UAE setup',
-    href: '/uae/',
-    groups: [
-      {
-        title: 'For UAE businesses',
-        links: [
-          {
-            label: 'Free zone and business-setup software',
-            href: '/uae/free-zone-software/',
-            description: 'Automation for free zones and setup consultancies.',
-          },
-          {
-            label: 'UAE company setup for Indian founders',
-            href: '/uae/company-setup-for-indian-founders/',
-            description: 'Free zone comparison, cost planning and documentation support.',
-          },
-        ],
-      },
-    ],
-  },
   { label: 'Work', href: '/portfolio/' },
   { label: 'Insights', href: '/blog/' },
   {
@@ -152,7 +163,14 @@ export const mainMenu: MenuItem[] = [
 
 export const footerMenu: { title: string; links: { label: string; href: string }[] }[] = [
   {
-    title: 'Services',
+    title: 'UAE business setup',
+    links: [
+      { label: 'Free zone software', href: '/uae/free-zone-software/' },
+      { label: 'Company setup for Indian founders', href: '/uae/company-setup-for-indian-founders/' },
+    ],
+  },
+  {
+    title: 'IT services',
     links: [
       { label: 'Shopify development', href: '/services/shopify-development-company/' },
       { label: 'WordPress development', href: '/services/wordpress-development-company/' },
@@ -160,13 +178,6 @@ export const footerMenu: { title: string; links: { label: string; href: string }
       { label: 'Mobile app development', href: '/services/mobile-app-development/' },
       { label: 'AI development', href: '/services/artificial-intelligence-development-company/' },
       { label: 'SEO services', href: '/services/seo-company-in-india/' },
-    ],
-  },
-  {
-    title: 'UAE setup',
-    links: [
-      { label: 'Free zone software', href: '/uae/free-zone-software/' },
-      { label: 'Company setup for Indian founders', href: '/uae/company-setup-for-indian-founders/' },
     ],
   },
   {

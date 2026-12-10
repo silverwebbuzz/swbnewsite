@@ -1,54 +1,158 @@
 import type { Page } from '@/lib/types';
-import { contactAside, showcase, testimonials, work } from './work';
+import { contactAside, testimonials, work } from './work';
 
 /**
- * Sample home page for the Phase 2 design review. Copy comes from the live site (portfolio, home and
- * service pages) except where marked [PLACEHOLDER], which needs facts from the owner.
+ * Sample home page (revision 2, 2026-12-10): UAE business setup is the lead offer, with web and IT
+ * services alongside it. Wording follows the Phase 5 legal rules: we are an India-based advisory and
+ * referral service; registration is carried out by licensed partners and the free zone authority.
+ * Copy for the IT side comes from the live site; [PLACEHOLDER] marks facts the owner must supply.
  */
+const UAE_SETUP = '/uae/company-setup-for-indian-founders/';
+const UAE_SOFTWARE = '/uae/free-zone-software/';
+
 export const homePage: Page = {
   path: '/',
   title: 'Home',
   seo: {
-    title: 'Web Development and Ecommerce Company | Silver WebBuzz',
+    title: 'UAE Business Setup Guidance and Web Development | Silver WebBuzz',
     description:
-      'Silver WebBuzz builds, extends and maintains WordPress, Shopify and custom web platforms for brands, enterprises and agencies, with 15 years of web and IT experience.',
+      'Plan your UAE company with free zone comparison, cost planning and documentation support, with registration by licensed partners. Then launch online with our web, ecommerce and IT team.',
   },
   blocks: [
     {
       id: 'hero',
       type: 'hero',
-      settings: { tone: 'dark', eyebrow: 'Silver Webbuzz Pvt Ltd · Ahmedabad, India' },
+      settings: { tone: 'dark', eyebrow: 'UAE business setup · Web and IT services' },
       data: {
-        title: 'Web development and ecommerce partner for brands, enterprises and agencies.',
-        lead: 'We build, extend and maintain WordPress, Shopify and custom web platforms, bringing 15 years of web and IT experience to every project.',
+        title: 'Start your UAE business with the right guidance. Grow it with one team.',
+        lead: 'We help you choose a free zone, plan your costs and prepare your documents, with registration carried out by licensed UAE partners. Then our development team builds your website, online store and software.',
         ctas: [
-          { label: 'Get a free quote', href: '/contact-us/', variant: 'light' },
-          { label: 'View our work', href: '#work', variant: 'outline-light' },
+          { label: 'Get a free zone recommendation', href: `${UAE_SETUP}#recommendation`, variant: 'light' },
+          { label: 'Explore IT services', href: '#it-services', variant: 'outline-light' },
         ],
+        note: 'Free first consultation. 100% confidential.',
+        media: {
+          kind: 'paths',
+          title: 'What do you need help with?',
+          items: [
+            { label: 'Set up a UAE company', text: 'Free zone choice, costs and documents', href: UAE_SETUP, icon: 'building', badge: 'Popular' },
+            { label: 'Software for free zones', text: 'Automate formation, visas and renewals', href: UAE_SOFTWARE, icon: 'workflow' },
+            { label: 'Website or online store', text: 'Shopify, WordPress and custom builds', href: '/services/website-development/', icon: 'cart' },
+            { label: 'Apps, AI and automation', text: 'Mobile apps, AI chatbots and integrations', href: '/services/mobile-app-development/', icon: 'spark' },
+          ],
+        },
         stats: [
           { value: '15', label: 'Years of web & IT industry experience' },
+          { value: '100+', label: 'WordPress websites delivered' },
           { value: '8+', label: 'Years of Shopify & Shopify Plus development' },
           { value: '8+', label: 'Years of WordPress development' },
-          { value: '100+', label: 'WordPress websites delivered' },
         ],
-        media: { kind: 'showcase', images: showcase },
       },
     },
     {
-      id: 'platforms',
-      type: 'logoStrip',
-      data: {
-        title: 'Platforms we specialise in',
-        items: ['Shopify', 'Shopify Plus', 'WordPress', 'WooCommerce', 'Laravel', 'Magento', 'React', 'Flutter'].map((name) => ({ name })),
-      },
-    },
-    {
-      id: 'services',
+      id: 'all-services',
       type: 'serviceGrid',
-      settings: { eyebrow: 'Our services', numbered: true, anchor: 'services' },
+      settings: { eyebrow: 'What we do', numbered: true, anchor: 'services' },
       data: {
-        title: 'End-to-end development services.',
-        intro: 'From a new build to a single integration, every service is delivered by developers who specialise in the platform.',
+        title: 'From your UAE licence to your first online sale.',
+        intro: 'Most founders need the same things in the same order: the right company setup, then a website, a store and the tools to run the business. We bring both together.',
+        variant: 'cards',
+        columns: 4,
+        items: [
+          { title: 'UAE company setup guidance', badge: 'UAE setup', icon: 'building', href: UAE_SETUP, text: 'Free zone comparison, cost planning and documentation support for founders, including from India.' },
+          { title: 'Free zone and setup software', badge: 'UAE setup', icon: 'workflow', href: UAE_SOFTWARE, text: 'A platform for free zones and consultancies: formation, licences, visas, renewals and a partner portal.' },
+          { title: 'Cost planning', badge: 'UAE setup', icon: 'wallet', href: `${UAE_SETUP}#calculator`, text: 'A clear first-year budget for licence, visas and setup, with prices as published by each free zone.' },
+          { title: 'Documentation support', badge: 'UAE setup', icon: 'document', href: `${UAE_SETUP}#how-it-works`, text: 'Checklists and help preparing your documents before they go to the licensed partner.' },
+          { title: 'Website development', badge: 'IT services', icon: 'code', href: '/services/website-development/', text: 'Fast, secure company websites on WordPress, Laravel or custom code.' },
+          { title: 'Shopify and ecommerce', badge: 'IT services', icon: 'cart', href: '/services/shopify-development-company/', text: 'Shopify, Shopify Plus and WooCommerce stores, built and continuously improved.' },
+          { title: 'Mobile apps and AI', badge: 'IT services', icon: 'mobile', href: '/services/mobile-app-development/', text: 'iOS, Android and Flutter apps, AI chatbots and business process automation.' },
+          { title: 'SEO and digital marketing', badge: 'IT services', icon: 'chart', href: '/services/seo-company-in-india/', text: 'Search, answer engine optimisation, PPC and social media to bring in customers.' },
+        ],
+      },
+    },
+    {
+      id: 'how-it-works',
+      type: 'steps',
+      settings: { tone: 'dark', eyebrow: 'UAE setup: how it works', numbered: true, anchor: 'how-it-works' },
+      data: {
+        title: 'Four steps from idea to UAE licence.',
+        intro: 'We guide and prepare; licensed UAE partners and the relevant free zone authority carry out the registration.',
+        steps: [
+          { title: 'Tell us about your business', text: 'Your business activity, number of visas, budget and timeline. A short call or WhatsApp chat is enough.' },
+          { title: 'Get your free zone recommendation', text: 'We compare suitable free zones and give you a cost plan, with prices as published on the date we check them.' },
+          { title: 'Prepare your documents', text: 'You get a checklist and our help preparing everything the licensed partner will ask for.' },
+          { title: 'Registration by a licensed partner', text: 'We introduce you to a licensed UAE partner, who files with the free zone authority. We stay with you for what comes next.' },
+        ],
+      },
+    },
+    {
+      id: 'compare',
+      type: 'comparisonTable',
+      settings: { eyebrow: 'Why founders use us', numbered: true },
+      data: {
+        title: 'Setting up alone, or with Silver WebBuzz.',
+        intro: 'You can research and set up a UAE company yourself. Here is what our guidance adds.',
+        columns: ['On your own', 'With Silver WebBuzz'],
+        highlightColumn: 1,
+        rows: [
+          { label: 'Free zone shortlist for your activity', values: ['Research yourself', 'Prepared for you'] },
+          { label: 'First-year cost plan', values: [false, true] },
+          { label: 'Document checklist and preparation help', values: [false, true] },
+          { label: 'Introduction to a licensed UAE partner', values: ['Find one yourself', true] },
+          { label: 'Website, email and online store after setup', values: ['Separate supplier', 'Same team'] },
+        ],
+        note: 'Silver WebBuzz is an advisory and referral service. Registration is carried out by licensed partners and the relevant free zone authority.',
+      },
+    },
+    {
+      id: 'launch',
+      type: 'serviceGrid',
+      settings: { tone: 'muted', eyebrow: 'Setup plus IT', numbered: true, anchor: 'uae' },
+      data: {
+        title: 'One partner for your setup and your technology.',
+        intro: 'After your licence is issued, your business needs to be found and to sell online. And if you run a free zone or a setup consultancy, we build the software behind it.',
+        variant: 'feature',
+        items: [
+          {
+            title: 'Launch online after your UAE setup',
+            icon: 'globe',
+            badge: 'For new UAE companies',
+            text: 'Our development team gets your new company online quickly, built properly from day one.',
+            links: [
+              { label: 'Company website', href: '#' },
+              { label: 'Shopify or WooCommerce store', href: '#' },
+              { label: 'Business email and domain setup', href: '#' },
+              { label: 'Payment gateway integration', href: '#' },
+              { label: 'Google Business Profile and SEO', href: '#' },
+              { label: 'WhatsApp and CRM integration', href: '#' },
+            ],
+            ctas: [{ label: 'Plan my launch', href: '/contact-us/', variant: 'primary' }],
+          },
+          {
+            title: 'Free zone and business-setup software',
+            icon: 'workflow',
+            badge: 'For free zones and consultancies',
+            text: 'One platform to run company formation from enquiry to renewal, so your team spends less time chasing documents.',
+            links: [
+              { label: 'Company formation workflows', href: '#' },
+              { label: 'Licences, visas and renewals', href: '#' },
+              { label: 'Partner portal', href: '#' },
+              { label: 'Compliance screening', href: '#' },
+              { label: 'WhatsApp notifications', href: '#' },
+              { label: 'Live dashboards', href: '#' },
+            ],
+            ctas: [{ label: 'Book a demo', href: `${UAE_SOFTWARE}#demo`, variant: 'primary' }],
+          },
+        ],
+      },
+    },
+    {
+      id: 'it-services',
+      type: 'serviceGrid',
+      settings: { eyebrow: 'IT services', numbered: true, anchor: 'it-services' },
+      data: {
+        title: 'Web, ecommerce and IT services.',
+        intro: '15 years of web and IT experience. Every service is delivered by developers who specialise in the platform.',
         variant: 'lists',
         columns: 4,
         items: [
@@ -80,9 +184,9 @@ export const homePage: Page = {
             href: '/services/website-development/',
             links: [
               { label: 'Laravel development', href: '/services/laravel-development/' },
-              { label: 'PHP development', href: '/services/php-development/' },
               { label: 'Mobile app development', href: '/services/mobile-app-development/' },
               { label: 'AI development', href: '/services/artificial-intelligence-development-company/' },
+              { label: 'AI chatbot development', href: '/services/ai-chatbot-development-services/' },
             ],
           },
           {
@@ -100,161 +204,52 @@ export const homePage: Page = {
       },
     },
     {
-      id: 'uae',
-      type: 'serviceGrid',
-      settings: { tone: 'dark', eyebrow: 'New · For the UAE', numbered: true, anchor: 'uae' },
-      data: {
-        title: 'Software and setup guidance for UAE business.',
-        intro:
-          'Two new services for the UAE market: an automation platform for free zones and setup consultancies, and advisory support for Indian founders setting up a UAE company.',
-        variant: 'feature',
-        items: [
-          {
-            title: 'Free zone and business-setup software',
-            icon: 'workflow',
-            badge: 'For free zones and consultancies',
-            text: 'One platform to run company formation from enquiry to renewal, so your team spends less time chasing documents and more time with clients.',
-            links: [
-              { label: 'Company formation workflows', href: '#' },
-              { label: 'Licences, visas and renewals', href: '#' },
-              { label: 'Partner portal', href: '#' },
-              { label: 'Compliance screening', href: '#' },
-              { label: 'WhatsApp notifications', href: '#' },
-              { label: 'Live dashboards', href: '#' },
-            ],
-            ctas: [{ label: 'Book a demo', href: '/uae/free-zone-software/#demo', variant: 'light' }],
-          },
-          {
-            title: 'UAE company setup for Indian founders',
-            icon: 'building',
-            badge: 'Advisory and referral',
-            text: 'We help you compare free zones, plan your costs and prepare your documents. Registration itself is carried out by licensed UAE partners and the relevant free zone authority.',
-            links: [
-              { label: 'Free zone comparison', href: '#' },
-              { label: 'Cost planning', href: '#' },
-              { label: 'Documentation support', href: '#' },
-              { label: 'Introductions to licensed partners', href: '#' },
-            ],
-            ctas: [{ label: 'Get a free zone recommendation', href: '/uae/company-setup-for-indian-founders/#recommendation', variant: 'light' }],
-          },
-        ],
-      },
-    },
-    {
-      id: 'process',
-      type: 'steps',
-      settings: { tone: 'muted', eyebrow: 'How we work', numbered: true, anchor: 'process' },
-      data: {
-        title: 'A clear process from first call to long-term support.',
-        intro: 'Every project follows the same four stages, so you always know what happens next and who is responsible.',
-        steps: [
-          { title: 'Discovery call', text: 'A no-obligation 30-minute conversation about your goals, platform and timeline. We sign an NDA before you share anything confidential.' },
-          { title: 'Scope and plan', text: 'We agree the scope, milestones and cost in writing, and confirm who on our team will work on your project.' },
-          { title: 'Design and build', text: 'Our platform specialists design, develop and test in stages, with regular check-ins so there are no surprises at launch.' },
-          { title: 'Launch and support', text: 'We launch, monitor and keep improving. Many clients stay with us for ongoing maintenance and new features.' },
-        ],
-      },
-    },
-    {
       id: 'work',
       type: 'portfolioGrid',
-      settings: { tone: 'light', eyebrow: 'Selected work', numbered: true, anchor: 'work' },
+      settings: { tone: 'muted', eyebrow: 'Selected work', numbered: true, anchor: 'work' },
       data: {
-        title: 'Live websites from our portfolio.',
+        title: 'Websites and stores we have built.',
         intro: 'Ecommerce stores and corporate websites for customers in the USA, the UK, India and international markets.',
-        items: [work.faoschwarz, work.samhi, work.tracki, work.zestandbark],
+        items: [work.faoschwarz, work.samhi],
         cta: { label: 'View full portfolio', href: '/portfolio/' },
-      },
-    },
-    {
-      id: 'audiences',
-      type: 'serviceGrid',
-      settings: { tone: 'muted', eyebrow: 'Who we work with', numbered: true, anchor: 'clients' },
-      data: {
-        title: 'A development team you can rely on.',
-        intro: 'We work with growing businesses, established brands and enterprise teams, and with agencies that need a dependable team behind them.',
-        variant: 'cards',
-        columns: 3,
-        items: [
-          { title: 'Corporate and enterprise', icon: 'building', text: 'Corporate websites and platforms that meet the standards of large organisations.' },
-          { title: 'FMCG and consumer brands', icon: 'spark', text: 'Brand, product and direct-to-consumer websites built for high traffic.' },
-          { title: 'Ecommerce businesses', icon: 'cart', text: 'Shopify, Shopify Plus and WooCommerce stores, built and continuously improved.' },
-          { title: 'Digital marketing agencies', icon: 'chart', text: 'Reliable development capacity for campaigns, landing pages and client sites.' },
-          { title: 'Web development agencies', icon: 'code', text: 'White-label builds and overflow support delivered under your brand.' },
-          { title: 'International businesses', icon: 'globe', text: 'A long-term offshore development partner based in India.' },
-        ],
       },
     },
     {
       id: 'testimonials',
       type: 'testimonials',
       settings: { tone: 'light', eyebrow: 'Client feedback', numbered: true },
-      data: { title: 'What clients say about working with us.', items: testimonials },
-    },
-    {
-      id: 'insights',
-      type: 'blogList',
-      settings: { tone: 'muted', eyebrow: 'Insights', numbered: true },
-      data: {
-        title: 'Guides from our team.',
-        posts: [
-          {
-            title: 'Shopify stats & revenue trends 2025 guide',
-            href: '/blog/shopify-statistics/',
-            excerpt: 'Explore the latest Shopify stats and revenue insights for 2025. Uncover growth trends, top industries, and global usage to scale your eCommerce success.',
-            date: '2025-08-11',
-            category: 'Shopify',
-            readingMinutes: 16,
-          },
-          {
-            title: 'How to set up a Shopify store in 2025',
-            href: '/blog/how-to-set-up-a-shopify-store/',
-            excerpt: 'Discover how to set up a Shopify store step by step in 2025. From signup to launch, build your online store easily with expert guidance.',
-            date: '2025-07-25',
-            category: 'Shopify',
-            readingMinutes: 14,
-          },
-          {
-            title: 'What is AEO (answer engine optimization)?',
-            href: '/blog/answer-engine-optimization/',
-            excerpt: 'Learn how answer engine optimization improves visibility in answer engines like Google and boosts your SEO strategy.',
-            date: '2024-12-03',
-            category: 'Search',
-            readingMinutes: 7,
-          },
-        ],
-        cta: { label: 'All insights', href: '/blog/' },
-      },
+      data: { title: 'What clients say about our development team.', items: testimonials.slice(0, 3) },
     },
     {
       id: 'faq',
       type: 'faq',
-      settings: { eyebrow: 'FAQ', numbered: true },
+      settings: { tone: 'muted', eyebrow: 'FAQ', numbered: true },
       data: {
-        title: 'Questions we are often asked.',
-        intro: 'Can’t find your answer? Email info@silverwebbuzz.com and we will reply.',
+        title: 'Questions founders ask us.',
+        intro: 'Can’t find your answer? Email info@silverwebbuzz.com or message us on WhatsApp.',
         items: [
-          {
-            question: 'Which platforms do you specialise in?',
-            answer:
-              'We focus on WordPress (including WooCommerce and Elementor), Shopify and Shopify Plus, and custom development in PHP and Laravel. We also build mobile apps and AI-powered features for our clients.',
-          },
-          {
-            question: 'Do you work with agencies on a white-label basis?',
-            answer: 'Yes. We deliver white-label builds and overflow support for web and marketing agencies, under your brand.',
-          },
-          {
-            question: 'Will you sign an NDA?',
-            answer: 'Yes. Every conversation is confidential, and we sign an NDA before you share project details.',
-          },
-          {
-            question: 'Do you support websites after launch?',
-            answer: 'Yes. We offer ongoing support and maintenance so your website stays secure, fast and up to date, and we stay on as your technical partner.',
-          },
           {
             question: 'Do you register UAE companies yourselves?',
             answer:
               'No. Silver WebBuzz is an advisory and referral service based in India. We help you compare free zones, plan costs and prepare documents; registration is carried out by licensed partners and the relevant free zone authority.',
+          },
+          {
+            question: 'Which free zone is right for my business?',
+            answer:
+              'It depends on your business activity, how many visas you need, your budget and whether you need office space. Tell us these four things and we will send you a free zone recommendation with a cost plan.',
+          },
+          {
+            question: 'Can I set up a UAE company from India?',
+            answer:
+              'Many free zones allow the setup process to start remotely. We help you prepare the documents first, and the licensed partner confirms what has to be done in person, if anything. [PLACEHOLDER: confirm wording with your licensed partners.]',
+          },
+          {
+            question: 'Can you build my website and online store after setup?',
+            answer: 'Yes. Our development team builds company websites, Shopify and WooCommerce stores, mobile apps and integrations, and supports them after launch.',
+          },
+          {
+            question: 'Will you sign an NDA?',
+            answer: 'Yes. Every conversation is confidential, and we sign an NDA before you share project details.',
           },
         ],
       },
@@ -264,14 +259,14 @@ export const homePage: Page = {
       type: 'contactForm',
       settings: { tone: 'dark', eyebrow: 'Contact', numbered: true, anchor: 'contact' },
       data: {
-        title: 'Let’s talk about your project.',
-        intro: 'Begin with a no-obligation 30-minute conversation about your goals. 100% confidential.',
+        title: 'Tell us what you are planning.',
+        intro: 'UAE setup or a new website, start with a free, no-obligation conversation. 100% confidential.',
         formKey: 'contact',
         submitLabel: 'Send message',
         consent: 'We use your details only to reply to this enquiry. See our privacy policy [PLACEHOLDER: privacy policy page needed].',
         fields: [
           { name: 'name', label: 'Your name', type: 'text', required: true, autoComplete: 'name', half: true },
-          { name: 'email', label: 'Work email', type: 'email', required: true, autoComplete: 'email', half: true },
+          { name: 'email', label: 'Email', type: 'email', required: true, autoComplete: 'email', half: true },
           { name: 'phone', label: 'Phone or WhatsApp', type: 'tel', autoComplete: 'tel', half: true },
           {
             name: 'service',
@@ -279,9 +274,18 @@ export const homePage: Page = {
             type: 'select',
             required: true,
             half: true,
-            options: ['Shopify / Shopify Plus', 'WordPress / WooCommerce', 'Custom web or mobile app', 'AI development', 'SEO and marketing', 'Hire dedicated developers', 'UAE setup or free zone software', 'Something else'],
+            options: [
+              'UAE company setup guidance',
+              'Free zone / setup software',
+              'Website development',
+              'Shopify / ecommerce store',
+              'Mobile app or AI',
+              'SEO and marketing',
+              'Hire dedicated developers',
+              'Something else',
+            ],
           },
-          { name: 'message', label: 'Tell us about your project', type: 'textarea', required: true },
+          { name: 'message', label: 'Tell us a little more', type: 'textarea', required: true },
         ],
         aside: contactAside,
       },

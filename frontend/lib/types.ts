@@ -37,7 +37,11 @@ export type HeroBlock = Block<'hero', {
   ctas?: Cta[];
   stats?: { value: string; label: string }[];
   /** "showcase" = tilted project screenshots, "image" = single image, none = text only. */
-  media?: { kind: 'showcase'; images: ImageRef[] } | { kind: 'image'; image: ImageRef };
+  media?:
+    | { kind: 'showcase'; images: ImageRef[] }
+    | { kind: 'image'; image: ImageRef }
+    /** "Choose your path" card: routes visitors to the right service from the first screen. */
+    | { kind: 'paths'; title: string; items: { label: string; text: string; href: string; icon: IconName; badge?: string }[] };
   breadcrumbs?: { label: string; href?: string }[];
   note?: string;
 }>;
@@ -268,4 +272,6 @@ export type IconName =
   | 'globe'
   | 'layers'
   | 'workflow'
-  | 'building';
+  | 'building'
+  | 'document'
+  | 'wallet';

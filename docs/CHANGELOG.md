@@ -22,7 +22,12 @@
 - Docker: `frontend` service (Node 24, Next dev server) behind nginx at silverwebbuzz.test:8090.
 - QA: axe-core shows 0 WCAG 2.1 AA violations. Lighthouse home 93/100/96/100 (mobile), Shopify page 99/100/96/100. `scripts/qa/axe.mjs`; `docs/design-system.md`.
 
-## Phase 3 foundation (started early at owner's request, 2026-12-09)
+### Phase 2 revision (2026-12-10, owner feedback)
+- Home page reworked as a mix of all services, with **UAE business setup as the lead offer** and IT services alongside: "What do you need help with?" path card in the hero, combined UAE + IT services grid, 4-step "how UAE setup works", "on your own vs with us" comparison, "setup plus IT" panels (launch online after setup; free zone software), IT services, work, testimonials, mixed FAQ, contact.
+- Menu reordered: UAE business setup first, then IT services; header button "Free consultation"; footer leads with UAE business setup.
+- Legal wording kept throughout: advisory and referral service; registration by licensed partners and the relevant free zone authority.
+- Checks: axe 0 violations; Lighthouse home mobile 96–97 / desktop 94+, accessibility 100, SEO 100.
+ (started early at owner's request, 2026-12-09)
 - Docker stack: PHP 8.5-FPM (gd with WebP/AVIF, imagick, redis), nginx 1.29, MySQL 8.4, Redis 7, Mailpit; queue + scheduler under the `workers` profile. Site on http://silverwebbuzz.test:8090.
 - Laravel 13.46 + Filament 5.12 admin at `/swbadmin`, using the current SVG logo (unchanged) and favicon.
 - Security: Filament app-based 2FA with recovery codes (required, `ADMIN_REQUIRE_MFA`), password reset, profile page, strong-password policy (12+ chars, mixed case, numbers, symbols; breached-password check in production), built-in login throttling, login and failed-login audit via spatie/laravel-activitylog.
