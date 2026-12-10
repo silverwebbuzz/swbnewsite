@@ -1,6 +1,6 @@
-# Planned UAE pages (Phase 5)
+# UAE pages (Phase 5)
 
-Every /uae/ URL linked from the menus, footer and home page (revision 4). Each needs an original page in Phase 5; until then the links return 404. Menu items can be removed in /swbadmin (Phase 3) if a page is not wanted.
+Every /uae/ URL linked from the menus, footer and home page (revision 4). All 74 are built by `php artisan cms:uae-pages` from `backend/database/seeders/data/uae/*.json` (see docs/uae-pages.md) and published. Menu items can be removed in /swbadmin if a page is not wanted.
 
 - /uae/accounting-software/
 - /uae/accounting/

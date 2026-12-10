@@ -1,0 +1,145 @@
+[
+  {
+    "path": "/uae/bank-account/",
+    "nav": "Business bank account",
+    "title": "Opening a UAE business bank account",
+    "summary": "Prepare a strong application and get introduced to suitable banks.",
+    "eyebrow": "Bank account",
+    "lead": "Opening a business account is often the slowest part of starting in the UAE. Banks decide based on your activity, owners, source of funds and expected transactions. We help you prepare a clear application and introduce you to banks that suit your profile.",
+    "seo": {
+      "title": "UAE Business Bank Account Opening",
+      "description": "Open a UAE business bank account: what banks look for, documents, traditional and digital banks, personal accounts for new residents, and how we help."
+    },
+    "secondaryCta": { "label": "Digital banking", "href": "#digital" },
+    "intro": {
+      "title": "What banks look for.",
+      "body": [
+        "Banks must understand who owns your company, where its money comes from, what it does and who it deals with. A short business profile, clear ownership documents and realistic transaction estimates make a big difference.",
+        "We cannot guarantee that a bank will open an account; the decision is always the bank's. We help you present your business clearly and approach banks that suit it."
+      ]
+    },
+    "checklist": {
+      "title": "Usually requested.",
+      "items": [
+        "Trade licence, certificate of incorporation and memorandum of association",
+        "Passports, visas and Emirates IDs of shareholders and signatories",
+        "A business profile: activities, customers, suppliers and countries",
+        "Expected monthly turnover and transaction types",
+        "Proof of address and source of funds",
+        "Contracts or invoices, if the business is already trading"
+      ]
+    },
+    "blocks": [
+      {
+        "id": "digital",
+        "type": "serviceGrid",
+        "settings": { "eyebrow": "Digital banking", "anchor": "digital" },
+        "data": {
+          "title": "Digital business accounts for startups.",
+          "intro": "App-first business accounts can be quicker to open and cheaper to run, with some limits on cash and certain transaction types.",
+          "variant": "cards",
+          "columns": 3,
+          "items": [
+            { "title": "Faster onboarding", "text": "Applications and document uploads happen in an app.", "icon": "mobile" },
+            { "title": "Lower running costs", "text": "Often lower minimum balances than traditional accounts.", "icon": "wallet" },
+            { "title": "Integrations", "text": "Connections to accounting software and payment tools.", "icon": "workflow" }
+          ]
+        }
+      },
+      {
+        "id": "personal",
+        "type": "richText",
+        "settings": { "eyebrow": "Personal account", "anchor": "personal" },
+        "data": {
+          "title": "Personal bank accounts for new residents.",
+          "html": "<p>Once you hold a UAE residence visa and Emirates ID, you can open a personal account for your salary, rent and daily spending. Banks usually ask for your passport, visa, Emirates ID and proof of income or address.</p><p>We help you choose a bank that fits how you will use the account, and coordinate the introduction.</p>"
+        }
+      }
+    ],
+    "faq": [
+      ["Can I open a UAE business account without visiting?", "Some banks allow parts of the process online, but many ask to meet a signatory. We tell you what each bank currently expects."],
+      ["Why are UAE bank accounts hard to open?", "Banks apply strict due diligence. Clear documents, realistic transaction estimates and a well-explained business model help."]
+    ],
+    "related": ["/uae/payment-gateway/", "/uae/company-setup/", "/uae/visas/investor/", "/uae/accounting/"]
+  },
+  {
+    "path": "/uae/payment-gateway/",
+    "nav": "Payment gateways",
+    "title": "Payment gateways for UAE businesses",
+    "summary": "Take card payments online, integrated with your store or app.",
+    "eyebrow": "Payment gateways",
+    "lead": "Taking card payments online needs a payment gateway that accepts your licence and business model. We help you choose and apply, and our developers integrate it with your website, store or app.",
+    "seo": {
+      "title": "Payment Gateway Setup for UAE Businesses",
+      "description": "Choose and integrate a payment gateway for your UAE business: requirements, settlement, website and store integration, built by our own development team."
+    },
+    "secondaryCta": { "label": "See ecommerce licences", "href": "/uae/ecommerce-licence/" },
+    "intro": {
+      "title": "Choosing a gateway.",
+      "body": [
+        "Gateways differ in which licences and activities they accept, fees, settlement times, currencies and the payment methods they support. They usually ask for a live website with clear terms, refund and privacy policies.",
+        "Because we build websites and stores, we can get your site ready for review and integrate the gateway when it is approved."
+      ]
+    },
+    "points": {
+      "title": "What we help with.",
+      "items": [
+        ["Gateway choice", "Matching providers to your licence and products.", "wallet"],
+        ["Website readiness", "Policies, product pages and checkout that pass review.", "code"],
+        ["Integration", "Shopify, WooCommerce, custom websites and apps.", "workflow"],
+        ["Ongoing support", "Webhooks, refunds and reconciliation with your accounts.", "headset"]
+      ]
+    },
+    "related": ["/uae/ecommerce-licence/", "/uae/bank-account/", "/uae/accounting-software/"]
+  },
+  {
+    "path": "/uae/free-zone-software/",
+    "nav": "Free zone and setup software",
+    "title": "Software for free zones and setup firms",
+    "heading": "Software that runs company formation, visas and renewals.",
+    "summary": "Custom portals and CRM for free zones, business centres and setup firms.",
+    "eyebrow": "Free zone software",
+    "lead": "We design and build software for organisations that form and look after companies: online applications, document collection, KYC checks, visa tracking, renewal reminders and client portals. Built by our own development team.",
+    "seo": {
+      "title": "Software for Free Zones, Business Centres and Setup Firms",
+      "description": "Custom company formation software: online applications, KYC and document collection, visa and renewal tracking, client portals and CRM, built by our own team."
+    },
+    "primaryCta": "Book a demo",
+    "secondaryCta": { "label": "See our work", "href": "/portfolio/" },
+    "points": {
+      "title": "What the software can do.",
+      "columns": 3,
+      "items": [
+        ["Online applications", "Guided forms for licences, amendments and renewals.", "document"],
+        ["Document and KYC checks", "Secure uploads, expiry tracking and review workflows.", "shield"],
+        ["Visa tracking", "Every application's status, from entry permit to Emirates ID.", "id-card"],
+        ["Renewal reminders", "Automatic reminders for licences, visas and tenancy.", "refresh"],
+        ["Client portal", "Clients see progress, invoices and documents in one place.", "users"],
+        ["CRM and reporting", "Leads, pipelines and management dashboards.", "chart"]
+      ]
+    },
+    "steps": {
+      "title": "How a software project runs.",
+      "intro": "Each project is scoped to your processes.",
+      "items": [
+        ["Discovery", "We map your current process and pain points."],
+        ["Design", "Screens and workflows you can click through."],
+        ["Build", "Developed in short cycles with regular demos."],
+        ["Launch and support", "Data migration, training and ongoing support."]
+      ]
+    },
+    "related": [
+      ["Web application development", "/services/website-development/", "Custom web applications built by our team."],
+      ["Mobile app development", "/mobile-development/", "iOS and Android apps for your clients and staff."],
+      "/uae/accounting-software/",
+      "/uae/company-setup/"
+    ],
+    "form": {
+      "anchor": "demo",
+      "eyebrow": "Demo",
+      "title": "Book a demo or talk through your project.",
+      "intro": "Tell us about your organisation and the processes you want to improve. We will show you relevant examples and suggest a first step.",
+      "submitLabel": "Request a demo"
+    }
+  }
+]

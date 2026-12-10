@@ -2,28 +2,50 @@ import { ButtonLink } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
 import { Section, SectionHeading } from '@/components/ui/Section';
 import type { CalculatorBlock } from '@/lib/types';
+import { CalculatorTool } from './CalculatorTool';
 
 /**
- * Placeholder for the UAE setup cost calculator (Phase 5). It reserves the slot in the layout
- * and sends visitors to the recommendation form until the real calculator is built.
+ * UAE setup cost calculator. Visitors pick a route, office and number of visas and see the
+ * cost items that apply. Amounts appear only for items the admin has priced, always with the
+ * "as published on" date; every other item is confirmed in a written quote.
+ * Without cost lines it falls back to a simple call to action.
  */
 export function Calculator({ id, data, settings, number }: CalculatorBlock & { number?: number }) {
   const tone = settings?.tone ?? 'muted';
   const headingId = `${id}-title`;
+  const formHref = `#${data.formAnchor ?? 'recommendation'}`;
+
+  if (!data.lines?.length || !data.routes?.length) {
+    return (
+      <Section tone={tone} id={settings?.anchor ?? 'calculator'} labelledBy={headingId}>
+        <div className="grid items-center gap-10 rounded-2xl border border-dashed border-line-strong bg-white p-8 md:p-12 lg:grid-cols-[1fr_auto]">
+          <div>
+            <span className="mb-6 grid size-12 place-items-center rounded-xl bg-brand-50 text-brand-600">
+              <Icon name="calculator" className="size-6" />
+            </span>
+            <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} intro={data.intro} flush />
+            {data.note ? <p className="mt-4 text-sm text-ink-500">{data.note}</p> : null}
+          </div>
+          <ButtonLink href={formHref} icon="arrow-right" size="lg">
+            Get a free zone recommendation
+          </ButtonLink>
+        </div>
+      </Section>
+    );
+  }
+
   return (
     <Section tone={tone} id={settings?.anchor ?? 'calculator'} labelledBy={headingId}>
-      <div className="grid items-center gap-10 rounded-2xl border border-dashed border-line-strong bg-white p-8 md:p-12 lg:grid-cols-[1fr_auto]">
-        <div>
-          <span className="mb-6 grid size-12 place-items-center rounded-xl bg-brand-50 text-brand-600">
-            <Icon name="calculator" className="size-6" />
-          </span>
-          <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} intro={data.intro} flush />
-          {data.note ? <p className="mt-4 text-sm text-ink-500">{data.note}</p> : null}
-        </div>
-        <ButtonLink href="#recommendation" icon="arrow-right" size="lg">
-          Get a free zone recommendation
-        </ButtonLink>
-      </div>
+      <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} intro={data.intro} layout="split" />
+      <CalculatorTool
+        currency={data.currency ?? 'AED'}
+        routes={data.routes}
+        offices={data.offices ?? []}
+        lines={data.lines}
+        publishedOn={data.publishedOn}
+        formHref={formHref}
+      />
+      {data.note ? <p className="mt-6 max-w-3xl text-sm text-ink-500">{data.note}</p> : null}
     </Section>
   );
 }

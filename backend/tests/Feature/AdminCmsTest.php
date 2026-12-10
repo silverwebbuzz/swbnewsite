@@ -85,6 +85,7 @@ class AdminCmsTest extends TestCase
     public function test_saving_an_unchanged_seeded_page_keeps_its_sections_exactly(): void
     {
         $this->seed(ContentSeeder::class);
+        $this->artisan('cms:uae-pages', ['--only' => ['/uae/cost-calculator/', '/uae/packages/', '/uae/company-setup/', '/uae/e-invoicing/']]);
         $this->actingAs($this->userWithRole(UserRole::Editor));
 
         foreach (Page::all() as $page) {
