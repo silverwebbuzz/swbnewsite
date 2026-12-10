@@ -54,9 +54,16 @@ export type LogoStripBlock = Block<'logoStrip', {
 export type ServiceGridBlock = Block<'serviceGrid', {
   title: string;
   intro?: string;
-  variant?: 'cards' | 'lists' | 'feature';
+  variant?: 'cards' | 'lists' | 'feature' | 'tiles';
   columns?: 2 | 3 | 4;
-  items: {
+  /** Small print under the grid (e.g. the UAE referral wording). */
+  note?: string;
+  /** "tiles": optional headed groups; each group lists its items compactly. */
+  groups?: { title: string; intro?: string; tone?: 'brand' | 'neutral'; items: ServiceGridItem[] }[];
+  items: ServiceGridItem[];
+}>;
+
+export type ServiceGridItem = {
     title: string;
     text?: string;
     href?: string;
@@ -64,8 +71,7 @@ export type ServiceGridBlock = Block<'serviceGrid', {
     links?: { label: string; href: string }[];
     badge?: string;
     ctas?: Cta[];
-  }[];
-}>;
+};
 
 export type StepsBlock = Block<'steps', {
   title: string;
@@ -274,4 +280,14 @@ export type IconName =
   | 'workflow'
   | 'building'
   | 'document'
-  | 'wallet';
+  | 'wallet'
+  | 'id-card'
+  | 'bank'
+  | 'users'
+  | 'briefcase'
+  | 'receipt'
+  | 'refresh'
+  | 'office'
+  | 'headset'
+  | 'palette'
+  | 'database';
