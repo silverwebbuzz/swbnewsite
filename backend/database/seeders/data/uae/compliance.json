@@ -8,22 +8,118 @@
     "parent": "/uae/tax-accounting/",
     "lead": "Corporate tax, VAT and audits all depend on clean, up-to-date books. We keep your accounts every month, send you clear reports and make sure your records meet UAE retention rules.",
     "seo": {
-      "title": "Bookkeeping and Accounting Services in the UAE",
-      "description": "Monthly bookkeeping for UAE companies: bank reconciliations, VAT-ready records, management reports and year-end accounts for tax and audit."
+      "title": "Bookkeeping and Accounting Services UAE 2026: Monthly Books",
+      "description": "Monthly bookkeeping for UAE companies: what is included, record-keeping rules for corporate tax and VAT, accounting standards, year-end accounts and how we work with auditors."
     },
     "points": {
       "title": "What is included each month.",
       "columns": 3,
       "items": [
-        ["Transactions recorded", "Sales, purchases and expenses posted and categorised.", "receipt"],
-        ["Bank reconciliation", "Every account reconciled to statements.", "bank"],
-        ["VAT-ready records", "Tax codes applied so returns are quick and accurate.", "document"],
-        ["Management reports", "Profit and loss, balance sheet and cash position.", "chart"],
-        ["Receivables and payables", "Who owes you and whom you owe.", "wallet"],
-        ["Year-end accounts", "Financial statements for tax and audit.", "shield"]
+        [
+          "Transactions recorded",
+          "Sales, purchases and expenses posted and categorised.",
+          "receipt"
+        ],
+        [
+          "Bank reconciliation",
+          "Every account reconciled to statements.",
+          "bank"
+        ],
+        [
+          "VAT-ready records",
+          "Tax codes applied so returns are quick and accurate.",
+          "document"
+        ],
+        [
+          "Management reports",
+          "Profit and loss, balance sheet and cash position.",
+          "chart"
+        ],
+        [
+          "Receivables and payables",
+          "Who owes you and whom you owe.",
+          "wallet"
+        ],
+        [
+          "Year-end accounts",
+          "Financial statements for tax and audit.",
+          "shield"
+        ]
       ]
     },
-    "related": ["/uae/accounting-software/", "/uae/vat/return-filing/", "/uae/corporate-tax/return-filing/", "/uae/audit-support/"]
+    "related": [
+      "/uae/accounting-software/",
+      "/uae/vat/return-filing/",
+      "/uae/corporate-tax/return-filing/",
+      "/uae/audit-support/"
+    ],
+    "heading": "Bookkeeping and accounting for UAE companies: clean books every month.",
+    "intro": {
+      "title": "Why monthly books matter now.",
+      "body": [
+        "Since corporate tax arrived, every UAE company needs financial statements that support a tax return. VAT returns, refunds, audits, bank reviews and investor questions all start from the same books. Keeping them monthly costs less than rebuilding a year at the deadline.",
+        "<table><tbody><tr><th>Rule</th><th>What it means</th></tr><tr><td>Corporate tax records</td><td>Keep records and documents for at least seven years after the tax period</td></tr><tr><td>VAT records</td><td>Keep for at least five years; longer for real estate and some capital assets</td></tr><tr><td>Accounting standard</td><td>IFRS; IFRS for SMEs allowed with revenue of AED 50 million or less</td></tr><tr><td>Audit</td><td>Required for revenue above AED 50 million and qualifying free zone persons; many free zones require it too</td></tr></tbody></table>",
+        "Facts checked against the Corporate Tax Law, FTA guides and Ministerial Decision No. 84 of 2025 on 11 December 2026."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "year-end",
+        "eyebrow": "Year end",
+        "title": "Year-end accounts.",
+        "at": "end",
+        "body": [
+          "At year end we prepare the financial statements, the fixed asset register, accruals and prepayments, and schedules for the auditor where an audit is needed. The same figures feed the corporate tax return, so we prepare them together."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How monthly bookkeeping works.",
+      "items": [
+        [
+          "Onboarding",
+          "Chart of accounts, opening balances and software set up."
+        ],
+        [
+          "Monthly documents",
+          "You share bank statements, invoices and receipts."
+        ],
+        [
+          "Recording",
+          "Transactions posted, coded and reconciled."
+        ],
+        [
+          "Reports",
+          "Monthly profit and loss, balance sheet and cash position."
+        ],
+        [
+          "Tax",
+          "VAT returns prepared and tax records kept ready."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Which software do you use?",
+        "We work in your software or set one up, such as Zoho Books, QuickBooks or Xero."
+      ],
+      [
+        "How long must I keep records?",
+        "At least seven years for corporate tax; five years or longer for VAT."
+      ],
+      [
+        "Can you catch up on past months?",
+        "Yes. We bring overdue books up to date, then keep them monthly."
+      ],
+      [
+        "Do you do audits?",
+        "No. Audits are done by licensed auditors; we prepare your books and schedules for them."
+      ],
+      [
+        "Do my records need to be in Arabic?",
+        "Records can be kept in English, but the FTA can ask for Arabic translations."
+      ]
+    ]
   },
   {
     "path": "/uae/payroll-wps/",
@@ -34,19 +130,94 @@
     "parent": "/uae/tax-accounting/",
     "lead": "Many UAE employers must pay salaries through the Wage Protection System (WPS). We calculate payroll, prepare the salary file for your bank or agent, and track leave, gratuity and final settlements.",
     "seo": {
-      "title": "Payroll and WPS Services in the UAE",
-      "description": "UAE payroll and Wage Protection System (WPS) salary files, end-of-service gratuity, leave and final settlements for free zone and mainland companies."
+      "title": "UAE Payroll and WPS 2026: Due Dates, Gratuity, Final Settlement",
+      "description": "Running payroll in the UAE: Wage Protection System rules and the monthly due date, end-of-service gratuity calculation, leave, final settlements and free zone payroll."
     },
     "points": {
       "title": "What we take care of.",
       "items": [
-        ["Monthly payroll", "Salaries, allowances and deductions calculated.", "users"],
-        ["WPS salary file", "Prepared for your bank or exchange agent.", "document"],
-        ["Leave and gratuity", "Leave balances and end-of-service gratuity tracked.", "refresh"],
-        ["Final settlements", "Calculated correctly when an employee leaves.", "wallet"]
+        [
+          "Monthly payroll",
+          "Salaries, allowances and deductions calculated.",
+          "users"
+        ],
+        [
+          "WPS salary file",
+          "Prepared for your bank or exchange agent.",
+          "document"
+        ],
+        [
+          "Leave and gratuity",
+          "Leave balances and end-of-service gratuity tracked.",
+          "refresh"
+        ],
+        [
+          "Final settlements",
+          "Calculated correctly when an employee leaves.",
+          "wallet"
+        ]
       ]
     },
-    "related": ["/uae/visas/employment/", "/uae/accounting/", "/uae/compliance-calendar/"]
+    "related": [
+      "/uae/visas/employment/",
+      "/uae/accounting/",
+      "/uae/compliance-calendar/"
+    ],
+    "heading": "Payroll and WPS for UAE companies: on time, every month.",
+    "intro": {
+      "title": "How the Wage Protection System works.",
+      "body": [
+        "Establishments registered with MOHRE must pay salaries through the Wage Protection System (WPS), via banks, exchange houses or other institutions authorised by the Central Bank. Under Ministerial Resolution No. 340 of 2026, wages for each month are due on the first day of the following month, and an employer is treated as compliant if it pays at least 85% of total wages due by that date. MOHRE sends alerts after the due date and can suspend services to establishments that do not pay.",
+        "Employers bear the cost of the system and cannot pass it to workers. Free zones have their own payroll rules; many also use WPS. Facts checked against MOHRE and u.ae on 11 December 2026."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "gratuity",
+        "eyebrow": "Gratuity",
+        "title": "End-of-service gratuity.",
+        "body": [
+          "Under the Labour Law, a full-time employee with at least one year of continuous service earns gratuity based on the last basic salary, without allowances:",
+          [
+            "21 days' basic pay for each of the first five years;",
+            "30 days' basic pay for each year after that;",
+            "a total capped at two years' pay."
+          ],
+          "All wages, entitlements and gratuity are due within 14 days of the contract ending. Some employers use an approved savings scheme instead of gratuity."
+        ]
+      },
+      {
+        "anchor": "settlement",
+        "eyebrow": "Leavers",
+        "title": "Final settlements.",
+        "at": "end",
+        "body": [
+          "A final settlement includes unpaid salary, accrued leave, gratuity, notice pay where due, and any agreed benefits, less permitted deductions. We calculate it, prepare the payment and keep the records MOHRE or the free zone may ask for."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "When must salaries be paid?",
+        "Under MOHRE's 2026 resolution, by the first day of the month after the month worked."
+      ],
+      [
+        "Do free zone companies use WPS?",
+        "Many free zones require WPS or their own system. We check your zone's rules."
+      ],
+      [
+        "How is gratuity calculated?",
+        "21 days' basic pay per year for the first five years, then 30 days per year, capped at two years' pay."
+      ],
+      [
+        "When is a final settlement due?",
+        "Within 14 days of the contract ending."
+      ],
+      [
+        "Can you run payroll for a few employees?",
+        "Yes. We run payroll for companies of any size."
+      ]
+    ]
   },
   {
     "path": "/uae/cfo-services/",
@@ -57,19 +228,98 @@
     "parent": "/uae/tax-accounting/",
     "lead": "Growing companies need financial leadership before they can justify a full-time CFO. We help you budget, forecast cash, price profitably and prepare for investors and banks.",
     "seo": {
-      "title": "Part-Time CFO Advisory for UAE Businesses",
-      "description": "Part-time CFO advisory for UAE companies: budgets, cash flow forecasts, pricing, KPIs, investor reporting and bank financing preparation."
+      "title": "Fractional CFO Services UAE 2026: Budgets, Cash, Investors",
+      "description": "Part-time CFO support for UAE companies: budgets and cash forecasts, pricing and margins, investor and bank reporting, tax planning coordination and financial controls."
     },
     "points": {
       "title": "Where we help.",
       "items": [
-        ["Budgets and forecasts", "Annual budgets and rolling cash flow forecasts.", "chart"],
-        ["Pricing and margins", "Understanding which products and clients make money.", "wallet"],
-        ["Investor reporting", "Monthly packs and board reporting.", "briefcase"],
-        ["Financing", "Preparing for bank and investor conversations.", "bank"]
+        [
+          "Budgets and forecasts",
+          "Annual budgets and rolling cash flow forecasts.",
+          "chart"
+        ],
+        [
+          "Pricing and margins",
+          "Understanding which products and clients make money.",
+          "wallet"
+        ],
+        [
+          "Investor reporting",
+          "Monthly packs and board reporting.",
+          "briefcase"
+        ],
+        [
+          "Financing",
+          "Preparing for bank and investor conversations.",
+          "bank"
+        ]
       ]
     },
-    "related": ["/uae/accounting/", "/uae/transfer-pricing/", "/uae/audit-support/"]
+    "related": [
+      "/uae/accounting/",
+      "/uae/transfer-pricing/",
+      "/uae/audit-support/"
+    ],
+    "heading": "CFO advisory for UAE businesses: financial leadership before a full-time CFO.",
+    "intro": {
+      "title": "When a part-time CFO helps.",
+      "body": [
+        "Founders usually start with a bookkeeper. As the business grows, questions change: Can we afford to hire? Which clients are profitable? How much cash do we need for the next six months? What will a bank or investor want to see? A part-time CFO answers these without the cost of a full-time hire.",
+        "We work from your books, so the numbers you plan with are the numbers you report."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "deliverables",
+        "eyebrow": "Deliverables",
+        "title": "What you receive.",
+        "at": "middle",
+        "body": [
+          [
+            "An annual budget and a rolling 13-week cash forecast.",
+            "Monthly management reports with key numbers and commentary.",
+            "Profitability by product, service or client.",
+            "Board and investor packs.",
+            "Financial controls: approvals, segregation of duties and month-end close.",
+            "Coordination with tax advisers on corporate tax, VAT and transfer pricing."
+          ]
+        ]
+      },
+      {
+        "anchor": "uae",
+        "eyebrow": "UAE specifics",
+        "title": "UAE points a CFO watches.",
+        "at": "end",
+        "body": [
+          [
+            "Corporate tax: the 9% rate above AED 375,000, free zone qualifying income and Small Business Relief.",
+            "Payments to owners and relatives at market value, for tax.",
+            "End-of-service gratuity as a growing liability.",
+            "E-invoicing readiness for 2027.",
+            "Bank covenants and documents for financing."
+          ]
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "How much time does a part-time CFO spend?",
+        "It depends on your needs, from a few days a month to more around fundraising or year end."
+      ],
+      [
+        "Do you replace our accountant?",
+        "No. We work with your bookkeeping, or provide it, and add planning and reporting on top."
+      ],
+      [
+        "Can you help with fundraising?",
+        "We prepare financial models and investor reporting. We do not raise funds or give investment advice."
+      ],
+      [
+        "Do you give tax advice?",
+        "We coordinate with licensed tax advisers for advice."
+      ]
+    ]
   },
   {
     "path": "/uae/audit-support/",
@@ -80,17 +330,93 @@
     "parent": "/uae/tax-accounting/",
     "lead": "Many UAE companies need audited financial statements, for their free zone, their bank or corporate tax. Audits are carried out by licensed auditors. We prepare your books, schedules and documents so the audit runs smoothly.",
     "seo": {
-      "title": "Audit Support for UAE Companies",
-      "description": "Prepare for your UAE statutory audit: year-end accounts, schedules, reconciliations and auditor queries, with introductions to licensed audit firms."
+      "title": "UAE Audit Support 2026: Who Needs an Audit, How to Prepare",
+      "description": "Who needs audited financial statements in the UAE (corporate tax, free zones, banks), the AED 50 million threshold, what auditors ask for and how we prepare your books."
     },
     "intro": {
       "title": "Who needs an audit.",
       "body": [
-        "Many free zones require annual audited accounts with the licence renewal. Qualifying free zone persons and companies above a revenue threshold need audited statements for corporate tax. Banks and investors may ask for them too.",
-        "Silver WebBuzz does not issue audit opinions. We prepare for the audit and can introduce licensed audit firms."
+        "<table><tbody><tr><th>Reason</th><th>Who</th></tr><tr><td>Corporate tax</td><td>Revenue above AED 50 million in the tax period (Ministerial Decision No. 84 of 2025), and every qualifying free zone person</td></tr><tr><td>Tax groups</td><td>Groups with consolidated revenue above AED 50 million</td></tr><tr><td>Free zone rules</td><td>Many free zones require audited accounts with the licence renewal</td></tr><tr><td>Banks and investors</td><td>Often required for financing or due diligence</td></tr></tbody></table>",
+        "Silver WebBuzz does not issue audit opinions. We prepare for the audit and can introduce licensed audit firms. Facts checked against the Ministry of Finance on 11 December 2026."
       ]
     },
-    "related": ["/uae/accounting/", "/uae/corporate-tax/free-zone/", "/uae/licence-renewal/"]
+    "related": [
+      "/uae/accounting/",
+      "/uae/corporate-tax/free-zone/",
+      "/uae/licence-renewal/"
+    ],
+    "heading": "Audit support for UAE companies: ready for the auditor, on time.",
+    "sections": [
+      {
+        "anchor": "requests",
+        "eyebrow": "What auditors ask",
+        "title": "What auditors usually ask for.",
+        "body": [
+          [
+            "Trial balance, general ledger and financial statements",
+            "Bank statements and confirmations for every account",
+            "Fixed asset register with invoices for additions",
+            "Debtor and creditor listings with ageing",
+            "Stock counts and valuation, for trading companies",
+            "Loan agreements, related-party transactions and contracts",
+            "Payroll records and gratuity calculation",
+            "VAT and corporate tax filings"
+          ]
+        ]
+      },
+      {
+        "anchor": "timing",
+        "eyebrow": "Timing",
+        "title": "Plan backwards from the deadline.",
+        "at": "end",
+        "body": [
+          "The corporate tax return is due nine months after the year end, and audited statements must be ready before it. Free zone renewals may need them sooner. Book the auditor early and close the books within two to three months of year end."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How we prepare you.",
+      "items": [
+        [
+          "Close the books",
+          "Year-end entries, reconciliations and financial statements."
+        ],
+        [
+          "Schedules",
+          "Supporting schedules for every balance."
+        ],
+        [
+          "Auditor",
+          "Introduction to licensed audit firms where needed."
+        ],
+        [
+          "Queries",
+          "We answer the auditor's questions and post adjustments."
+        ],
+        [
+          "Sign-off",
+          "Final statements used for the tax return and free zone."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Do all companies need an audit?",
+        "No. Corporate tax requires it above AED 50 million revenue and for qualifying free zone persons; free zones and banks may also require it."
+      ],
+      [
+        "Do small free zone companies need an audit?",
+        "If they claim the 0% qualifying rate, yes. Many free zones also require one at renewal."
+      ],
+      [
+        "Can you do the audit?",
+        "No. Audits are done by licensed auditors. We prepare everything they need."
+      ],
+      [
+        "How long does an audit take?",
+        "A few weeks for a small company with clean books."
+      ]
+    ]
   },
   {
     "path": "/uae/accounting-software/",
@@ -101,19 +427,76 @@
     "parent": "/uae/tax-accounting/",
     "lead": "The right accounting software saves hours every month and prepares you for e-invoicing. We set up and configure tools such as Zoho Books, QuickBooks and Xero for UAE VAT, and our developers integrate them with your store, CRM or other systems.",
     "seo": {
-      "title": "Accounting Software Setup in the UAE: Zoho, QuickBooks, Xero",
-      "description": "Set up Zoho Books, QuickBooks or Xero for UAE VAT, migrate your data, and integrate accounting with your store, CRM and payment gateway."
+      "title": "Accounting Software Setup UAE 2026: Zoho, QuickBooks, Xero",
+      "description": "Setting up accounting software for UAE VAT and corporate tax: choosing a system, chart of accounts, VAT codes, integrations, data migration and getting ready for e-invoicing."
     },
     "points": {
       "title": "What we set up.",
       "items": [
-        ["Chart of accounts and VAT", "Accounts and tax codes for UAE VAT.", "receipt"],
-        ["Data migration", "Opening balances and history moved over.", "database"],
-        ["Integrations", "Shopify, WooCommerce, CRM and payment gateways.", "workflow"],
-        ["Training", "Your team trained on daily tasks.", "graduation"]
+        [
+          "Chart of accounts and VAT",
+          "Accounts and tax codes for UAE VAT.",
+          "receipt"
+        ],
+        [
+          "Data migration",
+          "Opening balances and history moved over.",
+          "database"
+        ],
+        [
+          "Integrations",
+          "Shopify, WooCommerce, CRM and payment gateways.",
+          "workflow"
+        ],
+        [
+          "Training",
+          "Your team trained on daily tasks.",
+          "graduation"
+        ]
       ]
     },
-    "related": ["/uae/e-invoicing/", "/uae/accounting/", "/uae/payment-gateway/"]
+    "related": [
+      "/uae/e-invoicing/",
+      "/uae/accounting/",
+      "/uae/payment-gateway/"
+    ],
+    "heading": "Accounting software setup for UAE companies: VAT-ready and e-invoicing-ready.",
+    "intro": {
+      "title": "What the right setup gives you.",
+      "body": [
+        "Good software set up correctly turns bookkeeping into a routine: bank feeds, invoices with the right VAT details, quick VAT returns and reports you can trust. Bad setup creates errors that surface at the VAT return or audit.",
+        "From 2027, UAE e-invoicing also requires your system to send invoices as structured data through an accredited service provider, so check your software's e-invoicing plans before you choose."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "choosing",
+        "eyebrow": "Choosing",
+        "title": "Choosing software.",
+        "at": "middle",
+        "body": [
+          "<table><tbody><tr><th>Consider</th><th>Why it matters</th></tr><tr><td>UAE VAT support</td><td>Tax codes, VAT return report and invoice format</td></tr><tr><td>E-invoicing</td><td>Connection to accredited service providers from 2027</td></tr><tr><td>Multi-currency</td><td>For foreign customers and suppliers</td></tr><tr><td>Integrations</td><td>Your store, CRM, payment gateway and payroll</td></tr><tr><td>Users and access</td><td>Roles for staff, accountant and auditor</td></tr><tr><td>Arabic support</td><td>For invoices and records the FTA may ask for</td></tr></tbody></table>"
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Which software is best for UAE VAT?",
+        "Several mainstream systems support UAE VAT. The best fit depends on your size, integrations and e-invoicing plans."
+      ],
+      [
+        "Can you move us from spreadsheets?",
+        "Yes. We set up the system and migrate opening balances and history."
+      ],
+      [
+        "Will my software handle e-invoicing?",
+        "Check with the vendor. It also needs a connection to an accredited service provider."
+      ],
+      [
+        "Can you connect it to my online store?",
+        "Yes. Our developers build integrations with Shopify, WooCommerce and custom systems."
+      ]
+    ]
   },
   {
     "path": "/uae/ubo-filing/",
@@ -121,19 +504,91 @@
     "title": "UBO register and filing in the UAE",
     "summary": "Keep your ultimate beneficial owner register correct and up to date.",
     "eyebrow": "UBO filing",
-    "lead": "UAE companies must keep a register of their ultimate beneficial owners and file it with their licensing authority. Changes must be reported within a short deadline. We prepare the register and coordinate the filings.",
+    "lead": "UAE companies must keep a register of their ultimate beneficial owners and file it with their licensing authority. Changes must be reported promptly. We prepare the register and coordinate the filings.",
     "seo": {
-      "title": "UBO Register and Filing for UAE Companies",
-      "description": "UAE ultimate beneficial owner (UBO) rules: who counts as a beneficial owner, the register, filing with your authority, updates and penalties."
+      "title": "UAE UBO Register 2026: Beneficial Owner Rules and Filing",
+      "description": "UAE ultimate beneficial owner rules under Cabinet Resolution 109 of 2023: the 25% test, control, nominees, the register, filing with your authority, updates after changes and penalties."
     },
     "intro": {
       "title": "Who is a beneficial owner?",
       "body": [
-        "Generally, anyone who owns or controls 25% or more of the company, directly or indirectly, or who otherwise controls it. If no one meets that test, the person with ultimate management control is recorded.",
-        "The register also lists nominee directors and shareholders. When ownership or control changes, the update must be filed within the deadline set by the rules, currently 15 days."
+        "Under Cabinet Resolution No. 109 of 2023, a beneficial owner is anyone who ultimately owns or controls the company through direct or indirect ownership of 25% or more of its capital, or 25% or more of voting rights, or who controls it in other ways, such as the right to appoint or remove most of the directors. If no one meets these tests, the person with ultimate management control is recorded.",
+        "Ownership is traced through every layer of companies and arrangements. Facts checked against Cabinet Resolution No. 109 of 2023 on 11 December 2026."
       ]
     },
-    "related": ["/uae/share-transfer/", "/uae/aml-compliance/", "/uae/holding-company/"]
+    "related": [
+      "/uae/share-transfer/",
+      "/uae/aml-compliance/",
+      "/uae/holding-company/"
+    ],
+    "heading": "UBO register and filing in the UAE: who counts and what to file.",
+    "sections": [
+      {
+        "anchor": "register",
+        "eyebrow": "The register",
+        "title": "What the company keeps.",
+        "body": [
+          [
+            "A register of beneficial owners with names, nationality, dates of birth, ID details, address and how they own or control the company.",
+            "A register of partners or shareholders and their holdings.",
+            "Details of nominee directors and shareholders, and who they act for.",
+            "Supporting documents."
+          ],
+          "The register is filed with the licensing authority and kept up to date."
+        ]
+      },
+      {
+        "anchor": "changes",
+        "eyebrow": "Changes",
+        "title": "When things change.",
+        "body": [
+          "A change in ownership cannot be registered until the new owner states whether it changes the beneficial owner and provides the new details. Updates must reach the registrar within the deadline in the rules; some free zones set their own, such as DAFZA's 14 days. Late or incorrect filings carry administrative penalties under Cabinet Resolution No. 132 of 2023."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How we help.",
+      "items": [
+        [
+          "Map ownership",
+          "Trace every layer to the individuals at the top."
+        ],
+        [
+          "Prepare the register",
+          "Beneficial owners, shareholders and nominees, with documents."
+        ],
+        [
+          "File",
+          "Submit to your licensing authority."
+        ],
+        [
+          "Monitor",
+          "Update after share transfers, new directors or group changes."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Do free zone companies file UBO information?",
+        "Yes, with their free zone authority. Financial free zones have their own rules."
+      ],
+      [
+        "Is the UBO register public?",
+        "No. It is held by the authorities and shared with competent bodies."
+      ],
+      [
+        "What if a trust or foundation owns the company?",
+        "The individuals behind it, such as founders, trustees and beneficiaries with control, are traced."
+      ],
+      [
+        "How quickly must I report changes?",
+        "Promptly, within the deadline set by the rules and your registrar. We file updates as soon as changes happen."
+      ],
+      [
+        "What are the penalties?",
+        "Administrative penalties apply for missing or incorrect filings."
+      ]
+    ]
   },
   {
     "path": "/uae/aml-compliance/",
@@ -143,22 +598,106 @@
     "eyebrow": "AML compliance",
     "lead": "Real estate agents, dealers in precious metals and stones, corporate service providers, auditors and other designated businesses must follow UAE anti-money laundering rules. We help you set up policies, screening and goAML registration, with licensed compliance partners.",
     "seo": {
-      "title": "AML Compliance for UAE Businesses (DNFBPs)",
-      "description": "UAE anti-money laundering compliance for DNFBPs: risk assessment, AML policies, customer due diligence, sanctions screening and goAML registration."
+      "title": "UAE AML Compliance 2026: DNFBPs, goAML, Policies, Reporting",
+      "description": "Anti-money laundering compliance for UAE designated businesses: who is covered, goAML registration, risk assessment, customer due diligence, the AED 55,000 cash report for dealers and supervision."
     },
     "points": {
       "title": "What a compliance programme needs.",
       "columns": 3,
       "items": [
-        ["Risk assessment", "Your business-wide money laundering risks.", "chart"],
-        ["Policies and procedures", "Written AML policies that match your business.", "document"],
-        ["Customer due diligence", "Identification, verification and ongoing monitoring.", "users"],
-        ["Sanctions screening", "Screening customers against sanctions lists.", "shield"],
-        ["goAML registration", "Registration for suspicious transaction reporting.", "workflow"],
-        ["Training", "Staff training and a named compliance officer.", "graduation"]
+        [
+          "Risk assessment",
+          "Your business-wide money laundering risks.",
+          "chart"
+        ],
+        [
+          "Policies and procedures",
+          "Written AML policies that match your business.",
+          "document"
+        ],
+        [
+          "Customer due diligence",
+          "Identification, verification and ongoing monitoring.",
+          "users"
+        ],
+        [
+          "Sanctions screening",
+          "Screening customers against sanctions lists.",
+          "shield"
+        ],
+        [
+          "goAML registration",
+          "Registration for suspicious transaction reporting.",
+          "workflow"
+        ],
+        [
+          "Training",
+          "Staff training and a named compliance officer.",
+          "graduation"
+        ]
       ]
     },
-    "related": ["/uae/ubo-filing/", "/uae/compliance-calendar/", "/uae/audit-support/"]
+    "related": [
+      "/uae/ubo-filing/",
+      "/uae/compliance-calendar/",
+      "/uae/audit-support/"
+    ],
+    "heading": "AML compliance for UAE businesses: registration, policies and reporting.",
+    "intro": {
+      "title": "Who must comply.",
+      "body": [
+        "UAE anti-money laundering law applies to banks and financial institutions and to designated non-financial businesses and professions (DNFBPs), including real estate agents and brokers, dealers in precious metals and stones, auditors and accountants, lawyers and notaries in some cases, and corporate service providers.",
+        "The Ministry of Economy supervises many DNFBPs, including those in commercial free zones. It expects them to register on goAML, the Financial Intelligence Unit's reporting system, as soon as they are licensed, and it has suspended businesses that did not. Facts checked against the Ministry of Economy and the UAE FIU on 11 December 2026."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "goaml",
+        "eyebrow": "goAML",
+        "title": "goAML registration and reports.",
+        "at": "middle",
+        "body": [
+          "Registration is in two stages: first on the Ministry's supervision platform, then on goAML. Once registered, the business files reports through goAML, including:",
+          [
+            "suspicious transaction and activity reports;",
+            "for dealers in precious metals and stones, a report on cash transactions of AED 55,000 or more;",
+            "other reports required by the FIU for specific sectors."
+          ],
+          "Reports must never be disclosed to the customer (tipping off is an offence)."
+        ]
+      },
+      {
+        "anchor": "programme",
+        "eyebrow": "Programme",
+        "title": "Building the programme.",
+        "at": "middle",
+        "body": [
+          "Start with a business-wide risk assessment, then write policies that match it: how you identify customers and beneficial owners, when you apply enhanced due diligence, how you screen against sanctions lists, how staff escalate concerns, and how records are kept. Appoint a compliance officer and train staff at least yearly."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Is my business a DNFBP?",
+        "Check your licensed activities. The Ministry of Economy publishes a questionnaire to help, and we review it with you."
+      ],
+      [
+        "When must I register on goAML?",
+        "As soon as you are licensed, according to the Ministry of Economy."
+      ],
+      [
+        "What is the AED 55,000 report?",
+        "Dealers in precious metals and stones report cash transactions of AED 55,000 or more through goAML."
+      ],
+      [
+        "Who supervises my business?",
+        "The Ministry of Economy for many DNFBPs; other regulators for financial firms and financial free zones."
+      ],
+      [
+        "Do you act as our compliance officer?",
+        "No. We help set up the programme with licensed compliance partners."
+      ]
+    ]
   },
   {
     "path": "/uae/customs-registration/",
@@ -168,16 +707,84 @@
     "eyebrow": "Customs",
     "lead": "Companies importing or exporting goods need a customs code from the customs authority of their emirate. We prepare the application and link it to your VAT registration.",
     "seo": {
-      "title": "UAE Customs Registration (Importer and Exporter Code)",
-      "description": "Register your UAE company with customs for an importer or exporter code: who needs it, documents, linking to VAT, and free zone considerations."
+      "title": "UAE Customs Registration 2026: Importer Code and VAT Link",
+      "description": "Getting a UAE customs code: who needs one, registration with Dubai Customs and other emirates, linking it to your VAT number, import VAT, clearing agents and free zone goods."
     },
     "intro": {
       "title": "Why it matters.",
       "body": [
-        "Without a customs code, your goods cannot be cleared in your company's name. Your customs registration also needs to be linked to your VAT number so import VAT is handled correctly."
+        "Without a customs code, your goods cannot be cleared in your company's name. Your customs registration also needs to be linked to your VAT number so import VAT is handled correctly.",
+        "In Dubai, companies register online through the Dubai Trade portal and receive a business code, issued for the activities on their licence and valid as long as the licence. Other emirates have their own customs authorities. Facts checked against Dubai Customs and FTA guides on 11 December 2026."
       ]
     },
-    "related": ["/uae/vat/registration/", "/uae/free-zones/dafza-jafza/", "/uae/trade-licence/"]
+    "related": [
+      "/uae/vat/registration/",
+      "/uae/free-zones/dafza-jafza/",
+      "/uae/trade-licence/"
+    ],
+    "heading": "Customs registration in the UAE: importer codes and import VAT.",
+    "sections": [
+      {
+        "anchor": "vat",
+        "eyebrow": "Import VAT",
+        "title": "Import VAT and the VAT link.",
+        "body": [
+          "Goods imported into the UAE are subject to 5% import VAT, unless they would be zero-rated or exempt. A VAT-registered importer must register its customs number with the FTA before importing; it can do this when registering for VAT or later. It then accounts for import VAT in its VAT return rather than paying it at the border, and recovers it as input tax where allowed.",
+          "When a clearing agent clears goods for you, the agent declares your VAT number on the import declaration. If you are not VAT-registered, the agent uses its own number and pays the VAT."
+        ]
+      },
+      {
+        "anchor": "free-zones",
+        "eyebrow": "Free zones",
+        "title": "Free zones and designated zones.",
+        "body": [
+          "Goods moving into some free zones (designated zones for VAT) are treated as outside the UAE for VAT until they leave for the mainland. Free zone companies still need customs codes to clear goods. We check how your zone is treated."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How registration works.",
+      "items": [
+        [
+          "Licence check",
+          "Activities must cover import or export."
+        ],
+        [
+          "Register",
+          "Online with the customs authority of your emirate."
+        ],
+        [
+          "Code issued",
+          "Your customs or business code."
+        ],
+        [
+          "Link to VAT",
+          "Customs number registered with the FTA."
+        ],
+        [
+          "First shipment",
+          "Clearing agent briefed with your codes."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Do I need a customs code to import samples?",
+        "Small personal shipments may not, but commercial imports in your company's name do."
+      ],
+      [
+        "Does the code expire?",
+        "In Dubai it is valid as long as your licence. Renew the licence and the code follows."
+      ],
+      [
+        "Do I pay import VAT at the border?",
+        "VAT-registered importers with a linked customs number usually account for it in their VAT return instead."
+      ],
+      [
+        "Can a service company get a customs code?",
+        "Only if its licence covers trading or import activities."
+      ]
+    ]
   },
   {
     "path": "/uae/compliance-calendar/",
@@ -194,22 +801,119 @@
     "table": {
       "eyebrow": "Calendar",
       "title": "Recurring obligations.",
-      "intro": "Checked on 10 December 2026. Exact dates depend on your licence, tax periods and authority.",
-      "columns": ["When", "Applies to"],
+      "intro": "Checked on 11 December 2026. Exact dates depend on your licence, tax periods and authority.",
+      "columns": [
+        "When",
+        "Applies to"
+      ],
       "rows": [
-        ["Trade licence renewal", "Every year, before expiry", "All companies"],
-        ["Establishment card renewal", "Before expiry", "Companies sponsoring visas"],
-        ["Residence visas and Emirates ID", "Before expiry", "Each sponsored person"],
-        ["VAT return", "Within 28 days of each tax period end", "VAT-registered businesses"],
-        ["Corporate tax return", "Within 9 months of the tax period end", "Companies registered for corporate tax"],
-        ["Audited financial statements", "Yearly, often with licence renewal", "Many free zone companies and those required for corporate tax"],
-        ["UBO register update", "Within 15 days of a change", "All companies"],
-        ["Payroll through WPS", "Monthly", "Employers within the WPS"],
-        ["E-invoicing", "From 1 January 2027 (AED 50m+ revenue) and 1 July 2027 (others)", "Businesses in scope"],
-        ["Tenancy renewal", "Before expiry", "Companies with a lease"]
+        [
+          "Trade licence renewal",
+          "Every year, before expiry",
+          "All companies"
+        ],
+        [
+          "Establishment card renewal",
+          "Before expiry",
+          "Companies sponsoring visas"
+        ],
+        [
+          "Residence visas and Emirates ID",
+          "Before expiry",
+          "Each sponsored person"
+        ],
+        [
+          "Salaries through WPS",
+          "By the 1st of the following month",
+          "Employers registered with MOHRE"
+        ],
+        [
+          "Emiratisation targets",
+          "Half-yearly (30 June and 31 December)",
+          "Mainland companies with 50+ employees, and 20-49 in specified sectors"
+        ],
+        [
+          "VAT return and payment",
+          "Within 28 days of each tax period end",
+          "VAT-registered businesses"
+        ],
+        [
+          "Corporate tax return and payment",
+          "Within 9 months of the tax period end",
+          "Everyone registered for corporate tax"
+        ],
+        [
+          "Corporate tax registration",
+          "Within 3 months of incorporation",
+          "New companies"
+        ],
+        [
+          "Audited financial statements",
+          "Before the tax return, often with licence renewal",
+          "Revenue above AED 50m, qualifying free zone persons, many free zones"
+        ],
+        [
+          "UBO register update",
+          "Promptly after a change, within the registrar's deadline",
+          "All companies"
+        ],
+        [
+          "Transfer pricing disclosure",
+          "With the corporate tax return",
+          "Companies with related-party transactions in scope"
+        ],
+        [
+          "E-invoicing",
+          "From 1 January 2027 (AED 50m+ revenue) and 1 July 2027 (others)",
+          "Businesses in scope"
+        ],
+        [
+          "VAT credits",
+          "Use or claim within five years of the period end",
+          "Businesses with excess input VAT"
+        ],
+        [
+          "Tenancy renewal",
+          "Before expiry",
+          "Companies with a lease"
+        ]
       ],
       "note": "A summary for planning, not legal or tax advice. Silver WebBuzz is an advisory and referral service."
     },
-    "related": ["/uae/licence-renewal/", "/uae/tax-accounting/", "/uae/visas/renewal/", "/uae/ubo-filing/"]
+    "related": [
+      "/uae/licence-renewal/",
+      "/uae/tax-accounting/",
+      "/uae/visas/renewal/",
+      "/uae/ubo-filing/"
+    ],
+    "sections": [
+      {
+        "anchor": "year",
+        "eyebrow": "A sample year",
+        "title": "A year for a calendar-year company.",
+        "body": [
+          "<table><tbody><tr><th>Month</th><th>Typical tasks</th></tr><tr><td>January</td><td>VAT return for the October to December quarter (due 28 January)</td></tr><tr><td>March</td><td>Year-end books closed; auditor booked</td></tr><tr><td>April</td><td>VAT return for January to March (due 28 April)</td></tr><tr><td>June</td><td>Half-year Emiratisation target, where it applies</td></tr><tr><td>July</td><td>VAT return for April to June (due 28 July)</td></tr><tr><td>September</td><td>Corporate tax return and payment for the previous year (due 30 September)</td></tr><tr><td>October</td><td>VAT return for July to September (due 28 October)</td></tr><tr><td>December</td><td>Year-end Emiratisation target; plan the next year</td></tr></tbody></table>",
+          "Licence, visa and tenancy dates are specific to each company, so we add them to your own calendar."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Do you send reminders?",
+        "Yes. Clients get reminders ahead of each deadline, with a list of what we need."
+      ],
+      [
+        "Are VAT periods always quarterly?",
+        "Most are; the FTA assigns some businesses to monthly periods."
+      ],
+      [
+        "What if my financial year is not the calendar year?",
+        "Corporate tax deadlines follow your financial year; we set your calendar from it."
+      ],
+      [
+        "Is this list complete?",
+        "It covers the main obligations. Regulated activities and some free zones add more."
+      ]
+    ]
   }
 ]

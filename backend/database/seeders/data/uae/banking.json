@@ -7,14 +7,18 @@
     "eyebrow": "Bank account",
     "lead": "Opening a business account is often the slowest part of starting in the UAE. Banks decide based on your activity, owners, source of funds and expected transactions. We help you prepare a clear application and introduce you to banks that suit your profile.",
     "seo": {
-      "title": "UAE Business Bank Account Opening",
-      "description": "Open a UAE business bank account: what banks look for, documents, traditional and digital banks, personal accounts for new residents, and how we help."
+      "title": "UAE Business Bank Account 2026: Requirements, Documents, Tips",
+      "description": "How to open a UAE corporate bank account: what banks check under Central Bank due diligence rules, documents, beneficial owners abroad, digital banks, timelines and common reasons for refusal."
     },
-    "secondaryCta": { "label": "Digital banking", "href": "#digital" },
+    "secondaryCta": {
+      "label": "Digital banking",
+      "href": "#digital"
+    },
     "intro": {
       "title": "What banks look for.",
       "body": [
         "Banks must understand who owns your company, where its money comes from, what it does and who it deals with. A short business profile, clear ownership documents and realistic transaction estimates make a big difference.",
+        "Central Bank rules require banks to identify the company, its owners and controllers, and everyone who can give instructions on the account, and to understand the ownership structure and business purpose. Owners who live abroad may need their ID copies notarised or attested in their home country and the UAE. Facts checked against the Central Bank rulebook and u.ae on 11 December 2026.",
         "We cannot guarantee that a bank will open an account; the decision is always the bank's. We help you present your business clearly and approach banks that suit it."
       ]
     },
@@ -33,23 +37,41 @@
       {
         "id": "digital",
         "type": "serviceGrid",
-        "settings": { "eyebrow": "Digital banking", "anchor": "digital" },
+        "settings": {
+          "eyebrow": "Digital banking",
+          "anchor": "digital"
+        },
         "data": {
           "title": "Digital business accounts for startups.",
           "intro": "App-first business accounts can be quicker to open and cheaper to run, with some limits on cash and certain transaction types.",
           "variant": "cards",
           "columns": 3,
           "items": [
-            { "title": "Faster onboarding", "text": "Applications and document uploads happen in an app.", "icon": "mobile" },
-            { "title": "Lower running costs", "text": "Often lower minimum balances than traditional accounts.", "icon": "wallet" },
-            { "title": "Integrations", "text": "Connections to accounting software and payment tools.", "icon": "workflow" }
+            {
+              "title": "Faster onboarding",
+              "text": "Applications and document uploads happen in an app.",
+              "icon": "mobile"
+            },
+            {
+              "title": "Lower running costs",
+              "text": "Often lower minimum balances than traditional accounts.",
+              "icon": "wallet"
+            },
+            {
+              "title": "Integrations",
+              "text": "Connections to accounting software and payment tools.",
+              "icon": "workflow"
+            }
           ]
         }
       },
       {
         "id": "personal",
         "type": "richText",
-        "settings": { "eyebrow": "Personal account", "anchor": "personal" },
+        "settings": {
+          "eyebrow": "Personal account",
+          "anchor": "personal"
+        },
         "data": {
           "title": "Personal bank accounts for new residents.",
           "html": "<p>Once you hold a UAE residence visa and Emirates ID, you can open a personal account for your salary, rent and daily spending. Banks usually ask for your passport, visa, Emirates ID and proof of income or address.</p><p>We help you choose a bank that fits how you will use the account, and coordinate the introduction.</p>"
@@ -57,10 +79,90 @@
       }
     ],
     "faq": [
-      ["Can I open a UAE business account without visiting?", "Some banks allow parts of the process online, but many ask to meet a signatory. We tell you what each bank currently expects."],
-      ["Why are UAE bank accounts hard to open?", "Banks apply strict due diligence. Clear documents, realistic transaction estimates and a well-explained business model help."]
+      [
+        "Can I open a UAE business account without visiting?",
+        "Some banks allow parts of the process online, but many ask to meet a signatory. We tell you what each bank currently expects."
+      ],
+      [
+        "Why are UAE bank accounts hard to open?",
+        "Banks apply strict due diligence. Clear documents, realistic transaction estimates and a well-explained business model help."
+      ],
+      [
+        "How long does it take?",
+        "From a few days to several weeks, depending on the bank and your ownership structure."
+      ],
+      [
+        "Do I need a residence visa?",
+        "Many banks prefer at least one signatory with UAE residence. Some accept non-resident owners with extra checks."
+      ],
+      [
+        "Is there a minimum balance?",
+        "Most traditional business accounts have one; digital accounts are often lower. It varies by bank and package."
+      ],
+      [
+        "Can a free zone company open an account?",
+        "Yes. Banks treat free zone and mainland companies similarly, with checks on substance and activity."
+      ]
     ],
-    "related": ["/uae/payment-gateway/", "/uae/company-setup/", "/uae/visas/investor/", "/uae/accounting/"]
+    "related": [
+      "/uae/payment-gateway/",
+      "/uae/company-setup/",
+      "/uae/visas/investor/",
+      "/uae/accounting/"
+    ],
+    "heading": "Opening a UAE business bank account: what banks check and how to prepare.",
+    "sections": [
+      {
+        "anchor": "refusals",
+        "eyebrow": "Refusals",
+        "title": "Why applications are refused or delayed.",
+        "body": [
+          [
+            "A vague business model or activities that do not match the licence.",
+            "Complex ownership through several countries without clear documents.",
+            "Source of funds that cannot be shown with documents.",
+            "Transactions with high-risk countries or sectors, without explanation.",
+            "Turnover estimates that do not match the size of the business.",
+            "Signatories without UAE residence, for banks that require it."
+          ],
+          "Each bank has its own risk appetite. A refusal at one bank does not mean every bank will refuse."
+        ]
+      },
+      {
+        "anchor": "after",
+        "eyebrow": "After opening",
+        "title": "Keeping the account healthy.",
+        "at": "end",
+        "body": [
+          "Banks review accounts regularly. Keep your licence, Emirates IDs and company documents current with the bank, respond quickly to review requests, and tell the bank before large or unusual transactions. Accounts are often restricted when a licence or a signatory's Emirates ID expires."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How we help.",
+      "items": [
+        [
+          "Profile",
+          "A short business profile: activities, customers, suppliers, countries and volumes."
+        ],
+        [
+          "Documents",
+          "Company, owner and source-of-funds documents prepared."
+        ],
+        [
+          "Shortlist",
+          "Banks that suit your activity, residence and needs."
+        ],
+        [
+          "Introduction",
+          "Application submitted, with a meeting where the bank needs one."
+        ],
+        [
+          "Follow-up",
+          "Answers to the bank's questions until a decision."
+        ]
+      ]
+    }
   },
   {
     "path": "/uae/payment-gateway/",
@@ -70,10 +172,13 @@
     "eyebrow": "Payment gateways",
     "lead": "Taking card payments online needs a payment gateway that accepts your licence and business model. We help you choose and apply, and our developers integrate it with your website, store or app.",
     "seo": {
-      "title": "Payment Gateway Setup for UAE Businesses",
-      "description": "Choose and integrate a payment gateway for your UAE business: requirements, settlement, website and store integration, built by our own development team."
+      "title": "UAE Payment Gateway 2026: How to Choose and Get Approved",
+      "description": "Taking online payments in the UAE: what gateways check, licence and website requirements, fees and settlement, payment methods, approval tips and integration with your site or store."
     },
-    "secondaryCta": { "label": "See ecommerce licences", "href": "/uae/ecommerce-licence/" },
+    "secondaryCta": {
+      "label": "See ecommerce licences",
+      "href": "/uae/ecommerce-licence/"
+    },
     "intro": {
       "title": "Choosing a gateway.",
       "body": [
@@ -84,13 +189,84 @@
     "points": {
       "title": "What we help with.",
       "items": [
-        ["Gateway choice", "Matching providers to your licence and products.", "wallet"],
-        ["Website readiness", "Policies, product pages and checkout that pass review.", "code"],
-        ["Integration", "Shopify, WooCommerce, custom websites and apps.", "workflow"],
-        ["Ongoing support", "Webhooks, refunds and reconciliation with your accounts.", "headset"]
+        [
+          "Gateway choice",
+          "Matching providers to your licence and products.",
+          "wallet"
+        ],
+        [
+          "Website readiness",
+          "Policies, product pages and checkout that pass review.",
+          "code"
+        ],
+        [
+          "Integration",
+          "Shopify, WooCommerce, custom websites and apps.",
+          "workflow"
+        ],
+        [
+          "Ongoing support",
+          "Webhooks, refunds and reconciliation with your accounts.",
+          "headset"
+        ]
       ]
     },
-    "related": ["/uae/ecommerce-licence/", "/uae/bank-account/", "/uae/accounting-software/"]
+    "related": [
+      "/uae/ecommerce-licence/",
+      "/uae/bank-account/",
+      "/uae/accounting-software/"
+    ],
+    "heading": "Payment gateways for UAE businesses: choosing, approval and integration.",
+    "sections": [
+      {
+        "anchor": "approval",
+        "eyebrow": "Approval",
+        "title": "What gateways check before approving you.",
+        "at": "middle",
+        "body": [
+          [
+            "A valid trade licence whose activities cover what you sell online.",
+            "A UAE business bank account for settlements.",
+            "A live website or app with clear product descriptions and prices.",
+            "Terms and conditions, refund, delivery and privacy policies.",
+            "Contact details and company name shown on the site.",
+            "Owner identification and, for some products, extra approvals."
+          ],
+          "Higher-risk categories, such as subscriptions, digital goods or travel, may face reserves or longer settlement times."
+        ]
+      },
+      {
+        "anchor": "compare",
+        "eyebrow": "Comparing",
+        "title": "How to compare gateways.",
+        "at": "middle",
+        "body": [
+          "<table><tbody><tr><th>Factor</th><th>What to ask</th></tr><tr><td>Fees</td><td>Per-transaction rate, fixed fee, setup and monthly fees</td></tr><tr><td>Settlement</td><td>How quickly funds reach your bank, and any reserve</td></tr><tr><td>Payment methods</td><td>Cards, wallets, buy-now-pay-later, local methods</td></tr><tr><td>Currencies</td><td>Which currencies you can charge and settle in</td></tr><tr><td>Platform support</td><td>Plugins for your store, APIs, recurring billing</td></tr><tr><td>Disputes</td><td>Chargeback handling and fraud tools</td></tr></tbody></table>"
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Can a free zone company use a UAE gateway?",
+        "Yes, if its licence covers the activity and it has a UAE bank account."
+      ],
+      [
+        "Do I need an e-commerce licence?",
+        "You need a licence whose activities cover online sales of what you sell. See our <a href=\"/uae/ecommerce-licence/\">e-commerce licence</a> page."
+      ],
+      [
+        "How long does approval take?",
+        "Often one to a few weeks, depending on the gateway and how ready your website is."
+      ],
+      [
+        "Can you integrate the gateway with my site?",
+        "Yes. Our developers integrate gateways with Shopify, WooCommerce, custom websites and apps."
+      ],
+      [
+        "Do I charge VAT on online sales?",
+        "If you are VAT-registered, yes, on taxable sales to UAE customers. Exports may be zero-rated."
+      ]
+    ]
   },
   {
     "path": "/uae/free-zone-software/",
@@ -105,32 +281,79 @@
       "description": "Custom company formation software: online applications, KYC and document collection, visa and renewal tracking, client portals and CRM, built by our own team."
     },
     "primaryCta": "Book a demo",
-    "secondaryCta": { "label": "See our work", "href": "/portfolio/" },
+    "secondaryCta": {
+      "label": "See our work",
+      "href": "/portfolio/"
+    },
     "points": {
       "title": "What the software can do.",
       "columns": 3,
       "items": [
-        ["Online applications", "Guided forms for licences, amendments and renewals.", "document"],
-        ["Document and KYC checks", "Secure uploads, expiry tracking and review workflows.", "shield"],
-        ["Visa tracking", "Every application's status, from entry permit to Emirates ID.", "id-card"],
-        ["Renewal reminders", "Automatic reminders for licences, visas and tenancy.", "refresh"],
-        ["Client portal", "Clients see progress, invoices and documents in one place.", "users"],
-        ["CRM and reporting", "Leads, pipelines and management dashboards.", "chart"]
+        [
+          "Online applications",
+          "Guided forms for licences, amendments and renewals.",
+          "document"
+        ],
+        [
+          "Document and KYC checks",
+          "Secure uploads, expiry tracking and review workflows.",
+          "shield"
+        ],
+        [
+          "Visa tracking",
+          "Every application's status, from entry permit to Emirates ID.",
+          "id-card"
+        ],
+        [
+          "Renewal reminders",
+          "Automatic reminders for licences, visas and tenancy.",
+          "refresh"
+        ],
+        [
+          "Client portal",
+          "Clients see progress, invoices and documents in one place.",
+          "users"
+        ],
+        [
+          "CRM and reporting",
+          "Leads, pipelines and management dashboards.",
+          "chart"
+        ]
       ]
     },
     "steps": {
       "title": "How a software project runs.",
       "intro": "Each project is scoped to your processes.",
       "items": [
-        ["Discovery", "We map your current process and pain points."],
-        ["Design", "Screens and workflows you can click through."],
-        ["Build", "Developed in short cycles with regular demos."],
-        ["Launch and support", "Data migration, training and ongoing support."]
+        [
+          "Discovery",
+          "We map your current process and pain points."
+        ],
+        [
+          "Design",
+          "Screens and workflows you can click through."
+        ],
+        [
+          "Build",
+          "Developed in short cycles with regular demos."
+        ],
+        [
+          "Launch and support",
+          "Data migration, training and ongoing support."
+        ]
       ]
     },
     "related": [
-      ["Web application development", "/services/website-development/", "Custom web applications built by our team."],
-      ["Mobile app development", "/mobile-development/", "iOS and Android apps for your clients and staff."],
+      [
+        "Web application development",
+        "/services/website-development/",
+        "Custom web applications built by our team."
+      ],
+      [
+        "Mobile app development",
+        "/mobile-development/",
+        "iOS and Android apps for your clients and staff."
+      ],
       "/uae/accounting-software/",
       "/uae/company-setup/"
     ],
@@ -140,6 +363,55 @@
       "title": "Book a demo or talk through your project.",
       "intro": "Tell us about your organisation and the processes you want to improve. We will show you relevant examples and suggest a first step.",
       "submitLabel": "Request a demo"
-    }
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why custom",
+        "title": "Why setup firms outgrow spreadsheets.",
+        "at": "middle",
+        "body": [
+          "Company formation involves many people, documents and deadlines: applications, KYC, payments, visas and renewals across several authorities. When this lives in email and spreadsheets, documents get lost, renewals are missed and clients chase for updates.",
+          "Purpose-built software gives each client one place to see progress, gives staff one queue of work, and gives managers a view of revenue, workload and upcoming renewals."
+        ]
+      },
+      {
+        "anchor": "security",
+        "eyebrow": "Security",
+        "title": "Security and data protection.",
+        "at": "middle",
+        "body": [
+          [
+            "Role-based access, so staff see only what they need.",
+            "Encrypted document storage and audit logs of every action.",
+            "Two-factor sign-in for staff and clients.",
+            "Data retention rules that match your compliance duties.",
+            "Hosting in the region you choose."
+          ]
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Can it connect to our existing systems?",
+        "Yes. We integrate with accounting, payment, e-signature and email systems through their APIs."
+      ],
+      [
+        "Do we own the software?",
+        "Custom projects are built for you. We agree ownership and licensing at the start."
+      ],
+      [
+        "How long does a project take?",
+        "A first version usually takes a few months, depending on scope."
+      ],
+      [
+        "Can clients upload documents from mobile?",
+        "Yes. Client portals work on phones, with secure uploads."
+      ],
+      [
+        "Do you offer support after launch?",
+        "Yes, with support and maintenance plans."
+      ]
+    ]
   }
 ]
