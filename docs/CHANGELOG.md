@@ -19,6 +19,17 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - The local service agent, holding company, SPV, foundation, branch office and freelance permit pages became full guides.
   - Sources checked on 11 December 2026: u.ae, Ministry of Economy, ADDED, SEDD, Ajman DED, RAK DED, the Fujairah and Umm Al Quwain government sites, DIFC, ADGM and RAK ICC, FTA guides (participation exemption, family foundations) and ICP (green visa).
   - Where official sources conflict, the pages hedge: whether a mainland branch needs an agent (the Ministry's pages disagree) and which structures still need a local service agent. Economic substance status was not confirmed, so it is not mentioned.
+- Batch 4, tax (10 pages):
+  - The tax and accounting hub gained an obligations table, a bookkeeping section, a section on working with tax agents and auditors, common mistakes and FAQs.
+  - Full guides: corporate tax registration, return filing, free zone tax status, tax residency certificate, transfer pricing, VAT returns, VAT refunds, VAT deregistration and e-invoicing.
+  - New verified points:
+    - corporate tax registration deadlines (FTA Decision 3 of 2024) and the AED 10,000 late penalty;
+    - the audit rule (Ministerial Decision 84 of 2025);
+    - the free zone de minimis test (Ministerial Decision 229 of 2025);
+    - the transfer pricing file thresholds;
+    - the 2026 VAT changes (VATP046: reverse charge, five-year refund limit, supply chain checks);
+    - the e-invoicing dates as amended by Ministerial Decision 66 of 2026.
+  - Penalty amounts revised on 14 April 2026 are not stated. Only the fixed AED 10,000 late corporate tax registration penalty is shown.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
