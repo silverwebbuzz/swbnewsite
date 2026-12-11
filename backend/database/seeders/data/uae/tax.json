@@ -179,33 +179,226 @@
     "path": "/uae/vat/registration/",
     "nav": "VAT registration",
     "title": "UAE VAT registration",
-    "summary": "When you must register for VAT, and how.",
+    "heading": "UAE VAT registration: when you must register, and how to get it right first time.",
+    "summary": "Thresholds, documents, EmaraTax steps and what changes once you have a TRN.",
     "eyebrow": "VAT",
     "parent": "/uae/tax-accounting/",
-    "lead": "UAE businesses must register for VAT once their taxable supplies and imports pass AED 375,000 over 12 months, and can register voluntarily from AED 187,500. We check your position and submit your registration through EmaraTax.",
+    "lead": "If your UAE business sells more than AED 375,000 of taxable goods and services in a year, VAT registration is a legal duty with a 30-day deadline. We check whether and when you must register, prepare the evidence the Federal Tax Authority asks for, and coordinate the EmaraTax application with a registered tax agent.",
     "seo": {
-      "title": "UAE VAT Registration: Thresholds and Process",
-      "description": "UAE VAT registration explained: the AED 375,000 mandatory and AED 187,500 voluntary thresholds, documents, timelines and how we register you."
+      "title": "UAE VAT Registration 2026: Thresholds, Documents, Steps",
+      "description": "UAE VAT registration explained: the AED 375,000 and AED 187,500 thresholds, who counts as non-resident, documents, EmaraTax steps, timelines and life after your TRN."
     },
     "intro": {
-      "title": "Do you need to register?",
+      "title": "VAT registration in one minute.",
       "body": [
-        "Registration is mandatory if your taxable supplies and imports exceeded AED 375,000 in the past 12 months, or will exceed it in the next 30 days. You must apply within 30 days of crossing the threshold.",
-        "Voluntary registration is possible if supplies or expenses exceed AED 187,500. It lets you recover VAT on your costs, but brings filing obligations.",
-        "Thresholds checked on 10 December 2026."
+        "VAT has applied in the UAE since 1 January 2018 at a standard rate of 5%. Businesses collect it on their sales, recover the VAT they pay on business costs and pay the difference to the Federal Tax Authority (FTA). Only registered businesses can charge VAT and claim it back, and registration is how you get the Tax Registration Number (TRN) that has to appear on your invoices.",
+        "Two numbers decide whether you need to act. Above <strong>AED 375,000</strong> of taxable supplies and imports, registration is mandatory. Above <strong>AED 187,500</strong>, you may register voluntarily. Applying through EmaraTax, the FTA's online portal, is free, and the FTA aims to decide a complete application within 20 business days.",
+        "Figures on this page were checked against the FTA website on 11 December 2026."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "who-must-register",
+        "eyebrow": "Thresholds",
+        "title": "Do you have to register?",
+        "body": [
+          "<h3>The mandatory test</h3>",
+          "You must register if either of these is true:",
+          [
+            "the value of your taxable supplies and imports over the <strong>last 12 months</strong> is more than AED 375,000; or",
+            "you expect it to pass AED 375,000 within the <strong>next 30 days</strong>, for example because you have signed a large contract."
+          ],
+          "The 12 months are a rolling window, not a calendar or financial year. Check the total at the end of every month, because the duty starts in the month you cross the line. Once it starts, you have 30 days to apply.",
+          "<h3>The voluntary option</h3>",
+          "Between AED 187,500 and AED 375,000 you can choose to register. The test can be met by your taxable supplies and imports, or by your taxable expenses, over the last 12 months or the next 30 days. That second route helps new companies with high set-up costs but little revenue yet: registering lets them recover the VAT on those costs.",
+          "<h3>What counts towards the threshold</h3>",
+          [
+            "Sales taxed at 5% (standard-rated supplies).",
+            "Sales taxed at 0% (zero-rated supplies), such as most exports. They count even though no VAT is charged.",
+            "Imports of goods and services that you account for under the reverse charge."
+          ],
+          "Exempt supplies, such as certain residential rents and some financial services, do not count. Neither does the sale of a capital asset, such as your office or equipment.",
+          "<h3>One person, several businesses</h3>",
+          "If one person owns several sole establishments, the FTA treats them as one business: all their activities are added together for the threshold, and they share one TRN. Branches of a company are not registered separately either. They sit under the parent's registration and file one return."
+        ]
+      },
+      {
+        "anchor": "special-cases",
+        "eyebrow": "Special cases",
+        "title": "Free zones, foreign businesses, groups and exporters.",
+        "body": [
+          "<h3>Free zone companies</h3>",
+          "Being in a free zone does not remove VAT. A free zone company registers on the same thresholds as a mainland company. The exception is goods moving within or between Designated Zones, a specific list of zones with fenced customs controls, which can be outside the scope of VAT if the conditions are met. Services supplied from a Designated Zone follow the normal rules.",
+          "<h3>Businesses based outside the UAE</h3>",
+          "The AED 375,000 threshold does not apply to a business with no place of establishment in the UAE. A foreign business that makes taxable supplies in the UAE must register whatever their value, unless another party in the UAE is responsible for the VAT on them, as with services bought by a VAT-registered UAE company under the reverse charge.",
+          "<h3>Tax groups</h3>",
+          "Two or more related UAE companies under common control can apply to register as one tax group. The group files a single return and supplies between its members are ignored for VAT. Each member stays jointly responsible for the group's VAT. Note that the group's number cannot be used for e-invoicing: each member needs its own identifier for that.",
+          "<h3>Businesses that only make zero-rated sales</h3>",
+          "If all your taxable sales are zero-rated, for example a pure exporter of goods, you can ask the FTA for an exception from registration. You would no longer need to file returns, but you also could not recover VAT on your costs, so it is worth running the numbers first."
+        ]
+      },
+      {
+        "anchor": "examples",
+        "eyebrow": "Examples",
+        "title": "Three situations we see often.",
+        "body": [
+          "<h3>A consultancy crossing the line mid-year</h3>",
+          "A Dubai consultancy bills about AED 35,000 a month. By the end of its eleventh month its rolling total is AED 385,000, so the duty to register starts in that month and the application is due within 30 days. Its invoices from the effective date of registration must include 5% VAT, so its contracts should already allow for VAT to be added.",
+          "<h3>A start-up with one large contract</h3>",
+          "A new trading company has almost no sales, then signs a single order worth AED 420,000 to be delivered next month. It does not wait 12 months: because it expects to pass the threshold within the next 30 days, it must register now.",
+          "<h3>A new company with set-up costs</h3>",
+          "A software company spends AED 200,000 on fit-out, equipment and licences before its first sale. Its expenses pass the voluntary threshold, so it can register and recover the VAT on those costs. In exchange it takes on filing returns from the start."
+        ]
+      },
+      {
+        "anchor": "after-registration",
+        "eyebrow": "After registration",
+        "title": "What changes once you have a TRN.",
+        "body": [
+          [
+            "<strong>Invoices.</strong> Issue tax invoices that show your TRN, the VAT rate and the VAT amount. From 2027 the UAE moves to mandatory e-invoicing in phases, starting with larger businesses.",
+            "<strong>Returns.</strong> File a return for each tax period, usually every quarter, though the FTA can set monthly periods. The return and any payment are due within 28 days of the end of the period.",
+            "<strong>Records.</strong> Keep invoices, contracts, import records and your VAT account so that every figure in a return can be traced.",
+            "<strong>Keeping details up to date.</strong> Tell the FTA when your trade licence, address, partners or activities change. Not notifying a change carries an AED 1,000 penalty, and more if it happens again within 24 months.",
+            "<strong>Corrections.</strong> Errors in returns you have already filed are fixed through a voluntary disclosure, and in some cases in a later return."
+          ],
+          "Missing the 30-day registration deadline carries a fixed administrative penalty. The UAE revised its tax penalty schedule from 14 April 2026 (Cabinet Decision No. 129 of 2025), so we confirm the amount that applies to your dates before you decide anything."
+        ],
+        "at": "end"
+      }
+    ],
+    "steps": {
+      "title": "How the application works in EmaraTax.",
+      "intro": "We prepare everything and check it with you. A registered tax agent or your own authorised signatory submits it.",
+      "items": [
+        [
+          "Check your position",
+          "We total your taxable supplies, imports and expenses for the last 12 months and the next 30 days, and work out whether registration is mandatory, voluntary or not yet needed."
+        ],
+        [
+          "Gather the evidence",
+          "Turnover declaration, invoices or contracts behind the figures, trade licence and IDs, in PDF and under the FTA's file size limit."
+        ],
+        [
+          "Create the taxable person profile",
+          "An EmaraTax account is opened or reused, and a taxable person profile is created for your company."
+        ],
+        [
+          "Complete the VAT form",
+          "Entity details, licence and activities, owners and branches, turnover and expenses, contacts, bank details, customs and GCC activity, then the authorised signatory."
+        ],
+        [
+          "Answer FTA questions",
+          "If the FTA asks for more information, the 20-business-day clock pauses until the reply. Clear answers here save weeks."
+        ],
+        [
+          "Receive your TRN",
+          "The VAT certificate with your TRN and effective date appears in EmaraTax. We set up your invoice template and return calendar."
+        ]
       ]
     },
     "checklist": {
       "title": "What we need from you.",
+      "intro": [
+        "The FTA's list depends on your type of entity. For a typical UAE company it includes:"
+      ],
       "items": [
-        "Trade licence and memorandum of association",
-        "Passport and Emirates ID of the authorised signatory",
-        "Turnover for the last 12 months and a forecast",
-        "Bank account details",
-        "Customs registration, if you import or export"
+        "Trade licence, and the licences of any branches",
+        "Memorandum or articles of association, or other constitutional documents",
+        "Passport and Emirates ID of the owners and the authorised signatory",
+        "Proof of the signatory's authority, such as a power of attorney or board resolution",
+        "A turnover declaration, signed and stamped, with monthly sales since the company started",
+        "Evidence for the figures: sales invoices, contracts, purchase orders or lease agreements",
+        "For a registration based on expenses: at least five VAT invoices that together pass the threshold",
+        "Bank account details (a bank letter is optional but helps)",
+        "Customs registration number, if you import or export goods"
+      ],
+      "after": [
+        "Every document must be a PDF, and each file must be under 15 MB. Exact requirements vary with your entity and activity, so we confirm the list for your case before anything is filed."
       ]
     },
-    "related": ["/uae/vat/return-filing/", "/uae/e-invoicing/", "/uae/accounting/"]
+    "table": {
+      "title": "Mandatory or voluntary: side by side.",
+      "columns": [
+          "Mandatory registration",
+        "Voluntary registration"
+      ],
+      "rows": [
+        [
+          "Threshold",
+          "Above AED 375,000",
+          "Above AED 187,500"
+        ],
+        [
+          "What is measured",
+          "Taxable supplies and imports",
+          "Taxable supplies and imports, or taxable expenses"
+        ],
+        [
+          "Period",
+          "Last 12 months, or expected in the next 30 days",
+          "Last 12 months, or expected in the next 30 days"
+        ],
+        [
+          "Deadline",
+          "Apply within 30 days",
+          "Whenever you choose"
+        ],
+        [
+          "Who it applies to",
+          "Businesses established in the UAE",
+          "Businesses established in the UAE"
+        ],
+        [
+          "Main benefit",
+          "Avoids penalties",
+          "Recover VAT on costs before sales grow"
+        ]
+      ],
+      "note": "Businesses with no UAE establishment follow different rules: see “Businesses based outside the UAE” above. Checked against the FTA website on 11 December 2026."
+    },
+    "faq": [
+      [
+        "Is VAT registration free?",
+        "Yes. The FTA charges nothing to apply. If you use a tax agent or adviser, their fee is separate."
+      ],
+      [
+        "How long does registration take?",
+        "Submitting the online form takes under an hour once documents are ready. The FTA aims to decide within 20 business days of a complete application. Requests for more information pause that clock."
+      ],
+      [
+        "My company is in a free zone. Do I still need to register?",
+        "Yes, on the same thresholds as a mainland company. Only certain movements of goods in Designated Zones can fall outside VAT."
+      ],
+      [
+        "I am below AED 187,500. Can I register anyway?",
+        "No. Below the voluntary threshold the FTA will not register a UAE business. Once you pass it, you can."
+      ],
+      [
+        "Can I cancel my registration later?",
+        "Yes, through deregistration, when your supplies stop or fall below the thresholds. There are conditions and time limits, and outstanding returns and payments must be settled first."
+      ],
+      [
+        "Do zero-rated exports count towards the threshold?",
+        "Yes. Zero-rated sales count even though you charge 0% VAT on them. Exempt supplies do not."
+      ],
+      [
+        "What is the effective date of registration?",
+        "It is the date from which you must charge VAT and can recover it. It is normally tied to when your obligation arose, not to when you applied, so applying late does not push it back. VAT can therefore be due on sales you made before your TRN arrived."
+      ],
+      [
+        "Will you file my VAT returns after registration?",
+        "We can coordinate quarterly returns and bookkeeping with registered tax agents. See our VAT return filing page."
+      ]
+    ],
+    "related": [
+      "/uae/vat/return-filing/",
+      "/uae/e-invoicing/",
+      "/uae/vat/deregistration/",
+      "/uae/corporate-tax/registration/",
+      "/uae/accounting/",
+      "/uae/tax-accounting/"
+    ]
   },
   {
     "path": "/uae/vat/return-filing/",
