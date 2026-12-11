@@ -47,6 +47,11 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - Full guides: the PRO hub, document attestation, legal translation, MoA amendment, share transfer, trademark registration, licence renewal, licence amendment, licence cancellation and liquidation.
   - Sources checked on 11 December 2026: MOFA attestation, Ministry of Justice legal translators, the Commercial Companies Law (notarised Arabic MoA and Commercial Register entry), Dubai Courts smart notary, Ministry of Economy trademarks (30-day opposition, ten-year term) and u.ae closure guides (Dubai 45-day creditor notice).
   - Not stated, because unconfirmed: apostille acceptance and standard late-renewal fine amounts.
+- Batch 7, banking, accounting and compliance (12 pages):
+  - Full guides: bank account, payment gateway, free zone software, bookkeeping, payroll and WPS, CFO services, audit support, accounting software, UBO register, AML compliance, customs registration and the compliance calendar (now with a sample year).
+  - Sources checked on 11 December 2026: Central Bank due diligence rules, MOHRE (WPS due date and 85% compliance under Resolution 340 of 2026; gratuity), FTA record-keeping (seven years corporate tax, five years VAT), Cabinet Resolution 109 of 2023 (25% beneficial owner test), Ministry of Economy goAML guidance, the FIU AED 55,000 dealer cash report, and Dubai Customs.
+  - The UBO change deadline was previously stated as 15 days. It could not be confirmed against the current resolution, so pages now say to update promptly within the registrar's deadline.
+- All 74 UAE pages are now full guides. The 71 IT service pages are next.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
