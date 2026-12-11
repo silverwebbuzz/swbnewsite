@@ -43,6 +43,10 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
     - the AED 50 daily overstay fine;
     - Emiratisation targets.
   - Hedged where official sources conflict: golden visa terms (five or ten years by category and authority), the green visa investor term, and the income needed to sponsor parents.
+- Batch 6, PRO services (10 pages):
+  - Full guides: the PRO hub, document attestation, legal translation, MoA amendment, share transfer, trademark registration, licence renewal, licence amendment, licence cancellation and liquidation.
+  - Sources checked on 11 December 2026: MOFA attestation, Ministry of Justice legal translators, the Commercial Companies Law (notarised Arabic MoA and Commercial Register entry), Dubai Courts smart notary, Ministry of Economy trademarks (30-day opposition, ten-year term) and u.ae closure guides (Dubai 45-day creditor notice).
+  - Not stated, because unconfirmed: apostille acceptance and standard late-renewal fine amounts.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
