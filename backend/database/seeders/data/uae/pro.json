@@ -14,22 +14,107 @@
       "title": "What PRO means.",
       "body": [
         "PRO stands for public relations officer: the person who takes a company's paperwork to government departments. Many companies outsource it rather than employ a full-time PRO.",
-        "We coordinate the work through licensed PRO partners, keep a calendar of your renewal dates and tell you in advance what is coming up."
+        "We coordinate the work through licensed PRO partners, keep a calendar of your renewal dates and tell you in advance what is coming up.",
+        "<table><tbody><tr><th>Task</th><th>Authority</th><th>How often</th></tr><tr><td>Trade licence renewal</td><td>Economic department or free zone</td><td>Every year</td></tr><tr><td>Establishment card</td><td>ICP or GDRFA Dubai</td><td>When the licence renews, as required</td></tr><tr><td>Work permits and labour contracts</td><td>MOHRE or free zone</td><td>For each hire, renewal and exit</td></tr><tr><td>Residence visas and Emirates IDs</td><td>ICP or GDRFA Dubai</td><td>Usually every two years</td></tr><tr><td>Document attestation</td><td>Ministry of Foreign Affairs</td><td>When foreign documents are used</td></tr><tr><td>MoA amendments and share transfers</td><td>Notary and licensing authority</td><td>When ownership or management changes</td></tr></tbody></table>"
       ]
     },
     "points": {
       "title": "What we coordinate.",
       "columns": 3,
       "items": [
-        ["Licence renewals and amendments", "Yearly renewals and changes to activities, name or partners.", "refresh", "/uae/licence-renewal/"],
-        ["Immigration paperwork", "Establishment cards, visas, renewals and cancellations.", "id-card", "/uae/visas/"],
-        ["Labour paperwork", "Work permits, contracts and labour cards.", "users", "/uae/visas/employment/"],
-        ["Attestation", "Educational, personal and corporate documents.", "document", "/uae/document-attestation/"],
-        ["Translation", "Legal translation into Arabic for filings.", "globe", "/uae/legal-translation/"],
-        ["Approvals", "External approvals for regulated activities.", "shield"]
+        [
+          "Licence renewals and amendments",
+          "Yearly renewals and changes to activities, name or partners.",
+          "refresh",
+          "/uae/licence-renewal/"
+        ],
+        [
+          "Immigration paperwork",
+          "Establishment cards, visas, renewals and cancellations.",
+          "id-card",
+          "/uae/visas/"
+        ],
+        [
+          "Labour paperwork",
+          "Work permits, contracts and labour cards.",
+          "users",
+          "/uae/visas/employment/"
+        ],
+        [
+          "Attestation",
+          "Educational, personal and corporate documents.",
+          "document",
+          "/uae/document-attestation/"
+        ],
+        [
+          "Translation",
+          "Legal translation into Arabic for filings.",
+          "globe",
+          "/uae/legal-translation/"
+        ],
+        [
+          "Approvals",
+          "External approvals for regulated activities.",
+          "shield"
+        ]
       ]
     },
-    "related": ["/uae/compliance-calendar/", "/uae/visas/renewal/", "/uae/licence-renewal/"]
+    "related": [
+      "/uae/compliance-calendar/",
+      "/uae/visas/renewal/",
+      "/uae/licence-renewal/"
+    ],
+    "heading": "PRO services in the UAE: government paperwork, handled on time.",
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why it matters",
+        "title": "What goes wrong without a calendar.",
+        "at": "middle",
+        "body": [
+          [
+            "An expired trade licence blocks visa services for everyone the company sponsors.",
+            "A lapsed establishment card stops new hires and renewals.",
+            "Late visa renewals start overstay fines once the grace period ends.",
+            "Bank accounts can be frozen when the licence or the signatory's Emirates ID expires.",
+            "Changes to owners or managers that are not registered leave the company's records out of date, which causes problems with banks and tax."
+          ],
+          "Most of these are avoidable with a shared calendar and a few weeks' notice."
+        ]
+      },
+      {
+        "anchor": "how",
+        "eyebrow": "How we work",
+        "title": "How we work.",
+        "at": "middle",
+        "body": [
+          "We keep a register of every licence, card, permit and visa your company holds, with expiry dates. Before each deadline we tell you what is needed, collect the documents and pass the work to a licensed PRO partner, who submits it to the authority. You get updates by email and a record of every transaction.",
+          "Government fees are paid at cost and shown separately from our service fee."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Do I need a PRO?",
+        "Every company deals with government paperwork. Small companies usually outsource it rather than hiring a PRO."
+      ],
+      [
+        "Can a PRO act for my company?",
+        "With the right authorisation, yes. Some steps still need the owner or employee in person, such as biometrics and medical tests."
+      ],
+      [
+        "Are government fees included in your price?",
+        "No. We pass government fees through at cost and show them separately."
+      ],
+      [
+        "Do you work in all emirates and free zones?",
+        "We coordinate through licensed partners across the UAE. We confirm coverage for your authority."
+      ],
+      [
+        "Are you a licensed PRO company?",
+        "No. We coordinate the work, and licensed PRO partners carry it out."
+      ]
+    ]
   },
   {
     "path": "/uae/document-attestation/",
@@ -39,26 +124,130 @@
     "eyebrow": "Attestation",
     "lead": "Documents issued outside the UAE usually need attestation before UAE authorities accept them. We explain the chain for your country and coordinate it with authorised attestation providers.",
     "seo": {
-      "title": "Document Attestation for the UAE",
-      "description": "Attest degrees, marriage and birth certificates and corporate documents for UAE visas and company setup: the attestation chain, Apostille and how we help."
+      "title": "UAE Document Attestation 2026: Degrees, Certificates, Company Papers",
+      "description": "How to attest documents for use in the UAE: the attestation chain for foreign documents, MOFA digital attestation, personal, educational and commercial documents, translation and timelines."
     },
     "intro": {
       "title": "How attestation works.",
       "body": [
-        "Attestation confirms that a document is genuine. For documents from many countries, the chain runs through the issuing authority, the home country's foreign ministry, the UAE embassy or consulate there, and the UAE Ministry of Foreign Affairs.",
-        "The exact chain depends on the country and the type of document. We confirm it before you start, so nothing has to be repeated."
+        "Attestation confirms that a document's signatures and seals are genuine, so UAE authorities can rely on it. For documents issued abroad, the chain usually runs: the issuing authority or a notary, the home country's foreign ministry, the UAE embassy or consulate in that country, and finally the UAE Ministry of Foreign Affairs (MOFA).",
+        "The exact chain depends on the country and the type of document. We confirm it before you start, so nothing has to be repeated. Facts checked against MOFA's attestation service on 11 December 2026."
       ]
     },
     "points": {
       "title": "Documents we often help with.",
       "items": [
-        ["Educational", "Degrees and transcripts, for employment and golden visas.", "graduation"],
-        ["Personal", "Marriage and birth certificates, for family visas.", "heart"],
-        ["Corporate", "Certificates of incorporation, board resolutions and powers of attorney.", "building"],
-        ["Commercial", "Invoices and certificates of origin.", "receipt"]
+        [
+          "Educational",
+          "Degrees and transcripts, for employment and golden visas.",
+          "graduation"
+        ],
+        [
+          "Personal",
+          "Marriage and birth certificates, for family visas.",
+          "heart"
+        ],
+        [
+          "Corporate",
+          "Certificates of incorporation, board resolutions and powers of attorney.",
+          "building"
+        ],
+        [
+          "Commercial",
+          "Invoices and certificates of origin.",
+          "receipt"
+        ]
       ]
     },
-    "related": ["/uae/legal-translation/", "/uae/visas/family/", "/uae/branch-office/"]
+    "related": [
+      "/uae/legal-translation/",
+      "/uae/visas/family/",
+      "/uae/branch-office/"
+    ],
+    "heading": "Document attestation for the UAE: the chain, timelines and tips.",
+    "sections": [
+      {
+        "anchor": "mofa",
+        "eyebrow": "MOFA",
+        "title": "The UAE Ministry of Foreign Affairs step.",
+        "at": "middle",
+        "body": [
+          "MOFA chooses the route automatically, based on the issuing authority and document type: digital attestation, or attestation through an approved courier service provider. Documents issued in the UAE with a digital verification feature, such as a QR code, can often be attested digitally within hours during working time. Courier routes for documents from abroad take several business days.",
+          "MOFA expects originals in English or Arabic, or with an official translation, and not laminated. Attested documents can be verified on MOFA's website with the reference number and date."
+        ]
+      },
+      {
+        "anchor": "uses",
+        "eyebrow": "When you need it",
+        "title": "When documents need attestation.",
+        "at": "middle",
+        "body": [
+          "<table><tbody><tr><th>Purpose</th><th>Documents</th></tr><tr><td>Employment visa for skilled roles, golden visa</td><td>Degree certificates and transcripts</td></tr><tr><td>Family visa</td><td>Marriage and birth certificates</td></tr><tr><td>Corporate shareholder or branch</td><td>Certificate of incorporation, memorandum, board resolution, power of attorney</td></tr><tr><td>School admission</td><td>Transfer certificates and school records</td></tr><tr><td>Court or property matters</td><td>Powers of attorney, declarations</td></tr></tbody></table>"
+        ]
+      },
+      {
+        "anchor": "tips",
+        "eyebrow": "Tips",
+        "title": "Avoiding delays.",
+        "at": "end",
+        "body": [
+          [
+            "Start early: attestation in the home country often takes longest.",
+            "Check names match exactly across passport and certificates.",
+            "Get several copies notarised at the start if more than one authority needs them.",
+            "Ask before relying on an apostille or any shortcut: we confirm what UAE authorities accept for your country and document.",
+            "Arrange legal translation into Arabic where the receiving authority needs it."
+          ]
+        ]
+      }
+    ],
+    "steps": {
+      "title": "The usual chain for a foreign document.",
+      "items": [
+        [
+          "Notary or issuing authority",
+          "The document is certified in the country that issued it."
+        ],
+        [
+          "Home foreign ministry",
+          "The country's foreign ministry attests the signature."
+        ],
+        [
+          "UAE embassy or consulate",
+          "The UAE mission in that country attests it."
+        ],
+        [
+          "UAE MOFA",
+          "Final attestation in the UAE, digitally or by courier."
+        ],
+        [
+          "Translation, if needed",
+          "Legal translation into Arabic for the receiving authority."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "How long does attestation take?",
+        "From a few days to several weeks, depending on the country and document. The home-country steps usually take longest."
+      ],
+      [
+        "Can I attest documents without travelling?",
+        "Usually yes, through authorised attestation providers and couriers."
+      ],
+      [
+        "Do free zones need attested documents?",
+        "For corporate shareholders and branches, usually yes. Requirements vary by zone."
+      ],
+      [
+        "Can MOFA attestation be checked?",
+        "Yes, on MOFA's website with the attestation reference number and date."
+      ],
+      [
+        "Do you attest documents yourselves?",
+        "No. We coordinate with authorised attestation providers and the relevant authorities."
+      ]
+    ]
   },
   {
     "path": "/uae/legal-translation/",
@@ -68,17 +257,103 @@
     "eyebrow": "Legal translation",
     "lead": "Many UAE authorities need documents in Arabic, translated by a legal translator licensed in the UAE. We coordinate translation with licensed translators and check it fits the filing it is for.",
     "seo": {
-      "title": "Legal Translation for UAE Company and Visa Filings",
-      "description": "Legal translation into Arabic for UAE company setup, visas, courts and notary filings, coordinated with licensed legal translators."
+      "title": "Legal Translation UAE 2026: Certified Arabic Translation Guide",
+      "description": "When UAE authorities need certified Arabic translations, who can provide them, documents commonly translated, courts, notaries and free zones, and how to avoid rejected filings."
     },
     "intro": {
       "title": "When you need it.",
       "body": [
         "Mainland memoranda of association, powers of attorney, foreign corporate documents and personal certificates often need certified Arabic translation. Free zones may accept English for many filings, but not all.",
-        "We tell you which documents need translation for your filing and coordinate it with licensed legal translators."
+        "Documents filed with UAE courts must be in Arabic, translated by a legal translator approved by the Ministry of Justice. The same applies to many notarial and government filings. Facts checked against the Ministry of Justice, Dubai Courts and u.ae on 11 December 2026."
       ]
     },
-    "related": ["/uae/document-attestation/", "/uae/moa-amendment/", "/uae/branch-office/"]
+    "related": [
+      "/uae/document-attestation/",
+      "/uae/moa-amendment/",
+      "/uae/branch-office/"
+    ],
+    "heading": "Legal translation for UAE filings: when Arabic is required.",
+    "sections": [
+      {
+        "anchor": "who",
+        "eyebrow": "Who translates",
+        "title": "Licensed legal translators.",
+        "body": [
+          "The Ministry of Justice registers legal translators after qualification checks, an exam and an oath, and approves them for specific languages. Their translations carry a stamp that UAE authorities recognise. Some authorities also want the translation itself attested by the Ministry of Justice."
+        ]
+      },
+      {
+        "anchor": "documents",
+        "eyebrow": "Documents",
+        "title": "Documents commonly translated.",
+        "body": [
+          [
+            "Memorandum and articles of association, and amendments",
+            "Foreign certificates of incorporation, resolutions and powers of attorney",
+            "Marriage, birth and divorce certificates",
+            "Contracts and legal notices for courts",
+            "Judgments and documents for enforcement",
+            "Commercial agreements filed with authorities"
+          ]
+        ]
+      },
+      {
+        "anchor": "order",
+        "eyebrow": "Order of steps",
+        "title": "Attest first, then translate.",
+        "at": "end",
+        "body": [
+          "Foreign documents are usually attested in full before they are translated, so the translation covers the attestation stamps too. Translating too early can mean doing it twice. We plan attestation and translation together; see our <a href=\"/uae/document-attestation/\">attestation</a> page."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How we handle translation.",
+      "items": [
+        [
+          "Check the requirement",
+          "Which documents need Arabic for your filing."
+        ],
+        [
+          "Attest first",
+          "Foreign documents attested before translation."
+        ],
+        [
+          "Licensed translator",
+          "Translated and stamped by a licensed legal translator."
+        ],
+        [
+          "Review",
+          "Names, numbers and dates checked against the original."
+        ],
+        [
+          "File",
+          "Submitted with the application."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Can any translator do it?",
+        "For courts and most government filings, the translator must be a legal translator approved by the Ministry of Justice."
+      ],
+      [
+        "Do free zones need Arabic?",
+        "Many free zones accept English for most filings. Mainland and court filings usually need Arabic."
+      ],
+      [
+        "How long does translation take?",
+        "Usually a day or two for standard documents; longer for long contracts."
+      ],
+      [
+        "Do I need the original?",
+        "Translators usually work from the original or a certified copy. The receiving authority may ask to see the original."
+      ],
+      [
+        "Do you translate documents yourselves?",
+        "No. We coordinate with licensed legal translators."
+      ]
+    ]
   },
   {
     "path": "/uae/moa-amendment/",
@@ -88,29 +363,132 @@
     "eyebrow": "MoA amendments",
     "lead": "Your memorandum of association sets out who owns and runs your company. Changes to shareholders, managers, capital, name or activities usually need an amendment. We prepare and coordinate it through licensed partners.",
     "seo": {
-      "title": "MoA Amendment for UAE Companies",
-      "description": "Amend your UAE company's memorandum of association: shareholders, managers, capital, name or activities, with notarisation and licence updates."
+      "title": "UAE MoA Amendment 2026: Notarisation, Shareholders, Capital",
+      "description": "How to amend a UAE company's memorandum of association: what needs an amendment, notarisation in Arabic, Commercial Register filing, free zone differences, documents and follow-up updates."
     },
     "points": {
       "title": "Common amendments.",
       "items": [
-        ["Shareholders", "Adding, removing or changing shareholdings.", "users", "/uae/share-transfer/"],
-        ["Managers", "Appointing or removing a manager.", "briefcase"],
-        ["Capital", "Increasing or reducing share capital.", "wallet"],
-        ["Name and activities", "New trade name or activity changes.", "document", "/uae/licence-amendment/"]
+        [
+          "Shareholders",
+          "Adding, removing or changing shareholdings.",
+          "users",
+          "/uae/share-transfer/"
+        ],
+        [
+          "Managers",
+          "Appointing or removing a manager.",
+          "briefcase"
+        ],
+        [
+          "Capital",
+          "Increasing or reducing share capital.",
+          "wallet"
+        ],
+        [
+          "Name and activities",
+          "New trade name or activity changes.",
+          "document",
+          "/uae/licence-amendment/"
+        ]
       ]
     },
     "steps": {
       "title": "How an amendment works.",
       "items": [
-        ["Resolution", "Shareholders approve the change."],
-        ["Draft amendment", "The amended MoA or addendum is prepared."],
-        ["Signing and notarisation", "Signed before a notary where the authority requires it."],
-        ["Authority approval", "The licensing authority records the change."],
-        ["Update records", "Licence, UBO register, bank and tax records are updated."]
+        [
+          "Resolution",
+          "Shareholders approve the change."
+        ],
+        [
+          "Draft amendment",
+          "The amended MoA or addendum is prepared."
+        ],
+        [
+          "Signing and notarisation",
+          "Signed before a notary where the authority requires it."
+        ],
+        [
+          "Authority approval",
+          "The licensing authority records the change."
+        ],
+        [
+          "Update records",
+          "Licence, UBO register, bank and tax records are updated."
+        ]
       ]
     },
-    "related": ["/uae/share-transfer/", "/uae/licence-amendment/", "/uae/ubo-filing/"]
+    "related": [
+      "/uae/share-transfer/",
+      "/uae/licence-amendment/",
+      "/uae/ubo-filing/"
+    ],
+    "heading": "Memorandum of association amendments: changing owners, managers and capital.",
+    "intro": {
+      "title": "Why amendments need care.",
+      "body": [
+        "Under the Commercial Companies Law, a mainland company's memorandum of association, and every amendment to it, must be in Arabic and authenticated by a notary public. An amendment takes effect only once it is registered in the Commercial Register with the licensing authority.",
+        "Free zones have their own forms and processes, often online and in English. Facts checked against the Commercial Companies Law and Dubai Courts' notary services on 11 December 2026."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "notary",
+        "eyebrow": "Notarisation",
+        "title": "Notarisation, in person or remotely.",
+        "body": [
+          "Dubai's notary services allow many transactions online through a smart notary service, for parties holding a valid Emirates ID. Parties with a passport only usually appear in person, or act through an attested power of attorney. Other emirates have their own notary services."
+        ]
+      },
+      {
+        "anchor": "follow-up",
+        "eyebrow": "After the amendment",
+        "title": "What to update afterwards.",
+        "at": "end",
+        "body": [
+          [
+            "Trade licence details, where they show owners, managers or activities",
+            "Ultimate beneficial owner register",
+            "Corporate tax and VAT registration details with the FTA",
+            "Bank mandate and authorised signatories",
+            "Visas linked to outgoing or incoming shareholders or managers",
+            "Contracts and letterheads that show company details"
+          ]
+        ]
+      }
+    ],
+    "checklist": {
+      "title": "Usually needed.",
+      "items": [
+        "Current memorandum of association and trade licence",
+        "Shareholders' resolution approving the change",
+        "Passports and Emirates IDs of shareholders and managers",
+        "For corporate shareholders: attested resolution and power of attorney",
+        "Arabic translation, for mainland companies"
+      ]
+    },
+    "faq": [
+      [
+        "Does every change need an MoA amendment?",
+        "Changes to shareholders, shares, managers, capital, name, activities or key articles usually do."
+      ],
+      [
+        "Can I sign remotely?",
+        "In Dubai, many notarial transactions can be done online if all parties have Emirates IDs. Others can act through a power of attorney."
+      ],
+      [
+        "How long does it take?",
+        "Often a few days once documents are ready; attestation for foreign shareholders adds time."
+      ],
+      [
+        "Is the process the same in free zones?",
+        "No. Free zones use their own forms and processes, usually simpler."
+      ],
+      [
+        "Do I need to tell the FTA?",
+        "Yes, update your tax registration details after changes."
+      ]
+    ]
   },
   {
     "path": "/uae/share-transfer/",
@@ -120,17 +498,104 @@
     "eyebrow": "Share transfer",
     "lead": "Bringing in a partner, buying one out or restructuring ownership needs a share transfer approved by your licensing authority. We prepare the documents and coordinate the process through licensed partners.",
     "seo": {
-      "title": "Share Transfer for UAE Companies",
-      "description": "Transfer shares in a UAE free zone or mainland company: new partners, buy-outs, group restructuring, documents, notarisation and record updates."
+      "title": "UAE Share Transfer 2026: Mainland and Free Zone Process",
+      "description": "Transferring shares in a UAE company: approvals, notarised transfer and MoA amendment, Commercial Register entry, free zone process, tax points, visas and records to update."
     },
     "intro": {
       "title": "What changes with a share transfer.",
       "body": [
         "A share transfer changes the memorandum of association and, often, the licence. Visas linked to the outgoing shareholder may need cancelling, and the new shareholder may apply for one.",
+        "For mainland LLCs, the transfer is made by an official, notarised document in line with the memorandum, and it binds the company and third parties only once entered in the Commercial Register. Free zones use their own share transfer forms. Facts checked against the Commercial Companies Law on 11 December 2026.",
         "After the transfer, update your UBO register, bank mandate and tax registration details."
       ]
     },
-    "related": ["/uae/moa-amendment/", "/uae/ubo-filing/", "/uae/visas/investor/"]
+    "related": [
+      "/uae/moa-amendment/",
+      "/uae/ubo-filing/",
+      "/uae/visas/investor/"
+    ],
+    "heading": "Share transfer for UAE companies: bringing in or buying out partners.",
+    "sections": [
+      {
+        "anchor": "before",
+        "eyebrow": "Before you start",
+        "title": "Check before you agree terms.",
+        "body": [
+          [
+            "Your memorandum's rules on transfers, including other partners' rights to buy first.",
+            "Approvals needed for regulated activities.",
+            "Whether the company has debts, guarantees or disputes that affect the price.",
+            "How the transfer is taxed in the seller's home country and in the UAE."
+          ]
+        ]
+      },
+      {
+        "anchor": "tax",
+        "eyebrow": "Tax",
+        "title": "Tax points.",
+        "at": "end",
+        "body": [
+          "A UAE company selling shares it has held for at least 12 months, with a stake of 5% or more, may be exempt from corporate tax on the gain under the participation exemption. Individuals selling personal shareholdings are generally outside UAE corporate tax. Transfers between related parties must be at market value for tax. Take advice before you sign."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How a transfer works.",
+      "items": [
+        [
+          "Agree terms",
+          "Price, timing and conditions, in a share purchase agreement."
+        ],
+        [
+          "Approvals",
+          "Shareholders' resolution and any regulator approval."
+        ],
+        [
+          "Notarised transfer",
+          "Mainland: transfer and MoA amendment notarised. Free zone: the zone's transfer forms."
+        ],
+        [
+          "Register",
+          "The licensing authority updates the register and licence."
+        ],
+        [
+          "Follow-up",
+          "Visas, UBO register, bank mandate and tax records updated."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Usually needed.",
+      "items": [
+        "Trade licence and current memorandum of association",
+        "Passports and Emirates IDs of buyer and seller",
+        "Share purchase agreement and shareholders' resolution",
+        "For corporate parties: attested incorporation documents, resolution and power of attorney",
+        "Any no-objection letters or approvals required"
+      ]
+    },
+    "faq": [
+      [
+        "Do other shareholders have to agree?",
+        "It depends on the memorandum, which often gives existing partners rights over transfers."
+      ],
+      [
+        "Does the buyer get a visa?",
+        "The new shareholder can apply for an investor or partner visa if the company has visa allocation."
+      ],
+      [
+        "Is a share transfer taxed in the UAE?",
+        "There is no stamp duty. Corporate tax may apply to a company's gain unless the participation exemption applies."
+      ],
+      [
+        "How long does it take?",
+        "Often one to two weeks once documents are ready; longer with foreign corporate parties."
+      ],
+      [
+        "What happens to the outgoing partner's visa?",
+        "It is usually cancelled or transferred to a new sponsor."
+      ]
+    ]
   },
   {
     "path": "/uae/trademark-registration/",
@@ -140,23 +605,105 @@
     "eyebrow": "Trademarks",
     "lead": "A registered UAE trademark gives you the right to stop others using your brand in the UAE. We help you check availability and coordinate the filing with licensed trademark agents.",
     "seo": {
-      "title": "UAE Trademark Registration",
-      "description": "Register your brand name or logo as a UAE trademark: availability search, classes, filing with the Ministry of Economy, publication and protection."
+      "title": "UAE Trademark Registration 2026: Process, Classes, Opposition",
+      "description": "Registering a trademark in the UAE with the Ministry of Economy: searches, classes, examination, the 30-day opposition period, registration, ten-year protection and renewal."
     },
     "steps": {
       "title": "How UAE trademark registration works.",
       "items": [
-        ["Search", "Check that your mark is available in the right classes."],
-        ["Application", "File with the Ministry of Economy for each class."],
-        ["Examination", "The ministry reviews the application."],
-        ["Publication", "The accepted mark is published for opposition."],
-        ["Registration", "The mark is registered and protected for an initial term, then renewable."]
+        [
+          "Search",
+          "Check that your mark is available in the right classes."
+        ],
+        [
+          "Application",
+          "File with the Ministry of Economy for each class."
+        ],
+        [
+          "Examination",
+          "The ministry reviews the application."
+        ],
+        [
+          "Publication",
+          "The accepted mark is published for opposition."
+        ],
+        [
+          "Registration",
+          "The mark is registered and protected for an initial term, then renewable."
+        ]
       ]
     },
     "faq": [
-      ["Does my trade name protect my brand?", "Not fully. A trade name on your licence is different from a registered trademark. Registering the trademark gives broader protection."]
+      [
+        "Does my trade name protect my brand?",
+        "Not fully. A trade name on your licence is different from a registered trademark. Registering the trademark gives broader protection."
+      ],
+      [
+        "How long does registration take?",
+        "Usually a few months, depending on examination and whether anyone objects."
+      ],
+      [
+        "How long does protection last?",
+        "Ten years, renewable for further ten-year periods."
+      ],
+      [
+        "Can someone object to my trademark?",
+        "Yes, within 30 days of publication in the trademark bulletin."
+      ],
+      [
+        "Should I search first?",
+        "Yes. A search shows whether similar marks already exist and saves wasted fees."
+      ],
+      [
+        "Do you file trademarks yourselves?",
+        "No. We coordinate with licensed trademark agents."
+      ]
     ],
-    "related": ["/uae/company-setup/", "/uae/ecommerce-licence/"]
+    "related": [
+      "/uae/company-setup/",
+      "/uae/ecommerce-licence/"
+    ],
+    "heading": "Trademark registration in the UAE: protect your brand for ten years.",
+    "intro": {
+      "title": "Why register.",
+      "body": [
+        "A registered trademark gives you the exclusive right to use your brand for the goods or services it covers in the UAE, and the right to act against copies. Your trade name on a licence does not give the same protection.",
+        "UAE trademarks are registered with the Ministry of Economy under Federal Decree-Law No. 36 of 2021. Facts checked against the Ministry of Economy on 11 December 2026."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "classes",
+        "eyebrow": "Classes",
+        "title": "Choosing classes.",
+        "body": [
+          "Goods and services are grouped into international classes. You file for each class you need: for example, software, online services and clothing are separate classes. Filing too narrowly leaves gaps; filing too widely costs more. We help you choose with a licensed trademark agent."
+        ]
+      },
+      {
+        "anchor": "timeline",
+        "eyebrow": "Timeline",
+        "title": "Publication, opposition and protection.",
+        "body": [
+          [
+            "Accepted marks are published in the Ministry's trademark bulletin, issued twice a month.",
+            "Third parties have 30 days from the bulletin's date to object.",
+            "After that, the final registration fee is paid and the certificate issued.",
+            "Protection lasts ten years from filing and can be renewed for further ten-year periods.",
+            "A late renewal is possible within six months after expiry, with a fee."
+          ]
+        ]
+      },
+      {
+        "anchor": "free-zones",
+        "eyebrow": "Free zone companies",
+        "title": "Free zone and foreign owners.",
+        "at": "end",
+        "body": [
+          "Trademark registration is federal, so it covers the whole UAE whether your company is in a free zone or on the mainland. Foreign companies and individuals can register too. If you sell across the region, consider filing in other GCC countries or through the international system."
+        ]
+      }
+    ]
   },
   {
     "path": "/uae/licence-renewal/",
@@ -166,19 +713,119 @@
     "eyebrow": "Licence renewal",
     "lead": "Your trade licence must be renewed every year. Late renewal can bring fines and block visa services and banking. We track your date and coordinate the renewal through licensed partners.",
     "seo": {
-      "title": "UAE Trade Licence Renewal",
-      "description": "Renew your UAE trade licence on time: what renewal involves, tenancy and approvals, avoiding fines, and how we track and coordinate it for you."
+      "title": "UAE Trade Licence Renewal 2026: Requirements and Steps",
+      "description": "Renewing a UAE trade licence: when to start, lease and approvals, linked establishment card and visas, free zone and mainland differences, late renewal consequences and steps."
     },
     "points": {
       "title": "What renewal involves.",
       "items": [
-        ["Tenancy or office", "A valid lease or office agreement is usually needed.", "office"],
-        ["Approvals", "Any external approvals must still be valid.", "shield"],
-        ["Fees", "Authority renewal fees for the coming year.", "wallet"],
-        ["Linked records", "Establishment card and visas renewed when due.", "id-card"]
+        [
+          "Tenancy or office",
+          "A valid lease or office agreement is usually needed.",
+          "office"
+        ],
+        [
+          "Approvals",
+          "Any external approvals must still be valid.",
+          "shield"
+        ],
+        [
+          "Fees",
+          "Authority renewal fees for the coming year.",
+          "wallet"
+        ],
+        [
+          "Linked records",
+          "Establishment card and visas renewed when due.",
+          "id-card"
+        ]
       ]
     },
-    "related": ["/uae/licence-amendment/", "/uae/compliance-calendar/", "/uae/pro-services/"]
+    "related": [
+      "/uae/licence-amendment/",
+      "/uae/compliance-calendar/",
+      "/uae/pro-services/"
+    ],
+    "heading": "UAE trade licence renewal: dates, documents and what renewal unlocks.",
+    "intro": {
+      "title": "Why renewal matters.",
+      "body": [
+        "A trade licence is usually valid for one year; some authorities offer multi-year licences. An expired licence blocks visa services, can freeze bank accounts and leads to late fines. Many authorities let you renew from a set period before expiry.",
+        "Licensing authorities in every emirate fine late renewals; Umm Al Quwain's economic department, for example, publishes a monthly fine for each month of delay. We check the rules for your authority."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "requirements",
+        "eyebrow": "Requirements",
+        "title": "What renewal usually needs.",
+        "body": [
+          [
+            "A valid lease or office agreement, registered where required (Ejari in Dubai).",
+            "Valid external approvals for regulated activities.",
+            "Any local service agent agreement renewed, where one applies.",
+            "No outstanding fines with the authority.",
+            "Renewal fees for the coming year."
+          ]
+        ]
+      },
+      {
+        "anchor": "linked",
+        "eyebrow": "Linked records",
+        "title": "Records that follow the licence.",
+        "at": "end",
+        "body": [
+          "After renewal, check the establishment card, the MOHRE file for mainland employers, visas due for renewal, and Chamber of Commerce membership where it applies. Update your bank with the new licence copy; banks often ask for it."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How renewal works.",
+      "items": [
+        [
+          "Reminder",
+          "We contact you before expiry with what is needed."
+        ],
+        [
+          "Documents",
+          "Lease, approvals and any agreements checked and renewed."
+        ],
+        [
+          "Apply",
+          "A licensed partner submits the renewal and pays the fees."
+        ],
+        [
+          "Licence issued",
+          "The renewed licence is issued, usually digitally."
+        ],
+        [
+          "Update records",
+          "Establishment card, bank and other records updated."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "When should I renew?",
+        "Start a month or two before expiry, so leases and approvals are ready."
+      ],
+      [
+        "What if my licence has expired?",
+        "Renew as soon as possible. Late fines apply and services stay blocked until it is renewed."
+      ],
+      [
+        "Can I renew without a physical office?",
+        "Free zone packages with a flexi desk renew with the package. Most mainland licences need a valid lease."
+      ],
+      [
+        "Are multi-year licences available?",
+        "Some free zones and authorities offer them, often with a discount."
+      ],
+      [
+        "Can I change activities at renewal?",
+        "Yes, through a licence amendment, often done at the same time."
+      ]
+    ]
   },
   {
     "path": "/uae/licence-amendment/",
@@ -188,19 +835,115 @@
     "eyebrow": "Licence amendment",
     "lead": "When your business changes, your licence must too: new activities, a new trade name, a new address or new partners. We coordinate the amendment and the records that follow.",
     "seo": {
-      "title": "UAE Trade Licence Amendment",
-      "description": "Amend your UAE trade licence: add or remove activities, change trade name, address, manager or partners, and update linked records."
+      "title": "UAE Trade Licence Amendment 2026: Activities, Name, Address",
+      "description": "Amending a UAE trade licence: adding activities, changing the trade name, moving office, changing partners and managers, approvals, MoA changes and records to update."
     },
     "points": {
       "title": "Common changes.",
       "items": [
-        ["Activities", "Adding or removing activities.", "document", "/uae/business-activities/"],
-        ["Trade name", "Changing the company name.", "spark"],
-        ["Address", "Moving office within the jurisdiction.", "map-pin"],
-        ["Partners and managers", "Changes in ownership or management.", "users", "/uae/share-transfer/"]
+        [
+          "Activities",
+          "Adding or removing activities.",
+          "document",
+          "/uae/business-activities/"
+        ],
+        [
+          "Trade name",
+          "Changing the company name.",
+          "spark"
+        ],
+        [
+          "Address",
+          "Moving office within the jurisdiction.",
+          "map-pin"
+        ],
+        [
+          "Partners and managers",
+          "Changes in ownership or management.",
+          "users",
+          "/uae/share-transfer/"
+        ]
       ]
     },
-    "related": ["/uae/moa-amendment/", "/uae/business-activities/", "/uae/licence-renewal/"]
+    "related": [
+      "/uae/moa-amendment/",
+      "/uae/business-activities/",
+      "/uae/licence-renewal/"
+    ],
+    "heading": "UAE trade licence amendment: changing activities, name, address or partners.",
+    "intro": {
+      "title": "When you need an amendment.",
+      "body": [
+        "Your licence must match what the business actually does, where it is and who owns and manages it. Operating outside your licensed activities can lead to fines and problems with banks, tax and insurance.",
+        "Some amendments are a simple licence update; others, such as new partners or managers, also need a memorandum amendment."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "types",
+        "eyebrow": "Types",
+        "title": "What each change involves.",
+        "body": [
+          "<table><tbody><tr><th>Change</th><th>What it usually needs</th></tr><tr><td>Add or remove activities</td><td>Authority approval; outside approval for regulated activities</td></tr><tr><td>Change trade name</td><td>New name reservation, licence update, then bank and tax updates</td></tr><tr><td>Change address</td><td>New lease (Ejari in Dubai), licence update</td></tr><tr><td>Change partners</td><td>Share transfer and MoA amendment</td></tr><tr><td>Change manager</td><td>Resolution, MoA amendment for mainland LLCs</td></tr><tr><td>Change legal form or capital</td><td>MoA amendment and authority approval</td></tr></tbody></table>"
+        ]
+      },
+      {
+        "anchor": "follow-up",
+        "eyebrow": "Afterwards",
+        "title": "Updating everything else.",
+        "at": "end",
+        "body": [
+          "After a licence amendment, update the establishment card, FTA tax registrations, bank records, UBO register, visas where needed, and contracts, invoices and website details. A trade name change in particular touches every document with your company name."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How an amendment works.",
+      "items": [
+        [
+          "Plan the change",
+          "What changes and what it needs."
+        ],
+        [
+          "Approvals and documents",
+          "Resolutions, leases, approvals and any MoA amendment."
+        ],
+        [
+          "Apply",
+          "A licensed partner submits the amendment."
+        ],
+        [
+          "Licence updated",
+          "The amended licence is issued."
+        ],
+        [
+          "Records",
+          "Tax, bank, immigration and UBO records updated."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Can I add any activity?",
+        "Only activities your jurisdiction licenses and your office supports; some need outside approval."
+      ],
+      [
+        "Does a name change affect my bank account?",
+        "Yes. Update the bank with the amended licence."
+      ],
+      [
+        "Do I need to tell the FTA?",
+        "Yes, update your VAT and corporate tax registration details."
+      ],
+      [
+        "Can I move my company to another emirate?",
+        "Usually not by amendment. You set up in the new jurisdiction and close the old company, or open a branch."
+      ],
+      [
+        "How long does it take?",
+        "Simple changes take days; changes with outside approvals or foreign documents take longer."
+      ]
+    ]
   },
   {
     "path": "/uae/licence-cancellation/",
@@ -210,21 +953,90 @@
     "eyebrow": "Licence cancellation",
     "lead": "Closing a company is more than stopping the licence renewal. Visas, tax registrations and bank accounts must be closed in the right order. We coordinate the steps through licensed partners.",
     "seo": {
-      "title": "UAE Trade Licence Cancellation",
-      "description": "Cancel a UAE trade licence correctly: visas, establishment card, VAT and corporate tax deregistration, bank account and clearance certificates."
+      "title": "UAE Company Closure 2026: Licence Cancellation Steps",
+      "description": "Closing a UAE company: visas, tax deregistration, clearances, licence cancellation, liquidation where needed, bank closure, free zone and mainland differences and common mistakes."
     },
     "steps": {
       "title": "Closing in the right order.",
       "items": [
-        ["Decide and resolve", "Shareholders resolve to close the company."],
-        ["Cancel visas", "Employee and investor visas, then the establishment card."],
-        ["Tax deregistration", "VAT and corporate tax deregistration with final returns."],
-        ["Clearances", "Clearance letters from relevant departments."],
-        ["Cancel the licence", "The authority cancels the licence and registration."],
-        ["Close the bank account", "Once all payments are settled."]
+        [
+          "Decide and resolve",
+          "Shareholders resolve to close the company."
+        ],
+        [
+          "Cancel visas",
+          "Employee and investor visas, then the establishment card."
+        ],
+        [
+          "Tax deregistration",
+          "VAT and corporate tax deregistration with final returns."
+        ],
+        [
+          "Clearances",
+          "Clearance letters from relevant departments."
+        ],
+        [
+          "Cancel the licence",
+          "The authority cancels the licence and registration."
+        ],
+        [
+          "Close the bank account",
+          "Once all payments are settled."
+        ]
       ]
     },
-    "related": ["/uae/company-liquidation/", "/uae/vat/deregistration/", "/uae/visas/renewal/"]
+    "related": [
+      "/uae/company-liquidation/",
+      "/uae/vat/deregistration/",
+      "/uae/visas/renewal/"
+    ],
+    "heading": "UAE trade licence cancellation: closing a company in the right order.",
+    "intro": {
+      "title": "Why the order matters.",
+      "body": [
+        "Authorities usually want clearances before they cancel a licence: visas cancelled, tax deregistered and fees paid. Doing things out of order means repeated visits and fines. Mainland companies often need a formal liquidation first; free zones follow their own closure process.",
+        "Facts checked against u.ae's guidance on closing mainland and free zone businesses on 11 December 2026."
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "mistakes",
+        "eyebrow": "Mistakes",
+        "title": "Common closure mistakes.",
+        "at": "end",
+        "body": [
+          [
+            "Letting the licence lapse instead of cancelling it: fines keep growing and the owner can be blocked from future services.",
+            "Closing the bank account before final payments and refunds.",
+            "Forgetting corporate tax: a final return and deregistration are needed.",
+            "Leaving employee visas active, which blocks cancellation.",
+            "Skipping the creditor notice where liquidation is required."
+          ]
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Can I just stop renewing my licence?",
+        "No. An expired licence keeps building fines and can block the owners. Cancel it properly."
+      ],
+      [
+        "Do I need a liquidator?",
+        "Most mainland companies need a formal liquidation with a licensed liquidator; many free zones use a simpler closure."
+      ],
+      [
+        "How long does closure take?",
+        "From several weeks to a few months, depending on visas, tax and whether liquidation is needed."
+      ],
+      [
+        "What about corporate tax?",
+        "File the final return and apply for deregistration after the company stops."
+      ],
+      [
+        "Can I close a company from abroad?",
+        "Often yes, through a power of attorney and licensed partners."
+      ]
+    ]
   },
   {
     "path": "/uae/company-liquidation/",
@@ -234,16 +1046,112 @@
     "eyebrow": "Liquidation",
     "lead": "Liquidation formally winds up a company: a liquidator is appointed, creditors are notified and paid, and the company is removed from the register. We explain the process and coordinate with licensed liquidators.",
     "seo": {
-      "title": "Company Liquidation in the UAE",
-      "description": "Voluntary liquidation of a UAE company: appointing a liquidator, creditor notice, final accounts, tax deregistration and removing the company from the register."
+      "title": "UAE Company Liquidation 2026: Process, 45-Day Notice, Steps",
+      "description": "Liquidating a UAE company: when liquidation is needed, appointing a licensed liquidator, the 45-day creditor notice in Dubai, final accounts, licence cancellation and tax deregistration."
     },
     "intro": {
       "title": "Liquidation or simple cancellation?",
       "body": [
         "Some authorities allow a simpler deregistration for companies with no debts or activity. Others, and most mainland companies, need a formal liquidation with a licensed liquidator, a public notice to creditors and final liquidation accounts.",
-        "We tell you which route applies and plan the visa, tax and bank closures around it."
+        "We tell you which route applies and plan the visa, tax and bank closures around it. Facts checked against u.ae's guidance on closing a business on 11 December 2026."
       ]
     },
-    "related": ["/uae/licence-cancellation/", "/uae/vat/deregistration/", "/uae/audit-support/"]
+    "related": [
+      "/uae/licence-cancellation/",
+      "/uae/vat/deregistration/",
+      "/uae/audit-support/"
+    ],
+    "heading": "Company liquidation in the UAE: liquidator, creditor notice and final accounts.",
+    "sections": [
+      {
+        "anchor": "dubai",
+        "eyebrow": "Dubai mainland",
+        "title": "The Dubai mainland process.",
+        "body": [
+          "<h3>Phase one: start liquidation</h3>",
+          [
+            "Shareholders pass a notarised resolution to dissolve the company and appoint a licensed liquidator.",
+            "The liquidator accepts the appointment in writing.",
+            "The licensing authority records the company as in liquidation."
+          ],
+          "<h3>Phase two: notice and final report</h3>",
+          [
+            "A liquidation notice is published in local Arabic newspapers, giving creditors 45 days to submit claims.",
+            "The liquidator collects assets, pays debts and prepares the final report and accounts.",
+            "The liquidator and partners declare that no objections were received within the 45 days.",
+            "The authority cancels the licence and removes the company from the register."
+          ]
+        ]
+      },
+      {
+        "anchor": "other",
+        "eyebrow": "Elsewhere",
+        "title": "Other emirates and free zones.",
+        "body": [
+          "Abu Dhabi asks for the liquidator's acceptance, a court decision where applicable, the liquidation meeting minutes and termination of any local service agent contract. Free zones run their own closure processes, which often include a creditor notice and audited final accounts.",
+          "If the company cannot pay its debts, liquidation becomes an insolvency matter under the Financial Restructuring and Bankruptcy Law (Federal Decree-Law No. 51 of 2023), which needs lawyers."
+        ]
+      },
+      {
+        "anchor": "tax",
+        "eyebrow": "Tax",
+        "title": "Tax on closure.",
+        "at": "end",
+        "body": [
+          "File final VAT and corporate tax returns and apply to deregister for both. VAT may be due on assets held at deregistration. The FTA usually needs to clear the company before the licence can be cancelled. See our <a href=\"/uae/vat/deregistration/\">VAT deregistration</a> page."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "Liquidation, step by step.",
+      "items": [
+        [
+          "Resolution",
+          "Shareholders resolve to dissolve and appoint a liquidator."
+        ],
+        [
+          "Notice",
+          "Public notice to creditors; 45 days for claims in Dubai."
+        ],
+        [
+          "Wind up",
+          "Assets collected, debts paid, staff and visas settled."
+        ],
+        [
+          "Tax",
+          "Final returns and deregistration."
+        ],
+        [
+          "Final report",
+          "Liquidator's report and final accounts."
+        ],
+        [
+          "Cancellation",
+          "Licence cancelled and company removed from the register."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "How long does liquidation take?",
+        "Usually a few months, with at least 45 days for the creditor notice in Dubai."
+      ],
+      [
+        "Who can be the liquidator?",
+        "A licensed liquidator, often an audit firm approved by the authority."
+      ],
+      [
+        "What if the company has debts?",
+        "Debts must be paid from the company's assets. If it cannot pay them, insolvency rules apply."
+      ],
+      [
+        "Can I restart the business later?",
+        "Yes, with a new company. The old one stays closed."
+      ],
+      [
+        "Do you act as liquidator?",
+        "No. We coordinate with licensed liquidators."
+      ]
+    ]
   }
 ]
