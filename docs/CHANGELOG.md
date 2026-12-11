@@ -30,6 +30,19 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
     - the 2026 VAT changes (VATP046: reverse charge, five-year refund limit, supply chain checks);
     - the e-invoicing dates as amended by Ministerial Decision 66 of 2026.
   - Penalty amounts revised on 14 April 2026 are not stated. Only the fixed AED 10,000 late corporate tax registration penalty is shown.
+- Batch 5, visas (8 pages):
+  - The visas hub gained a route comparison table, who issues what, and grace periods and overstays.
+  - Full guides: investor, employment, family, golden, freelance and remote work, renewal and cancellation, and Emirates ID with the medical test.
+  - Sources checked on 11 December 2026: u.ae, ICP, GDRFA Dubai, MOHRE, MOHAP and DHA.
+  - Verified points:
+    - family sponsorship at AED 4,000, or AED 3,000 plus housing;
+    - golden visa thresholds;
+    - the green visa for freelancers and skilled workers;
+    - the remote work visa at USD 3,500 a month;
+    - ICP grace periods of 30 to 180 days;
+    - the AED 50 daily overstay fine;
+    - Emiratisation targets.
+  - Hedged where official sources conflict: golden visa terms (five or ten years by category and authority), the green visa investor term, and the income needed to sponsor parents.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
