@@ -6,30 +6,169 @@
     "summary": "Trade anywhere in the UAE from the region's busiest business city.",
     "eyebrow": "Dubai mainland",
     "parent": "/uae/mainland/",
-    "lead": "A Dubai mainland company is licensed by Dubai's Department of Economy and Tourism and can trade across the UAE. We guide you on activity, legal form and office, and coordinate licensing through licensed partners.",
+    "lead": "A Dubai mainland company is licensed by Dubai's Department of Economy and Tourism (DET) and can sell directly to customers anywhere in the UAE. We guide you on activity, legal form, office and visas, and coordinate licensing through licensed partners.",
     "seo": {
-      "title": "Dubai Mainland Company Setup",
-      "description": "Set up a Dubai mainland company: activities, LLC or sole establishment, office and Ejari, approvals, visas, bank account and tax registration."
+      "title": "Dubai Mainland Company Setup Guide 2026: DET Licence, Steps",
+      "description": "Setting up a Dubai mainland company: DET licence types, LLC, sole establishment or civil company, foreign ownership, local service agent, Ejari office, steps, documents and tax."
     },
     "intro": {
       "title": "Why Dubai mainland.",
       "body": [
-        "Dubai is the UAE's largest commercial market, with the widest choice of offices, staff and suppliers. A mainland licence lets you sell directly to UAE customers, open shops and showrooms and bid for government contracts.",
-        "Your office lease is registered through Ejari, and your office size affects how many visas you can apply for. We help you size both from the start."
+        "Dubai is the UAE's largest commercial market, with the widest choice of offices, staff, suppliers and clients. A mainland licence lets you sell directly to UAE customers, open shops and showrooms, and bid for government contracts without a distributor.",
+        "<table><tbody><tr><th>Topic</th><th>Dubai mainland in short</th></tr><tr><td>Licensing authority</td><td>Department of Economy and Tourism (DET)</td></tr><tr><td>Online channel</td><td>Invest in Dubai platform</td></tr><tr><td>Main licence types</td><td>Commercial, professional, industrial and tourism</td></tr><tr><td>Common legal forms</td><td>LLC, sole establishment, civil company, branch</td></tr><tr><td>Ownership</td><td>Up to 100% foreign ownership for most activities</td></tr><tr><td>Office</td><td>A physical office, with the lease registered in Ejari</td></tr></tbody></table>",
+        "Facts checked against u.ae, DET and Invest in Dubai on 11 December 2026."
       ]
     },
     "points": {
       "title": "Common Dubai mainland structures.",
       "items": [
-        ["Limited liability company (LLC)", "The most common form for trading and service companies with one or more shareholders.", "building"],
-        ["Sole establishment", "One owner, often for professional services, with unlimited personal liability.", "users"],
-        ["Branch of a foreign or UAE company", "An extension of an existing company, without a separate legal personality.", "layers", "/uae/branch-office/"]
+        [
+          "Limited liability company (LLC)",
+          "The most common form for trading and service companies with one or more shareholders. Liability is limited to the capital.",
+          "building"
+        ],
+        [
+          "Sole establishment",
+          "One owner trading in their own name, with unlimited personal liability. Foreign owners appoint a local service agent.",
+          "users",
+          "/uae/local-service-agent/"
+        ],
+        [
+          "Civil company",
+          "Two or more partners in a professional activity such as consultancy or training. Foreign owners appoint a local service agent.",
+          "briefcase",
+          "/uae/local-service-agent/"
+        ],
+        [
+          "Branch of a foreign or UAE company",
+          "An extension of an existing company, without a separate legal personality.",
+          "layers",
+          "/uae/branch-office/"
+        ]
       ]
     },
     "faq": [
-      ["Is a Dubai mainland company more expensive than a free zone?", "Often the licence is comparable, but office rent and tenancy registration can make the first year cost more. The ability to trade locally is usually the deciding factor."]
+      [
+        "Is a Dubai mainland company more expensive than a free zone?",
+        "Often the licence is comparable, but office rent and Ejari can make the first year cost more. The ability to trade locally is usually the deciding factor."
+      ],
+      [
+        "Can a foreigner own 100% of a Dubai LLC?",
+        "Yes, for most activities. A short list of strategic activities keeps restrictions."
+      ],
+      [
+        "Do I need a local service agent?",
+        "Not for most LLCs. Foreign-owned sole establishments and civil companies in Dubai still appoint one."
+      ],
+      [
+        "Can I use a virtual office?",
+        "Most mainland licences need a physical office with an Ejari-registered lease. A few small licences have their own rules."
+      ],
+      [
+        "Can my Dubai company work in other emirates?",
+        "Yes. A Dubai mainland company can sell across the UAE; a physical branch in another emirate needs that emirate's licence."
+      ],
+      [
+        "How long does it take?",
+        "Simple activities with ready documents can be licensed quickly; outside approvals and document attestation add time. We give you a timeline for your case."
+      ]
     ],
-    "related": ["/uae/mainland/", "/uae/local-service-agent/", "/uae/pro-services/", "/uae/visas/employment/"]
+    "related": [
+      "/uae/mainland/",
+      "/uae/local-service-agent/",
+      "/uae/pro-services/",
+      "/uae/visas/employment/"
+    ],
+    "heading": "Dubai mainland company setup: trade anywhere in the UAE from its biggest market.",
+    "sections": [
+      {
+        "anchor": "licences",
+        "eyebrow": "Licences",
+        "title": "Dubai licence types.",
+        "body": [
+          [
+            "<strong>Commercial:</strong> buying and selling goods and many services, including general trading.",
+            "<strong>Professional:</strong> services based on skills and qualifications, such as consultancy, design or training.",
+            "<strong>Industrial:</strong> manufacturing and processing, which need a suitable facility.",
+            "<strong>Tourism:</strong> travel agencies, tour operators, holiday homes and similar, regulated by DET's tourism side."
+          ],
+          "DET also runs smaller licences with their own rules. The e-trader licence covers individuals selling online from home, and Intelaq is a home-based licence for UAE and GCC nationals. Check eligibility before relying on either, as it varies by nationality and over time."
+        ]
+      },
+      {
+        "anchor": "ownership",
+        "eyebrow": "Ownership",
+        "title": "Foreign ownership and the local service agent.",
+        "body": [
+          "Since federal company law changed in 2021, foreign investors can own 100% of most mainland companies, including LLCs. A short list of strategic activities, such as defence, banking and insurance, and telecoms, keeps restrictions.",
+          "A local service agent (LSA) is still part of some Dubai structures: Invest in Dubai lists the sole establishment as open to foreign owners if a UAE local service agent is appointed, and the same applies to civil companies owned by foreigners. The agent handles government formalities and takes no share or management role. Read our <a href=\"/uae/local-service-agent/\">local service agent</a> guide."
+        ]
+      },
+      {
+        "anchor": "office",
+        "eyebrow": "Office and visas",
+        "title": "Office, Ejari and visas.",
+        "body": [
+          "Every mainland licence needs a registered address. For most activities this is a physical office whose lease is registered in Ejari, Dubai's tenancy system. Your office size sets your visa quota, so plan the team before you sign a lease.",
+          "After the licence comes the establishment card, then work permits through MOHRE and residence visas through GDRFA Dubai for each person."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "Budget for the trade name, initial approval and licence fees, any outside approvals, the office lease and Ejari, the establishment card and labour file, visa costs per person, any local service agent fee, and annual renewal. The office is usually the biggest item. We send a written plan with the fees as published on the day we check them.",
+          "A mainland company registers for corporate tax: 0% on taxable income up to AED 375,000 and 9% above. Mainland companies cannot use the 0% qualifying free zone rate. VAT registration is mandatory once taxable supplies and imports pass AED 375,000 in 12 months."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How Dubai mainland set-up works.",
+      "items": [
+        [
+          "Choose activities and legal form",
+          "From DET's activity list; we check any outside approvals."
+        ],
+        [
+          "Reserve the trade name",
+          "The name must meet DET's naming rules."
+        ],
+        [
+          "Initial approval",
+          "DET confirms the government has no objection to the business."
+        ],
+        [
+          "Draft the documents",
+          "Memorandum of association for an LLC, or the local service agent agreement where needed."
+        ],
+        [
+          "Office and Ejari",
+          "Sign the lease and register it in Ejari."
+        ],
+        [
+          "Licence issued",
+          "Pay the fees; DET issues the licence."
+        ],
+        [
+          "Visas, bank and tax",
+          "Establishment card, residence visas, bank account, corporate tax and VAT."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each shareholder and manager",
+        "A passport-style photo",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "For corporate shareholders: attested incorporation documents, memorandum and board resolution",
+        "Signed lease and Ejari certificate",
+        "Local service agent agreement, for structures that need one",
+        "Approvals from other authorities, for regulated activities"
+      ]
+    }
   },
   {
     "path": "/uae/mainland/abu-dhabi/",
@@ -38,28 +177,126 @@
     "summary": "Set up in the capital, with access to government, energy and industry clients.",
     "eyebrow": "Abu Dhabi mainland",
     "parent": "/uae/mainland/",
-    "lead": "Abu Dhabi mainland companies are licensed by the Abu Dhabi Department of Economic Development. The capital is a strong market for companies serving government, energy, healthcare and industry. We guide you and coordinate licensing through licensed partners.",
+    "lead": "Abu Dhabi mainland companies are licensed by the Abu Dhabi Department of Economic Development (ADDED), with applications made online through TAMM. Abu Dhabi suits businesses that sell to government and large companies, and those in its priority sectors. We guide you and coordinate licensing through licensed partners.",
     "seo": {
-      "title": "Abu Dhabi Mainland Company Setup",
-      "description": "Set up an Abu Dhabi mainland company: activities, legal form, office, approvals, visas and bank account, coordinated through licensed partners."
+      "title": "Abu Dhabi Mainland Company Setup 2026: ADDED Licences, TAMM",
+      "description": "Setting up a mainland company in Abu Dhabi: ADDED licence types on TAMM, standard, dual, freelancer and virtual licences, ownership, steps, documents and tax."
     },
     "intro": {
-      "title": "Why Abu Dhabi mainland.",
+      "title": "Why Abu Dhabi.",
       "body": [
-        "If your customers include Abu Dhabi government entities or large companies based in the capital, a local licence and office can matter. Abu Dhabi also has a growing technology and startup community.",
-        "We compare Abu Dhabi mainland with ADGM and Abu Dhabi's other free zones for your activity."
+        "Abu Dhabi is the UAE's capital and its largest emirate. Government entities, energy companies and large investors are major buyers, and many prefer suppliers based in the emirate. Abu Dhabi also actively promotes priority sectors, including advanced manufacturing, trade and logistics, ICT and space, renewable energy, healthcare and biopharma, and financial services.",
+        "<table><tbody><tr><th>Topic</th><th>Abu Dhabi mainland in short</th></tr><tr><td>Licensing authority</td><td>Abu Dhabi Department of Economic Development (ADDED)</td></tr><tr><td>Online channel</td><td>TAMM, the Abu Dhabi government services platform</td></tr><tr><td>Licence types</td><td>Standard, dual, freelancer, virtual, Abu Dhabi Trader and others</td></tr><tr><td>Ownership</td><td>Up to 100% foreign ownership for most activities</td></tr><tr><td>Financial free zone</td><td>ADGM, on Al Maryah Island, is a separate jurisdiction</td></tr></tbody></table>",
+        "Facts checked against ADDED and u.ae on 11 December 2026."
       ]
     },
-    "points": {
-      "title": "What we help with.",
+    "points": [],
+    "related": [
+      "/uae/mainland/",
+      "/uae/free-zones/difc-adgm/",
+      "/uae/visas/investor/",
+      "/uae/bank-account/"
+    ],
+    "heading": "Abu Dhabi mainland company setup: the capital's licences, sectors and steps.",
+    "sections": [
+      {
+        "anchor": "licences",
+        "eyebrow": "Licences",
+        "title": "Abu Dhabi licence types.",
+        "body": [
+          "ADDED groups its licences into economic licences and permits. The economic licences include:",
+          [
+            "<strong>Standard licence:</strong> for all legal forms of business; the usual route for a new company.",
+            "<strong>Dual licence:</strong> lets a free zone company operate outside its free zone in Abu Dhabi.",
+            "<strong>Freelancer licence:</strong> for individuals working remotely, without an office.",
+            "<strong>Virtual licence:</strong> for people living abroad who want an Abu Dhabi licence.",
+            "<strong>Abu Dhabi Trader licence:</strong> an electronic licence for specific activities.",
+            "<strong>Mobdea and small producers licences:</strong> for UAE citizens, covering creative home businesses and farm producers."
+          ],
+          "Permits cover things such as advertising and temporary activities, and sit alongside a licence."
+        ]
+      },
+      {
+        "anchor": "ownership",
+        "eyebrow": "Ownership",
+        "title": "Ownership and legal forms.",
+        "body": [
+          "Federal law allows up to 100% foreign ownership of most mainland companies; strategic activities keep restrictions. Common legal forms are the LLC, the sole establishment and the branch of a foreign or UAE company. Some activities also need approval from a sector regulator, for example in health, education or food."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "Budget for the trade name, licence fees, any outside approvals, the office lease (registered through Abu Dhabi's tenancy system), the establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
+          "Corporate tax applies at 0% up to AED 375,000 of taxable income and 9% above. VAT registration is mandatory above AED 375,000 of taxable supplies and imports in 12 months."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How Abu Dhabi set-up works.",
       "items": [
-        ["Activity and approvals", "Matching your activities and any external approvals.", "document"],
-        ["Office and tenancy", "Choosing an office that meets licensing and visa needs.", "office"],
-        ["Visas and staff", "Investor and employee visas once the licence is issued.", "id-card"],
-        ["Tax and banking", "Corporate tax, VAT and bank account introductions.", "bank"]
+        [
+          "Choose activity and licence type",
+          "Standard, dual, freelancer or another licence, matched to your plans."
+        ],
+        [
+          "Reserve the trade name",
+          "Through ADDED's services on TAMM."
+        ],
+        [
+          "Initial approval and outside approvals",
+          "Including any sector regulator approval."
+        ],
+        [
+          "Office and lease",
+          "A registered lease for activities that need premises."
+        ],
+        [
+          "Licence issued",
+          "Fees paid and the licence issued online."
+        ],
+        [
+          "Visas, bank and tax",
+          "Establishment card, residence visas, bank account and tax registrations."
+        ]
       ]
     },
-    "related": ["/uae/mainland/", "/uae/free-zones/difc-adgm/", "/uae/visas/investor/", "/uae/bank-account/"]
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each shareholder and manager",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "For corporate shareholders: attested incorporation documents and board resolution",
+        "Memorandum of association, for companies",
+        "Registered lease, where premises are needed",
+        "Sector approvals, for regulated activities"
+      ]
+    },
+    "faq": [
+      [
+        "Do I need to be in Abu Dhabi to apply?",
+        "Licensing is online through TAMM. ADDED also offers a virtual licence for people living abroad. Residence visas need you in the UAE."
+      ],
+      [
+        "Can my free zone company work in Abu Dhabi?",
+        "ADDED's dual licence is designed for free zone companies that want to operate outside their zone."
+      ],
+      [
+        "Is ADGM the same as Abu Dhabi mainland?",
+        "No. ADGM is a financial free zone with its own laws and courts. See our <a href=\"/uae/free-zones/difc-adgm/\">DIFC and ADGM</a> page."
+      ],
+      [
+        "Can a freelancer get an Abu Dhabi licence?",
+        "Yes, through ADDED's freelancer licence for eligible activities."
+      ],
+      [
+        "Do I need an Abu Dhabi company to sell to Abu Dhabi government?",
+        "Many tenders favour or require local registration. We check the rules for the buyers you target."
+      ]
+    ]
   },
   {
     "path": "/uae/mainland/sharjah/",
@@ -68,28 +305,130 @@
     "summary": "Lower office costs and a strong trading and manufacturing base, next to Dubai.",
     "eyebrow": "Sharjah mainland",
     "parent": "/uae/mainland/",
-    "lead": "Sharjah mainland companies are licensed by the Sharjah Economic Development Department. Sharjah offers lower office costs than Dubai and a strong base for trading and manufacturing. We guide you and coordinate licensing through licensed partners.",
+    "lead": "Sharjah mainland companies are licensed by the Sharjah Economic Development Department (SEDD). Sharjah is often chosen by trading, industrial and service companies that want mainland rights with lower rents than Dubai. We guide you and coordinate licensing through licensed partners.",
     "seo": {
-      "title": "Sharjah Mainland Company Setup",
-      "description": "Set up a Sharjah mainland company: activities, office, approvals, visas and banking, with lower running costs next to Dubai. Coordinated through licensed partners."
+      "title": "Sharjah Mainland Company Setup 2026: SEDD Licences and Steps",
+      "description": "Setting up a mainland company in Sharjah: SEDD licence types, instant and e-commerce licences, leases, steps, ownership, documents, costs and tax."
     },
     "intro": {
-      "title": "Why Sharjah mainland.",
+      "title": "Why Sharjah.",
       "body": [
-        "Sharjah suits trading companies, workshops, light manufacturers and service businesses that want to sell across the UAE while keeping rent and running costs down.",
-        "Many people working in Dubai live in Sharjah, which helps with hiring."
+        "Sharjah borders Dubai, with ports on both the Gulf and the Gulf of Oman coasts and large industrial areas. Office and warehouse rents are usually lower than in Dubai, and many staff live there already. A Sharjah mainland licence lets you trade across the UAE.",
+        "<table><tbody><tr><th>Topic</th><th>Sharjah mainland in short</th></tr><tr><td>Licensing authority</td><td>Sharjah Economic Development Department (SEDD)</td></tr><tr><td>Online channel</td><td>SEDD digital services, plus service centres</td></tr><tr><td>Licence types</td><td>Commercial, industrial, professional, e-commerce, instant</td></tr><tr><td>Lease</td><td>Approved for a new licence and attested at renewal</td></tr><tr><td>Ownership</td><td>Up to 100% foreign ownership for most activities</td></tr></tbody></table>",
+        "Facts checked against SEDD and u.ae on 11 December 2026."
       ]
     },
-    "points": {
-      "title": "What we help with.",
+    "points": [],
+    "related": [
+      "/uae/mainland/",
+      "/uae/free-zones/spc/",
+      "/uae/free-zones/shams/",
+      "/uae/customs-registration/"
+    ],
+    "heading": "Sharjah mainland company setup: lower-cost trading with UAE-wide reach.",
+    "sections": [
+      {
+        "anchor": "licences",
+        "eyebrow": "Licences",
+        "title": "Sharjah licence types.",
+        "body": [
+          [
+            "<strong>Commercial:</strong> trading and many services.",
+            "<strong>Industrial:</strong> manufacturing in Sharjah's industrial areas.",
+            "<strong>Professional:</strong> skills-based services.",
+            "<strong>Combined licences:</strong> industrial, professional and commercial activities from one physical premises.",
+            "<strong>E-commerce trading licence:</strong> for online trade without physical premises.",
+            "<strong>Instant licence:</strong> for office-based activities that need no outside approvals."
+          ],
+          "Sharjah also has home-based licences for UAE citizens."
+        ]
+      },
+      {
+        "anchor": "fit",
+        "eyebrow": "Fit check",
+        "title": "Who Sharjah mainland suits.",
+        "body": [
+          [
+            "Trading and distribution companies that need warehouses and UAE-wide sales.",
+            "Manufacturers looking for industrial premises.",
+            "Contracting, maintenance and service companies with staff based in Sharjah.",
+            "Businesses that want mainland rights at a lower first-year cost."
+          ],
+          "If you only need a licence and a small team, a Sharjah free zone such as <a href=\"/uae/free-zones/spc/\">SPC</a> or <a href=\"/uae/free-zones/shams/\">Shams</a> may be simpler."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "Budget for the trade name, licence fees, any outside approvals, the lease and its approval, the establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
+          "Corporate tax applies at 0% up to AED 375,000 of taxable income and 9% above, and VAT registration follows the usual AED 375,000 threshold."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How Sharjah set-up works.",
       "items": [
-        ["Activity and approvals", "Matching activities and any external approvals.", "document"],
-        ["Office and warehouse", "Offices, shops and industrial units.", "factory"],
-        ["Visas and staff", "Investor and employee visas.", "id-card"],
-        ["Tax and banking", "Corporate tax, VAT and bank introductions.", "bank"]
+        [
+          "Register and choose activities",
+          "On SEDD's digital services."
+        ],
+        [
+          "Trade name",
+          "Reserve a name that meets SEDD rules."
+        ],
+        [
+          "Technical review",
+          "SEDD reviews the activity, with any outside approvals."
+        ],
+        [
+          "Lease approval",
+          "The premises lease is approved."
+        ],
+        [
+          "Legal documents",
+          "Memorandum of association or other legal paperwork."
+        ],
+        [
+          "Licence issued",
+          "Then visas, bank account and tax registrations."
+        ]
       ]
     },
-    "related": ["/uae/mainland/", "/uae/free-zones/spc/", "/uae/free-zones/shams/", "/uae/customs-registration/"]
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each shareholder and manager",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "For corporate shareholders: attested incorporation documents and board resolution",
+        "Lease agreement for the premises",
+        "Outside approvals, for regulated activities"
+      ]
+    },
+    "faq": [
+      [
+        "Can a Sharjah mainland company work in Dubai?",
+        "Yes, it can sell across the UAE. A physical branch in Dubai needs a Dubai licence."
+      ],
+      [
+        "What is the Sharjah instant licence?",
+        "A fast licence for office-based activities that need no outside approvals."
+      ],
+      [
+        "Can I trade online without a shop?",
+        "SEDD offers an e-commerce trading licence for online trade without physical premises."
+      ],
+      [
+        "Is Sharjah cheaper than Dubai?",
+        "Rents are usually lower. Compare total costs, including renewals and where your clients are."
+      ],
+      [
+        "Do I need to renew the lease each year?",
+        "The lease is attested when the licence is renewed, so keep it valid."
+      ]
+    ]
   },
   {
     "path": "/uae/mainland/ajman/",
@@ -98,27 +437,113 @@
     "summary": "A compact, cost-conscious mainland option for small companies.",
     "eyebrow": "Ajman mainland",
     "parent": "/uae/mainland/",
-    "lead": "Ajman mainland companies are licensed by Ajman's Department of Economic Development. Ajman is a practical choice for small businesses that want a mainland licence at a lower cost. We guide you and coordinate licensing through licensed partners.",
+    "lead": "Ajman mainland companies are licensed by the Ajman Department of Economic Development (Ajman DED). The emirate suits small trading, service and industrial businesses looking for lower costs within reach of Dubai and Sharjah. We guide you and coordinate licensing through licensed partners.",
     "seo": {
-      "title": "Ajman Mainland Company Setup",
-      "description": "Set up an Ajman mainland company: activities, office, approvals, visas and banking at lower running costs. Coordinated through licensed partners."
+      "title": "Ajman Mainland Company Setup 2026: DED Licences and Steps",
+      "description": "Setting up a mainland company in Ajman: DED licence types, legal forms, the Go Business digital licence, steps, documents, renewal, costs and tax."
     },
     "intro": {
-      "title": "Why Ajman mainland.",
+      "title": "Why Ajman.",
       "body": [
-        "Ajman is the smallest emirate by area, with competitive office rents and a straightforward business environment. It suits small trading and service companies that need to sell locally."
+        "Ajman is the smallest emirate, next to Sharjah and a short drive from Dubai. Rents and licence costs are often lower, which makes it attractive for small trading companies, workshops and service firms.",
+        "<table><tbody><tr><th>Topic</th><th>Ajman mainland in short</th></tr><tr><td>Licensing authority</td><td>Ajman Department of Economic Development</td></tr><tr><td>Licence types</td><td>Commercial, professional and industrial</td></tr><tr><td>Legal forms</td><td>LLC, one-person company, sole establishment, civil company, partnerships, branches</td></tr><tr><td>Digital route</td><td>Go Business: a commercial licence in five digital steps with UAE PASS</td></tr><tr><td>Renewal</td><td>Annual</td></tr></tbody></table>",
+        "Facts checked against Ajman DED and u.ae on 11 December 2026."
       ]
     },
-    "points": {
-      "title": "What we help with.",
+    "points": [],
+    "related": [
+      "/uae/mainland/",
+      "/uae/free-zones/ajman/",
+      "/uae/cost-calculator/"
+    ],
+    "heading": "Ajman mainland company setup: a low-cost base close to Dubai.",
+    "sections": [
+      {
+        "anchor": "go-business",
+        "eyebrow": "Digital licence",
+        "title": "Ajman's Go Business service.",
+        "body": [
+          "Ajman DED's Go Business service issues commercial licences in five digital steps: log in with UAE PASS, reserve the trade name, register the activities, pay online and receive the licence. It suits simple commercial activities; regulated activities and industrial licences follow the standard route with approvals."
+        ]
+      },
+      {
+        "anchor": "fit",
+        "eyebrow": "Fit check",
+        "title": "Who Ajman mainland suits.",
+        "body": [
+          [
+            "Small trading and retail businesses.",
+            "Workshops and light industry.",
+            "Service firms whose staff live in Ajman or Sharjah.",
+            "Founders who want mainland rights at a lower cost."
+          ],
+          "Compare with <a href=\"/uae/free-zones/ajman/\">Ajman Free Zone</a> if you do not need to sell directly to UAE customers."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "Budget for the trade name, licence fees, the premises lease, any outside approvals, the establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
+          "Corporate tax applies at 0% up to AED 375,000 of taxable income and 9% above, and VAT registration follows the usual threshold."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How Ajman set-up works.",
       "items": [
-        ["Activity and licence", "Choosing activities and the right licence type.", "document"],
-        ["Office", "Offices that meet licensing and visa needs.", "office"],
-        ["Visas", "Investor and employee visas.", "id-card"],
-        ["Tax and banking", "Corporate tax, VAT and bank introductions.", "bank"]
+        [
+          "Choose activities and legal form",
+          "We check approvals and the right structure."
+        ],
+        [
+          "Reserve the trade name",
+          "A required first step for commercial, industrial and professional licences."
+        ],
+        [
+          "Initial approval",
+          "Ajman DED approves the activity."
+        ],
+        [
+          "Premises and documents",
+          "Lease, legal documents and outside approvals."
+        ],
+        [
+          "Licence issued",
+          "Then visas, bank account and tax registrations."
+        ]
       ]
     },
-    "related": ["/uae/mainland/", "/uae/free-zones/ajman/", "/uae/cost-calculator/"]
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each owner and manager",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "For corporate owners: attested incorporation documents and board resolution",
+        "Lease for the premises",
+        "Outside approvals, for regulated activities"
+      ]
+    },
+    "faq": [
+      [
+        "Can I get an Ajman licence online?",
+        "Yes, simple commercial licences can be issued through Ajman DED's Go Business service with UAE PASS."
+      ],
+      [
+        "Is Ajman mainland or Ajman Free Zone better?",
+        "Mainland if you sell directly to UAE customers; the free zone if you mainly trade internationally or want simpler visas."
+      ],
+      [
+        "How often is an Ajman licence renewed?",
+        "Every year."
+      ],
+      [
+        "Can an Ajman company work in Dubai?",
+        "It can sell across the UAE. A physical branch in Dubai needs a Dubai licence."
+      ]
+    ]
   },
   {
     "path": "/uae/mainland/ras-al-khaimah/",
@@ -127,27 +552,117 @@
     "summary": "Industrial land, tourism and a growing business community in the north.",
     "eyebrow": "Ras Al Khaimah mainland",
     "parent": "/uae/mainland/",
-    "lead": "Ras Al Khaimah mainland companies are licensed by the emirate's Department of Economic Development. RAK offers industrial land, a growing tourism sector and lower running costs. We guide you and coordinate licensing through licensed partners.",
+    "lead": "Ras Al Khaimah mainland companies are licensed by the RAK Department of Economic Development (RAK DED). The emirate is known for industry, lower operating costs and a business-friendly government. We help you choose between RAK DED, RAKEZ's non-free zone licence and the free zone, and coordinate licensing through licensed partners.",
     "seo": {
-      "title": "Ras Al Khaimah Mainland Company Setup",
-      "description": "Set up a Ras Al Khaimah mainland company: activities, office, industrial land, visas and banking, coordinated through licensed partners."
+      "title": "Ras Al Khaimah Mainland Company Setup 2026: RAK DED Licences",
+      "description": "Setting up a mainland company in Ras Al Khaimah: RAK DED licence types, legal forms, RAKEZ non-free zone licences, steps, documents, costs and tax."
     },
     "intro": {
-      "title": "Why Ras Al Khaimah mainland.",
+      "title": "Why Ras Al Khaimah.",
       "body": [
-        "RAK suits manufacturers, construction and tourism-related businesses, and companies serving the northern emirates. We compare it with RAKEZ for your activity."
+        "Ras Al Khaimah is the northernmost emirate, with ports, quarries, industrial land and a growing tourism sector. Costs are usually lower than in Dubai, and the government actively courts investors in manufacturing, logistics and tourism.",
+        "<table><tbody><tr><th>Topic</th><th>Ras Al Khaimah in short</th></tr><tr><td>Licensing authority</td><td>RAK Department of Economic Development</td></tr><tr><td>Licence types</td><td>Commercial, professional, industrial and tourism</td></tr><tr><td>Legal forms</td><td>LLC, one-person LLC, partnerships, joint stock companies, sole establishments</td></tr><tr><td>Online trade</td><td>A virtual trader licence</td></tr><tr><td>Alternative</td><td>RAKEZ non-free zone licences for Ras Al Khaimah</td></tr></tbody></table>",
+        "Facts checked against RAK DED, the RAK government portal and RAKEZ on 11 December 2026."
       ]
     },
-    "points": {
-      "title": "What we help with.",
+    "points": [],
+    "related": [
+      "/uae/mainland/",
+      "/uae/free-zones/rakez/",
+      "/uae/visas/employment/"
+    ],
+    "heading": "Ras Al Khaimah mainland company setup: DED licences and the RAKEZ alternative.",
+    "sections": [
+      {
+        "anchor": "routes",
+        "eyebrow": "Routes",
+        "title": "Three ways into Ras Al Khaimah.",
+        "body": [
+          [
+            "<strong>RAK DED mainland licence:</strong> the standard route for a company that trades across the UAE.",
+            "<strong>RAKEZ non-free zone licence:</strong> RAKEZ can also license companies outside the free zone, which some founders find simpler.",
+            "<strong>RAKEZ free zone:</strong> for international trade, industry and services. See our <a href=\"/uae/free-zones/rakez/\">RAKEZ</a> guide."
+          ],
+          "We compare them on activities, premises, visas and total cost for your plans."
+        ]
+      },
+      {
+        "anchor": "fit",
+        "eyebrow": "Fit check",
+        "title": "Who Ras Al Khaimah suits.",
+        "body": [
+          [
+            "Manufacturers, building materials and industrial businesses.",
+            "Logistics and trading companies using the emirate's ports.",
+            "Tourism and hospitality businesses.",
+            "Small companies wanting lower overheads and mainland rights."
+          ]
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "RAK DED sets licence fees by category, and a 2026 Executive Council resolution updated them. Budget for licence fees, the premises lease, any outside approvals, the establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
+          "Corporate tax applies at 0% up to AED 375,000 of taxable income and 9% above, and VAT registration follows the usual threshold."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How set-up works.",
       "items": [
-        ["Activity and approvals", "Matching activities and approvals.", "document"],
-        ["Premises", "Offices, shops and industrial units.", "factory"],
-        ["Visas", "Investor and employee visas.", "id-card"],
-        ["Tax and banking", "Corporate tax, VAT and bank introductions.", "bank"]
+        [
+          "Choose the route",
+          "RAK DED, RAKEZ non-free zone or free zone."
+        ],
+        [
+          "Activities and legal form",
+          "We check approvals and the right structure."
+        ],
+        [
+          "Trade name and initial approval",
+          "Reserved and approved by the licensing authority."
+        ],
+        [
+          "Premises and documents",
+          "Lease, legal documents and outside approvals."
+        ],
+        [
+          "Licence issued",
+          "Then visas, bank account and tax registrations."
+        ]
       ]
     },
-    "related": ["/uae/mainland/", "/uae/free-zones/rakez/", "/uae/visas/employment/"]
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each owner and manager",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "For corporate owners: attested incorporation documents and board resolution",
+        "Lease for the premises",
+        "Outside approvals, for regulated activities"
+      ]
+    },
+    "faq": [
+      [
+        "What is the difference between RAK DED and RAKEZ?",
+        "RAK DED is the emirate's economic department and issues mainland licences. RAKEZ is an economic zone that issues free zone licences and also some non-free zone licences."
+      ],
+      [
+        "Can a RAK mainland company work in Dubai?",
+        "It can sell across the UAE. A physical branch in Dubai needs a Dubai licence."
+      ],
+      [
+        "Is there a licence for online trading?",
+        "Yes, RAK DED offers a virtual trader licence."
+      ],
+      [
+        "Is Ras Al Khaimah good for manufacturing?",
+        "Yes. It is one of the main reasons companies choose the emirate."
+      ]
+    ]
   },
   {
     "path": "/uae/mainland/fujairah-umm-al-quwain/",
@@ -156,28 +671,108 @@
     "summary": "East-coast port access and smaller, quieter markets.",
     "eyebrow": "Fujairah and Umm Al Quwain",
     "parent": "/uae/mainland/",
-    "lead": "Fujairah, on the east coast, has a major port and shipping and energy industries. Umm Al Quwain is a small, quiet emirate with low costs. We help you decide if either fits and coordinate licensing through licensed partners.",
+    "lead": "Fujairah, on the east coast, and Umm Al Quwain, between Ajman and Ras Al Khaimah, are the UAE's quieter business locations. Both offer lower costs, and Fujairah has one of the region's biggest bunkering and oil storage hubs. We guide you and coordinate licensing through licensed partners.",
     "seo": {
-      "title": "Fujairah and Umm Al Quwain Mainland Company Setup",
-      "description": "Set up a mainland company in Fujairah or Umm Al Quwain: who each suits, activities, offices, visas and banking, coordinated through licensed partners."
+      "title": "Fujairah and Umm Al Quwain Mainland Company Setup 2026",
+      "description": "Setting up a mainland company in Fujairah or Umm Al Quwain: who issues licences, steps, who these emirates suit, free zone alternatives, documents and tax."
     },
     "intro": {
-      "title": "Who these emirates suit.",
+      "title": "Two smaller emirates, two different strengths.",
       "body": [
-        "Fujairah suits shipping, bunkering, logistics and businesses that benefit from an east-coast port. Umm Al Quwain suits small companies that want a mainland licence at a low cost and do not need a central Dubai location.",
-        "Both have their own economic departments and free zones, which we compare for your activity."
+        "<table><tbody><tr><th>Topic</th><th>Fujairah</th><th>Umm Al Quwain</th></tr><tr><td>Licensing authority</td><td>Fujairah Municipality</td><td>Umm Al Quwain Department of Economic Development</td></tr><tr><td>Strengths</td><td>Port, bunkering, oil storage, east coast access</td><td>Low costs, industrial land, proximity to Ajman and Sharjah</td></tr><tr><td>Free zone option</td><td>Fujairah Free Zone</td><td>Umm Al Quwain Free Trade Zone</td></tr><tr><td>Online services</td><td>Fujairah government portal</td><td>UAQ DED e-services</td></tr></tbody></table>",
+        "Facts checked against u.ae and the Fujairah and Umm Al Quwain government websites on 11 December 2026."
       ]
     },
-    "points": {
-      "title": "What we help with.",
+    "points": [],
+    "related": [
+      "/uae/mainland/",
+      "/uae/customs-registration/",
+      "/uae/company-setup/"
+    ],
+    "heading": "Fujairah and Umm Al Quwain mainland company setup.",
+    "sections": [
+      {
+        "anchor": "fujairah",
+        "eyebrow": "Fujairah",
+        "title": "Fujairah.",
+        "body": [
+          "Fujairah's port sits outside the Strait of Hormuz, which makes it a major centre for ship fuelling and oil storage. Every business in Fujairah needs a trade licence. The process starts with initial approval of the name and activity from Fujairah Municipality, then the licence application and payment.",
+          "Fujairah suits shipping, marine services, oil and gas services, building materials and businesses serving the east coast."
+        ]
+      },
+      {
+        "anchor": "uaq",
+        "eyebrow": "Umm Al Quwain",
+        "title": "Umm Al Quwain.",
+        "body": [
+          "Umm Al Quwain's Department of Economic Development regulates licences for all economic activities in the emirate and offers e-services. Licences are renewed every year, and late renewal is fined.",
+          "Umm Al Quwain suits light industry, workshops and small businesses that want low costs close to Ajman, Sharjah and Dubai."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "Budget for licence fees, the premises lease, any outside approvals, the establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
+          "Corporate tax and VAT follow the same federal rules as every other emirate: 0% up to AED 375,000 of taxable income and 9% above, with VAT registration above AED 375,000 of taxable supplies."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How set-up works.",
       "items": [
-        ["Emirate choice", "Fujairah, Umm Al Quwain or a neighbouring emirate.", "map-pin"],
-        ["Activity and licence", "Choosing activities and licence type.", "document"],
-        ["Visas", "Investor and employee visas.", "id-card"],
-        ["Tax and banking", "Corporate tax, VAT and bank introductions.", "bank"]
+        [
+          "Choose emirate and activities",
+          "We check fit, approvals and the right structure."
+        ],
+        [
+          "Initial approval",
+          "Name and activity approved by the licensing authority."
+        ],
+        [
+          "Premises and documents",
+          "Lease, legal documents and outside approvals."
+        ],
+        [
+          "Licence issued",
+          "Fees paid and the licence issued."
+        ],
+        [
+          "Visas, bank and tax",
+          "Establishment card, residence visas, bank account and tax registrations."
+        ]
       ]
     },
-    "related": ["/uae/mainland/", "/uae/customs-registration/", "/uae/company-setup/"]
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each owner and manager",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "For corporate owners: attested incorporation documents and board resolution",
+        "Lease for the premises",
+        "Outside approvals, for regulated activities"
+      ]
+    },
+    "faq": [
+      [
+        "Who issues licences in Fujairah?",
+        "Fujairah Municipality issues mainland trade licences. The Fujairah Free Zone is a separate authority."
+      ],
+      [
+        "Is Umm Al Quwain cheaper than Dubai?",
+        "Usually, for rent and licence costs. Check how your clients and bank view the location."
+      ],
+      [
+        "Can these companies trade across the UAE?",
+        "Yes. A mainland licence in any emirate lets you sell across the UAE; a physical branch elsewhere needs that emirate's licence."
+      ],
+      [
+        "Is Fujairah good for shipping businesses?",
+        "Yes. Its port is a major bunkering and oil storage hub."
+      ]
+    ]
   },
   {
     "path": "/uae/local-service-agent/",
@@ -186,32 +781,132 @@
     "summary": "What a local service agent does, when you need one and how to choose.",
     "eyebrow": "Local service agent",
     "parent": "/uae/mainland/",
-    "lead": "Some mainland professional licences owned fully by foreign nationals need a UAE national as local service agent. The agent helps with government dealings and holds no shares in your business. We explain when one is needed and introduce you to vetted options.",
+    "lead": "A local service agent (LSA) is a UAE national, or a company owned by UAE nationals, who handles government formalities for certain foreign-owned mainland businesses. The agent has no ownership and no management role. Since 2021 far fewer businesses need one; we tell you if yours does and introduce agents through licensed partners.",
     "seo": {
-      "title": "Local Service Agent for UAE Mainland Licences",
-      "description": "When a UAE mainland professional licence needs a local service agent, what the agent does, how the agreement works and how to choose one."
+      "title": "Local Service Agent UAE 2026: When You Need One, Role, Contract",
+      "description": "What a UAE local service agent does, which mainland businesses still need one after the 2021 ownership reforms, the agent agreement, fees, risks and how to choose an agent."
     },
     "intro": {
-      "title": "What the role involves.",
+      "title": "What changed in 2021.",
       "body": [
-        "A local service agent is a UAE national who represents your business with government departments, for example for licence and visa matters. The agent has no ownership of the company and no share of its profits.",
-        "The arrangement is set out in a service agent agreement, usually for an annual fee. Whether you need one depends on your emirate, licence type and ownership."
+        "Before 2021, most foreign-owned mainland companies needed a UAE national partner holding at least 51%. Federal Decree-Law No. 26 of 2020, carried into the Commercial Companies Law (Federal Decree-Law No. 32 of 2021), removed that rule for most activities. Foreign investors can now own 100% of most LLCs without a local partner or agent.",
+        "The Ministry of Economy also cancelled the rule that required branches of foreign companies to appoint a UAE national agent.",
+        "A local service agent is still used in some cases, mainly foreign-owned sole establishments and civil (professional) companies. Facts checked against u.ae, the Ministry of Economy and Invest in Dubai on 11 December 2026."
       ]
     },
-    "points": {
-      "title": "What to check in an agreement.",
-      "items": [
-        ["Scope", "Exactly which services the agent provides.", "document"],
-        ["Fee", "A fixed annual fee, not a share of profit.", "wallet"],
-        ["No ownership", "The agreement should confirm the agent holds no shares or control.", "shield"],
-        ["Ending the arrangement", "How to change agent or end the agreement.", "refresh"]
-      ]
-    },
+    "points": [],
     "faq": [
-      ["Is a local service agent the same as a local sponsor?", "No. A local sponsor used to hold shares in a mainland company. A local service agent holds none."],
-      ["Do free zone companies need a local service agent?", "No."]
+      [
+        "Does a local service agent own part of my company?",
+        "No. The agent has no shares, no profit share and no management role."
+      ],
+      [
+        "Do I need an agent for an LLC?",
+        "Not for most activities since 2021. A short list of strategic activities has its own rules."
+      ],
+      [
+        "Does a branch of a foreign company need an agent?",
+        "Federal law no longer requires it. Check the current practice of the emirate where you register."
+      ],
+      [
+        "How much does an agent cost?",
+        "A fixed annual fee agreed in the contract. It varies by agent and the work involved."
+      ],
+      [
+        "Can I change my agent?",
+        "Yes, by ending the agreement as it allows, appointing a new agent and updating the licence."
+      ],
+      [
+        "Can the agent be a company?",
+        "Yes, a company wholly owned by UAE nationals can act as agent, as well as a UAE national individual."
+      ]
     ],
-    "related": ["/uae/mainland/", "/uae/mainland/dubai/", "/uae/pro-services/"]
+    "related": [
+      "/uae/mainland/",
+      "/uae/mainland/dubai/",
+      "/uae/pro-services/"
+    ],
+    "heading": "Local service agent in the UAE: when you need one and what they do.",
+    "sections": [
+      {
+        "anchor": "when",
+        "eyebrow": "When",
+        "title": "Who still needs a local service agent.",
+        "body": [
+          "<table><tbody><tr><th>Structure</th><th>Local service agent</th></tr><tr><td>LLC, foreign-owned, most activities</td><td>Not needed</td></tr><tr><td>Sole establishment owned by a foreigner (Dubai)</td><td>Needed</td></tr><tr><td>Civil company with foreign partners (professional activities)</td><td>Usually needed</td></tr><tr><td>Branch of a foreign company</td><td>No longer required by federal law; check the emirate's current practice</td></tr><tr><td>Free zone company</td><td>Not needed</td></tr></tbody></table>",
+          "Rules are applied by each emirate's licensing authority and change over time. Some official pages still show older requirements, so we confirm the current rule for your activity and emirate before you sign anything."
+        ]
+      },
+      {
+        "anchor": "role",
+        "eyebrow": "Role",
+        "title": "What the agent does, and does not do.",
+        "body": [
+          "<h3>The agent does</h3>",
+          [
+            "Represent the business with government departments for licensing, renewals and permits.",
+            "Sign documents that the authorities need from a UAE national sponsor.",
+            "Help with formalities such as immigration and labour files."
+          ],
+          "<h3>The agent does not</h3>",
+          [
+            "Own shares or receive profits.",
+            "Manage the business or sign commercial contracts.",
+            "Carry liability for the business's debts."
+          ]
+        ]
+      },
+      {
+        "anchor": "agreement",
+        "eyebrow": "Agreement",
+        "title": "The agent agreement and fees.",
+        "body": [
+          "The relationship is set out in a local service agent agreement, attested by a notary and filed with the licensing authority. It usually covers the agent's duties, an annual fee agreed between you, the term, and how the agreement ends.",
+          "The fee is a fixed amount agreed in the contract, not a share of profit. Before signing, check:",
+          [
+            "that the agreement states the agent has no ownership or management rights;",
+            "the fee, when it is paid and whether it rises;",
+            "how you can end the agreement and replace the agent;",
+            "that the agent is reachable and responsive for renewals."
+          ]
+        ]
+      },
+      {
+        "anchor": "alternatives",
+        "eyebrow": "Alternatives",
+        "title": "Ways to avoid needing an agent.",
+        "at": "end",
+        "body": [
+          [
+            "Form an LLC instead of a sole establishment: most activities allow 100% foreign ownership with no agent.",
+            "Use a free zone company if you do not need to sell directly to UAE mainland customers.",
+            "Use a free zone company with Dubai's Free Zone Mainland Operating Permit for eligible activities."
+          ],
+          "We compare cost and liability for each option."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How we help.",
+      "items": [
+        [
+          "Check the rule",
+          "We confirm whether your structure and emirate need an agent."
+        ],
+        [
+          "Compare structures",
+          "Including options that do not need an agent."
+        ],
+        [
+          "Introduce agents",
+          "Through licensed partners, with clear fee terms."
+        ],
+        [
+          "Agreement",
+          "Drafted, signed, notarised and filed with your licence application."
+        ]
+      ]
+    }
   },
   {
     "path": "/uae/holding-company/",
@@ -219,31 +914,137 @@
     "title": "UAE holding company setup",
     "summary": "One parent company to own your businesses, shares and assets.",
     "eyebrow": "Holding companies",
-    "lead": "A UAE holding company can own shares in operating companies, hold intellectual property and assets, and simplify group ownership. We help you choose the right jurisdiction and coordinate the setup with licensed providers and your advisers.",
+    "lead": "A holding company owns shares, intellectual property or other assets for a group, a family or an investor. The UAE offers several locations for one, from the financial centres to free zones and the mainland, and its corporate tax law exempts many dividends and share gains. We help you choose the structure and coordinate set-up through licensed partners.",
     "seo": {
-      "title": "UAE Holding Company Setup",
-      "description": "Set up a UAE holding company in a free zone, financial free zone or offshore registry: uses, jurisdictions, corporate tax considerations and UBO filing."
+      "title": "UAE Holding Company Setup 2026: DIFC, ADGM, Tax Rules",
+      "description": "Setting up a UAE holding company: DIFC, ADGM, RAK ICC, free zone and mainland options, participation exemption on dividends and gains, tax groups, substance and steps."
     },
-    "secondaryCta": { "label": "Compare DIFC and ADGM", "href": "/uae/free-zones/difc-adgm/" },
+    "secondaryCta": {
+      "label": "Compare DIFC and ADGM",
+      "href": "/uae/free-zones/difc-adgm/"
+    },
     "intro": {
-      "title": "Why groups use a holding company.",
+      "title": "What a holding company is for.",
       "body": [
-        "A holding company sits above your operating businesses. It can make ownership changes simpler, separate risk between businesses, and give investors or lenders one entity to deal with.",
-        "Common choices are DIFC, ADGM, RAK ICC and some other free zones. The right one depends on where your subsidiaries are, who your investors are and how the group is taxed."
+        "DIFC describes a holding company as an entity whose main business is holding a controlling interest in other companies. In practice UAE holding companies are used to own operating subsidiaries in the UAE and abroad, keep intellectual property in one place, separate assets from trading risk, and plan succession.",
+        "The right location depends on what the company holds, where your banks and investors are, and whether you need staff and an office. Facts checked against DIFC, ADGM, RAK ICC and the Federal Tax Authority on 11 December 2026."
       ]
     },
-    "points": {
-      "title": "Typical uses.",
-      "items": [
-        ["Group ownership", "One parent for UAE and overseas subsidiaries.", "layers"],
-        ["Investment holding", "Holding shares in businesses you invest in.", "chart"],
-        ["Asset and IP holding", "Owning property in permitted areas, trademarks or software.", "shield"]
-      ]
-    },
+    "points": [],
     "faq": [
-      ["Does a holding company pay UAE corporate tax?", "It may. Some income, such as qualifying dividends and gains from participations, can be exempt. We explain the position and work with your tax adviser."]
+      [
+        "Do dividends paid to a UAE holding company get taxed?",
+        "Often not, if the participation exemption conditions are met or the dividend comes from a UAE company."
+      ],
+      [
+        "Does the UAE tax dividends paid out to shareholders?",
+        "The UAE has no withholding tax on dividends paid out."
+      ],
+      [
+        "Can a holding company hire staff?",
+        "Yes, if it holds a licence and office that allow visas, such as a DIFC holding company with an office or a free zone company."
+      ],
+      [
+        "Which is cheapest?",
+        "Offshore and SPV-style structures usually cost less but cannot trade in the UAE or sponsor visas. We compare total cost against what you need."
+      ],
+      [
+        "Can a holding company own UAE property?",
+        "Yes, in areas where the holding company's jurisdiction is allowed to own property. We check the rules for the property."
+      ],
+      [
+        "Is this tax advice?",
+        "No. We coordinate set-up and introduce you to a qualified tax adviser."
+      ]
     ],
-    "related": ["/uae/spv/", "/uae/foundation/", "/uae/offshore/", "/uae/ubo-filing/"]
+    "related": [
+      "/uae/spv/",
+      "/uae/foundation/",
+      "/uae/offshore/",
+      "/uae/ubo-filing/"
+    ],
+    "heading": "UAE holding companies: where to set one up and how they are taxed.",
+    "sections": [
+      {
+        "anchor": "where",
+        "eyebrow": "Where",
+        "title": "Common locations.",
+        "body": [
+          "<table><tbody><tr><th>Location</th><th>Often used for</th><th>Notes</th></tr><tr><td>DIFC</td><td>Group holding, family holding, investor-facing structures</td><td>Common law courts; holding companies can hire staff if they keep a DIFC office</td></tr><tr><td>ADGM</td><td>Group and fund holding, SPVs</td><td>Common law applied directly; licensed company service providers</td></tr><tr><td>RAK ICC</td><td>Cost-conscious international holding</td><td>No UAE trading; registered agent required</td></tr><tr><td>JAFZA offshore</td><td>International holding</td><td>No UAE trading or visas; registered agent required</td></tr><tr><td>Free zone company</td><td>Holding plus operations, staff and visas</td><td>Can combine holding with other licensed activities</td></tr><tr><td>Mainland</td><td>Holding UAE mainland subsidiaries and property</td><td>Standard tax rates apply</td></tr></tbody></table>"
+        ]
+      },
+      {
+        "anchor": "tax",
+        "eyebrow": "Tax",
+        "title": "How a UAE holding company is taxed.",
+        "body": [
+          "<h3>Participation exemption</h3>",
+          "Dividends and gains on shares can be exempt from UAE corporate tax when the holding meets the participation exemption in the Corporate Tax Law. The main conditions are:",
+          [
+            "an ownership interest of at least 5% (the FTA's guidance also accepts an acquisition cost of at least AED 4 million);",
+            "held, or intended to be held, for at least 12 months without a break;",
+            "the subsidiary is subject to corporate tax, or a similar tax at a headline rate of at least 9%, in its home country;",
+            "no more than half of the subsidiary's assets are themselves of a kind that would not qualify."
+          ],
+          "If shares are sold before 12 months, the exempt income can be clawed back. UAE dividends between UAE companies are generally exempt.",
+          "<h3>Tax groups</h3>",
+          "A UAE parent that owns at least 95% of a UAE subsidiary can apply to form a tax group and file one return for the group.",
+          "<h3>Free zone holding</h3>",
+          "Holding shares can be qualifying income for a Qualifying Free Zone Person, subject to the conditions. See our <a href=\"/uae/corporate-tax/free-zone/\">free zone corporate tax</a> page.",
+          "This is general information, not tax advice; we introduce you to a tax adviser for your structure."
+        ]
+      },
+      {
+        "anchor": "substance",
+        "eyebrow": "Substance and reporting",
+        "title": "Substance, UBO and reporting.",
+        "at": "end",
+        "body": [
+          "Every UAE holding company keeps ultimate beneficial owner records and files corporate tax returns, even where its income is exempt. A holding company that wants free zone tax treatment, or to show tax residence to foreign tax authorities, needs real substance: decisions taken in the UAE, proper governance and enough resources for what it does.",
+          "See our <a href=\"/uae/ubo-filing/\">UBO filing</a> and <a href=\"/uae/corporate-tax/registration/\">corporate tax registration</a> pages."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How set-up works.",
+      "items": [
+        [
+          "Map the structure",
+          "What will be held, by whom, and why."
+        ],
+        [
+          "Choose the location",
+          "We compare DIFC, ADGM, RAK ICC, free zones and mainland for your case."
+        ],
+        [
+          "Tax review",
+          "A tax adviser confirms how the structure will be taxed."
+        ],
+        [
+          "Register",
+          "A licensed partner or corporate service provider files the incorporation."
+        ],
+        [
+          "Transfer assets",
+          "Shares or assets move into the holding company."
+        ],
+        [
+          "Bank, tax and UBO",
+          "Bank account, corporate tax registration and UBO records."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copies and proof of address of shareholders and directors",
+        "For corporate shareholders: attested incorporation documents and board resolution",
+        "A structure chart of the group",
+        "Details of the companies or assets to be held",
+        "Ultimate beneficial owner details",
+        "Source of funds and wealth, for the bank and service provider"
+      ]
+    }
   },
   {
     "path": "/uae/spv/",
@@ -251,28 +1052,163 @@
     "title": "Special purpose vehicle (SPV) setup in the UAE",
     "summary": "A ring-fenced company for one transaction, asset or investment.",
     "eyebrow": "SPV setup",
-    "lead": "An SPV is a company created for a single purpose, such as holding one asset, one investment or one financing transaction. We explain the options and coordinate the setup with registered agents and your advisers.",
+    "lead": "A special purpose vehicle (SPV) is a company set up to hold one asset or carry out one transaction, such as holding shares, property or IP, raising finance or co-investing. The UAE's main SPV regimes are in DIFC and ADGM, with RAK ICC as a lower-cost option. We help you choose and coordinate set-up through licensed corporate service providers.",
     "seo": {
-      "title": "SPV Setup in the UAE (ADGM, DIFC, RAK ICC)",
-      "description": "Set up a special purpose vehicle in the UAE for an asset, investment or financing: ADGM, DIFC and RAK ICC options, uses and requirements."
+      "title": "UAE SPV Setup 2026: DIFC Prescribed Company, ADGM, RAK ICC",
+      "description": "Setting up an SPV in the UAE: DIFC prescribed companies, ADGM SPVs and company service providers, RAK ICC, what SPVs can and cannot do, steps and tax."
     },
     "intro": {
-      "title": "What an SPV is for.",
+      "title": "What an SPV does.",
       "body": [
-        "An SPV keeps an asset or transaction separate from your other businesses. Investors, lenders and co-owners often prefer it because the risks and rights are clear.",
-        "SPVs in the UAE are commonly formed in ADGM, DIFC or RAK ICC. Each has its own eligibility rules, for example whether the SPV must be linked to a group or regulated entity."
+        "SPVs are passive companies: they hold assets or carry out a single transaction, and they do not trade, hire staff or sponsor visas. Common uses are holding shares in operating companies, owning property or intellectual property, issuing bonds or sukuk, securitisation, co-investment and family structures.",
+        "Facts checked against DIFC, ADGM and RAK ICC on 11 December 2026."
       ]
     },
-    "points": {
-      "title": "Common uses.",
+    "points": [],
+    "related": [
+      "/uae/holding-company/",
+      "/uae/free-zones/difc-adgm/",
+      "/uae/foundation/"
+    ],
+    "heading": "Special purpose vehicles in the UAE: DIFC, ADGM and RAK ICC compared.",
+    "sections": [
+      {
+        "anchor": "regimes",
+        "eyebrow": "Regimes",
+        "title": "The three main regimes.",
+        "body": [
+          "<h3>DIFC prescribed company</h3>",
+          "DIFC's SPVs are prescribed companies under the DIFC Companies Law. DIFC states that, after 2026 amendments, the regime is open to any applicant. Uses include investment holding, securitisation, asset holding and structured finance such as bond and sukuk issuance, and an SPV can hold registrable assets from around the world. A corporate service provider is required unless the company qualifies as an exempt prescribed company.",
+          "<h3>ADGM SPV</h3>",
+          "ADGM SPVs cannot run operational businesses or hire staff. Non-exempt SPVs need an ADGM-licensed company service provider, and ADGM looks for a real connection to the UAE or the wider region: appointing a UAE service provider alone does not meet that test. ADGM also offers a restricted scope company, which shows less on the public register, subject to criteria and Registrar approval.",
+          "<h3>RAK ICC</h3>",
+          "RAK ICC companies are used as international holding vehicles at lower cost. They are set up and maintained through a registered agent approved by RAK ICC, and do not trade in the UAE."
+        ]
+      },
+      {
+        "anchor": "cannot",
+        "eyebrow": "Limits",
+        "title": "What an SPV cannot do.",
+        "body": [
+          [
+            "Trade or provide services in the UAE.",
+            "Employ staff or sponsor residence visas.",
+            "Lease an office for operations.",
+            "Carry out regulated financial activities without authorisation."
+          ],
+          "If you need any of these, use an operating company alongside the SPV, or a holding company that can hold a licence."
+        ]
+      },
+      {
+        "anchor": "tax",
+        "eyebrow": "Tax",
+        "title": "Tax and reporting.",
+        "at": "end",
+        "body": [
+          "An SPV is a UAE company for corporate tax: it registers and files returns. Dividends and share gains can be exempt under the participation exemption, and DIFC and ADGM SPVs may be able to use qualifying free zone treatment for qualifying income if the conditions are met. Banks and service providers will also ask for ultimate beneficial owner, source of funds and source of wealth information.",
+          "This is general information, not tax advice; we introduce you to a tax adviser for your structure."
+        ]
+      }
+    ],
+    "table": {
+      "title": "DIFC, ADGM and RAK ICC SPVs side by side.",
+      "columns": [
+        "DIFC",
+        "ADGM",
+        "RAK ICC"
+      ],
+      "rows": [
+        [
+          "Legal system",
+          "Common law framework",
+          "Common law applied directly",
+          "RAK ICC regulations"
+        ],
+        [
+          "Service provider",
+          "Corporate service provider, unless exempt",
+          "Licensed company service provider, unless exempt",
+          "Registered agent"
+        ],
+        [
+          "Staff and visas",
+          false,
+          false,
+          false
+        ],
+        [
+          "UAE trading",
+          false,
+          false,
+          false
+        ],
+        [
+          "Often used for",
+          "Holding, securitisation, sukuk, family structures",
+          "Holding, co-investment, fund structures",
+          "International holding at lower cost"
+        ]
+      ],
+      "note": "A general guide. Confirm eligibility and current rules for your case."
+    },
+    "steps": {
+      "title": "How set-up works.",
       "items": [
-        ["Property ownership", "Holding a single property or portfolio.", "home"],
-        ["Co-investment", "Pooling investors into one deal.", "users"],
-        ["Financing", "Ring-fencing assets for a loan or securitisation.", "bank"],
-        ["IP holding", "Holding a brand or technology for licensing.", "shield"]
+        [
+          "Define the purpose",
+          "What the SPV will hold and why."
+        ],
+        [
+          "Choose the regime",
+          "DIFC, ADGM or RAK ICC, based on assets, banks, investors and cost."
+        ],
+        [
+          "Appoint a service provider",
+          "A licensed corporate service provider or registered agent."
+        ],
+        [
+          "Register",
+          "The provider files the application with ownership and purpose details."
+        ],
+        [
+          "Bank, tax and records",
+          "Bank account, corporate tax registration and UBO records."
+        ]
       ]
     },
-    "related": ["/uae/holding-company/", "/uae/free-zones/difc-adgm/", "/uae/foundation/"]
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copies and proof of address of shareholders and directors",
+        "For corporate shareholders: attested incorporation documents and board resolution",
+        "A description of the SPV's purpose and the assets it will hold",
+        "A structure chart",
+        "Ultimate beneficial owner details",
+        "Source of funds and wealth information"
+      ]
+    },
+    "faq": [
+      [
+        "Can an SPV open a bank account?",
+        "Yes, though banks review SPVs closely. Clear purpose and ownership documents help."
+      ],
+      [
+        "Can an SPV get a residence visa for me?",
+        "No. SPVs do not sponsor visas."
+      ],
+      [
+        "Which is better, DIFC or ADGM?",
+        "Both are widely used. The choice depends on the assets, your banks and investors, and cost."
+      ],
+      [
+        "Can an SPV own UAE property?",
+        "In areas open to it. We check the rules for the property and the SPV's jurisdiction."
+      ],
+      [
+        "Do SPVs pay corporate tax?",
+        "They register and file. Much SPV income, such as dividends and share gains, can be exempt if the conditions are met."
+      ]
+    ]
   },
   {
     "path": "/uae/foundation/",
@@ -280,27 +1216,136 @@
     "title": "Foundations and family structures in the UAE",
     "summary": "Hold family assets and plan succession with a UAE foundation.",
     "eyebrow": "Foundations",
-    "lead": "A UAE foundation can hold family assets, shares and property and set out how they pass between generations. We explain the options and coordinate setup with registered providers and your legal advisers.",
+    "lead": "A foundation is a legal entity that holds assets for a purpose or for beneficiaries, without shareholders. UAE foundations are set up mainly in DIFC, ADGM and RAK ICC, for succession, asset protection and charitable giving. We explain the options and coordinate set-up through licensed service providers.",
     "seo": {
-      "title": "UAE Foundations for Family Wealth and Succession",
-      "description": "Set up a foundation in DIFC, ADGM or RAK ICC to hold family assets and plan succession. How foundations work, uses and what to prepare."
+      "title": "UAE Foundation Setup 2026: DIFC, ADGM, RAK ICC, Tax",
+      "description": "Setting up a foundation in the UAE: DIFC, ADGM and RAK ICC regimes, how foundations work, uses for succession and asset protection, tax transparency for family foundations and steps."
     },
     "intro": {
       "title": "How a foundation works.",
       "body": [
-        "A foundation is a separate legal entity with a charter and by-laws, run by a council for the benefit of named beneficiaries or a purpose. It has no shareholders.",
-        "Families use foundations to keep assets together, make succession clear and reduce disputes. DIFC, ADGM and RAK ICC offer foundation regimes. Your legal and tax advisers should review the structure for every country your family is connected with."
+        "A foundation owns its assets in its own name. The person who sets it up (the founder) transfers assets into it. A council runs it, following a charter and by-laws that set out its purpose and who benefits. Beneficiaries do not own the foundation; they benefit according to its rules.",
+        "Families use foundations to keep assets together across generations, set clear succession rules, separate family wealth from business risk, and support charitable causes. Facts checked against DIFC, ADGM, RAK ICC and the Federal Tax Authority on 11 December 2026."
       ]
     },
-    "points": {
-      "title": "Typical uses.",
+    "points": [],
+    "related": [
+      "/uae/holding-company/",
+      "/uae/spv/",
+      "/uae/free-zones/difc-adgm/"
+    ],
+    "heading": "Foundations in the UAE: protect and pass on family wealth.",
+    "sections": [
+      {
+        "anchor": "regimes",
+        "eyebrow": "Regimes",
+        "title": "Where to set one up.",
+        "body": [
+          "<h3>DIFC</h3>",
+          "Governed by the DIFC Foundations Law (DIFC Law No. 3 of 2018). DIFC lists family succession, asset protection, corporate structuring and charitable purposes as uses, excluding raising money from the public, and keeps foundation records private on a separate register.",
+          "<h3>ADGM</h3>",
+          "Governed by the ADGM Foundations Regulations 2017. A foundation must always have a licensed company service provider, unless the Registrar accepts that it has enough UAE resources, experience and governance of its own.",
+          "<h3>RAK ICC</h3>",
+          "Governed by the RAK ICC Foundations Regulations 2019, amended in 2025. A RAK ICC foundation must have one registered agent approved by RAK ICC."
+        ]
+      },
+      {
+        "anchor": "uses",
+        "eyebrow": "Uses",
+        "title": "What families use foundations for.",
+        "body": [
+          [
+            "<strong>Succession:</strong> set out who benefits and how control passes, outside the probate process for the foundation's assets.",
+            "<strong>Holding the family business:</strong> keep shares together and stop them being split on inheritance.",
+            "<strong>Asset protection:</strong> separate family assets from business risk.",
+            "<strong>Charity:</strong> support causes over the long term.",
+            "<strong>Privacy:</strong> beneficiaries are not listed on a public register."
+          ],
+          "Succession law is complex, especially across countries. A foundation should be designed with a lawyer who knows the laws of the countries involved."
+        ]
+      },
+      {
+        "anchor": "tax",
+        "eyebrow": "Tax",
+        "title": "Tax: family foundation transparency.",
+        "at": "end",
+        "body": [
+          "Under Article 17 of the UAE Corporate Tax Law, a family foundation can apply to the Federal Tax Authority to be treated as tax transparent (like an unincorporated partnership) if it meets four conditions:",
+          [
+            "it is set up for identified or identifiable individuals, a public benefit entity, or both;",
+            "its main activity is receiving, holding, investing or paying out savings or investment assets;",
+            "it does not run a business that its beneficiaries could not run directly;",
+            "avoiding corporate tax is not its main purpose."
+          ],
+          "Extra conditions apply where a public benefit entity is a beneficiary. Foreign foundations and trusts can qualify too. This is general information, not tax advice; we introduce you to a tax adviser."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How set-up works.",
       "items": [
-        ["Succession planning", "Clear rules for passing on assets.", "users"],
-        ["Holding family businesses", "Shares held by the foundation, not individuals.", "layers"],
-        ["Charitable purposes", "Long-term giving with clear governance.", "heart"]
+        [
+          "Plan with advisers",
+          "Purpose, beneficiaries, assets and succession rules, with a lawyer and tax adviser."
+        ],
+        [
+          "Choose the regime",
+          "DIFC, ADGM or RAK ICC."
+        ],
+        [
+          "Draft the charter and by-laws",
+          "Purpose, council, beneficiaries and how decisions are made."
+        ],
+        [
+          "Register",
+          "A licensed service provider or registered agent files the application."
+        ],
+        [
+          "Transfer assets",
+          "Shares, property or other assets move into the foundation."
+        ],
+        [
+          "Tax and records",
+          "Corporate tax registration or transparency application, and UBO records."
+        ]
       ]
     },
-    "related": ["/uae/holding-company/", "/uae/spv/", "/uae/free-zones/difc-adgm/"]
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copies and proof of address of the founder, council members and any guardian",
+        "Draft charter and by-laws",
+        "Details of the assets to be transferred",
+        "Beneficiary information, held privately",
+        "Source of funds and wealth information"
+      ]
+    },
+    "faq": [
+      [
+        "Is a foundation the same as a trust?",
+        "No. A foundation is a legal entity that owns its assets; a trust is a relationship where trustees hold assets for beneficiaries."
+      ],
+      [
+        "Who controls a foundation?",
+        "Its council, following the charter and by-laws. The founder can keep some powers if the documents allow it."
+      ],
+      [
+        "Are beneficiaries public?",
+        "Generally not. DIFC keeps foundation records on a private register."
+      ],
+      [
+        "Does a foundation pay corporate tax?",
+        "It can apply to be tax transparent as a family foundation if it meets the Article 17 conditions; otherwise it is taxed as a company."
+      ],
+      [
+        "Can a foundation own a UAE company?",
+        "Yes, foundations often hold shares in family companies."
+      ],
+      [
+        "Do I need a lawyer?",
+        "Yes. We coordinate set-up, but the charter, by-laws and succession plan should be drafted with legal advice."
+      ]
+    ]
   },
   {
     "path": "/uae/branch-office/",
@@ -308,16 +1353,16 @@
     "title": "Branch of a foreign company in the UAE",
     "summary": "Extend your existing company into the UAE without a new legal entity.",
     "eyebrow": "Branch office",
-    "lead": "A branch lets an established foreign company operate in the UAE under its own name, on the mainland or in a free zone. We guide you through the approvals and documents and coordinate registration through licensed partners.",
+    "lead": "A branch lets an established foreign company operate in the UAE under its own name, on the mainland or in a free zone. It is not a separate company, so the parent stays fully liable. We guide you through the approvals and documents and coordinate registration through licensed partners.",
     "seo": {
-      "title": "Set Up a Branch of a Foreign Company in the UAE",
-      "description": "Open a UAE branch of your foreign company on the mainland or in a free zone: how it differs from a subsidiary, documents, attestation and approvals."
+      "title": "Branch of a Foreign Company in the UAE 2026: Setup Guide",
+      "description": "Opening a UAE branch of a foreign company: branch or subsidiary, Ministry of Economy registration, bank guarantee, documents, attestation, free zone branches and corporate tax."
     },
     "intro": {
       "title": "Branch or subsidiary?",
       "body": [
-        "A branch is part of the parent company, which stays fully liable for it. A subsidiary is a separate UAE company with its own liability. Branches suit companies that want their established name and track record in the UAE; subsidiaries suit those that want separation.",
-        "Branches need the parent's corporate documents, usually attested in the home country and in the UAE, and a manager appointed by the parent."
+        "A branch is part of the parent company, which stays fully liable for it. A subsidiary is a separate UAE company with its own liability. Branches suit companies that want their established name and track record in the UAE; subsidiaries suit those that want separation or local partners.",
+        "A branch can only carry out activities that the parent carries out, and it is run by a manager appointed by the parent. Facts checked against the Ministry of Economy and u.ae on 11 December 2026."
       ]
     },
     "checklist": {
@@ -328,21 +1373,150 @@
         "Board resolution to open the branch and appoint a manager",
         "Power of attorney for the branch manager",
         "Recent financial statements of the parent",
-        "Passport copy of the branch manager"
+        "Passport copy of the branch manager",
+        "Bank guarantee, for mainland branches"
       ],
-      "after": ["Corporate documents usually need attestation in the home country and in the UAE, and legal translation into Arabic for mainland branches. See our <a href=\"/uae/document-attestation/\">attestation</a> and <a href=\"/uae/legal-translation/\">translation</a> services."]
+      "after": [
+        "Corporate documents usually need attestation in the home country and in the UAE, and legal translation into Arabic for mainland branches. See our <a href=\"/uae/document-attestation/\">attestation</a> and <a href=\"/uae/legal-translation/\">translation</a> services."
+      ]
     },
     "table": {
       "title": "Branch compared with a subsidiary.",
-      "columns": ["Branch", "Subsidiary"],
+      "columns": [
+        "Branch",
+        "Subsidiary"
+      ],
       "rows": [
-        ["Separate legal entity", false, true],
-        ["Parent liable", "Fully", "Limited to its shareholding"],
-        ["Name", "Parent's name", "Its own name"],
-        ["Activities", "Same as the parent", "As licensed"]
+        [
+          "Separate legal entity",
+          false,
+          true
+        ],
+        [
+          "Parent liable",
+          "Fully",
+          "Limited to its shareholding"
+        ],
+        [
+          "Name",
+          "Parent's name",
+          "Its own name"
+        ],
+        [
+          "Activities",
+          "Same as the parent",
+          "As licensed"
+        ],
+        [
+          "Ministry of Economy registration (mainland)",
+          true,
+          false
+        ],
+        [
+          "Corporate tax",
+          "As a permanent establishment",
+          "As a UAE resident company"
+        ]
       ]
     },
-    "related": ["/uae/document-attestation/", "/uae/legal-translation/", "/uae/mainland/", "/uae/free-zone/"]
+    "related": [
+      "/uae/document-attestation/",
+      "/uae/legal-translation/",
+      "/uae/mainland/",
+      "/uae/free-zone/"
+    ],
+    "heading": "Branch of a foreign company in the UAE: approvals, documents and tax.",
+    "points": [],
+    "sections": [
+      {
+        "anchor": "mainland",
+        "eyebrow": "Mainland branch",
+        "title": "Mainland branches and the Ministry of Economy.",
+        "body": [
+          "A mainland branch of a foreign company is licensed by the emirate's economic department and registered with the federal Ministry of Economy. The Ministry's process includes:",
+          [
+            "an initial approval, valid for four months;",
+            "a bank guarantee from a UAE bank, which the Ministry lists as AED 50,000;",
+            "an authorisation for the branch manager;",
+            "registration within a month of the local licence, renewed every year."
+          ],
+          "The Ministry has cancelled the old rule that a foreign branch must appoint a UAE national agent, although some of its older service pages still list an agency contract. We confirm the current requirement for your emirate."
+        ]
+      },
+      {
+        "anchor": "free-zone",
+        "eyebrow": "Free zone branch",
+        "title": "Free zone branches.",
+        "body": [
+          "Most free zones register branches of foreign and UAE companies, often with simpler steps and no Ministry of Economy registration. A free zone branch follows the zone's rules on activities, office and visas, and sells into the mainland through distributors or mainland routes. Ajman Free Zone, for example, requires a foreign company branch to sell in the UAE through a registered agent or distributor."
+        ]
+      },
+      {
+        "anchor": "tax",
+        "eyebrow": "Tax",
+        "title": "How a branch is taxed.",
+        "at": "end",
+        "body": [
+          "A UAE branch of a foreign company is a permanent establishment for corporate tax. It registers with the Federal Tax Authority and pays tax on the profit attributable to the branch: 0% up to AED 375,000 and 9% above. A free zone branch may qualify for 0% on qualifying income if it meets the Qualifying Free Zone Person conditions. VAT registration follows the usual thresholds.",
+          "The parent's home country may also tax the branch profit, usually with relief for UAE tax. Check with a tax adviser in both countries."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How branch set-up works.",
+      "items": [
+        [
+          "Choose mainland or free zone",
+          "Based on where your clients are and what the branch will do."
+        ],
+        [
+          "Prepare parent documents",
+          "Attested in the home country and the UAE, and translated into Arabic for mainland branches."
+        ],
+        [
+          "Initial approval",
+          "From the licensing authority, and the Ministry of Economy for mainland branches."
+        ],
+        [
+          "Office and licence",
+          "Office lease, then the branch licence."
+        ],
+        [
+          "Ministry registration",
+          "Mainland branches register with the Ministry, with the bank guarantee."
+        ],
+        [
+          "Visas, bank and tax",
+          "Establishment card, visas, bank account, corporate tax and VAT."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Can a branch do activities the parent doesn't?",
+        "No. A branch's activities must match the parent's."
+      ],
+      [
+        "Does a mainland branch need a local agent?",
+        "Federal law no longer requires it. We confirm the current practice in your emirate."
+      ],
+      [
+        "Is the parent liable for the branch?",
+        "Yes, fully, because the branch is not a separate company."
+      ],
+      [
+        "Do the parent's documents need attestation?",
+        "Usually yes, in the home country and the UAE, with Arabic translation for mainland branches."
+      ],
+      [
+        "Can a branch sponsor visas?",
+        "Yes, subject to its office and licence."
+      ],
+      [
+        "Branch or subsidiary for tax?",
+        "Both pay UAE corporate tax on UAE profit. The home country's treatment often decides it, so check with a tax adviser."
+      ]
+    ]
   },
   {
     "path": "/uae/freelance-permit/",
@@ -350,27 +1524,142 @@
     "title": "Freelance permit in the UAE",
     "summary": "Work for yourself in the UAE with a freelance permit or licence.",
     "eyebrow": "Freelance permit",
-    "lead": "A freelance permit lets individuals offer their own services in the UAE without forming a company. Free zones and some government programmes offer them for specific professions. We help you compare options and coordinate the application.",
+    "lead": "A freelance permit or licence lets an individual sell their own services in the UAE without forming a company. Options come from the federal labour ministry, emirate economic departments and free zones, and some lead to a residence visa. We help you compare options and coordinate the application through licensed partners.",
     "seo": {
-      "title": "UAE Freelance Permit and Licence",
-      "description": "How UAE freelance permits work, who they suit, freelance permit or company licence, visa options, and how we coordinate your application."
+      "title": "UAE Freelance Permit and Licence 2026: Options and Green Visa",
+      "description": "UAE freelance permits and licences compared: MOHRE freelance permit, Abu Dhabi and Dubai freelancer licences, free zone options, the green visa for freelancers, and permit or company."
     },
-    "secondaryCta": { "label": "See freelance visas", "href": "/uae/visas/freelance/" },
+    "secondaryCta": {
+      "label": "See freelance visas",
+      "href": "/uae/visas/freelance/"
+    },
     "intro": {
       "title": "Permit or company?",
       "body": [
-        "A freelance permit is issued to you as an individual for a defined set of professional activities. It is simpler than a company but more limited: you usually cannot hire staff, and some clients prefer contracting with a company.",
-        "If you plan to grow, hire or sign larger contracts, a small free zone company may fit better from day one."
+        "A freelance permit or licence is issued to you as an individual for a defined set of activities. It is simpler and cheaper than a company, but more limited: you usually cannot hire staff, and some clients prefer contracting with a company.",
+        "If you plan to grow, hire or sign larger contracts, a small free zone company may fit better from day one. Facts checked against MOHRE, ICP, ADDED and Dubai Development Authority on 11 December 2026."
       ]
     },
     "points": {
       "title": "Who it suits.",
       "items": [
-        ["Creative professionals", "Designers, writers, photographers and content creators.", "palette"],
-        ["Tech professionals", "Developers, IT consultants and digital marketers.", "code"],
-        ["Educators and consultants", "Trainers, coaches and independent consultants.", "graduation"]
+        [
+          "Creative professionals",
+          "Designers, writers, photographers and content creators.",
+          "palette"
+        ],
+        [
+          "Tech professionals",
+          "Developers, IT consultants and digital marketers.",
+          "code"
+        ],
+        [
+          "Educators and consultants",
+          "Trainers, coaches and independent consultants.",
+          "graduation"
+        ]
       ]
     },
-    "related": ["/uae/visas/freelance/", "/uae/free-zones/shams/", "/uae/free-zone/"]
+    "related": [
+      "/uae/visas/freelance/",
+      "/uae/free-zones/shams/",
+      "/uae/free-zone/"
+    ],
+    "heading": "Freelance permits in the UAE: licences, visas and how to choose.",
+    "sections": [
+      {
+        "anchor": "options",
+        "eyebrow": "Options",
+        "title": "The main freelance routes.",
+        "at": "middle",
+        "body": [
+          "<table><tbody><tr><th>Route</th><th>Issued by</th><th>Good to know</th></tr><tr><td>Freelance work permit</td><td>Ministry of Human Resources and Emiratisation (MOHRE)</td><td>Lets you work without an employer sponsoring you or a full employment contract</td></tr><tr><td>Abu Dhabi freelancer licence</td><td>ADDED, through TAMM</td><td>For eligible activities, worked remotely without an office</td></tr><tr><td>Dubai freelancer licence</td><td>Dubai Development Authority (media, tech and education)</td><td>You trade in your own name as a sole practitioner</td></tr><tr><td>Free zone freelance licences</td><td>Zones such as Ajman Free Zone, RAKEZ and DAFZA</td><td>Often include a residence visa and family sponsorship</td></tr></tbody></table>",
+          "Each route has its own list of allowed activities. Check that yours is on it before you apply."
+        ]
+      },
+      {
+        "anchor": "green-visa",
+        "eyebrow": "Residence",
+        "title": "The green visa for freelancers.",
+        "at": "middle",
+        "body": [
+          "The green visa is a five-year, renewable residence visa that needs no employer sponsor. According to ICP, freelancers qualify with:",
+          [
+            "a freelance or self-employment permit from MOHRE;",
+            "a bachelor's degree, specialised diploma or equivalent;",
+            "annual freelance income of at least AED 360,000 over the previous two years, or proof of financial solvency for the stay."
+          ],
+          "Freelancers who do not meet these conditions usually get residence through a free zone freelance package instead. See our <a href=\"/uae/visas/freelance/\">freelance visa</a> page."
+        ]
+      },
+      {
+        "anchor": "limits",
+        "eyebrow": "Limits",
+        "title": "What a freelance permit does not allow.",
+        "at": "middle",
+        "body": [
+          [
+            "Hiring staff, in most cases.",
+            "Activities outside the permitted list.",
+            "Trading goods, unless the licence covers it.",
+            "Using a brand name, on licences issued in your own name."
+          ],
+          "Freelancers still register for corporate tax if their business turnover passes AED 1 million in a year, and for VAT once taxable supplies pass AED 375,000."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How we help.",
+      "items": [
+        [
+          "Check your activity",
+          "We confirm which routes license what you do."
+        ],
+        [
+          "Compare options",
+          "Cost, visa, family sponsorship and what clients expect."
+        ],
+        [
+          "Apply",
+          "A licensed partner submits the application and documents."
+        ],
+        [
+          "Visa and bank",
+          "Residence visa steps and a bank account introduction."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy and a passport-style photo",
+        "CV or portfolio",
+        "Degree or professional certificates, where the route needs them",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "No-objection letter from your sponsor, if you are employed in the UAE and the route requires it"
+      ]
+    },
+    "faq": [
+      [
+        "Can I freelance while employed in the UAE?",
+        "Some routes allow it with your employer's no-objection letter. Check the route's rules."
+      ],
+      [
+        "Does a freelance permit include a visa?",
+        "Some do, especially free zone freelance packages. The MOHRE permit can support a green visa if you meet its conditions."
+      ],
+      [
+        "Can I sponsor my family?",
+        "Usually yes, once you hold a residence visa and meet the income and housing rules."
+      ],
+      [
+        "Do freelancers pay tax?",
+        "Individuals register for corporate tax once business turnover passes AED 1 million in a year, and for VAT above AED 375,000 of taxable supplies."
+      ],
+      [
+        "Freelance permit or company?",
+        "A permit for working alone with low costs; a company to hire staff, trade goods or win larger contracts."
+      ]
+    ]
   }
 ]

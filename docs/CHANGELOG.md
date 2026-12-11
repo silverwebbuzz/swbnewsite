@@ -14,6 +14,11 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - DMCC, Meydan, RAKEZ, SPC, Shams, Ajman, DAFZA/JAFZA and DIFC/ADGM became full guides: an at-a-glance table, a fit check, licences and activities, office and visas, cost items, tax, steps, documents and FAQs. The generic "what to consider" cards were removed.
   - Sources checked on 11 December 2026: each zone's own website, and official searches for DAFZA and ADGM.
   - Left out on purpose, because the sources conflict or are unconfirmed: third-party prices, DMCC timelines, Meydan's activity count, Shams' visa cap, and the DAFZA and ADGM minimum capital.
+- Batch 3, structures (12 pages):
+  - Six emirate mainland guides: Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, and Fujairah with Umm Al Quwain. Each covers the licensing authority and its portal, licence types, ownership, fit, steps, documents, costs and tax.
+  - The local service agent, holding company, SPV, foundation, branch office and freelance permit pages became full guides.
+  - Sources checked on 11 December 2026: u.ae, Ministry of Economy, ADDED, SEDD, Ajman DED, RAK DED, the Fujairah and Umm Al Quwain government sites, DIFC, ADGM and RAK ICC, FTA guides (participation exemption, family foundations) and ICP (green visa).
+  - Where official sources conflict, the pages hedge: whether a mainland branch needs an agent (the Ministry's pages disagree) and which structures still need a local service agent. Economic substance status was not confirmed, so it is not mentioned.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
