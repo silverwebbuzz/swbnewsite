@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-11: Content depth rollout
+
+The approved pilot approach is now rolling out to all UAE pages, in batches. Every page is checked for: one h1, no accessibility (axe) violations, no broken links, and an unchanged save in the admin keeping the page identical.
+
+- Batch 1, setup (10 pages):
+  - Guides deepened: free zone, mainland, offshore, how to start, trade licence, ecommerce licence and business activities.
+  - Packages and the cost calculator gained explanatory sections, and the FAQ page grew from 11 to 22 questions.
+  - Sources checked on 11 December 2026: u.ae (mainland, free zone and e-commerce pages), the Dubai Media Office and DET on the Free Zone Mainland Operating Permit, and RAK ICC's and JAFZA's own rules.
+  - Left as hedged wording, without unconfirmed figures: eTrader eligibility (it varies by nationality and over time) and instant licence details.
+
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
 - Company setup hub, VAT registration and IFZA were rewritten as full guides of roughly 1,600 to 2,000 words each, up from 250 to 1,000. They now cover ownership rules, licence types, the official steps, cost items, compliance after setup, common mistakes, special cases, worked examples, documents and fuller FAQs.
