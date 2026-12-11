@@ -6,6 +6,9 @@
 
 - Page text lives in `backend/database/seeders/data/uae/*.json`, one file per group (setup, free-zones, structures, visas, pro, banking, tax, compliance). Shared wording, such as the hero note, form consent and contact rows, is in `_defaults.json`.
 - `App\Support\Uae\UaePageBuilder` turns each spec into blocks in a fixed order: hero, overview, what we cover, extra blocks, steps, document checklist, comparison table, FAQ, related services and the enquiry form. Sections a spec leaves out are skipped, and the light and muted backgrounds alternate automatically.
+- Long guides add `sections`: titled text blocks made of paragraphs, bullet lists (a JSON array), and ready-made `<h3>`, `<ol>` or `<table>` HTML. Each section sits after the overview, unless it sets `"at": "middle"` (after the cards and extra blocks) or `"at": "end"` (after the comparison table).
+- Write HTML the way the admin editor stores it, so an unchanged save in the admin keeps the page identical (and `--refresh` keeps working): a table's header row goes inside `<tbody>` as `<th>` cells (no `<thead>`), and apostrophes are encoded by the builder automatically. In comparison tables, use `true` / `false` for yes and no; they show as tick and cross icons.
+- Writing rule for guide content: the reference sites show which topics a page should cover. The wording, order and examples are our own. Facts come from official sources (FTA, u.ae, the free zone's own site) and carry the date they were checked. Figures we could not confirm are left out or described without a number.
 - `php artisan cms:uae-pages` creates any missing page and never overwrites one:
   - `--refresh` rebuilds only pages nobody has edited since the command wrote them (checked by checksum).
   - `--only=/uae/vat/registration/` limits the run to the given paths.

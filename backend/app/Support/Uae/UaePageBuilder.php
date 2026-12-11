@@ -65,12 +65,15 @@ class UaePageBuilder
         $middle = array_values(array_filter([
             ...$this->extra($spec, 'start'),
             $this->intro($spec),
+            ...$this->sections($spec, 'intro'),
             $this->points($spec),
             ...$this->extra($spec, 'middle'),
+            ...$this->sections($spec, 'middle'),
             $this->steps($spec),
             $this->checklist($spec),
             $this->table($spec),
             ...$this->extra($spec, 'end'),
+            ...$this->sections($spec, 'end'),
             $this->faq($spec),
             $this->related($spec),
         ]));
@@ -167,6 +170,34 @@ class UaePageBuilder
             'settings' => ['eyebrow' => $spec['intro']['eyebrow'] ?? 'Overview', 'anchor' => $spec['intro']['anchor'] ?? null],
             'data' => ['title' => $spec['intro']['title'], 'html' => self::html($spec['intro']['body'])],
         ];
+    }
+
+    /**
+     * Guide sections: titled text blocks of paragraphs, lists, tables and <h3> sub-headings.
+     * Each sits right after the overview unless it names another place: "at": "middle" (after the
+     * cards and extra blocks) or "end" (after the comparison table).
+     *
+     * @param  array<string, mixed>  $spec
+     * @return list<array<string, mixed>>
+     */
+    private function sections(array $spec, string $position): array
+    {
+        $sections = [];
+
+        foreach ($spec['sections'] ?? [] as $index => $section) {
+            if (($section['at'] ?? 'intro') !== $position) {
+                continue;
+            }
+
+            $sections[] = [
+                'id' => $section['anchor'] ?? 'section-'.($index + 1),
+                'type' => 'richText',
+                'settings' => ['eyebrow' => $section['eyebrow'] ?? null, 'anchor' => $section['anchor'] ?? null],
+                'data' => ['title' => $section['title'], 'html' => self::html($section['body'])],
+            ];
+        }
+
+        return $sections;
     }
 
     /**
@@ -358,7 +389,7 @@ class UaePageBuilder
             'type' => 'contactForm',
             'settings' => ['tone' => 'dark', 'eyebrow' => $form['eyebrow'] ?? 'Free consultation', 'numbered' => true, 'anchor' => $anchor],
             'data' => [
-                'title' => $form['title'] ?? 'Talk to us about '.Str::lcfirst($spec['nav']).'.',
+                'title' => $form['title'] ?? 'Talk to us about '.self::lowerFirstWord($spec['nav']).'.',
                 'intro' => $form['intro'] ?? $this->defaults['formIntro'],
                 'formKey' => 'contact',
                 'submitLabel' => $form['submitLabel'] ?? 'Send message',
@@ -378,11 +409,25 @@ class UaePageBuilder
      *
      * @param  list<string|list<string>>  $parts
      */
+    /**
+     * "VAT registration" and "IFZA" keep their capitals; "Company setup" becomes "company setup".
+     */
+    private static function lowerFirstWord(string $text): string
+    {
+        $firstWord = strtok($text, ' ') ?: $text;
+
+        return preg_match('/^\p{Lu}{2}/u', $firstWord) === 1 ? $text : Str::lcfirst($text);
+    }
+
+    /**
+     * Apostrophes are written as &#039;, as the admin's rich-text editor stores them, so saving an
+     * unchanged page in the admin keeps it identical and future refreshes still apply.
+     */
     private static function html(array $parts): string
     {
-        return implode("\n", array_map(fn (string|array $part): string => is_array($part)
+        return str_replace("'", '&#039;', implode("\n", array_map(fn (string|array $part): string => is_array($part)
             ? '<ul>'.implode('', array_map(fn (string $item): string => "<li>{$item}</li>", $part)).'</ul>'
-            : (str_starts_with($part, '<h3>') ? $part : "<p>{$part}</p>"), $parts));
+            : (preg_match('/^<(h3|table|ol)[\s>]/', $part) === 1 ? $part : "<p>{$part}</p>"), $parts)));
     }
 
     /**

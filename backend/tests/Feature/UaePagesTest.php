@@ -59,6 +59,21 @@ class UaePagesTest extends TestCase
         $this->assertDatabaseMissing('pages', ['path' => '/uae/vat/registration/']);
     }
 
+    public function test_guide_sections_are_placed_as_asked_and_acronyms_keep_their_capitals(): void
+    {
+        $blocks = collect((new UaePageBuilder)->build('/uae/company-setup/')['blocks']);
+        $ids = $blocks->pluck('id')->all();
+
+        $this->assertLessThan(array_search('points', $ids), array_search('why-uae', $ids));
+        $this->assertGreaterThan(array_search('points', $ids), array_search('ownership', $ids));
+        $this->assertGreaterThan(array_search('compare', $ids), array_search('mistakes', $ids));
+        $this->assertStringContainsString('<ol>', $blocks->firstWhere('id', 'official-steps')['data']['html']);
+        $this->assertStringContainsString('<table>', $blocks->firstWhere('id', 'costs')['data']['html']);
+
+        $vat = collect((new UaePageBuilder)->build('/uae/vat/registration/')['blocks']);
+        $this->assertSame('Talk to us about VAT registration.', $vat->firstWhere('type', 'contactForm')['data']['title']);
+    }
+
     public function test_price_dates_appear_only_next_to_prices(): void
     {
         Setting::query()->updateOrCreate(['key' => 'pricesPublishedOn'], ['value' => '2026-12-09']);

@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-11: Content depth pilot (3 UAE pages)
+
+- Company setup hub, VAT registration and IFZA were rewritten as full guides of roughly 1,600 to 2,000 words each, up from 250 to 1,000. They now cover ownership rules, licence types, the official steps, cost items, compliance after setup, common mistakes, special cases, worked examples, documents and fuller FAQs.
+- Topic coverage was benchmarked against Virtuzone and Avyanco; all wording is original. Facts were checked on 11 December 2026 against the FTA website and EmaraTax manual, u.ae and IFZA's own site.
+  - The VAT late-registration penalty is not stated as a number: penalties were revised from 14 April 2026 and the new amount could not be confirmed from an official page.
+  - No prices are given.
+- The UAE page builder supports `sections` (see docs/uae-pages.md).
+- Fixed: form headings lowercased acronyms ("Talk to us about vAT registration", "iFZA"). 21 pages were refreshed.
+- Checks: axe found 0 violations on the three pages, desktop and mobile layouts were checked, and 57 tests pass. Comparison tables on the two new pages had a misaligned header column; fixed.
+
 ## 2026-12-10: Phase 6 (launch readiness)
 
 - Production setup (docs/launch.md): Docker images for the CMS, nginx and the site; `docker-compose.prod.yml`; templates `.env.production.example` and `backend/.env.production.example`.
