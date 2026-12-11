@@ -16,25 +16,72 @@
       "title": "How to compare free zones.",
       "body": [
         "Start with activities: a zone that does not license what you do is not an option, however good its price. Then look at visas and office, because they drive cost. Finally consider location, reputation and any industry clusters that matter to your clients or bank.",
-        "Published package prices change often, so we compare them in a written plan on the date you ask, not on this page."
+        "The UAE government portal lists around 40 free zone authorities: Dubai has more than twenty, and every other emirate has at least one. Published package prices change often, so we compare them in a written plan on the date you ask, not on this page."
       ]
     },
     "table": {
       "title": "The most-asked-about free zones.",
       "intro": "A general guide to focus and fit. Always confirm activities and current packages before choosing.",
-      "columns": ["Emirate", "Often chosen by"],
+      "columns": [
+        "Emirate",
+        "Often chosen by"
+      ],
       "rows": [
-        ["DMCC", "Dubai", "Commodity traders, consultancies and established international firms"],
-        ["IFZA", "Dubai", "Consultants, service businesses and small trading companies"],
-        ["Meydan Free Zone", "Dubai", "Startups, consultants and online businesses"],
-        ["DAFZA", "Dubai", "Aviation, logistics and companies needing airport access"],
-        ["JAFZA", "Dubai", "Logistics, manufacturing and import-export with port access"],
-        ["DIFC", "Dubai", "Financial services, holding companies and professional firms"],
-        ["ADGM", "Abu Dhabi", "Financial services, funds, SPVs and holding structures"],
-        ["RAKEZ", "Ras Al Khaimah", "Industrial, trading and service companies watching costs"],
-        ["SPC Free Zone", "Sharjah", "Media, publishing, consulting and general businesses"],
-        ["Shams", "Sharjah", "Creative, media and freelance businesses"],
-        ["Ajman Free Zone", "Ajman", "Small trading, industrial and service companies"]
+        [
+          "DMCC",
+          "Dubai",
+          "Commodity traders, consultancies and established international firms"
+        ],
+        [
+          "IFZA",
+          "Dubai",
+          "Consultants, service businesses and small trading companies"
+        ],
+        [
+          "Meydan Free Zone",
+          "Dubai",
+          "Startups, consultants and online businesses"
+        ],
+        [
+          "DAFZA",
+          "Dubai",
+          "Aviation, logistics and companies needing airport access"
+        ],
+        [
+          "JAFZA",
+          "Dubai",
+          "Logistics, manufacturing and import-export with port access"
+        ],
+        [
+          "DIFC",
+          "Dubai",
+          "Financial services, holding companies and professional firms"
+        ],
+        [
+          "ADGM",
+          "Abu Dhabi",
+          "Financial services, funds, SPVs and holding structures"
+        ],
+        [
+          "RAKEZ",
+          "Ras Al Khaimah",
+          "Industrial, trading and service companies watching costs"
+        ],
+        [
+          "SPC Free Zone",
+          "Sharjah",
+          "Media, publishing, consulting and general businesses"
+        ],
+        [
+          "Shams",
+          "Sharjah",
+          "Creative, media and freelance businesses"
+        ],
+        [
+          "Ajman Free Zone",
+          "Ajman",
+          "Small trading, industrial and service companies"
+        ]
       ],
       "note": "Silver WebBuzz is not an authorised partner of any free zone. Names are listed for information."
     },
@@ -42,23 +89,136 @@
       "title": "Read our free zone guides.",
       "columns": 3,
       "items": [
-        ["DMCC", "Dubai's commodities and business hub in Jumeirah Lakes Towers.", "building", "/uae/free-zones/dmcc/"],
-        ["IFZA", "A popular choice for service businesses in Dubai.", "building", "/uae/free-zones/ifza/"],
-        ["Meydan Free Zone", "A Dubai option often chosen by startups and online businesses.", "building", "/uae/free-zones/meydan/"],
-        ["RAKEZ", "Ras Al Khaimah's economic zone for trade and industry.", "factory", "/uae/free-zones/rakez/"],
-        ["SPC Free Zone", "Sharjah Publishing City, for media and general business.", "building", "/uae/free-zones/spc/"],
-        ["Shams", "Sharjah Media City, for creative and media companies.", "palette", "/uae/free-zones/shams/"],
-        ["Ajman Free Zone", "A cost-conscious option in Ajman.", "building", "/uae/free-zones/ajman/"],
-        ["DAFZA and JAFZA", "Dubai's airport and port free zones.", "plane", "/uae/free-zones/dafza-jafza/"],
-        ["DIFC and ADGM", "The UAE's financial free zones with their own courts.", "bank", "/uae/free-zones/difc-adgm/"]
+        [
+          "DMCC",
+          "Dubai's commodities and business hub in Jumeirah Lakes Towers.",
+          "building",
+          "/uae/free-zones/dmcc/"
+        ],
+        [
+          "IFZA",
+          "A popular choice for service businesses in Dubai.",
+          "building",
+          "/uae/free-zones/ifza/"
+        ],
+        [
+          "Meydan Free Zone",
+          "A Dubai option often chosen by startups and online businesses.",
+          "building",
+          "/uae/free-zones/meydan/"
+        ],
+        [
+          "RAKEZ",
+          "Ras Al Khaimah's economic zone for trade and industry.",
+          "factory",
+          "/uae/free-zones/rakez/"
+        ],
+        [
+          "SPC Free Zone",
+          "Sharjah Publishing City, for media and general business.",
+          "building",
+          "/uae/free-zones/spc/"
+        ],
+        [
+          "Shams",
+          "Sharjah Media City, for creative and media companies.",
+          "palette",
+          "/uae/free-zones/shams/"
+        ],
+        [
+          "Ajman Free Zone",
+          "A cost-conscious option in Ajman.",
+          "building",
+          "/uae/free-zones/ajman/"
+        ],
+        [
+          "DAFZA and JAFZA",
+          "Dubai's airport and port free zones.",
+          "plane",
+          "/uae/free-zones/dafza-jafza/"
+        ],
+        [
+          "DIFC and ADGM",
+          "The UAE's financial free zones with their own courts.",
+          "bank",
+          "/uae/free-zones/difc-adgm/"
+        ]
       ]
     },
     "faq": [
-      ["Which is the best free zone in the UAE?", "There is no single best zone. The right one depends on your activity, visa needs, office, budget and who your clients are. We give you a shortlist with reasons."],
-      ["Are free zone prices negotiable?", "Zones publish packages and sometimes run promotions. We compare current published offers when we prepare your plan."]
+      [
+        "Which is the best free zone in the UAE?",
+        "There is no single best zone. The right one depends on your activity, visa needs, office, budget and who your clients are. We give you a shortlist with reasons."
+      ],
+      [
+        "Are free zone prices negotiable?",
+        "Zones publish packages and sometimes run promotions. We compare current published offers when we prepare your plan."
+      ],
+      [
+        "Is a Dubai free zone better than one in Sharjah or Ajman?",
+        "Not automatically. A Dubai address can help with some clients and banks; other zones often cost less. Both give the same ownership and tax rules."
+      ],
+      [
+        "Can I change free zone later?",
+        "Usually by setting up in the new zone and closing the old company, as licences rarely transfer between zones. Choose with your two-year plan in mind."
+      ],
+      [
+        "Do all free zones allow remote set-up?",
+        "Many offer online set-up for the licence. Residence visa steps always need you in the UAE."
+      ],
+      [
+        "Which free zones are Designated Zones for VAT?",
+        "Designated Zones are a specific list set by Cabinet decision, mainly zones with fenced customs controls for goods. We check the status of your zone if you trade goods."
+      ]
     ],
-    "related": ["/uae/free-zone/", "/uae/cost-calculator/", "/uae/corporate-tax/free-zone/"],
-    "form": { "anchor": "contact", "title": "Get your free zone shortlist.", "submitLabel": "Get my shortlist" }
+    "related": [
+      "/uae/free-zone/",
+      "/uae/cost-calculator/",
+      "/uae/corporate-tax/free-zone/"
+    ],
+    "form": {
+      "anchor": "contact",
+      "title": "Get your free zone shortlist.",
+      "submitLabel": "Get my shortlist"
+    },
+    "sections": [
+      {
+        "anchor": "groups",
+        "eyebrow": "The landscape",
+        "title": "Four kinds of free zone.",
+        "at": "middle",
+        "body": [
+          "<h3>Dubai business zones</h3>",
+          "DMCC, IFZA and Meydan are the names founders shortlist most. They offer broad activity lists, flexi desk packages and a Dubai address, which many clients and banks value. DMCC is the largest and most established; IFZA and Meydan are known for flexible, digital set-up.",
+          "<h3>Port, airport and industrial zones</h3>",
+          "JAFZA sits beside Jebel Ali Port and DAFZA inside Dubai International Airport. RAKEZ offers industrial parks, warehouses and land. Choose these when you move or make physical goods.",
+          "<h3>Financial centres</h3>",
+          "DIFC in Dubai and ADGM in Abu Dhabi run their own common law legal systems, courts and financial regulators. They suit financial services, funds, family offices and holding structures.",
+          "<h3>Cost-conscious zones in Sharjah and the northern emirates</h3>",
+          "SPC Free Zone, Shams, Ajman Free Zone and RAKEZ are often cheaper to start, with fully online set-up. They suit small teams whose clients do not need a Dubai address."
+        ]
+      },
+      {
+        "anchor": "by-business",
+        "eyebrow": "By business type",
+        "title": "Where different businesses usually start.",
+        "at": "middle",
+        "body": [
+          "<table><tbody><tr><th>Your business</th><th>Zones to shortlist</th><th>Why</th></tr><tr><td>Consultant or agency, small team</td><td>IFZA, Meydan, SPC, Shams</td><td>Low entry cost, flexi desk, mixed activities</td></tr><tr><td>Commodities or high-value trading</td><td>DMCC</td><td>Commodity ecosystems and reputation</td></tr><tr><td>Logistics, import and re-export</td><td>JAFZA, DAFZA, RAKEZ</td><td>Port, airport and warehousing</td></tr><tr><td>Light manufacturing</td><td>RAKEZ, Ajman Free Zone, JAFZA</td><td>Industrial units and land</td></tr><tr><td>Media and creative</td><td>Shams, SPC</td><td>Media-focused activities and facilities</td></tr><tr><td>Fintech, funds, family office</td><td>DIFC, ADGM</td><td>Financial regulators and common law</td></tr><tr><td>Tech start-up</td><td>DMCC, DIFC, ADGM, IFZA</td><td>Tech licences and start-up programmes</td></tr></tbody></table>",
+          "This is a starting point. The final choice depends on your exact activities, visas and budget."
+        ]
+      },
+      {
+        "anchor": "tax-note",
+        "eyebrow": "Tax",
+        "title": "Every free zone has the same corporate tax rules.",
+        "at": "middle",
+        "body": [
+          "The 0% corporate tax rate for qualifying income is set by federal law, not by the zone. Any free zone company that meets the Qualifying Free Zone Person conditions can use it: adequate substance in the zone, qualifying income, non-qualifying revenue within the de minimis limit, audited accounts and transfer pricing compliance. Choosing a particular zone does not, on its own, change your tax.",
+          "See our <a href=\"/uae/corporate-tax/free-zone/\">free zone corporate tax</a> page for the details."
+        ]
+      }
+    ]
   },
   {
     "path": "/uae/free-zones/dmcc/",
@@ -67,31 +227,160 @@
     "summary": "Dubai's commodities and business hub in Jumeirah Lakes Towers.",
     "eyebrow": "Free zone guide",
     "parent": "/uae/free-zones/",
-    "lead": "DMCC is one of Dubai's best-known free zones, based in Jumeirah Lakes Towers, with a strong commodities heritage and a large international business community. We help you decide whether it fits and coordinate the setup through licensed partners.",
+    "lead": "DMCC (Dubai Multi Commodities Centre) is one of the UAE's largest and best-known free zones, based in Jumeirah Lakes Towers and Uptown Dubai. It hosts more than 26,000 member companies, according to DMCC, from commodity traders to tech, crypto and gaming firms. We check whether DMCC fits your activity and budget and coordinate the application through a licensed partner.",
     "seo": {
-      "title": "DMCC Company Setup Guide",
-      "description": "Is DMCC right for your company? Activities, office options, visas and who DMCC suits, plus how we coordinate your DMCC setup through licensed partners."
+      "title": "DMCC Company Setup Guide 2026: Licences, Office, Visas",
+      "description": "Setting up in DMCC Dubai: company types, activities and industry ecosystems, office and visa rules, set-up steps, documents, costs and corporate tax for DMCC companies."
     },
     "intro": {
-      "title": "Who DMCC suits.",
+      "title": "DMCC at a glance.",
       "body": [
-        "DMCC began as a hub for commodities such as gold, diamonds and tea and has grown into a broad business district. It suits trading companies, consultancies, technology firms and international groups that want a well-known Dubai address.",
-        "Its community of offices in Jumeirah Lakes Towers gives easy access to the metro and to Dubai Marina. Package prices tend to sit above some newer zones, so we compare the full first-year cost against alternatives."
+        "DMCC is a Dubai Government free zone that started around commodities trade: gold, diamonds, tea and coffee among them. Today it covers a much wider range, organised into industry ecosystems such as precious metals and stones, energy, maritime, agriculture commodities, technology, AI, crypto and blockchain, gaming, e-commerce and a wealth hub.",
+        "<table><tbody><tr><th>Topic</th><th>DMCC in short</th></tr><tr><td>Location</td><td>Jumeirah Lakes Towers and Uptown Dubai</td></tr><tr><td>Company types</td><td>New company (individual or corporate shareholders), subsidiary, branch</td></tr><tr><td>Other structures</td><td>Holding and SPV routes, family office, foundation</td></tr><tr><td>Office</td><td>Flexi desk, serviced office or dedicated space in JLT or Uptown</td></tr><tr><td>Visas</td><td>Depend on office size and licence; small flexi desk packages include one to three</td></tr><tr><td>Officers</td><td>A director and a company secretary, which can be the same person</td></tr><tr><td>Tax</td><td>Qualifying free zone; 0% on qualifying income if conditions are met</td></tr></tbody></table>",
+        "Facts checked against DMCC's own website on 11 December 2026. Silver WebBuzz is not an authorised partner of DMCC."
       ]
     },
-    "points": {
-      "title": "What to consider.",
-      "items": [
-        ["Activities", "A wide list, including commodities and many professional services.", "document"],
-        ["Office", "Flexi desks through to large offices in JLT towers.", "office"],
-        ["Reputation", "A recognised name with clients and banks.", "star"],
-        ["Cost", "Usually higher than some newer zones; compare on a full first-year basis.", "wallet"]
-      ]
-    },
+    "points": [],
     "faq": [
-      ["Is DMCC good for a small consultancy?", "It can be, especially if the address matters to your clients. A small consultancy may find a lower-cost zone that meets the same needs. We show you both."]
+      [
+        "Where is DMCC?",
+        "In Jumeirah Lakes Towers (JLT), with offices also in Uptown Dubai."
+      ],
+      [
+        "Do I need an office in DMCC?",
+        "You need a registered address in DMCC, which can be a flexi desk. More visas need a bigger office."
+      ],
+      [
+        "How many visas can a DMCC company get?",
+        "It depends on your office and licence. DMCC's small flexi desk packages include one to three visas; larger offices allow more."
+      ],
+      [
+        "Does DMCC require a company secretary?",
+        "Yes. A DMCC company appoints a director and a company secretary, which can be the same person."
+      ],
+      [
+        "Is DMCC more expensive than other free zones?",
+        "Usually, yes, in year one. Founders choose it for its location, reputation and industry ecosystems. We compare it with cheaper options for you."
+      ],
+      [
+        "Can a DMCC company trade crypto?",
+        "DMCC has a dedicated crypto and blockchain centre, but crypto activities are regulated and need the right licence and approvals. We check what your model needs."
+      ],
+      [
+        "Is Silver WebBuzz a DMCC partner?",
+        "No. We are an advisory and referral service based in India. Your application is filed by a licensed UAE partner and decided by DMCC."
+      ]
     ],
-    "related": ["/uae/free-zones/ifza/", "/uae/free-zones/meydan/", "/uae/free-zones/", "/uae/visas/investor/"]
+    "related": [
+      "/uae/free-zones/ifza/",
+      "/uae/free-zones/meydan/",
+      "/uae/free-zones/",
+      "/uae/visas/investor/"
+    ],
+    "heading": "DMCC company setup: Dubai's largest free zone, built around trade and commodities.",
+    "sections": [
+      {
+        "anchor": "fit",
+        "eyebrow": "Fit check",
+        "title": "When DMCC is the right choice.",
+        "body": [
+          "<h3>DMCC suits you if</h3>",
+          [
+            "you trade commodities such as precious metals, diamonds, energy or agricultural goods, and want to sit in the ecosystem built for them;",
+            "you are an established or well-funded company that values a premium Dubai address;",
+            "you work in crypto and blockchain, AI or gaming, where DMCC runs dedicated centres;",
+            "you want a holding, SPV or family office structure alongside an operating company."
+          ],
+          "<h3>Consider other zones if</h3>",
+          [
+            "you are a one-person consultancy watching first-year cost closely: IFZA, Meydan or a Sharjah zone often costs less;",
+            "you need a warehouse or port access: JAFZA or RAKEZ;",
+            "you will be regulated for financial services: DIFC or ADGM."
+          ]
+        ]
+      },
+      {
+        "anchor": "office-visas",
+        "eyebrow": "Office and visas",
+        "title": "Office and visa rules.",
+        "body": [
+          "Every DMCC company needs a registered business address in DMCC. The office you choose sets your visa allowance:",
+          [
+            "<strong>Flexi desk:</strong> a shared desk with a small visa allocation; DMCC's own packages show one visa on the basic flexi desk and up to three on the standard one.",
+            "<strong>Serviced office:</strong> a furnished private office in a business centre, with more visas.",
+            "<strong>Dedicated office:</strong> leased space in a JLT or Uptown tower, sized to your team."
+          ],
+          "Once the licence is issued, the company receives its establishment card and each person goes through the residence visa steps in Dubai: entry permit, medical test, Emirates ID biometrics and visa."
+        ]
+      },
+      {
+        "anchor": "costs",
+        "eyebrow": "Costs",
+        "title": "What a DMCC company costs.",
+        "at": "end",
+        "body": [
+          "DMCC publishes set-up packages on its website and states initial costs across a wide range depending on the package, office and activity. It is usually one of the higher-cost free zones in year one, in exchange for its location, reputation and ecosystems. The items you will pay for:",
+          [
+            "Application, registration and licence fees",
+            "Office: flexi desk, serviced office or lease",
+            "Establishment card",
+            "Per person: visa fees, medical test, Emirates ID and health insurance",
+            "Membership of an industry centre, where relevant",
+            "Annual renewal of licence, registration and office"
+          ],
+          "We send a written plan with the fees as published on the day we check them, and compare DMCC with one or two alternatives."
+        ]
+      },
+      {
+        "anchor": "tax",
+        "eyebrow": "Tax",
+        "title": "Corporate tax and VAT.",
+        "at": "end",
+        "body": [
+          "DMCC is a qualifying free zone under the UAE corporate tax law. A DMCC company can pay 0% on qualifying income if it meets the Qualifying Free Zone Person conditions: real substance in DMCC, qualifying income, non-qualifying revenue within the de minimis limit (the lower of 5% of revenue or AED 5 million), audited financial statements and transfer pricing compliance. Otherwise profit above AED 375,000 is taxed at 9%.",
+          "Every DMCC company registers for corporate tax, and for VAT once taxable supplies and imports pass AED 375,000 in 12 months."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How DMCC set-up works.",
+      "items": [
+        [
+          "Discover",
+          "We confirm activities, shareholders, officers and visa needs, and check DMCC's activity rules for your business."
+        ],
+        [
+          "Pre-approval",
+          "A licensed partner submits your application through DMCC's online process for initial approval."
+        ],
+        [
+          "Pay and sign",
+          "Fees are paid and the company documents are signed."
+        ],
+        [
+          "Choose the office",
+          "Flexi desk, serviced office or lease, matched to your visa plan."
+        ],
+        [
+          "Licence issued",
+          "DMCC issues the e-licence and company documents."
+        ],
+        [
+          "Visas, bank and tax",
+          "Establishment card, residence visas, bank introductions, corporate tax and VAT registration."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents DMCC asks for.",
+      "items": [
+        "Passport copy of each shareholder, director and company secretary",
+        "UAE residence visa and Emirates ID copy, if you live in the UAE",
+        "Proof of address",
+        "Ownership documents for corporate shareholders, usually attested",
+        "Ultimate beneficial owner details for anyone holding 25% or more"
+      ]
+    }
   },
   {
     "path": "/uae/free-zones/ifza/",
@@ -318,31 +607,152 @@
     "summary": "A Dubai free zone often chosen by startups, consultants and online businesses.",
     "eyebrow": "Free zone guide",
     "parent": "/uae/free-zones/",
-    "lead": "Meydan Free Zone offers a Dubai address with packages aimed at startups, consultants and online businesses. We help you decide whether it fits and coordinate the setup through licensed partners.",
+    "lead": "Meydan Free Zone is a Dubai free zone known for digital set-up, a broad activity list and a Dubai address at Meydan. It suits consultants, online businesses and start-ups that want to begin small. We check that Meydan fits your activities and visa plans and coordinate the application through a licensed partner.",
     "seo": {
-      "title": "Meydan Free Zone Company Setup Guide",
-      "description": "Is Meydan Free Zone right for you? Who it suits, activities, office and visa options, and how we coordinate your Meydan setup through licensed partners."
+      "title": "Meydan Free Zone Setup Guide 2026: Licence, Visas, Process",
+      "description": "Setting up in Meydan Free Zone Dubai: LLC licence, activity groups, flexi desk and offices, express licence, visas, documents, mainland access, costs and corporate tax."
     },
     "intro": {
-      "title": "Who Meydan suits.",
+      "title": "Meydan Free Zone at a glance.",
       "body": [
-        "Meydan Free Zone is based in the Meydan area of Dubai. Founders often shortlist it for a Dubai licence with a straightforward setup and a broad activity list, especially for consulting, ecommerce and digital businesses.",
-        "We compare it with other Dubai zones on activities, visa allowance and the full first-year cost before you decide."
+        "Meydan Free Zone licenses companies as limited liability companies with 100% foreign ownership and no local sponsor. Set-up runs online, and Meydan offers an express route that issues the licence within a short, guaranteed time.",
+        "<table><tbody><tr><th>Topic</th><th>Meydan Free Zone in short</th></tr><tr><td>Location</td><td>Meydan, Dubai</td></tr><tr><td>Company type</td><td>Free zone LLC, 100% foreign-owned</td></tr><tr><td>Activities</td><td>Up to three activity groups on one licence; more for an extra fee</td></tr><tr><td>Office</td><td>Flexi desk address included in the standard licence; offices available</td></tr><tr><td>Set-up</td><td>Online; an express licence option is available</td></tr><tr><td>Licence term</td><td>One year, with multi-year options</td></tr><tr><td>Mainland access</td><td>Possible through a no-objection letter and DET approval</td></tr></tbody></table>",
+        "Facts checked against Meydan Free Zone's own website on 11 December 2026. Silver WebBuzz is not an authorised partner of Meydan Free Zone."
       ]
     },
-    "points": {
-      "title": "What to consider.",
-      "items": [
-        ["Activities", "Many service, trading and digital activities, with combinations allowed.", "document"],
-        ["Startup friendly", "Packages often suit solo founders and small teams.", "spark"],
-        ["Dubai address", "A Dubai licence without the cost of a large office.", "map-pin"],
-        ["Visas", "Allowances depend on the package; plan for growth.", "id-card"]
-      ]
-    },
+    "points": [],
     "faq": [
-      ["Is Meydan suitable for ecommerce?", "Ecommerce activities are commonly licensed there. Check how you will deliver to UAE customers and which payment gateways accept your licence."]
+      [
+        "Can I set up in Meydan without visiting Dubai?",
+        "Yes for the licence, which is issued digitally. Residence visas need you in the UAE."
+      ],
+      [
+        "How many activities can I have?",
+        "Up to three activity groups on one licence, with more available for an extra fee."
+      ],
+      [
+        "Can a Meydan company work in mainland Dubai?",
+        "Meydan describes a route through a no-objection letter and DET approval. Dubai's Free Zone Mainland Operating Permit is another option for eligible activities."
+      ],
+      [
+        "Is there a minimum share capital?",
+        "Meydan's express licence requires no paid-up capital. We confirm the figure stated in your documents."
+      ],
+      [
+        "How long is the licence valid?",
+        "One year, with multi-year licences available."
+      ],
+      [
+        "Is Silver WebBuzz a Meydan partner?",
+        "No. We are an advisory and referral service based in India. A licensed UAE partner files your application."
+      ]
     ],
-    "related": ["/uae/free-zones/ifza/", "/uae/ecommerce-licence/", "/uae/free-zones/", "/uae/payment-gateway/"]
+    "related": [
+      "/uae/free-zones/ifza/",
+      "/uae/ecommerce-licence/",
+      "/uae/free-zones/",
+      "/uae/payment-gateway/"
+    ],
+    "heading": "Meydan Free Zone setup: a fully digital Dubai licence with a broad activity list.",
+    "sections": [
+      {
+        "anchor": "fit",
+        "eyebrow": "Fit check",
+        "title": "Who Meydan suits.",
+        "body": [
+          [
+            "Consultants, agencies and service firms starting with one to three people.",
+            "Online businesses and e-commerce brands selling across the region.",
+            "Founders who want a Dubai address and fully online set-up.",
+            "Businesses that may later need to work in mainland Dubai, through the no-objection route."
+          ],
+          "Look elsewhere if you need a warehouse, industrial space or a regulated financial licence."
+        ]
+      },
+      {
+        "anchor": "activities",
+        "eyebrow": "Activities",
+        "title": "Activity groups and licences.",
+        "body": [
+          "Meydan organises its activity list into groups. One licence covers up to three groups, and each extra group costs more. You can combine professional and commercial activities, so a consultancy that also resells software can sit on one licence.",
+          "Some activities need approval from an outside authority before the licence is issued. We check yours first, because a missing approval is the most common cause of delay."
+        ]
+      },
+      {
+        "anchor": "visas",
+        "eyebrow": "Visas and office",
+        "title": "Visas and office.",
+        "body": [
+          "The standard licence includes a flexi desk address. Your visa allocation depends on the licence and office you choose; bigger teams need a larger office. After the licence, the company opens its immigration file (establishment card), and each person completes the residence visa steps in Dubai. Meydan states residence visas are typically valid for two years."
+        ]
+      },
+      {
+        "anchor": "costs",
+        "eyebrow": "Costs",
+        "title": "What makes up the cost.",
+        "at": "end",
+        "body": [
+          [
+            "Licence package, with up to three activity groups and a flexi desk address",
+            "Extra activity groups, if needed",
+            "Express licence option, if you choose it",
+            "Establishment card",
+            "Per person: visa, medical test, Emirates ID and health insurance",
+            "Office upgrade for larger teams",
+            "Annual renewal, with multi-year licences available at a discount"
+          ],
+          "We send a written plan with the fees as published on the day we check them."
+        ]
+      },
+      {
+        "anchor": "tax",
+        "eyebrow": "Tax",
+        "title": "Corporate tax and VAT.",
+        "at": "end",
+        "body": [
+          "A Meydan company registers for corporate tax and files a yearly return. Qualifying income can be taxed at 0% if the company meets the Qualifying Free Zone Person conditions, which include adequate substance in the zone; a flexi desk alone may not be enough for that. Otherwise profit above AED 375,000 is taxed at 9%. VAT registration follows the usual AED 375,000 threshold."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How Meydan set-up works.",
+      "items": [
+        [
+          "Choose activities",
+          "We match your business to Meydan's activity groups and check approvals."
+        ],
+        [
+          "Reserve the name",
+          "A trade name is reserved under Meydan's naming rules."
+        ],
+        [
+          "Submit and pay",
+          "A licensed partner submits your documents online and the fees are paid."
+        ],
+        [
+          "Licence issued",
+          "The licence and company documents are issued digitally."
+        ],
+        [
+          "Visas",
+          "Immigration file, then each person's residence visa steps in Dubai."
+        ],
+        [
+          "Bank and tax",
+          "Bank introductions, corporate tax registration and VAT when needed."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each shareholder and manager",
+        "A passport-style photo",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "For corporate shareholders: attested incorporation documents and board resolution",
+        "Beneficial owner details"
+      ]
+    }
   },
   {
     "path": "/uae/free-zones/rakez/",
@@ -351,31 +761,127 @@
     "summary": "Ras Al Khaimah's economic zone for trading, industrial and service companies.",
     "eyebrow": "Free zone guide",
     "parent": "/uae/free-zones/",
-    "lead": "RAKEZ is Ras Al Khaimah's economic zone, covering trading, services, education, media and industry, with land and warehouses for manufacturers. We help you weigh it against Dubai and Sharjah options and coordinate the setup.",
+    "lead": "RAKEZ (Ras Al Khaimah Economic Zone) is a government economic zone that issues both free zone and non-free zone licences, and offers industrial parks, warehouses and land as well as offices. It suits cost-conscious trading, service and industrial companies. We check whether RAKEZ fits and coordinate set-up through a licensed partner.",
     "seo": {
-      "title": "RAKEZ Company Setup Guide",
-      "description": "Is RAKEZ right for your company? Industrial land, warehouses and business licences in Ras Al Khaimah, who it suits, and how we coordinate your setup."
+      "title": "RAKEZ Company Setup Guide 2026: Licences, Facilities, Visas",
+      "description": "Setting up with RAKEZ in Ras Al Khaimah: free zone and non-free zone licences, FZE, FZC and branch, industrial zones, warehouses, visas, steps, documents and tax."
     },
     "intro": {
-      "title": "Who RAKEZ suits.",
+      "title": "RAKEZ at a glance.",
       "body": [
-        "RAKEZ attracts companies that want lower running costs and room to grow, and manufacturers that need land, warehouses or factory units. It also licenses many service and trading activities for smaller companies.",
-        "If your customers and team are in Dubai, factor in travel time. For industrial businesses, RAKEZ's facilities can outweigh that."
+        "RAKEZ is the Ras Al Khaimah government's economic zone. Unusually, it can register both free zone entities and non-free zone (mainland Ras Al Khaimah) companies, so a business can choose the route that fits its customers. It lists licence options across more than 50 sectors and thousands of activities.",
+        "<table><tbody><tr><th>Topic</th><th>RAKEZ in short</th></tr><tr><td>Location</td><td>Ras Al Khaimah, with several business and industrial zones</td></tr><tr><td>Company types</td><td>FZE (one shareholder), FZC (several shareholders), branch</td></tr><tr><td>Routes</td><td>Free zone and non-free zone (mainland Ras Al Khaimah) licences</td></tr><tr><td>Facilities</td><td>Flexi desks, offices, warehouses and industrial land</td></tr><tr><td>Industrial zones</td><td>Al Ghail, Al Hamra and Al Hulaila industrial zones, plus business zones</td></tr><tr><td>Set-up</td><td>Online portal, with an instant licence service</td></tr></tbody></table>",
+        "Facts checked against RAKEZ's own website on 11 December 2026. Silver WebBuzz is not an authorised partner of RAKEZ."
       ]
     },
-    "points": {
-      "title": "What to consider.",
-      "items": [
-        ["Industrial options", "Land, warehouses and factory units for manufacturing.", "factory"],
-        ["Cost", "Often lower than Dubai zones for comparable packages.", "wallet"],
-        ["Location", "Around an hour from Dubai by road.", "map-pin"],
-        ["Activities", "Commercial, service, industrial and more.", "document"]
-      ]
-    },
+    "points": [],
     "faq": [
-      ["Can a RAKEZ company work with clients in Dubai?", "A free zone company can serve clients outside its zone in many ways, but selling directly into the mainland market may need extra arrangements. We check your model."]
+      [
+        "Can RAKEZ issue a mainland licence?",
+        "Yes. RAKEZ offers non-free zone licences for Ras Al Khaimah as well as free zone licences."
+      ],
+      [
+        "Is RAKEZ good for manufacturing?",
+        "It is one of the main options, with industrial zones, warehouses and land."
+      ],
+      [
+        "Can I set up remotely?",
+        "The licence can be applied for online. Residence visa steps need you in the UAE."
+      ],
+      [
+        "Can a RAKEZ company work in Dubai?",
+        "A free zone company sells into Dubai through distributors, a branch or Dubai's mainland permit routes. A non-free zone RAK company can trade across the UAE."
+      ],
+      [
+        "Is RAKEZ cheaper than Dubai zones?",
+        "Often for small teams and warehouses. Compare renewal costs and how your clients see a Ras Al Khaimah address."
+      ]
     ],
-    "related": ["/uae/mainland/ras-al-khaimah/", "/uae/free-zones/ajman/", "/uae/free-zones/", "/uae/customs-registration/"]
+    "related": [
+      "/uae/mainland/ras-al-khaimah/",
+      "/uae/free-zones/ajman/",
+      "/uae/free-zones/",
+      "/uae/customs-registration/"
+    ],
+    "heading": "RAKEZ company setup: free zone and non-free zone licences in Ras Al Khaimah.",
+    "sections": [
+      {
+        "anchor": "fit",
+        "eyebrow": "Fit check",
+        "title": "Who RAKEZ suits.",
+        "body": [
+          [
+            "Manufacturers and light industry that need units or land with utilities.",
+            "Trading companies that need warehouses at lower cost than Dubai.",
+            "Service businesses that want a low entry cost and do not need a Dubai address.",
+            "Businesses that may want a mainland Ras Al Khaimah licence from the same authority."
+          ],
+          "If your clients expect a Dubai address, or you need a regulated financial licence, compare Dubai zones or DIFC and ADGM."
+        ]
+      },
+      {
+        "anchor": "facilities",
+        "eyebrow": "Facilities",
+        "title": "Offices, warehouses and land.",
+        "body": [
+          "RAKEZ offers flexi desks, standard and executive offices, shell-and-core offices, ready-built warehouses and plots of industrial land that can be built to specification. Its industrial zones advertise round-the-clock power, gas and water supply.",
+          "Your facility decides your visa allowance: a flexi desk supports a small team, while offices and warehouses allow more staff."
+        ]
+      },
+      {
+        "anchor": "licences",
+        "eyebrow": "Licences",
+        "title": "Licence types.",
+        "body": [
+          "RAKEZ licenses commercial, service, industrial and general trading activities, plus e-commerce and freelance options. Commercial and service activities can often be combined. Industrial licences need a suitable facility and, for some activities, environmental or other approvals."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "RAKEZ is generally one of the lower-cost options for small companies, and its packages bundle licence, facility and visa allocation. The items you will pay for are the licence package, establishment card, visa costs per person, any facility upgrade and annual renewal. We send a written plan with the fees as published on the day we check them.",
+          "Free zone companies can pay 0% corporate tax on qualifying income if they meet the Qualifying Free Zone Person conditions. A non-free zone company is taxed at the standard rates: 0% up to AED 375,000 and 9% above."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How RAKEZ set-up works.",
+      "items": [
+        [
+          "Choose route and package",
+          "Free zone or non-free zone, activities, facility and visas."
+        ],
+        [
+          "Submit the application",
+          "A licensed partner submits your documents through the RAKEZ portal."
+        ],
+        [
+          "Licence issued",
+          "RAKEZ issues the licence and company documents."
+        ],
+        [
+          "Facility and visas",
+          "Facility lease, establishment card and residence visas."
+        ],
+        [
+          "Bank and tax",
+          "Bank introductions, corporate tax registration and VAT when needed."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each shareholder and manager",
+        "A passport-style photo",
+        "UAE visa page, if you live in the UAE",
+        "Proof of home address",
+        "For corporate shareholders: attested certificate of incorporation, memorandum and board resolution, plus beneficial owner details"
+      ]
+    }
   },
   {
     "path": "/uae/free-zones/spc/",
@@ -384,31 +890,119 @@
     "summary": "Sharjah Publishing City, for media, publishing and general business.",
     "eyebrow": "Free zone guide",
     "parent": "/uae/free-zones/",
-    "lead": "SPC Free Zone, Sharjah Publishing City, was created for the publishing industry and now licenses a wide range of businesses. We help you decide whether it fits and coordinate the setup through licensed partners.",
+    "lead": "SPC Free Zone (Sharjah Publishing City) began as a publishing and printing hub and now licenses a broad range of activities, from general trading and e-commerce to IT and professional services. It is known for fully online set-up and a low entry cost. We check the fit and coordinate set-up through a licensed partner.",
     "seo": {
-      "title": "SPC Free Zone (Sharjah Publishing City) Setup Guide",
-      "description": "Is SPC Free Zone right for you? Who Sharjah Publishing City suits, activities, office and visa options, and how we coordinate your setup."
+      "title": "SPC Free Zone Setup Guide 2026: Sharjah Publishing City",
+      "description": "Setting up in SPC Free Zone, Sharjah: activities beyond publishing, no paid-up capital, online licence, lease, visas, steps, documents, costs and tax."
     },
     "intro": {
-      "title": "Who SPC suits.",
+      "title": "SPC Free Zone at a glance.",
       "body": [
-        "SPC is a natural home for publishers, printers and media businesses, and it also licenses consulting, trading and many other activities. Sharjah's location next to Dubai makes it practical for teams living in either emirate.",
-        "We compare its packages and visa allowances with other Sharjah and northern emirates zones."
+        "SPC Free Zone is in Sharjah. Its activity list now covers far more than books and printing, including general trading, IT services, e-commerce, marketing, administrative and professional services. Set-up runs online and the licence is issued digitally.",
+        "<table><tbody><tr><th>Topic</th><th>SPC Free Zone in short</th></tr><tr><td>Location</td><td>Sharjah</td></tr><tr><td>Ownership</td><td>100% foreign ownership</td></tr><tr><td>Share capital</td><td>No paid-up share capital</td></tr><tr><td>Activities</td><td>Broad list: publishing, printing, trading, e-commerce, IT, professional services and more</td></tr><tr><td>Office</td><td>A lease agreement comes with every licence; co-working, offices and warehouse available</td></tr><tr><td>Set-up</td><td>Online application and digital licence</td></tr><tr><td>Visas</td><td>Immigration services on site; family visas can be sponsored</td></tr></tbody></table>",
+        "Facts checked against SPC Free Zone's own website on 11 December 2026. Silver WebBuzz is not an authorised partner of SPC Free Zone."
       ]
     },
-    "points": {
-      "title": "What to consider.",
-      "items": [
-        ["Publishing and media", "A specialist focus with a broad general activity list.", "document"],
-        ["Location", "In Sharjah, close to Dubai.", "map-pin"],
-        ["Packages", "Options for solo founders and growing teams.", "layers"],
-        ["Visas", "Allowance depends on package and office.", "id-card"]
-      ]
-    },
+    "points": [],
     "faq": [
-      ["Do I need to be a publisher to use SPC?", "No. SPC licenses many non-publishing activities. Check that yours is on the list."]
+      [
+        "Is SPC only for publishing companies?",
+        "No. Publishing and printing are part of a much broader list that includes trading, e-commerce, IT and professional services."
+      ],
+      [
+        "Is there a minimum share capital?",
+        "SPC advertises no paid-up share capital."
+      ],
+      [
+        "Do I need an office?",
+        "A lease agreement is included with every licence. Larger teams need more space for more visas."
+      ],
+      [
+        "Can I sponsor my family with an SPC company?",
+        "Yes, once you hold your residence visa, subject to the usual salary and housing rules."
+      ],
+      [
+        "Can I set up from abroad?",
+        "Yes, the licence is applied for online. Residence visa steps need you in the UAE."
+      ]
     ],
-    "related": ["/uae/free-zones/shams/", "/uae/mainland/sharjah/", "/uae/free-zones/", "/uae/trademark-registration/"]
+    "related": [
+      "/uae/free-zones/shams/",
+      "/uae/mainland/sharjah/",
+      "/uae/free-zones/",
+      "/uae/trademark-registration/"
+    ],
+    "heading": "SPC Free Zone setup: Sharjah Publishing City for media and general business.",
+    "sections": [
+      {
+        "anchor": "fit",
+        "eyebrow": "Fit check",
+        "title": "Who SPC suits.",
+        "body": [
+          [
+            "Publishers, printers, authors and content businesses.",
+            "Consultants, agencies and online businesses watching first-year cost.",
+            "Small trading and e-commerce companies whose clients do not need a Dubai address.",
+            "Founders who want to set up quickly and online."
+          ],
+          "If a Dubai address matters to your clients, compare IFZA or Meydan. For warehouses at scale, look at RAKEZ, Ajman or JAFZA."
+        ]
+      },
+      {
+        "anchor": "activities-office",
+        "eyebrow": "Activities and office",
+        "title": "Activities, office and visas.",
+        "body": [
+          "Choose activities from SPC's list; publishing and printing sit alongside commercial, IT and professional categories. Some activities need outside approval before the licence is issued.",
+          "Every licence comes with a lease agreement, so you have a registered address from day one. Your visa allocation depends on the package and space you choose; more staff need more space."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "SPC publishes starting prices for its packages and offers instalment payment options. The items to budget are the licence package, establishment card, visa costs per person, any space upgrade and annual renewal. We send a written plan with the fees as published on the day we check them.",
+          "Corporate tax registration is required; qualifying income can be taxed at 0% if the company meets the Qualifying Free Zone Person conditions. VAT follows the usual thresholds."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How SPC set-up works.",
+      "items": [
+        [
+          "Choose activities and package",
+          "We match your business to SPC's activities and visa needs."
+        ],
+        [
+          "Apply online",
+          "A licensed partner submits the application and documents online."
+        ],
+        [
+          "Verification",
+          "SPC reviews and verifies the application."
+        ],
+        [
+          "Digital licence",
+          "The licence and company documents are issued digitally."
+        ],
+        [
+          "Visas, bank and tax",
+          "Establishment card, residence visas, bank introductions and tax registrations."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each shareholder and manager",
+        "A passport-style photo",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "For corporate shareholders: attested incorporation documents and board resolution",
+        "Beneficial owner details"
+      ]
+    }
   },
   {
     "path": "/uae/free-zones/shams/",
@@ -417,31 +1011,122 @@
     "summary": "Sharjah Media City, for creative, media and freelance businesses.",
     "eyebrow": "Free zone guide",
     "parent": "/uae/free-zones/",
-    "lead": "Shams, Sharjah Media City, focuses on media and creative businesses and offers licences for freelancers and small companies. We help you decide whether it fits and coordinate the setup through licensed partners.",
+    "lead": "Shams (Sharjah Media City) is a Sharjah free zone set up in 2017 for media and creative businesses, which also licenses a wide range of general activities. It is known for fully online set-up and packages that combine several activities. We check the fit and coordinate set-up through a licensed partner.",
     "seo": {
-      "title": "Shams (Sharjah Media City) Company Setup Guide",
-      "description": "Is Shams right for you? Who Sharjah Media City suits, creative and media activities, freelancer options, visas and how we coordinate your setup."
+      "title": "Shams Free Zone Setup Guide 2026: Sharjah Media City",
+      "description": "Setting up in Shams (Sharjah Media City): media and standard packages, up to five activities, flexi desk lease, visas, online setup, documents, costs and tax."
     },
     "intro": {
-      "title": "Who Shams suits.",
+      "title": "Shams at a glance.",
       "body": [
-        "Shams is popular with designers, content creators, marketing agencies, media producers and other creative professionals. It also licenses a range of general business activities.",
-        "If you mainly work alone, compare a Shams licence with a freelance permit: they differ in what you can do, how you invoice and how you hold your visa."
+        "Shams was established by Emiri Decree in 2017 and covers about two million square metres in Al Messaned, Sharjah. Alongside licensing, it offers media facilities such as studios, podcast rooms and filming locations.",
+        "<table><tbody><tr><th>Topic</th><th>Shams in short</th></tr><tr><td>Location</td><td>Al Messaned, Sharjah</td></tr><tr><td>Company type</td><td>Free zone LLC, 100% foreign-owned; branches available</td></tr><tr><td>Packages</td><td>Media package (media activities) and standard package (any business activities)</td></tr><tr><td>Activities</td><td>Up to five activity classes on one licence</td></tr><tr><td>Office</td><td>Flexi desk with a lease agreement included</td></tr><tr><td>Employer NOC</td><td>Not required to set up</td></tr><tr><td>Set-up</td><td>Fully online</td></tr></tbody></table>",
+        "Facts checked against Shams' own websites on 11 December 2026. Silver WebBuzz is not an authorised partner of Shams."
       ]
     },
-    "points": {
-      "title": "What to consider.",
-      "items": [
-        ["Creative focus", "Media, design, marketing and content activities.", "palette"],
-        ["Freelancers", "Options suited to individuals and small teams.", "users", "/uae/freelance-permit/"],
-        ["Location", "Sharjah, near Dubai.", "map-pin"],
-        ["Visas", "Allowance depends on package.", "id-card"]
-      ]
-    },
+    "points": [],
     "faq": [
-      ["Is Shams only for media companies?", "No. Media and creative activities are its focus, but many general activities are available too."]
+      [
+        "Is Shams only for media companies?",
+        "No. The standard package covers general business activities; the media package is for media activities."
+      ],
+      [
+        "How many activities can I have?",
+        "Up to five activity classes on one licence."
+      ],
+      [
+        "Do I need my employer's NOC?",
+        "Shams states that no NOC is needed to set up."
+      ],
+      [
+        "Can I register from outside the UAE?",
+        "Yes, set-up is online. Visa steps need a visit to the UAE."
+      ],
+      [
+        "Can I add activities later?",
+        "Yes, through a licence update, subject to any approvals."
+      ]
     ],
-    "related": ["/uae/free-zones/spc/", "/uae/freelance-permit/", "/uae/free-zones/", "/uae/visas/freelance/"]
+    "related": [
+      "/uae/free-zones/spc/",
+      "/uae/freelance-permit/",
+      "/uae/free-zones/",
+      "/uae/visas/freelance/"
+    ],
+    "heading": "Shams setup: Sharjah Media City for creative, media and general businesses.",
+    "sections": [
+      {
+        "anchor": "packages",
+        "eyebrow": "Packages",
+        "title": "Media package or standard package.",
+        "body": [
+          [
+            "<strong>Media package:</strong> for media and creative activities such as production, content, publishing and advertising.",
+            "<strong>Standard package:</strong> for any business activities, such as consulting, trading or IT."
+          ],
+          "Both include 100% foreign ownership, an LLC licence and a flexi desk with lease agreement, and allow up to five activity classes. Some activities need outside approval; Shams marks these as pre-approval or post-approval activities.",
+          "The media regulator's rules apply to media activities, including advertising and influencer work, so we check the approvals your content model needs."
+        ]
+      },
+      {
+        "anchor": "fit",
+        "eyebrow": "Fit check",
+        "title": "Who Shams suits.",
+        "body": [
+          [
+            "Content creators, production companies, agencies and media start-ups.",
+            "Freelancers moving into a company, and small service businesses.",
+            "Founders who want several activities on one licence at a low entry cost."
+          ],
+          "If you need a Dubai address, warehousing or a financial licence, compare other zones."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "Shams prices its packages with VAT included, and charges e-channel and some government fees separately. Budget for the package, establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
+          "A Shams company registers for corporate tax; qualifying income can be taxed at 0% under the Qualifying Free Zone Person conditions. VAT follows the usual thresholds."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How Shams set-up works.",
+      "items": [
+        [
+          "Choose package and activities",
+          "Media or standard, with up to five activity classes."
+        ],
+        [
+          "Register online",
+          "A licensed partner registers the application on the Shams portal."
+        ],
+        [
+          "Pay",
+          "Package and fees are paid online."
+        ],
+        [
+          "Licence issued",
+          "The licence and documents are issued digitally."
+        ],
+        [
+          "Visas, bank and tax",
+          "Residence visas in the UAE, bank introductions and tax registrations."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each shareholder and manager",
+        "A passport-style photo",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "For corporate shareholders: attested incorporation documents and board resolution",
+        "Beneficial owner details"
+      ]
+    }
   },
   {
     "path": "/uae/free-zones/ajman/",
@@ -450,31 +1135,118 @@
     "summary": "A cost-conscious free zone for trading, industrial and service companies.",
     "eyebrow": "Free zone guide",
     "parent": "/uae/free-zones/",
-    "lead": "Ajman Free Zone is one of the UAE's established free zones, used by trading, light industrial and service companies that want to keep costs under control. We help you compare it and coordinate the setup.",
+    "lead": "Ajman Free Zone (AFZ) offers business, industrial and sole professional licences, with offices, business centres, warehouses and land in Ajman. It suits small trading, service and light industrial companies that want to keep costs down. We check the fit and coordinate set-up through a licensed partner.",
     "seo": {
-      "title": "Ajman Free Zone Company Setup Guide",
-      "description": "Is Ajman Free Zone right for you? Who it suits, activities, warehouses and offices, visas, and how we coordinate your Ajman Free Zone setup."
+      "title": "Ajman Free Zone Setup Guide 2026: Licences, Facilities, Visas",
+      "description": "Setting up in Ajman Free Zone: FZE, FZC and branches, business, industrial and sole professional licences, offices and warehouses, documents, NOC rules, costs and tax."
     },
     "intro": {
-      "title": "Who Ajman Free Zone suits.",
+      "title": "Ajman Free Zone at a glance.",
       "body": [
-        "Ajman Free Zone offers offices, warehouses and industrial units, and licenses commercial, service and industrial activities. Founders often shortlist it when budget matters more than a Dubai address.",
-        "We compare it with Ajman mainland and with Sharjah and Ras Al Khaimah options, based on your customers and team location."
+        "<table><tbody><tr><th>Topic</th><th>Ajman Free Zone in short</th></tr><tr><td>Location</td><td>Ajman</td></tr><tr><td>Company types</td><td>FZE (single owner), FZC (corporate owners), branch of a UAE company, branch of a foreign company</td></tr><tr><td>Licences</td><td>Business (commercial), industrial, sole professional</td></tr><tr><td>Facilities</td><td>Executive offices, business centre, freelancer hub, e-commerce hub, warehouses, land, on-site accommodation</td></tr><tr><td>Ownership</td><td>100% foreign ownership</td></tr><tr><td>Freelancers</td><td>Sole professional licence with one residence visa and family sponsorship</td></tr></tbody></table>",
+        "A branch of a foreign company sells in the UAE through a UAE-registered agent or distributor. A branch of a UAE company needs a valid licence from its home authority.",
+        "Facts checked against Ajman Free Zone's own website on 11 December 2026. Silver WebBuzz is not an authorised partner of Ajman Free Zone."
       ]
     },
-    "points": {
-      "title": "What to consider.",
-      "items": [
-        ["Cost", "Often competitive packages for small companies.", "wallet"],
-        ["Facilities", "Offices, warehouses and industrial units.", "factory"],
-        ["Location", "Ajman, next to Sharjah.", "map-pin"],
-        ["Activities", "Commercial, service and industrial.", "document"]
-      ]
-    },
+    "points": [],
     "faq": [
-      ["Ajman Free Zone or Ajman mainland?", "Choose mainland if you will sell directly to customers in the UAE; free zone if most clients are abroad or other free zone companies."]
+      [
+        "Can a foreigner own 100% of an AFZ company?",
+        "Yes."
+      ],
+      [
+        "Do I need an NOC from my employer?",
+        "If you are a UAE resident on an employer's visa, AFZ asks for a no-objection letter from your sponsor."
+      ],
+      [
+        "Does AFZ have freelance licences?",
+        "Yes, the sole professional licence, with one residence visa and family sponsorship."
+      ],
+      [
+        "Can an AFZ company sell in the UAE mainland?",
+        "Through a UAE agent or distributor, or a mainland presence. A branch of a foreign company sells through a registered agent or distributor."
+      ],
+      [
+        "Is Ajman Free Zone cheaper than Dubai?",
+        "It is usually lower-cost for small companies. Compare renewal costs and how your clients see an Ajman address."
+      ]
     ],
-    "related": ["/uae/mainland/ajman/", "/uae/free-zones/rakez/", "/uae/free-zones/", "/uae/cost-calculator/"]
+    "related": [
+      "/uae/mainland/ajman/",
+      "/uae/free-zones/rakez/",
+      "/uae/free-zones/",
+      "/uae/cost-calculator/"
+    ],
+    "heading": "Ajman Free Zone setup: low-cost licences with offices, warehouses and land.",
+    "sections": [
+      {
+        "anchor": "fit",
+        "eyebrow": "Fit check",
+        "title": "Who Ajman Free Zone suits.",
+        "body": [
+          [
+            "Small trading companies and e-commerce sellers watching cost.",
+            "Light industrial and manufacturing businesses needing units or land.",
+            "Freelance professionals who want a licence and their own residence visa.",
+            "Founders living in Ajman, Sharjah or northern Dubai who want a nearby base."
+          ],
+          "If you need a Dubai address for clients or banks, compare Dubai zones."
+        ]
+      },
+      {
+        "anchor": "sole-professional",
+        "eyebrow": "Freelancers",
+        "title": "The sole professional licence.",
+        "body": [
+          "AFZ's sole professional licence covers about forty professional categories. It gives the holder one residence visa and the right to sponsor family members. It suits consultants, designers, developers and similar professionals working on their own."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "AFZ is among the lower-cost zones and publishes an online cost calculator. Budget for the licence, facility, establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
+          "Corporate tax registration is required; qualifying income can be taxed at 0% under the Qualifying Free Zone Person conditions. VAT follows the usual thresholds."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How Ajman Free Zone set-up works.",
+      "items": [
+        [
+          "Choose company type and licence",
+          "FZE, FZC or branch, and business, industrial or sole professional licence."
+        ],
+        [
+          "Choose a facility",
+          "Office, business centre desk, warehouse or land."
+        ],
+        [
+          "Submit documents",
+          "A licensed partner submits the application to AFZ."
+        ],
+        [
+          "Licence issued",
+          "AFZ issues the licence and company documents."
+        ],
+        [
+          "Visas, bank and tax",
+          "Establishment card, residence visas, bank introductions and tax registrations."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents AFZ asks for.",
+      "items": [
+        "Passport copies (valid for at least six months) of shareholders and managers",
+        "Passport-style photos",
+        "UAE visa or UID number, if applicable",
+        "If you are a UAE resident: a no-objection letter from your sponsor",
+        "For branches: the parent's trade licence, memorandum and board resolution, plus the manager's documents"
+      ]
+    }
   },
   {
     "path": "/uae/free-zones/dafza-jafza/",
@@ -483,32 +1255,173 @@
     "summary": "Dubai's airport and port free zones for logistics, trade and industry.",
     "eyebrow": "Free zone guide",
     "parent": "/uae/free-zones/",
-    "lead": "DAFZA sits next to Dubai International Airport; JAFZA sits beside Jebel Ali Port. Both suit companies that move goods or need to be close to air or sea freight. We help you choose and coordinate the setup.",
+    "lead": "DAFZA sits inside Dubai International Airport and JAFZA beside Jebel Ali Port. Both are government free zones built for companies that move goods or need to be close to transport, and both also host regional offices and service firms. We help you decide between them and coordinate set-up through a licensed partner.",
     "seo": {
-      "title": "DAFZA and JAFZA Company Setup Guide",
-      "description": "DAFZA (Dubai Airport Freezone) or JAFZA (Jebel Ali): who each suits, logistics and warehousing, offices, visas, and how we coordinate your setup."
+      "title": "DAFZA vs JAFZA Company Setup 2026: Airport or Port Free Zone",
+      "description": "DAFZA and JAFZA compared: company types, licences, warehouses and offices, mainland access, visas, set-up steps, documents and corporate tax for Dubai's airport and port free zones."
     },
     "intro": {
-      "title": "Airport or port?",
+      "title": "Airport or port: the short answer.",
       "body": [
-        "DAFZA is close to Dubai International Airport and suits aviation, high-value goods, technology and regional head offices that need quick air access.",
-        "JAFZA is next to Jebel Ali Port, one of the region's largest, and suits logistics, distribution, manufacturing and import-export businesses that need warehouses and sea freight."
+        "Choose JAFZA when your goods travel by sea or you need large warehouses, industrial units or land. Choose DAFZA when your goods are high-value and light, travel by air, or when you want a prestigious office close to the airport for a regional headquarters.",
+        "Both zones give 100% foreign ownership and let companies apply for qualifying free zone tax treatment. Neither is cheap compared with flexi desk zones: you pay for location and infrastructure.",
+        "Facts checked against the JAFZA and DAFZA websites on 11 December 2026. Silver WebBuzz is not an authorised partner of either zone."
       ]
     },
     "table": {
       "title": "DAFZA and JAFZA side by side.",
-      "columns": ["DAFZA", "JAFZA"],
+      "columns": [
+        "DAFZA",
+        "JAFZA"
+      ],
       "rows": [
-        ["Nearby hub", "Dubai International Airport", "Jebel Ali Port"],
-        ["Often chosen by", "Aviation, technology, regional offices", "Logistics, trading, manufacturing"],
-        ["Warehousing", "Available", "Extensive"]
+        [
+          "Nearby hub",
+          "Dubai International Airport",
+          "Jebel Ali Port"
+        ],
+        [
+          "Operator",
+          "Dubai Government",
+          "DP World"
+        ],
+        [
+          "Often chosen by",
+          "Aviation, technology, luxury goods, regional offices",
+          "Logistics, trading, manufacturing"
+        ],
+        [
+          "Warehousing",
+          "Available",
+          "Extensive, plus land"
+        ],
+        [
+          "Freelance option",
+          "Talent Pass",
+          "No"
+        ],
+        [
+          "Offshore company",
+          "No",
+          "Yes"
+        ]
       ],
       "note": "A general guide. Confirm current facilities and activities with us before choosing."
     },
     "faq": [
-      ["Do I need a warehouse in JAFZA?", "Only if your activity needs it. JAFZA also offers offices for trading and service companies."]
+      [
+        "Which is better for e-commerce, DAFZA or JAFZA?",
+        "DAFZA suits light, high-value goods shipped by air; JAFZA suits bulky goods and large warehouses. Many e-commerce sellers also use a warehousing partner instead of their own facility."
+      ],
+      [
+        "Can I get a flexi desk in JAFZA or DAFZA?",
+        "Both offer small offices, but neither is mainly a flexi desk zone. If you do not need the port or airport, a business zone usually costs less."
+      ],
+      [
+        "Can JAFZA register an offshore company?",
+        "Yes. JAFZA offshore companies cannot trade in the UAE or get visas, and need a registered agent."
+      ],
+      [
+        "Can my mainland company move into JAFZA?",
+        "Not by transfer. You set up a new JAFZA company or a branch."
+      ],
+      [
+        "Do I need a customs code?",
+        "Yes, if your company imports or exports goods. It is issued after the licence."
+      ],
+      [
+        "Is Silver WebBuzz a partner of these zones?",
+        "No. We are an advisory and referral service based in India. A licensed UAE partner files your application."
+      ]
     ],
-    "related": ["/uae/customs-registration/", "/uae/free-zones/", "/uae/offshore/", "/uae/free-zones/dmcc/"]
+    "related": [
+      "/uae/customs-registration/",
+      "/uae/free-zones/",
+      "/uae/offshore/",
+      "/uae/free-zones/dmcc/"
+    ],
+    "heading": "DAFZA and JAFZA: Dubai's airport and port free zones compared.",
+    "points": [],
+    "sections": [
+      {
+        "anchor": "jafza",
+        "eyebrow": "JAFZA",
+        "title": "Jebel Ali Free Zone.",
+        "body": [
+          "JAFZA is run by DP World and sits next to Jebel Ali Port, one of the largest ports in the region, with road links to the rest of the Gulf. It hosts thousands of companies in trading, logistics and manufacturing.",
+          "<table><tbody><tr><th>Topic</th><th>JAFZA in short</th></tr><tr><td>Company types</td><td>FZE (one shareholder), FZCO (two to fifty shareholders), public limited company, branch, offshore company</td></tr><tr><td>Licences</td><td>Trading, service, industrial and logistics</td></tr><tr><td>Facilities</td><td>Offices, showrooms, warehouses, light industrial units, land and staff accommodation</td></tr><tr><td>Licence term</td><td>One year, renewable</td></tr><tr><td>Set-up</td><td>Digital company formation</td></tr></tbody></table>",
+          "A company that already holds a Dubai mainland licence cannot move that licence into JAFZA. It forms a new JAFZA company or opens a branch instead."
+        ]
+      },
+      {
+        "anchor": "dafza",
+        "eyebrow": "DAFZA",
+        "title": "Dubai Airport Freezone.",
+        "body": [
+          "DAFZA is inside the Dubai International Airport area, close to the city centre. It suits aviation, electronics, luxury goods, pharmaceuticals and technology companies, and regional offices that want an airport address.",
+          "<table><tbody><tr><th>Topic</th><th>DAFZA in short</th></tr><tr><td>Company types</td><td>Free zone company (one to fifty shareholders), branch of an existing company, public limited company</td></tr><tr><td>Licences</td><td>Trading, service, industrial, general trading and e-commerce; a Talent Pass for freelancers in media, technology and education</td></tr><tr><td>Facilities</td><td>Offices, warehouses and light industrial units</td></tr><tr><td>Mainland</td><td>A dual licence with Dubai's economy department, without a separate mainland office</td></tr></tbody></table>",
+          "A branch of an existing company needs no share capital. A new free zone company states its capital in its articles; we confirm the current minimum when we prepare your plan."
+        ]
+      },
+      {
+        "anchor": "mainland-access",
+        "eyebrow": "Selling in the UAE",
+        "title": "Selling into the UAE mainland.",
+        "body": [
+          "Goods imported through either zone stay outside UAE customs until they leave the zone. Selling into the mainland means clearing customs through a registered importer or your own mainland entity. For services, DAFZA's dual licence and Dubai's Free Zone Mainland Operating Permit are routes to mainland clients. See our <a href=\"/uae/customs-registration/\">customs registration</a> page."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "Costs in both zones depend mostly on the facility: an office, a warehouse or land. The items to budget are registration and licence fees, facility rent, establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
+          "Both are qualifying free zones. Trading in goods with other free zone companies and some distribution activities can count as qualifying income if the Qualifying Free Zone Person conditions are met; sales to mainland customers are usually non-qualifying. Getting this right matters for logistics businesses, so read our <a href=\"/uae/corporate-tax/free-zone/\">free zone corporate tax</a> page."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How set-up works in either zone.",
+      "items": [
+        [
+          "Choose zone and facility",
+          "We match your goods, transport and team to the right zone and facility."
+        ],
+        [
+          "Company type and activities",
+          "FZE, FZCO, branch or other form, and the licence type."
+        ],
+        [
+          "Apply",
+          "A licensed partner submits the application and documents online."
+        ],
+        [
+          "Lease and licence",
+          "The facility lease is signed and the licence is issued."
+        ],
+        [
+          "Visas and customs",
+          "Establishment card, residence visas and a customs code if you move goods."
+        ],
+        [
+          "Bank and tax",
+          "Bank introductions, corporate tax registration and VAT."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copy of each shareholder and manager",
+        "A passport-style photo",
+        "UAE visa and Emirates ID, if you live in the UAE",
+        "For corporate shareholders or branches: attested incorporation documents, memorandum, board resolution and good standing certificate",
+        "Beneficial owner details",
+        "A short business plan for some activities"
+      ]
+    }
   },
   {
     "path": "/uae/free-zones/difc-adgm/",
@@ -517,31 +1430,181 @@
     "summary": "The UAE's financial free zones, with their own laws, courts and regulators.",
     "eyebrow": "Free zone guide",
     "parent": "/uae/free-zones/",
-    "lead": "DIFC in Dubai and ADGM in Abu Dhabi are financial free zones with their own civil and commercial laws based on common law, their own courts and their own financial regulators. We help you decide whether one fits and coordinate with licensed providers.",
+    "lead": "DIFC in Dubai and ADGM in Abu Dhabi are financial free zones with their own common law legal systems, courts and financial regulators. They suit financial services, funds, family offices, holding companies, SPVs and a growing number of technology firms. We help you choose between them and coordinate set-up through licensed partners.",
     "seo": {
-      "title": "DIFC and ADGM Company Setup Guide",
-      "description": "DIFC or ADGM? Financial services, holding companies, SPVs and foundations in the UAE's common-law financial free zones, and how we coordinate your setup."
+      "title": "DIFC vs ADGM Company Setup 2026: Financial Free Zones",
+      "description": "DIFC and ADGM compared: common law courts, DFSA and FSRA regulation, non-financial and tech licences, SPVs, holding companies, foundations, set-up steps and tax."
     },
     "intro": {
-      "title": "Why founders choose a financial free zone.",
+      "title": "Why these two zones are different.",
       "body": [
-        "Both zones operate legal frameworks based on English common law, with their own courts. This is familiar to international investors and lenders and makes them popular for holding companies, SPVs, funds and family structures.",
-        "Regulated financial services need a licence from the zone's financial regulator: the DFSA in DIFC and the FSRA in ADGM. Non-financial and holding entities are registered with the zone's registrar and are often simpler."
+        "Most free zones apply UAE civil law to company matters. DIFC and ADGM run their own legal systems based on English common law, with their own courts and their own financial regulators: the DFSA in DIFC and the FSRA in ADGM. Investors, banks and funds often prefer them for that reason.",
+        "You do not need to be a bank to set up there. Both zones license non-financial companies, holding companies, SPVs, foundations and technology businesses.",
+        "Facts checked against the DIFC and ADGM websites on 11 December 2026. Silver WebBuzz is not an authorised partner of either zone and does not give regulatory or legal advice."
       ]
     },
     "table": {
       "title": "DIFC and ADGM side by side.",
-      "columns": ["DIFC", "ADGM"],
+      "columns": [
+        "DIFC",
+        "ADGM"
+      ],
       "rows": [
-        ["Emirate", "Dubai", "Abu Dhabi"],
-        ["Financial regulator", "DFSA", "FSRA"],
-        ["Legal system", "Common-law based", "Common law applied directly"],
-        ["Popular for", "Banks, wealth managers, family offices, holding companies", "Funds, SPVs, holding and fintech companies"]
+        [
+          "Emirate",
+          "Dubai",
+          "Abu Dhabi"
+        ],
+        [
+          "Financial regulator",
+          "DFSA",
+          "FSRA"
+        ],
+        [
+          "Legal system",
+          "Common law framework",
+          "Common law applied directly"
+        ],
+        [
+          "Courts",
+          "DIFC Courts",
+          "ADGM Courts"
+        ],
+        [
+          "Tech start-up route",
+          "Innovation and AI licences",
+          "Tech licence with Hub71"
+        ],
+        [
+          "Popular for",
+          "Banks, wealth managers, family offices, holding companies",
+          "Funds, SPVs, holding and fintech companies"
+        ]
       ]
     },
     "faq": [
-      ["Do I need a financial licence for a DIFC or ADGM holding company?", "Not usually. Holding companies and SPVs that do not carry out regulated activities are registered without a financial services licence."]
+      [
+        "Can a non-financial company set up in DIFC or ADGM?",
+        "Yes. Both register non-financial companies, such as consultancies, holding companies and tech firms."
+      ],
+      [
+        "Which is better for an SPV?",
+        "Both are widely used. The choice depends on what the SPV will hold, where your bank and investors are, and costs. We compare them for your case."
+      ],
+      [
+        "Do I need an office?",
+        "Operating companies need an office address in the zone. SPVs and some holding structures can use a registered address instead."
+      ],
+      [
+        "How long does a regulated licence take?",
+        "Usually months, because the regulator reviews the business, people and systems. Non-financial set-up is much quicker."
+      ],
+      [
+        "Can I hire staff and get visas?",
+        "Yes, through the zone, subject to your office and licence."
+      ],
+      [
+        "Does Silver WebBuzz give regulatory advice?",
+        "No. We coordinate set-up and introduce you to licensed regulatory advisers and partners."
+      ]
     ],
-    "related": ["/uae/spv/", "/uae/foundation/", "/uae/holding-company/", "/uae/free-zones/"]
+    "related": [
+      "/uae/spv/",
+      "/uae/foundation/",
+      "/uae/holding-company/",
+      "/uae/free-zones/"
+    ],
+    "heading": "DIFC and ADGM: the UAE's financial free zones compared.",
+    "points": [],
+    "sections": [
+      {
+        "anchor": "difc",
+        "eyebrow": "DIFC",
+        "title": "Dubai International Financial Centre.",
+        "body": [
+          [
+            "<strong>Legal system:</strong> English common law framework, with DIFC Courts.",
+            "<strong>Regulator:</strong> the Dubai Financial Services Authority (DFSA) for financial services.",
+            "<strong>Non-financial firms:</strong> consultancies, professional services and retail can register without DFSA authorisation.",
+            "<strong>Structures:</strong> prescribed companies (SPVs), family offices, foundations and holding companies.",
+            "<strong>Start-ups:</strong> innovation, AI, venture studio and PropTech licences."
+          ]
+        ]
+      },
+      {
+        "anchor": "adgm",
+        "eyebrow": "ADGM",
+        "title": "Abu Dhabi Global Market.",
+        "body": [
+          [
+            "<strong>Legal system:</strong> English common law applied directly, with ADGM Courts.",
+            "<strong>Regulator:</strong> the Financial Services Regulatory Authority (FSRA).",
+            "<strong>Financial firms (Category A):</strong> need in-principle approval from the FSRA before the company is incorporated.",
+            "<strong>Non-financial firms (Category B):</strong> apply with a business plan to the Registration Authority.",
+            "<strong>Tech start-ups:</strong> a sector-agnostic tech licence with incentives for up to three years, linked to Hub71 approval and an ADGM office address.",
+            "<strong>Company form:</strong> usually a private company limited by shares, with prescribed name suffixes."
+          ]
+        ]
+      },
+      {
+        "anchor": "regulated",
+        "eyebrow": "Regulated firms",
+        "title": "If you will be regulated.",
+        "body": [
+          "Asset managers, brokers, advisers, payment firms and virtual asset businesses need authorisation from the DFSA or FSRA. That is a separate process from company registration: it involves a regulatory business plan, compliance and risk frameworks, fit and proper checks on key people, and capital requirements set by the regulator.",
+          "This takes months, not weeks, and needs a specialist regulatory adviser. We introduce you to one; we do not prepare regulatory applications ourselves."
+        ]
+      },
+      {
+        "anchor": "costs-tax",
+        "eyebrow": "Costs and tax",
+        "title": "Costs and tax.",
+        "at": "end",
+        "body": [
+          "Both zones cost more than general business zones in registration, licence and office, and a regulated firm adds regulator fees and compliance staff. SPVs and holding companies are usually much cheaper because they need no office. We send a written plan with the fees as published on the day we check them.",
+          "Both are qualifying free zones. Holding shares, managing your own group and some financial activities can be qualifying income, subject to the Qualifying Free Zone Person conditions. SPVs, family offices and foundations have their own rules, so see our <a href=\"/uae/spv/\">SPV</a>, <a href=\"/uae/foundation/\">foundation</a> and <a href=\"/uae/holding-company/\">holding company</a> pages."
+        ]
+      }
+    ],
+    "steps": {
+      "title": "How set-up works.",
+      "items": [
+        [
+          "Regulated or not",
+          "We confirm whether your activity needs DFSA or FSRA authorisation."
+        ],
+        [
+          "Choose structure",
+          "Operating company, SPV, holding company, family office or foundation."
+        ],
+        [
+          "Regulatory approval, if needed",
+          "Regulated firms get in-principle approval from the regulator first, with a specialist adviser."
+        ],
+        [
+          "Register the company",
+          "A licensed partner files with the Registrar, with the business plan and documents."
+        ],
+        [
+          "Office and licence",
+          "Office or registered address, then the licence or commercial licence."
+        ],
+        [
+          "Visas, bank and tax",
+          "Residence visas, bank account, corporate tax and VAT registration."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Documents usually needed.",
+      "items": [
+        "Passport copies and CVs of shareholders, directors and key people",
+        "Proof of address",
+        "Business plan",
+        "For corporate shareholders: attested incorporation documents, register of shareholders and directors, and board resolution",
+        "Ultimate beneficial owner details",
+        "For regulated firms: the regulatory business plan and supporting documents set by the regulator"
+      ]
+    }
   }
 ]
