@@ -9,6 +9,11 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - Packages and the cost calculator gained explanatory sections, and the FAQ page grew from 11 to 22 questions.
   - Sources checked on 11 December 2026: u.ae (mainland, free zone and e-commerce pages), the Dubai Media Office and DET on the Free Zone Mainland Operating Permit, and RAK ICC's and JAFZA's own rules.
   - Left as hedged wording, without unconfirmed figures: eTrader eligibility (it varies by nationality and over time) and instant licence details.
+- Batch 2, free zones (9 pages):
+  - The free zones hub gained sections on zone groups, a shortlist by business type and the tax point that every zone follows the same rules.
+  - DMCC, Meydan, RAKEZ, SPC, Shams, Ajman, DAFZA/JAFZA and DIFC/ADGM became full guides: an at-a-glance table, a fit check, licences and activities, office and visas, cost items, tax, steps, documents and FAQs. The generic "what to consider" cards were removed.
+  - Sources checked on 11 December 2026: each zone's own website, and official searches for DAFZA and ADGM.
+  - Left out on purpose, because the sources conflict or are unconfirmed: third-party prices, DMCC timelines, Meydan's activity count, Shams' visa cap, and the DAFZA and ADGM minimum capital.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
