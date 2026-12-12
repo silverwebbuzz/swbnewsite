@@ -291,7 +291,7 @@ class ItPageBuilder
     private function pricing(array $spec): ?array
     {
         if (! empty($spec['pricing'])) {
-            return $this->block('pricing', 'pricingCards', ['eyebrow' => $spec['pricing']['eyebrow'] ?? 'Packages'], array_diff_key($spec['pricing'], ['eyebrow' => true]));
+            return $this->block('pricing', 'pricingCards', ['eyebrow' => $spec['pricing']['eyebrow'] ?? 'Packages', 'anchor' => 'pricing'], array_diff_key($spec['pricing'], ['eyebrow' => true]));
         }
         if (empty($spec['hire'])) {
             return null;
@@ -300,7 +300,7 @@ class ItPageBuilder
         $role = is_string($spec['hire']) ? $spec['hire'] : 'developer';
         $plans = json_decode(str_replace('{role}', $role, (string) json_encode($this->defaults['hire'], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)), true);
 
-        return $this->block('hire', 'pricingCards', ['eyebrow' => 'Hiring models'], $plans);
+        return $this->block('hire', 'pricingCards', ['eyebrow' => 'Hiring models', 'anchor' => 'hire'], $plans);
     }
 
     /**

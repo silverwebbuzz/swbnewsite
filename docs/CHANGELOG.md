@@ -68,6 +68,14 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - Slogan headings ("Best way to Find cab") replaced with descriptive H1s, and the old user-facing FAQs replaced with buyer FAQs.
   - Each page keeps its own starting price and week-by-week timeline from the old site, and the monthly support tiers (40 h $800, 80 h $1,500, 160 h $2,500). The crossed-out "before" prices are not shown.
   - The package lists only what the old pages stated: Figma designs and Android and iOS apps.
+- Batch 3, package pages (6):
+  - Website, e-commerce, mobile app, custom development, SEO, and website + SEO packages, with every plan's features taken from the old pages and shown in USD and INR, plus GST.
+  - Old-site conflicts resolved by using the headline prices:
+    - Website Startup: $449, not the detail card's $600.
+    - Mobile mid-size: $6,000, not the detail card's $1,999.
+    - Custom development: the 40, 80 and 160-hour table ($800, $1,500, $2,500), not the separate $499, $779 and $999 cards.
+  - SEO package prices show no billing period, because the old pages did not say whether they are monthly.
+- Hero links to "#hire" and "#pricing" now reach their sections. The hire and app pages were rebuilt for this.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 

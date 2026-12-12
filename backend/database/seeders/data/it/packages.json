@@ -1,0 +1,1111 @@
+[
+  {
+    "path": "/website-development-packages/",
+    "title": "Website Development Packages",
+    "breadcrumb": "Website development packages",
+    "seo": {
+      "title": "Website Development Packages | Startup, Business and Enterprise Plans",
+      "description": "Website development packages from $449: up to 10, 15 or 20 pages, mobile responsive, blog, SEO plugin, chat and contact forms, delivered in 10 to 30 days."
+    },
+    "hero": {
+      "eyebrow": "Fixed-price websites",
+      "lead": "Clear, fixed-price website packages for startups, growing businesses and larger companies: responsive, easy to update and delivered in 10 to 30 days.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "A professional website at a clear price.",
+      "body": [
+        "A website is often the first impression a customer has of your business. Our packages give you a professionally built, mobile-friendly site with the features most businesses need, at a price you know up front.",
+        "Each package includes a dynamic website you can update yourself, contact forms, a blog and an SEO plugin. Choose by the number of pages and features you need; anything extra is quoted separately."
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Packages",
+      "title": "Website packages.",
+      "intro": "Choose by size. Additional pages are $100 each.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Startup",
+          "price": "449",
+          "description": "For small businesses getting online. ₹44,000 for clients in India.",
+          "features": [
+            "Up to 10 pages",
+            "Dynamic website",
+            "Mobile responsive",
+            "1 email account (500 MB)",
+            "1 contact form",
+            "Chat feature",
+            "Click to call or email",
+            "Social profile links",
+            "Blog",
+            "SEO plugin",
+            "Delivery in 10 days",
+            "Support at ₹599 an hour"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          }
+        },
+        {
+          "name": "Small business",
+          "price": "999",
+          "description": "For growing businesses. ₹87,000 for clients in India.",
+          "features": [
+            "Up to 15 pages",
+            "Logo",
+            "Slider",
+            "Dynamic website",
+            "Mobile responsive",
+            "2 email accounts (500 MB each)",
+            "2 contact forms",
+            "Gallery section",
+            "Chat feature",
+            "Click to call or email",
+            "Blog",
+            "SEO plugin",
+            "Delivery in 20 days",
+            "4 hours of free support",
+            "Support at ₹999 an hour"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Enterprise",
+          "price": "1,999",
+          "description": "For larger sites. ₹1,74,000 for clients in India.",
+          "features": [
+            "Up to 20 pages",
+            "Logo",
+            "Slider",
+            "Dynamic website",
+            "Mobile responsive",
+            "2 email accounts (500 MB each)",
+            "Multiple contact forms",
+            "Testimonials",
+            "Gallery section",
+            "Chat feature",
+            "Social profile links",
+            "Click to call or email",
+            "Blog",
+            "SEO plugin",
+            "Delivery in 30 days",
+            "4 hours of free support",
+            "Support at ₹999 an hour"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Prices as listed, plus 18% GST for clients in India. Final prices depend on your requirements and are confirmed in writing before work starts."
+    },
+    "sections": [
+      {
+        "anchor": "cost-factors",
+        "eyebrow": "Cost factors",
+        "title": "What affects the price of a website.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>Design:</strong> a fully custom design costs more than adapting a theme, and more revision rounds add time.",
+            "<strong>Pages and content:</strong> more pages, and writing the content for you, add work.",
+            "<strong>Features:</strong> ecommerce, bookings, member areas, integrations and advanced search add development.",
+            "<strong>Responsiveness:</strong> every package is mobile-friendly; complex layouts take longer to perfect on every device."
+          ]
+        ]
+      },
+      {
+        "anchor": "choosing",
+        "eyebrow": "Choosing",
+        "title": "How to choose the right package.",
+        "at": "end",
+        "body": [
+          "Start with what the site must achieve: enquiries, bookings, sales or information. List the pages and features you need, then pick the smallest package that covers them. Ask about support after launch, and check the provider's portfolio for similar sites.",
+          "Not sure? Tell us about your business and we will recommend a package, or quote a custom build."
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Can I update the website myself?",
+        "Yes. Every package is a dynamic website with an admin area, and you receive the login details."
+      ],
+      [
+        "Can I add pages later?",
+        "Yes. Additional pages are $100 each."
+      ],
+      [
+        "Is hosting included?",
+        "Hosting and domain are separate. We can recommend and set them up for you."
+      ],
+      [
+        "How long does it take?",
+        "10 days for Startup, 20 days for Small business and 30 days for Enterprise, once we have your content."
+      ],
+      [
+        "Which platform do you use?",
+        "Usually WordPress, so you can edit content easily. Custom builds are available too."
+      ],
+      [
+        "Do prices include GST?",
+        "No. Clients in India pay 18% GST on top of the listed price."
+      ]
+    ],
+    "faqTitle": "Website development packages: FAQs.",
+    "related": [
+      [
+        "Website + SEO packages",
+        "/website-seo-packages/",
+        "A website with SEO included."
+      ],
+      [
+        "E-commerce packages",
+        "/e-commerce-packages/",
+        "Online stores at fixed prices."
+      ],
+      [
+        "Website development",
+        "/services/website-development/",
+        "Custom websites and web apps."
+      ]
+    ],
+    "portfolio": {
+      "title": "Websites we have built.",
+      "items": [
+        "samhi",
+        "monarch",
+        "zestandbark"
+      ]
+    }
+  },
+  {
+    "path": "/e-commerce-packages/",
+    "title": "E-commerce Website Packages",
+    "breadcrumb": "E-commerce packages",
+    "seo": {
+      "title": "E-commerce Website Packages | WordPress, Shopify and Magento Stores",
+      "description": "Fixed-price e-commerce packages: WordPress (WooCommerce) from $2,400, Shopify from $3,600 and Magento from $4,800, with cart, payments, shipping, multi-currency and more."
+    },
+    "hero": {
+      "eyebrow": "Online stores",
+      "lead": "Launch an online store at a clear, fixed price on WordPress, Shopify or Magento, with product pages, cart, payments, shipping and multi-currency support.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "An online store, ready to sell.",
+      "body": [
+        "Our e-commerce packages cover what a new store needs to start selling: product listings and detail pages, search, customer accounts, cart and checkout, payment and shipping set-up, and the pages that build trust, such as testimonials and FAQs.",
+        "Choose the platform that suits your business. WordPress with WooCommerce gives you full control at the lowest cost; Shopify is hosted and easy to run; Magento suits larger catalogues and complex needs."
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Packages",
+      "title": "E-commerce packages.",
+      "intro": "Prices by platform, for a standard store. Extra features are quoted separately.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "WordPress (WooCommerce)",
+          "price": "2,400",
+          "description": "A flexible store you fully control. ₹1,99,999 for clients in India.",
+          "features": [
+            "Theme integration",
+            "Search",
+            "Sign up, sign in and password reset",
+            "My account",
+            "Shopping cart",
+            "Product listing and detail pages",
+            "Similar products and best sellers",
+            "Payment gateway (PayPal)",
+            "Shipping method",
+            "Testimonials",
+            "Newsletter",
+            "Contact us",
+            "Multi-currency and multi-language",
+            "Customer feedback",
+            "FAQ"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          }
+        },
+        {
+          "name": "Shopify",
+          "price": "3,600",
+          "description": "A hosted store that is easy to run. ₹2,99,999 for clients in India.",
+          "features": [
+            "Theme integration",
+            "Search",
+            "Sign up, sign in and password reset",
+            "My account",
+            "Wishlist",
+            "Shopping cart",
+            "Product listing and detail pages",
+            "Similar products, comparison and best sellers",
+            "Guest checkout",
+            "Payment gateway (PayPal)",
+            "Shipping method",
+            "Testimonials",
+            "Newsletter",
+            "Contact us",
+            "Multi-currency and multi-language",
+            "Customer feedback",
+            "FAQ",
+            "Live chat",
+            "Latest arrivals"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Magento",
+          "price": "4,800",
+          "description": "For larger catalogues and complex needs. ₹3,99,999 for clients in India.",
+          "features": [
+            "Theme integration",
+            "Search and advanced search",
+            "Sign up, sign in and password reset",
+            "My account",
+            "Wishlist",
+            "Shopping cart",
+            "Product listing and detail pages",
+            "Similar products, comparison and best sellers",
+            "Guest checkout",
+            "Payment gateway (PayPal)",
+            "Shipping method",
+            "Testimonials",
+            "Newsletter",
+            "Contact us",
+            "Multi-currency and multi-language",
+            "Customer feedback",
+            "Blog",
+            "FAQ",
+            "Live chat",
+            "Sitemap",
+            "Social sharing",
+            "Latest arrivals"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Prices as listed, plus 18% GST for clients in India. Final prices depend on your requirements and are confirmed in writing before work starts."
+    },
+    "sections": [
+      {
+        "anchor": "platforms",
+        "eyebrow": "Platforms",
+        "title": "Which platform suits you?",
+        "body": [
+          "<table><tbody><tr><th></th><th>WordPress (WooCommerce)</th><th>Shopify</th><th>Magento</th></tr><tr><td>Best for</td><td>Content-rich stores, full control</td><td>Most stores that want simplicity</td><td>Large or complex catalogues</td></tr><tr><td>Hosting</td><td>Your own</td><td>Included in Shopify plans</td><td>Your own</td></tr><tr><td>Running costs</td><td>Hosting and plugins</td><td>Monthly Shopify plan and apps</td><td>Hosting and maintenance</td></tr><tr><td>Ease of use</td><td>Easy</td><td>Easiest</td><td>Needs technical support</td></tr></tbody></table>"
+        ]
+      },
+      {
+        "anchor": "checklist",
+        "eyebrow": "Before you choose",
+        "title": "What to check in any e-commerce package.",
+        "at": "end",
+        "body": [
+          [
+            "Payment gateways that suit your customers and country.",
+            "Security: SSL, secure checkout and regular updates.",
+            "Shipping and tax settings for where you sell.",
+            "Ownership of the store, content and data.",
+            "Testing before launch, and support after it."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Can I add more payment gateways?",
+        "Yes. PayPal is included; other gateways can be added and are quoted separately."
+      ],
+      [
+        "Can you migrate my existing store?",
+        "Yes. We move products, customers and orders where the platforms allow, and keep SEO redirects."
+      ],
+      [
+        "Who owns the store?",
+        "You do: the store, the content and the customer data."
+      ],
+      [
+        "Do prices include GST?",
+        "No. Clients in India pay 18% GST on top of the listed price."
+      ],
+      [
+        "Is the Shopify subscription included?",
+        "No. Shopify plans and paid apps are billed by Shopify directly."
+      ]
+    ],
+    "faqTitle": "E-commerce packages: FAQs.",
+    "related": [
+      [
+        "Ecommerce development",
+        "/services/ecommerce-development-services/",
+        "Custom stores and features."
+      ],
+      [
+        "Shopify development",
+        "/services/shopify-development-company/",
+        "Shopify specialists."
+      ],
+      [
+        "Hire WooCommerce developers",
+        "/hire-woocommerce-developers/",
+        "Ongoing store development."
+      ]
+    ],
+    "portfolio": {
+      "title": "Stores we have built.",
+      "items": [
+        "tracki",
+        "faoschwarz",
+        "peteora"
+      ]
+    }
+  },
+  {
+    "path": "/mobile-developments-packages/",
+    "title": "Mobile App Development Packages",
+    "breadcrumb": "Mobile app packages",
+    "seo": {
+      "title": "Mobile App Development Packages | Startup, Business and Enterprise",
+      "description": "Mobile app development packages: up to 10, 25 or 50 screens, custom admin panel, authentication, messaging, payments, analytics and more. Prices and features compared."
+    },
+    "hero": {
+      "eyebrow": "Mobile apps",
+      "lead": "Mobile app packages sized by screens and features, each with a custom admin panel, so you know what you get and what it costs before we start.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Mobile apps with a clear scope.",
+      "body": [
+        "Apps vary enormously in size, so we package them by the number of screens and the features most apps need. Every package includes a custom admin panel, user accounts and authentication, in-app messaging and a responsive UI/UX design.",
+        "Larger packages add payments, analytics, push notifications, location services, e-commerce and chat features. If your idea needs something else, we quote it separately."
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Packages",
+      "title": "Mobile app packages.",
+      "intro": "Sized by screens and features.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Startup",
+          "price": "4,805",
+          "description": "For a first version of your app. ₹3,99,999 for clients in India.",
+          "features": [
+            "Up to 10 screens",
+            "Custom admin panel",
+            "User authentication",
+            "In-app messaging",
+            "User profiles and accounts",
+            "Responsive UI/UX design",
+            "User feedback and ratings",
+            "Support and help centre",
+            "Performance optimisation",
+            "Access control and permissions"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          }
+        },
+        {
+          "name": "Mid-size business",
+          "price": "6,000",
+          "description": "For apps with payments and integrations. ₹4,99,999 for clients in India.",
+          "features": [
+            "Up to 25 screens",
+            "Custom admin panel",
+            "User authentication",
+            "In-app messaging",
+            "Payment gateway integration",
+            "User profiles and accounts",
+            "Google Analytics integration",
+            "Responsive UI/UX design",
+            "User feedback and ratings",
+            "Support and help centre",
+            "Performance optimisation",
+            "Custom API integration",
+            "Access control and permissions"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Enterprise",
+          "price": "8,410",
+          "description": "For full-featured apps. ₹6,99,999 for clients in India.",
+          "features": [
+            "Up to 50 screens",
+            "Push notifications",
+            "Custom admin panel",
+            "User authentication",
+            "In-app messaging",
+            "Social media integration",
+            "Payment gateway integration",
+            "GPS and location services",
+            "User profiles and accounts",
+            "Data encryption",
+            "Google Analytics integration",
+            "Responsive UI/UX design",
+            "User feedback and ratings",
+            "Support and help centre",
+            "Back-end server development",
+            "E-commerce functionality",
+            "Chat and chatbot integration",
+            "Performance optimisation",
+            "Custom API integration",
+            "Access control and permissions"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Prices as listed, plus 18% GST for clients in India. Final prices depend on your requirements and are confirmed in writing before work starts."
+    },
+    "sections": [
+      {
+        "anchor": "cost-factors",
+        "eyebrow": "Cost factors",
+        "title": "What affects the cost of an app.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>Complexity:</strong> the number of screens, user roles and features.",
+            "<strong>Platforms:</strong> Android, iOS or both; cross-platform frameworks like Flutter keep costs down.",
+            "<strong>Back end:</strong> admin panels, databases and integrations with other systems.",
+            "<strong>Design:</strong> custom animations and illustrations add time.",
+            "<strong>After launch:</strong> hosting, updates for new OS versions and new features."
+          ]
+        ]
+      }
+    ],
+    "process": "app",
+    "faq": [
+      [
+        "Do packages cover both Android and iOS?",
+        "We usually build with a cross-platform framework, so one project covers both. We confirm the approach in your quote."
+      ],
+      [
+        "Is app store publishing included?",
+        "We help you publish to Google Play and the App Store. Developer account fees are paid to Apple and Google."
+      ],
+      [
+        "Can I change features within a package?",
+        "Yes. Packages are a starting point, and we adjust the scope with you."
+      ],
+      [
+        "Do prices include GST?",
+        "No. Clients in India pay 18% GST on top of the listed price."
+      ],
+      [
+        "Do you provide support after launch?",
+        "Yes, with monthly support from 40 hours a month."
+      ]
+    ],
+    "faqTitle": "Mobile app packages: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Flutter development",
+        "/services/flutter-development/",
+        "One codebase, two platforms."
+      ],
+      [
+        "App ideas by industry",
+        "/cab-booking-applications/",
+        "Ready-planned apps with timelines."
+      ]
+    ]
+  },
+  {
+    "path": "/custom-development-packages/",
+    "title": "Custom Development Packages",
+    "breadcrumb": "Custom development packages",
+    "seo": {
+      "title": "Custom Development Packages | Hourly Developer Rates from $16/h",
+      "description": "Custom development by the block of hours: 40 hours for $800, 80 hours for $1,500 or 160 hours for $2,500, across PHP, Laravel, Node.js, React, Angular, Flutter, mobile and more."
+    },
+    "hero": {
+      "eyebrow": "Hourly development",
+      "lead": "Buy development time in blocks of 40, 80 or 160 hours, across web, mobile and design, with lower hourly rates for bigger blocks.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Development time, priced simply.",
+      "body": [
+        "Some projects do not fit a fixed package: a feature for an existing system, ongoing improvements, or a build whose scope will evolve. For these, you can buy development time in blocks.",
+        "The same rates apply across our technologies, from UI/UX design and PHP to React, Node.js and mobile development. You see how the hours are used, and unused hours can be planned into the next sprint."
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Packages",
+      "title": "Blocks of development time.",
+      "intro": "The larger the block, the lower the hourly rate.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Weekly",
+          "price": "800",
+          "description": "40 hours, at $20 an hour. ₹66,600 for clients in India.",
+          "features": [
+            "40 development hours",
+            "Any of the technologies below",
+            "Weekly progress report"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          },
+          "period": "40 hours"
+        },
+        {
+          "name": "Two weeks",
+          "price": "1,500",
+          "description": "80 hours, at under $19 an hour. ₹1,25,000 for clients in India.",
+          "features": [
+            "80 development hours",
+            "Any of the technologies below",
+            "Weekly progress report"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          },
+          "period": "80 hours",
+          "featured": true
+        },
+        {
+          "name": "Monthly",
+          "price": "2,500",
+          "description": "160 hours, at under $16 an hour. ₹2,08,000 for clients in India.",
+          "features": [
+            "160 development hours",
+            "Any of the technologies below",
+            "Weekly progress report",
+            "Suits a full-time developer"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          },
+          "period": "160 hours"
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Prices as listed, plus 18% GST for clients in India. Final prices depend on your requirements and are confirmed in writing before work starts."
+    },
+    "sections": [
+      {
+        "anchor": "when",
+        "eyebrow": "When it fits",
+        "title": "When hourly blocks work best.",
+        "body": [
+          [
+            "Adding features to an existing website, app or system.",
+            "Ongoing improvements on a monthly cycle.",
+            "Projects whose scope will change as you learn.",
+            "Design or development help alongside your own team."
+          ],
+          "For a clearly defined project, a fixed quote may suit better. We will tell you which is cheaper for your case."
+        ]
+      },
+      {
+        "anchor": "factors",
+        "eyebrow": "Planning",
+        "title": "How we plan and report the hours.",
+        "at": "end",
+        "body": [
+          "We agree priorities at the start of each block, estimate the tasks, and report hours used and work done every week. If a task will take longer than estimated, we tell you before going over."
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Do unused hours expire?",
+        "We plan the hours with you so they are used within the block period. Talk to us if your plans change."
+      ],
+      [
+        "Can I mix technologies in one block?",
+        "Yes. Hours can be used across design and development as needed."
+      ],
+      [
+        "Is there a minimum?",
+        "The smallest block is 40 hours."
+      ],
+      [
+        "Do prices include GST?",
+        "No. Clients in India pay 18% GST on top of the listed price."
+      ],
+      [
+        "Can I get a fixed price instead?",
+        "Yes, for a clearly defined scope. Contact us for a quote."
+      ]
+    ],
+    "faqTitle": "Custom development packages: FAQs.",
+    "related": [
+      [
+        "Hire dedicated developers",
+        "/hire-dedicated-developers/",
+        "A developer working only for you."
+      ],
+      [
+        "Full-stack development",
+        "/services/full-stack-development/",
+        "Complete web applications."
+      ],
+      [
+        "Website packages",
+        "/website-development-packages/",
+        "Fixed-price websites."
+      ]
+    ],
+    "tech": {
+      "title": "Technologies covered by the hourly rates.",
+      "groups": [
+        {
+          "title": "Web",
+          "items": [
+            "PHP",
+            "Laravel",
+            "CodeIgniter",
+            "Node.js",
+            "Express.js",
+            "React",
+            "Angular",
+            "WordPress",
+            "PrestaShop"
+          ]
+        },
+        {
+          "title": "Mobile",
+          "items": [
+            "Android",
+            "Flutter",
+            "Mobile app development"
+          ]
+        },
+        {
+          "title": "Design",
+          "items": [
+            "UI/UX design"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/seo-packages/",
+    "title": "SEO Packages",
+    "breadcrumb": "SEO packages",
+    "seo": {
+      "title": "SEO Packages | Startup, Business and Enterprise SEO Plans",
+      "description": "SEO packages for 10, 25 or 50 keywords: research, on-page optimisation, local citations, content, link building and monthly reporting. Prices and features compared."
+    },
+    "hero": {
+      "eyebrow": "Search engine optimisation",
+      "lead": "SEO packages for 10, 25 or 50 keywords, with research, on-page work, content, local citations, link building and clear reporting.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "SEO with a clear scope.",
+      "body": [
+        "SEO works best as a steady programme: fixing technical issues, publishing useful content, earning links and tracking rankings. Our packages set out exactly what is included, sized by the number of keywords you target.",
+        "Every package starts with a business analysis, keyword research and checks for duplicate content and penalties, and includes ranking, analytics and links reports."
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Packages",
+      "title": "SEO packages.",
+      "intro": "Sized by the number of keywords.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Startup",
+          "price": "480",
+          "description": "For local and small businesses. ₹39,999 for clients in India.",
+          "features": [
+            "Up to 10 keywords",
+            "Business analysis and keyword research",
+            "Content duplication and penalty check",
+            "Initial ranking report",
+            "Blog optimisation: 2 posts",
+            "Local citations: 5",
+            "Local classifieds: 2",
+            "Blog posting: 2",
+            "Article writing: 2",
+            "Onsite blog: 1",
+            "Competitor backlink research",
+            "Social sharing: 30",
+            "Slide submission: 1",
+            "Text infographic: 1",
+            "Q&A",
+            "Ranking, analytics and links reports",
+            "Email and chat support"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          }
+        },
+        {
+          "name": "Small business",
+          "price": "720",
+          "description": "For growing businesses. ₹59,999 for clients in India.",
+          "features": [
+            "Up to 25 keywords",
+            "Business analysis and keyword research",
+            "Content duplication and penalty check",
+            "Initial ranking report",
+            "Blog optimisation: 5 posts",
+            "Local citations: 10",
+            "Local classifieds: 5",
+            "Blog posting: 3",
+            "Article writing: 3",
+            "Onsite blog: 3",
+            "Guest blogging",
+            "Broken backlink building",
+            "Competitor backlink research",
+            "Social sharing: 40",
+            "Slide submissions: 2",
+            "Text infographics: 2",
+            "Video creation",
+            "Q&A",
+            "Ranking, analytics and links reports",
+            "Email, chat and call support"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Enterprise",
+          "price": "1,010",
+          "description": "For competitive markets and ecommerce. ₹83,999 for clients in India.",
+          "features": [
+            "Up to 50 keywords",
+            "Business analysis and keyword research",
+            "Content duplication and penalty check",
+            "Initial ranking report",
+            "Blog optimisation: 7 posts",
+            "Local citations: 20",
+            "Local classifieds: 10",
+            "Blog posting: 5",
+            "Article writing: 5",
+            "Onsite blog: 5",
+            "Guest blogging",
+            "Broken backlink building",
+            "Resource link building",
+            "Link roundups",
+            "Competitor backlink research",
+            "Social sharing: 50",
+            "Slide submissions: 5",
+            "Text infographics: 5",
+            "Video creation",
+            "Q&A",
+            "Ranking, analytics and links reports",
+            "Email, chat and call support"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Prices as listed, plus 18% GST for clients in India. Final prices depend on your requirements and are confirmed in writing before work starts."
+    },
+    "sections": [
+      {
+        "anchor": "cost-factors",
+        "eyebrow": "Cost factors",
+        "title": "What affects the cost of SEO.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>Competition:</strong> competitive keywords need more content and links.",
+            "<strong>Number of keywords:</strong> more keywords mean more pages and content to optimise.",
+            "<strong>Site condition:</strong> technical problems must be fixed before rankings improve.",
+            "<strong>Local or global:</strong> local SEO focuses on maps and citations; national and global SEO need more content and links."
+          ]
+        ]
+      }
+    ],
+    "process": "marketing",
+    "faq": [
+      [
+        "How long does SEO take to show results?",
+        "Usually several months. Early wins come from technical fixes; rankings for competitive keywords take longer."
+      ],
+      [
+        "Can you guarantee first-page rankings?",
+        "No honest provider can. We commit to the work in the package and report results openly."
+      ],
+      [
+        "Can I change the keywords later?",
+        "Yes. We review keywords with you as data comes in."
+      ],
+      [
+        "Do prices include GST?",
+        "No. Clients in India pay 18% GST on top of the listed price."
+      ],
+      [
+        "Is my website a good starting point?",
+        "We check it in the initial analysis and tell you if technical fixes are needed first."
+      ]
+    ],
+    "faqTitle": "SEO packages: FAQs.",
+    "related": [
+      [
+        "SEO services",
+        "/services/seo-company-in-india/",
+        "Custom SEO programmes."
+      ],
+      [
+        "Website + SEO packages",
+        "/website-seo-packages/",
+        "A new site with SEO included."
+      ],
+      [
+        "Answer engine optimisation",
+        "/services/answer-engine-optimization-service/",
+        "Visibility in AI search."
+      ]
+    ]
+  },
+  {
+    "path": "/website-seo-packages/",
+    "title": "Website + SEO Packages",
+    "breadcrumb": "Website + SEO packages",
+    "seo": {
+      "title": "Website and SEO Packages | New Website with SEO Included",
+      "description": "Website + SEO packages from $960: a new responsive website with SSL, forms and chat, plus keyword research, local citations, content and link building."
+    },
+    "hero": {
+      "eyebrow": "Website and SEO",
+      "lead": "A new website and the SEO to get it found, in one package: responsive design, SSL and contact forms, plus keyword research, citations, content and links.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Launch a website that is built to be found.",
+      "body": [
+        "A new website only brings business if people can find it. These packages combine a professionally built, mobile-friendly website with an SEO starter programme: keyword research, content, local citations and link building.",
+        "They suit new businesses and companies replacing an old site that want search visibility from day one."
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Packages",
+      "title": "Website + SEO packages.",
+      "intro": "Website and SEO together, at a combined price.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Startup",
+          "price": "960",
+          "description": "For new and local businesses. ₹79,999 for clients in India.",
+          "features": [
+            "Up to 5 pages",
+            "Logo",
+            "Slider",
+            "Dynamic website",
+            "Mobile responsive",
+            "Free SSL",
+            "1 email account (500 MB)",
+            "1 contact form",
+            "Gallery section",
+            "Chat feature",
+            "Social profile links",
+            "Click to call or email",
+            "Up to 10 keywords",
+            "Content duplication check",
+            "Initial ranking report",
+            "Blog posting: 2",
+            "Local citations: 5",
+            "Competitor backlink research",
+            "Q&A",
+            "Chat and email support"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          }
+        },
+        {
+          "name": "Small business",
+          "price": "1,440",
+          "description": "For growing businesses. ₹1,19,999 for clients in India.",
+          "features": [
+            "10 pages",
+            "Logo",
+            "Slider",
+            "Dynamic website",
+            "Mobile responsive",
+            "Free SSL",
+            "2 email accounts (500 MB each)",
+            "1 contact form",
+            "Testimonials",
+            "Gallery section",
+            "Chat feature",
+            "Extra pages at ₹300 each",
+            "Social profile links",
+            "Click to call or email",
+            "Delivery in 10 days",
+            "4 hours of free support, then ₹999 an hour",
+            "Up to 25 keywords",
+            "Content duplication check",
+            "Initial ranking report",
+            "Blog posting: 3",
+            "Local citations: 10",
+            "Guest blogging",
+            "Broken backlink building",
+            "Competitor backlink research",
+            "Q&A",
+            "Chat, email and call support"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Enterprise",
+          "price": "1,800",
+          "description": "For online stores. ₹1,49,999 for clients in India.",
+          "features": [
+            "Up to 50 products",
+            "Logo",
+            "3 contact forms",
+            "Content writing at ₹1 a word",
+            "Extra pages at ₹999 each",
+            "WhatsApp chat integration",
+            "Social media profile integration",
+            "Payment gateway",
+            "Mobile responsive",
+            "SEO plugin",
+            "Extra support at ₹500 an hour",
+            "Up to 50 keywords",
+            "Content duplication check",
+            "Initial ranking report",
+            "Blog posting: 5",
+            "Local citations: 20",
+            "Local classifieds: 10",
+            "Article writing",
+            "Guest blogging",
+            "Broken backlink and resource link building",
+            "Link roundups",
+            "Competitor backlink research",
+            "Slide submissions",
+            "Video creation",
+            "Q&A",
+            "Keyword ranking report",
+            "Call, email and chat support"
+          ],
+          "cta": {
+            "label": "Choose this package",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Prices as listed, plus 18% GST for clients in India. Final prices depend on your requirements and are confirmed in writing before work starts."
+    },
+    "sections": [
+      {
+        "anchor": "why-together",
+        "eyebrow": "Why together",
+        "title": "Why build the website and SEO together.",
+        "body": [
+          [
+            "Site structure and pages are planned around the keywords people search for.",
+            "Technical SEO, such as speed, mobile layout and clean code, is built in rather than fixed later.",
+            "Content is written once, for visitors and search engines.",
+            "One team is responsible for both, so nothing falls between suppliers."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "What platform is the website built on?",
+        "Usually WordPress, so you can edit it yourself."
+      ],
+      [
+        "When will SEO start working?",
+        "SEO work starts at launch. Rankings usually improve over several months."
+      ],
+      [
+        "Can I upgrade later?",
+        "Yes. You can move to a larger SEO package or add pages at any time."
+      ],
+      [
+        "Do prices include GST?",
+        "No. Clients in India pay 18% GST on top of the listed price."
+      ],
+      [
+        "Is hosting included?",
+        "Hosting and domain are separate. We help you set them up."
+      ]
+    ],
+    "faqTitle": "Website + SEO packages: FAQs.",
+    "related": [
+      [
+        "Website packages",
+        "/website-development-packages/",
+        "Websites without SEO."
+      ],
+      [
+        "SEO packages",
+        "/seo-packages/",
+        "SEO for an existing site."
+      ],
+      [
+        "Digital marketing",
+        "/services/digital-marketing-services/",
+        "Ads, social and more."
+      ]
+    ],
+    "portfolio": {
+      "title": "Websites we have built.",
+      "items": [
+        "zestandbark",
+        "monarch",
+        "ventive"
+      ]
+    }
+  }
+]
