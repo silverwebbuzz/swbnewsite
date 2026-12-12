@@ -84,6 +84,11 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
 - Batch 5, JavaScript and mobile services (12):
   - React, Angular, JavaScript, Node.js, Express.js, full stack, mobile apps, Android, iOS, Flutter, React Native and Ionic.
   - New sections include native versus cross-platform, framework and stack tables, AngularJS end-of-support migration, App Store and Google Play release, and honest "when this is not the best fit" advice.
+- Batch 6, AI and emerging tech (8):
+  - Generative AI, AI development, AI chatbots, machine learning, blockchain, metaverse, fintech and sports apps.
+  - Sections cover accuracy and privacy, readiness, keeping models accurate after launch, smart contract security and fintech compliance (technical controls only, not legal advice).
+  - Cost ranges are only those the old pages stated: chatbots $2,000 to $5,000 basic and $10,000 to $50,000+ advanced, AI apps $10,000 to $500,000+, machine learning $10,000 to $150,000+.
+  - The old "100% refund policy*" is not repeated, because its conditions were never stated.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
