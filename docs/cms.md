@@ -57,8 +57,9 @@ docker compose up -d                                   # site, admin, queue, sch
 docker compose exec php php artisan migrate --seed     # tables + roles + Phase 2 content (never overwrites edits)
 docker compose exec php php artisan cms:import-legacy  # Phase 4 import from the old-site crawl (docs/content-import.md)
 docker compose exec php php artisan cms:uae-pages      # Phase 5 UAE pages from data/uae/*.json (docs/uae-pages.md)
+docker compose exec php php artisan cms:it-pages       # IT service, hire, app and package pages from data/it/*.json
 docker compose exec php php artisan cms:mail-test you@example.com  # check outgoing email (SMTP) on a server
-docker compose exec php php artisan test               # 56 tests
+docker compose exec php php artisan test               # 61 tests
 node scripts/cms/build-gone-map.mjs                    # rebuild the 410 list after editing docs/content-plan.csv
 node scripts/qa/site-check.mjs http://silverwebbuzz.test:8090  # crawl the sitemap: status, titles, h1, canonical, links, images
 ```
@@ -68,3 +69,11 @@ Production deploys, backups and restores: see docs/launch.md.
 If the PHP container is recreated (`docker compose up -d php`), restart nginx too (`docker compose restart nginx`). Otherwise nginx keeps the old container address and answers 502.
 
 Emails go to Mailpit locally: http://localhost:8026. `REVALIDATE_SECRET` in `.env` must equal `FRONTEND_REVALIDATE_SECRET` in `backend/.env`.
+
+## IT pages (`cms:it-pages`)
+
+The imported IT pages are rebuilt from specs in `backend/database/seeders/data/it/*.json`, in the same layout as the Shopify page. Shared facts live once in `_defaults.json`: hiring rates and trial, testimonials, stats, portfolio items, processes and the call to action. Change a rate there and every hire page follows on the next run.
+
+- A page is rebuilt only if no signed-in user has changed it since import, or, once built, if it still matches the stored checksum. Edits made in the admin are never overwritten.
+- The previous content is kept as a revision, so any page can be restored from the admin.
+- Add `--only=/path/` to limit the run and `--dry-run` to preview it.

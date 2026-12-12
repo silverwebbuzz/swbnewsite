@@ -321,6 +321,7 @@ class BlockBuilder
                 ->itemLabel(fn (array $state): ?string => $state['title'] ?? null)->collapsible()->collapsed()->columnSpanFull(),
             Repeater::make('groups')->label('Groups (tiles only)')->schema([
                 TextInput::make('title')->required(), Select::make('tone')->options(['brand' => 'Red accent', 'neutral' => 'Blue accent']),
+                TextInput::make('unit')->label('Count label')->placeholder('services')->helperText('Shown after the number of items, e.g. "6 technologies".'),
                 TextInput::make('intro')->columnSpanFull(),
                 Repeater::make('items')->schema(self::serviceItemFields())->columns(4)->itemLabel(fn (array $state): ?string => $state['title'] ?? null)->collapsible()->collapsed()->columnSpanFull(),
             ])->columns(2)->defaultItems(0)->itemLabel(fn (array $state): ?string => $state['title'] ?? null)->collapsible()->collapsed()->columnSpanFull(),

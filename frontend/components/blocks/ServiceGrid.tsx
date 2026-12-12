@@ -35,7 +35,7 @@ export function ServiceGrid({ id, data, settings, number }: Props) {
                   <h3 className="flex items-center gap-3 text-xl font-semibold tracking-[-0.015em] md:text-2xl">
                     <span aria-hidden className={cn('h-5 w-1 rounded-full', g.tone === 'neutral' ? 'bg-brand-600' : 'bg-logo-red')} />
                     {g.title}
-                    <span className={cn('text-sm font-medium tabular-nums', dark ? 'text-ink-300' : 'text-ink-500')}>{g.items.length} services</span>
+                    <span className={cn('text-sm font-medium tabular-nums', dark ? 'text-ink-300' : 'text-ink-500')}>{g.items.length} {('unit' in g && g.unit) || 'services'}</span>
                   </h3>
                   {g.intro ? <p className={cn('text-[0.9375rem]', dark ? 'text-ink-300' : 'text-ink-600')}>{g.intro}</p> : null}
                 </div>
