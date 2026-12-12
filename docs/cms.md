@@ -59,7 +59,7 @@ docker compose exec php php artisan cms:import-legacy  # Phase 4 import from the
 docker compose exec php php artisan cms:uae-pages      # Phase 5 UAE pages from data/uae/*.json (docs/uae-pages.md)
 docker compose exec php php artisan cms:it-pages       # IT service, hire, app and package pages from data/it/*.json
 docker compose exec php php artisan cms:mail-test you@example.com  # check outgoing email (SMTP) on a server
-docker compose exec php php artisan test               # 61 tests
+docker compose exec php php artisan test               # 64 tests
 node scripts/cms/build-gone-map.mjs                    # rebuild the 410 list after editing docs/content-plan.csv
 node scripts/qa/site-check.mjs http://silverwebbuzz.test:8090  # crawl the sitemap: status, titles, h1, canonical, links, images
 ```
