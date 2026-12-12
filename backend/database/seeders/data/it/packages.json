@@ -747,8 +747,8 @@
     },
     "pricing": {
       "eyebrow": "Packages",
-      "title": "SEO packages.",
-      "intro": "Sized by the number of keywords.",
+      "title": "Monthly SEO packages.",
+      "intro": "Sized by the number of keywords, billed monthly.",
       "currency": "$",
       "plans": [
         {
@@ -777,7 +777,8 @@
           "cta": {
             "label": "Choose this package",
             "href": "/contact-us/"
-          }
+          },
+          "period": "month"
         },
         {
           "name": "Small business",
@@ -809,7 +810,8 @@
             "label": "Choose this package",
             "href": "/contact-us/"
           },
-          "featured": true
+          "featured": true,
+          "period": "month"
         },
         {
           "name": "Enterprise",
@@ -842,7 +844,8 @@
           "cta": {
             "label": "Choose this package",
             "href": "/contact-us/"
-          }
+          },
+          "period": "month"
         }
       ],
       "publishedOn": "2026-12-11",
@@ -885,6 +888,10 @@
       [
         "Is my website a good starting point?",
         "We check it in the initial analysis and tell you if technical fixes are needed first."
+      ],
+      [
+        "Are SEO packages billed monthly?",
+        "Yes. Each package is a monthly fee, and you can change package as your needs change."
       ]
     ],
     "faqTitle": "SEO packages: FAQs.",
