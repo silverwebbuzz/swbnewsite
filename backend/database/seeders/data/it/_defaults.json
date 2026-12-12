@@ -1,0 +1,178 @@
+{
+  "parents": {
+    "services": { "label": "Services", "href": "/services/" },
+    "hire": { "label": "Hire developers", "href": "/hire-dedicated-developers/" },
+    "apps": { "label": "Applications", "href": "/applications/" },
+    "packages": { "label": "Services", "href": "/services/" }
+  },
+  "heroCtas": {
+    "services": [
+      { "label": "Get a free quote", "href": "/contact-us/", "variant": "light" },
+      { "label": "See our work", "href": "/portfolio/", "variant": "outline-light" }
+    ],
+    "hire": [
+      { "label": "Schedule an interview", "href": "/contact-us/", "variant": "light" },
+      { "label": "See hiring models", "href": "#hire", "variant": "outline-light" }
+    ],
+    "apps": [
+      { "label": "Discuss your app", "href": "/contact-us/", "variant": "light" },
+      { "label": "See our work", "href": "/portfolio/", "variant": "outline-light" }
+    ],
+    "packages": [
+      { "label": "Get a free consultation", "href": "/contact-us/", "variant": "light" },
+      { "label": "Compare packages", "href": "#pricing", "variant": "outline-light" }
+    ]
+  },
+  "stats": {
+    "hire": [
+      ["$20/h", "Starting rate for a dedicated developer"],
+      ["7-day", "Risk-free trial"],
+      ["500+", "Projects delivered"],
+      ["4.8 ★", "Rating on Clutch, GoodFirms and Google"]
+    ],
+    "services": [
+      ["10+", "Years delivering software"],
+      ["500+", "Projects delivered"],
+      ["4.8 ★", "Rating on Clutch, GoodFirms and Google"],
+      ["NDA", "Signed before work starts"]
+    ]
+  },
+  "hire": {
+    "title": "Hiring models that fit how you work.",
+    "intro": "Every engagement starts with an interview with the developer and a signed NDA, and comes with a 7-day risk-free trial.",
+    "currency": "$",
+    "plans": [
+      {
+        "name": "By the hour",
+        "price": "20",
+        "period": "hour",
+        "description": "For defined tasks, fixes and smaller features.",
+        "features": ["Signed NDA", "Pay only for hours worked", "Daily or weekly updates"],
+        "cta": { "label": "Schedule an interview", "href": "/contact-us/" }
+      },
+      {
+        "name": "Dedicated {role}",
+        "price": "2,800",
+        "period": "month",
+        "description": "A full-time {role} working only on your project, 160 hours a month.",
+        "features": ["7-day risk-free trial", "Interview the developer first", "Direct communication", "Your tools and working hours"],
+        "cta": { "label": "Schedule an interview", "href": "/contact-us/" },
+        "featured": true
+      },
+      {
+        "name": "Dedicated Scrum team",
+        "price": "11,000",
+        "period": "month",
+        "description": "A Scrum team of five or more developers.",
+        "features": ["Sprint planning and demos", "Mixed skills as needed", "Scale the team up or down"],
+        "cta": { "label": "Plan your team", "href": "/contact-us/" }
+      }
+    ],
+    "publishedOn": "2026-12-11",
+    "disclaimer": "Starting prices, excluding taxes. The final rate depends on experience and scope, and is confirmed in writing before work starts."
+  },
+  "testimonials": {
+    "title": "What clients say about Silver WebBuzz.",
+    "items": [
+      { "quote": "They have been very upfront in every situation and have done their best to solve urgent issues that arose.", "name": "Amber Blake", "role": "Manager", "company": "BOP Parts" },
+      { "quote": "They’re genuine. Their team is small enough to be responsive, yet large enough to have expertise.", "name": "Saranjit Arora", "role": "Founder", "company": "Milan Digital" },
+      { "quote": "They truly work with you through any hiccups that arise and do it with unbridled professionalism.", "name": "Brielle Benton", "role": "Founder", "company": "NYCWN" }
+    ]
+  },
+  "cta": {
+    "title": "Let’s brew something together.",
+    "text": "Tell us about your project and we will reply with ideas, a plan and a free quote.",
+    "ctas": [
+      { "label": "Get in touch", "href": "/contact-us/", "variant": "light" },
+      { "label": "WhatsApp us", "href": "https://wa.me/918200455497", "variant": "outline-light", "external": true }
+    ]
+  },
+  "processes": {
+    "web": {
+      "title": "How a project runs.",
+      "intro": "A clear process with a working version to review at every stage.",
+      "steps": [
+        ["Discovery", "We learn your goals, users and constraints, and agree the scope in writing."],
+        ["Design", "Wireframes and visual design you can click through before any code is written."],
+        ["Build", "Development in short sprints, with a demo at the end of each one."],
+        ["Test", "Functional, device and performance testing, plus your own review."],
+        ["Launch", "Deployment, data migration where needed, and a careful go-live."],
+        ["Support", "Monitoring, updates and improvements after launch."]
+      ]
+    },
+    "app": {
+      "title": "How we build your app.",
+      "intro": "From idea to the app stores, with something you can try at every step.",
+      "steps": [
+        ["Discovery", "Users, features and business model agreed, with a written scope."],
+        ["UX and UI design", "User flows and screens you can test as a clickable prototype."],
+        ["Development", "App, admin panel and back end built in sprints with regular demos."],
+        ["Testing", "Testing on real devices, plus security and performance checks."],
+        ["Store release", "App Store and Google Play submission and approval."],
+        ["Support and growth", "Bug fixes, OS updates and new features after launch."]
+      ]
+    },
+    "hire": {
+      "title": "Hire in three steps.",
+      "intro": "Most clients have a developer working on their project within a week.",
+      "steps": [
+        ["Share your needs", "Tell us about the project, skills, time zone and budget."],
+        ["Interview developers", "We shortlist developers; you interview them and choose."],
+        ["Onboard and start", "NDA signed, tools connected and work starts, with a 7-day risk-free trial."]
+      ]
+    },
+    "marketing": {
+      "title": "How we work.",
+      "intro": "Monthly cycles of research, work and reporting, with clear numbers.",
+      "steps": [
+        ["Audit", "We review your current position, competitors and tracking."],
+        ["Strategy", "Goals, priorities and a plan for the first three months."],
+        ["Execution", "Monthly work on the agreed priorities."],
+        ["Reporting", "A monthly report on results, in plain language."],
+        ["Improve", "We adjust the plan based on what the data shows."]
+      ]
+    }
+  },
+  "work": {
+    "tracki": {
+      "name": "Tracki", "category": "Shopify · GPS tracking devices", "domain": "tracki.com",
+      "desktop": { "src": "/sample/work/tracki-desktop.jpg", "alt": "Tracki website, desktop view", "width": 1280, "height": 800 },
+      "mobile": { "src": "/sample/work/tracki-mobile.jpg", "alt": "Tracki website, mobile view", "width": 416, "height": 900 }
+    },
+    "faoschwarz": {
+      "name": "FAO Schwarz", "category": "Shopify · Toys and gifts", "domain": "faoschwarz.com",
+      "desktop": { "src": "/sample/work/faoschwarz-desktop.jpg", "alt": "FAO Schwarz website, desktop view", "width": 1280, "height": 800 },
+      "mobile": { "src": "/sample/work/faoschwarz-mobile.jpg", "alt": "FAO Schwarz website, mobile view", "width": 416, "height": 900 }
+    },
+    "samhi": {
+      "name": "SAMHI Hotels", "category": "WordPress · Hospitality", "domain": "samhi.co.in",
+      "desktop": { "src": "/sample/work/samhi-desktop.jpg", "alt": "SAMHI Hotels website, desktop view", "width": 1280, "height": 800 },
+      "mobile": { "src": "/sample/work/samhi-mobile.jpg", "alt": "SAMHI Hotels website, mobile view", "width": 416, "height": 900 }
+    },
+    "peteora": {
+      "name": "Peteora", "category": "Ecommerce · Pet products",
+      "desktop": { "src": "/sample/work/peteora-desktop.jpg", "alt": "Peteora website, desktop view", "width": 1280, "height": 800 },
+      "mobile": { "src": "/sample/work/peteora-mobile.jpg", "alt": "Peteora website, mobile view", "width": 416, "height": 900 }
+    },
+    "leelphone": {
+      "name": "Leel", "category": "Website · Child-safe phones and apps",
+      "desktop": { "src": "/sample/work/leelphone-desktop.jpg", "alt": "Leel website, desktop view", "width": 1280, "height": 800 },
+      "mobile": { "src": "/sample/work/leelphone-mobile.jpg", "alt": "Leel website, mobile view", "width": 416, "height": 900 }
+    },
+    "monarch": {
+      "name": "Monarch Studios", "category": "Website · Film studio rentals, Los Angeles",
+      "desktop": { "src": "/sample/work/monarch-desktop.jpg", "alt": "Monarch Studios website, desktop view", "width": 1280, "height": 800 },
+      "mobile": { "src": "/sample/work/monarch-mobile.jpg", "alt": "Monarch Studios website, mobile view", "width": 416, "height": 900 }
+    },
+    "ventive": {
+      "name": "Ventive Hospitality", "category": "Website · Hospitality and investor relations",
+      "desktop": { "src": "/sample/work/ventive-desktop.jpg", "alt": "Ventive Hospitality website, desktop view", "width": 1280, "height": 800 },
+      "mobile": { "src": "/sample/work/ventive-mobile.jpg", "alt": "Ventive Hospitality website, mobile view", "width": 416, "height": 900 }
+    },
+    "zestandbark": {
+      "name": "Zest & Bark", "category": "Website · Dog wellness, UK",
+      "desktop": { "src": "/sample/work/zestandbark-desktop.jpg", "alt": "Zest & Bark website, desktop view", "width": 1280, "height": 800 },
+      "mobile": { "src": "/sample/work/zestandbark-mobile.jpg", "alt": "Zest & Bark website, mobile view", "width": 416, "height": 900 }
+    }
+  }
+}

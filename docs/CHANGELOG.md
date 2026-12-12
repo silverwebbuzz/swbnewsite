@@ -53,6 +53,17 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - The UBO change deadline was previously stated as 15 days. It could not be confirmed against the current resolution, so pages now say to update promptly within the registrar's deadline.
 - All 74 UAE pages are now full guides. The 71 IT service pages are next.
 
+## 2026-12-12: IT pages rollout
+
+- New `cms:it-pages` command rebuilds the imported IT pages from specs (`data/it/*.json`) in the structured Shopify layout:
+  - hero, overview, services, guide sections, process, technology, portfolio, hiring models, testimonials, FAQ, related services and call to action;
+  - it skips any page a person has edited, and keeps the previous content as a revision.
+- Shared owner facts are stated once in `_defaults.json`: $20/h, $2,800 a month dedicated, $11,000 a month team, 7-day risk-free trial, 500+ projects, 4.8★ rating, client quotes and portfolio items. Portfolio items whose platform is not confirmed are described by sector only.
+- Technology tiles can now set their count label ("6 technologies" rather than "6 services"). The field is in the admin form too.
+- Batch 1, hire pages (10):
+  - Laravel, PHP, Symfony, Vue.js, Angular, Shopify, WooCommerce, WordPress, Magento and dedicated developers, rewritten in plain English with new SEO descriptions.
+  - The old PHP page offered a 15-day trial while every other page said 7 days, so 7 days is used throughout.
+
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
 - Company setup hub, VAT registration and IFZA were rewritten as full guides of roughly 1,600 to 2,000 words each, up from 250 to 1,000. They now cover ownership rules, licence types, the official steps, cost items, compliance after setup, common mistakes, special cases, worked examples, documents and fuller FAQs.

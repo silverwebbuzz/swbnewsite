@@ -59,7 +59,7 @@ export type ServiceGridBlock = Block<'serviceGrid', {
   /** Small print under the grid (e.g. the UAE referral wording). */
   note?: string;
   /** "tiles": optional headed groups; each group lists its items compactly. */
-  groups?: { title: string; intro?: string; tone?: 'brand' | 'neutral'; items: ServiceGridItem[] }[];
+  groups?: { title: string; intro?: string; tone?: 'brand' | 'neutral'; /** Word after the item count; defaults to "services". */ unit?: string; items: ServiceGridItem[] }[];
   items: ServiceGridItem[];
 }>;
 

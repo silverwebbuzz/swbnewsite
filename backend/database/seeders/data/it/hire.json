@@ -1,0 +1,1700 @@
+[
+  {
+    "path": "/hire-laravel-developers/",
+    "title": "Hire Laravel Developers",
+    "breadcrumb": "Hire Laravel developers",
+    "seo": {
+      "title": "Hire Laravel Developers | Dedicated Laravel Experts from $20/h",
+      "description": "Hire dedicated Laravel developers from Silver WebBuzz for custom web apps, APIs, upgrades and maintenance. Interview first, signed NDA, 7-day risk-free trial."
+    },
+    "hero": {
+      "eyebrow": "Laravel · PHP",
+      "lead": "Hire experienced Laravel developers to build, upgrade and maintain fast, secure web applications. Interview them first, start within a week, and try the arrangement risk-free for seven days.",
+      "stats": "hire"
+    },
+    "overview": {
+      "title": "Laravel developers who build for the long run.",
+      "body": [
+        "Laravel is the most widely used PHP framework for custom web applications. Its clear structure, built-in security and large ecosystem make it a strong choice for SaaS products, portals, dashboards and APIs.",
+        "Our Laravel developers work as part of your team. They follow your processes, use your tools and report to you, while we handle hiring, equipment and cover for leave. You get the output of an in-house developer without the overheads.",
+        "Whether you need a new application, an upgrade from an old Laravel version, or someone to look after an existing codebase, we match you with a developer who has done that work before."
+      ]
+    },
+    "offer": {
+      "title": "What our Laravel developers do.",
+      "items": [
+        [
+          "Custom web applications",
+          "SaaS products, portals, CRMs and internal tools built on Laravel.",
+          "code"
+        ],
+        [
+          "APIs and integrations",
+          "REST and GraphQL APIs, payment gateways, CRMs and third-party services.",
+          "workflow"
+        ],
+        [
+          "Upgrades and migrations",
+          "Upgrades from older Laravel versions and moves from other PHP frameworks.",
+          "arrow-up-right"
+        ],
+        [
+          "Admin panels",
+          "Back offices built with tools such as Filament and Nova.",
+          "layers"
+        ],
+        [
+          "Performance and security",
+          "Query tuning, caching, queues and security reviews.",
+          "shield"
+        ],
+        [
+          "Maintenance and support",
+          "Bug fixes, dependency updates and monitoring for live applications.",
+          "headset"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why-laravel",
+        "eyebrow": "Why Laravel",
+        "title": "Why businesses choose Laravel.",
+        "body": [
+          [
+            "Fast development thanks to built-in authentication, queues, mail, caching and testing tools.",
+            "Security features such as protection against SQL injection, cross-site request forgery and cross-site scripting.",
+            "A large ecosystem of official packages for billing, search, real-time features and deployment.",
+            "Clean, readable code that new developers can pick up quickly.",
+            "Scales from a small MVP to high-traffic applications with queues and caching."
+          ]
+        ]
+      },
+      {
+        "anchor": "skills",
+        "eyebrow": "Skills",
+        "title": "What to expect from our Laravel developers.",
+        "body": [
+          "Our developers are comfortable with Eloquent, queues, events, testing with PHPUnit or Pest, and modern front ends such as Livewire, Inertia, Vue and React. They write tests, use version control properly and document their work.",
+          "We also check communication: you will work directly with your developer, so clear written English and regular updates matter as much as code."
+        ]
+      },
+      {
+        "anchor": "models",
+        "eyebrow": "Compare",
+        "title": "Dedicated developer, in-house hire or freelancer?",
+        "body": [
+          "<table><tbody><tr><th></th><th>Dedicated Laravel developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
+          "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
+        ]
+      }
+    ],
+    "process": "hire",
+    "tech": {
+      "title": "The Laravel stack we work with.",
+      "groups": [
+        {
+          "title": "Framework and tools",
+          "items": [
+            "Laravel",
+            "Livewire",
+            "Inertia",
+            "Filament",
+            "Nova",
+            "Horizon"
+          ]
+        },
+        {
+          "title": "Front end",
+          "items": [
+            "Vue.js",
+            "React",
+            "Tailwind CSS",
+            "Alpine.js"
+          ]
+        },
+        {
+          "title": "Data and infrastructure",
+          "items": [
+            "MySQL",
+            "PostgreSQL",
+            "Redis",
+            "AWS",
+            "Docker"
+          ]
+        }
+      ]
+    },
+    "hire": "Laravel developer",
+    "faq": [
+      [
+        "Is the 7-day trial really risk-free?",
+        "Yes. If you are not happy with the Laravel developer in the first seven days, you do not pay for that time, and we can offer another developer."
+      ],
+      [
+        "Can I interview the Laravel developer first?",
+        "Yes. We share profiles, and you interview and choose the developer before work starts."
+      ],
+      [
+        "Who owns the code?",
+        "You do. All work is covered by a signed NDA, and the code and accounts belong to you."
+      ],
+      [
+        "How do we communicate?",
+        "Directly with your developer, by Slack, Teams, email or calls, with daily or weekly updates, in hours that overlap with yours."
+      ],
+      [
+        "Can you take over an existing Laravel project?",
+        "Yes. We start with a code review, then fix urgent issues and plan improvements."
+      ],
+      [
+        "Can you upgrade an old Laravel version?",
+        "Yes. We upgrade step by step, with tests, so the application keeps working throughout."
+      ]
+    ],
+    "faqTitle": "Hiring Laravel developers: FAQs.",
+    "related": [
+      [
+        "Laravel development",
+        "/services/laravel-development/",
+        "Fixed-scope Laravel projects from our team."
+      ],
+      [
+        "Hire PHP developers",
+        "/hire-php-developers/",
+        "PHP developers for other frameworks and CMSs."
+      ],
+      [
+        "Hire Vue.js developers",
+        "/hire-vuejs-developers/",
+        "Front-end developers for Laravel apps."
+      ]
+    ]
+  },
+  {
+    "path": "/hire-php-developers/",
+    "title": "Hire PHP Developers",
+    "breadcrumb": "Hire PHP developers",
+    "seo": {
+      "title": "Hire PHP Developers | Dedicated PHP Web Developers from $20/h",
+      "description": "Hire dedicated PHP developers for custom websites, web applications, CMS and API work. Laravel, Symfony, CodeIgniter and more. Interview first, 7-day risk-free trial."
+    },
+    "hero": {
+      "eyebrow": "PHP",
+      "lead": "Hire PHP developers for custom websites, web applications and APIs, or to look after an existing PHP codebase. Interview them first and start within a week.",
+      "stats": "hire"
+    },
+    "overview": {
+      "title": "PHP developers for new builds and existing code.",
+      "body": [
+        "PHP powers a large share of the web, from WordPress and WooCommerce to custom applications built on Laravel, Symfony and CodeIgniter. That also means many businesses run PHP code that needs care: older versions, missing documentation, or a developer who has moved on.",
+        "Our PHP developers build new applications and take over existing ones. They work in your tools and time zone, report to you directly, and are backed by our team for reviews and cover."
+      ]
+    },
+    "offer": {
+      "title": "What our PHP developers do.",
+      "items": [
+        [
+          "Custom PHP development",
+          "Websites and web applications built to your requirements.",
+          "code"
+        ],
+        [
+          "Framework work",
+          "Laravel, Symfony, CodeIgniter and other PHP frameworks.",
+          "layers"
+        ],
+        [
+          "Ecommerce",
+          "WooCommerce, Magento and custom checkout and catalogue features.",
+          "cart"
+        ],
+        [
+          "CMS development",
+          "WordPress and other CMS themes, plugins and custom features.",
+          "document"
+        ],
+        [
+          "APIs and integrations",
+          "APIs, payment gateways, CRMs, ERPs and other services.",
+          "workflow"
+        ],
+        [
+          "Upgrades and rescue",
+          "PHP version upgrades, security fixes and taking over old code.",
+          "refresh"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why-php",
+        "eyebrow": "Why PHP",
+        "title": "Why PHP is still a sound choice.",
+        "body": [
+          [
+            "Modern PHP is fast, typed and well supported, with regular releases.",
+            "Mature frameworks such as Laravel and Symfony cover most web needs.",
+            "Hosting is widely available and affordable.",
+            "A huge pool of developers, so your project never depends on one person."
+          ]
+        ]
+      },
+      {
+        "anchor": "skills",
+        "eyebrow": "Skills",
+        "title": "What to expect from our PHP developers.",
+        "body": [
+          "Our PHP developers work with current PHP versions, Composer, automated tests, version control and code review. They are comfortable with MySQL and PostgreSQL, caching and queues, and the front-end tools your project uses.",
+          "For older code, they start with a review and a plan, so upgrades and fixes happen safely."
+        ]
+      },
+      {
+        "anchor": "models",
+        "eyebrow": "Compare",
+        "title": "Dedicated developer, in-house hire or freelancer?",
+        "body": [
+          "<table><tbody><tr><th></th><th>Dedicated PHP developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
+          "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
+        ]
+      }
+    ],
+    "process": "hire",
+    "tech": {
+      "title": "The PHP stack we work with.",
+      "groups": [
+        {
+          "title": "Frameworks and CMSs",
+          "items": [
+            "Laravel",
+            "Symfony",
+            "CodeIgniter",
+            "WordPress",
+            "Magento"
+          ]
+        },
+        {
+          "title": "Front end",
+          "items": [
+            "Vue.js",
+            "React",
+            "Tailwind CSS",
+            "jQuery"
+          ]
+        },
+        {
+          "title": "Data and infrastructure",
+          "items": [
+            "MySQL",
+            "PostgreSQL",
+            "Redis",
+            "Linux",
+            "AWS"
+          ]
+        }
+      ]
+    },
+    "hire": "PHP developer",
+    "faq": [
+      [
+        "Is the 7-day trial really risk-free?",
+        "Yes. If you are not happy with the PHP developer in the first seven days, you do not pay for that time, and we can offer another developer."
+      ],
+      [
+        "Can I interview the PHP developer first?",
+        "Yes. We share profiles, and you interview and choose the developer before work starts."
+      ],
+      [
+        "Who owns the code?",
+        "You do. All work is covered by a signed NDA, and the code and accounts belong to you."
+      ],
+      [
+        "How do we communicate?",
+        "Directly with your developer, by Slack, Teams, email or calls, with daily or weekly updates, in hours that overlap with yours."
+      ],
+      [
+        "Can you update an existing PHP website?",
+        "Yes. We review the code, fix urgent issues and upgrade PHP and dependencies safely."
+      ],
+      [
+        "Which PHP frameworks do your developers know?",
+        "Mainly Laravel, Symfony and CodeIgniter, plus WordPress and Magento."
+      ]
+    ],
+    "faqTitle": "Hiring PHP developers: FAQs.",
+    "related": [
+      [
+        "PHP development",
+        "/services/php-development/",
+        "Fixed-scope PHP projects from our team."
+      ],
+      [
+        "Hire Laravel developers",
+        "/hire-laravel-developers/",
+        "Specialists in the leading PHP framework."
+      ],
+      [
+        "Hire Symfony developers",
+        "/hire-symfony-developers/",
+        "Developers for enterprise PHP applications."
+      ]
+    ]
+  },
+  {
+    "path": "/hire-symfony-developers/",
+    "title": "Hire Symfony Developers",
+    "breadcrumb": "Hire Symfony developers",
+    "seo": {
+      "title": "Hire Symfony Developers | Dedicated Symfony Experts from $20/h",
+      "description": "Hire dedicated Symfony developers for enterprise PHP applications, APIs, upgrades and maintenance. Interview first, signed NDA and a 7-day risk-free trial."
+    },
+    "hero": {
+      "eyebrow": "Symfony · PHP",
+      "lead": "Hire Symfony developers for complex, long-lived PHP applications: enterprise platforms, APIs and upgrades of existing Symfony projects.",
+      "stats": "hire"
+    },
+    "overview": {
+      "title": "Symfony developers for complex applications.",
+      "body": [
+        "Symfony is a PHP framework built for large, long-lived applications. Its reusable components, strict structure and long-term support releases make it popular for enterprise platforms, APIs and products that many developers will work on over years.",
+        "Our Symfony developers join your team, follow your standards and report to you directly. We take care of hiring, equipment and cover, so you can focus on the product."
+      ]
+    },
+    "offer": {
+      "title": "What our Symfony developers do.",
+      "items": [
+        [
+          "Custom Symfony development",
+          "Enterprise applications, portals and business platforms.",
+          "code"
+        ],
+        [
+          "APIs",
+          "REST and GraphQL APIs, including API Platform.",
+          "workflow"
+        ],
+        [
+          "Symfony upgrades",
+          "Moves to current long-term support versions, step by step.",
+          "arrow-up-right"
+        ],
+        [
+          "CMS and ecommerce",
+          "Projects built on Symfony-based platforms and bundles.",
+          "layers"
+        ],
+        [
+          "Bundles and components",
+          "Reusable bundles and integrations for your codebase.",
+          "spark"
+        ],
+        [
+          "Support and maintenance",
+          "Bug fixes, security updates and monitoring.",
+          "headset"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why-symfony",
+        "eyebrow": "Why Symfony",
+        "title": "Why teams choose Symfony.",
+        "body": [
+          [
+            "Long-term support releases suit products that must stay stable for years.",
+            "Reusable components keep large codebases organised.",
+            "Strong tools for testing, debugging and profiling.",
+            "Well suited to APIs and service-based architectures."
+          ]
+        ]
+      },
+      {
+        "anchor": "skills",
+        "eyebrow": "Skills",
+        "title": "What to expect from our Symfony developers.",
+        "body": [
+          "Our Symfony developers work with Doctrine, Messenger, Twig, API Platform and automated testing. They understand dependency injection, events and the service container, and they document decisions so future developers can follow them."
+        ]
+      },
+      {
+        "anchor": "models",
+        "eyebrow": "Compare",
+        "title": "Dedicated developer, in-house hire or freelancer?",
+        "body": [
+          "<table><tbody><tr><th></th><th>Dedicated Symfony developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
+          "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
+        ]
+      }
+    ],
+    "process": "hire",
+    "tech": {
+      "title": "The Symfony stack we work with.",
+      "groups": [
+        {
+          "title": "Framework and tools",
+          "items": [
+            "Symfony",
+            "Doctrine",
+            "API Platform",
+            "Twig",
+            "Messenger"
+          ]
+        },
+        {
+          "title": "Front end",
+          "items": [
+            "Vue.js",
+            "React",
+            "Stimulus",
+            "Tailwind CSS"
+          ]
+        },
+        {
+          "title": "Data and infrastructure",
+          "items": [
+            "MySQL",
+            "PostgreSQL",
+            "Redis",
+            "RabbitMQ",
+            "Docker"
+          ]
+        }
+      ]
+    },
+    "hire": "Symfony developer",
+    "faq": [
+      [
+        "Is the 7-day trial really risk-free?",
+        "Yes. If you are not happy with the Symfony developer in the first seven days, you do not pay for that time, and we can offer another developer."
+      ],
+      [
+        "Can I interview the Symfony developer first?",
+        "Yes. We share profiles, and you interview and choose the developer before work starts."
+      ],
+      [
+        "Who owns the code?",
+        "You do. All work is covered by a signed NDA, and the code and accounts belong to you."
+      ],
+      [
+        "How do we communicate?",
+        "Directly with your developer, by Slack, Teams, email or calls, with daily or weekly updates, in hours that overlap with yours."
+      ],
+      [
+        "Can I hire a Symfony developer for an existing project?",
+        "Yes. We start with a review of your code and set-up, then plan the work with you."
+      ],
+      [
+        "How quickly can a Symfony developer start?",
+        "Usually within a week of your first call, once you have interviewed and chosen the developer."
+      ]
+    ],
+    "faqTitle": "Hiring Symfony developers: FAQs.",
+    "related": [
+      [
+        "Hire PHP developers",
+        "/hire-php-developers/",
+        "PHP developers for other frameworks."
+      ],
+      [
+        "Hire Laravel developers",
+        "/hire-laravel-developers/",
+        "For fast-moving PHP web apps."
+      ],
+      [
+        "Full-stack development",
+        "/services/full-stack-development/",
+        "Complete web applications from our team."
+      ]
+    ]
+  },
+  {
+    "path": "/hire-vuejs-developers/",
+    "title": "Hire Vue.js Developers",
+    "breadcrumb": "Hire Vue.js developers",
+    "seo": {
+      "title": "Hire Vue.js Developers | Dedicated Vue and Nuxt Experts from $20/h",
+      "description": "Hire dedicated Vue.js developers for single-page apps, dashboards, Nuxt websites and PWAs. Interview first, signed NDA and a 7-day risk-free trial."
+    },
+    "hero": {
+      "eyebrow": "Vue.js · Nuxt",
+      "lead": "Hire Vue.js developers for fast, interactive web applications, dashboards and Nuxt websites. Interview them first and start within a week.",
+      "stats": "hire"
+    },
+    "overview": {
+      "title": "Vue.js developers for interactive web apps.",
+      "body": [
+        "Vue.js is a JavaScript framework for building user interfaces. It is approachable, fast and flexible: it can power a single widget on an existing site or a complete single-page application, and with Nuxt it can render pages on the server for speed and search engines.",
+        "Our Vue.js developers build new front ends, add features to existing ones and connect them to your back end, whether that is Laravel, Node.js or a third-party API."
+      ]
+    },
+    "offer": {
+      "title": "What our Vue.js developers do.",
+      "items": [
+        [
+          "Single-page applications",
+          "Fast, app-like web interfaces for products and portals.",
+          "code"
+        ],
+        [
+          "Dashboards and admin panels",
+          "Data-heavy interfaces with charts, tables and filters.",
+          "chart"
+        ],
+        [
+          "Nuxt websites",
+          "Server-rendered Vue sites that load fast and rank well.",
+          "globe"
+        ],
+        [
+          "Progressive web apps",
+          "Installable web apps that work offline.",
+          "mobile"
+        ],
+        [
+          "Ecommerce front ends",
+          "Headless storefronts on Shopify and other platforms.",
+          "cart"
+        ],
+        [
+          "Migrations",
+          "Moves from Vue 2 to Vue 3, or from jQuery to Vue.",
+          "arrow-up-right"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why-vue",
+        "eyebrow": "Why Vue.js",
+        "title": "Why teams choose Vue.js.",
+        "body": [
+          [
+            "Gentle learning curve and readable single-file components.",
+            "Small and fast, with good performance by default.",
+            "Can be added to existing pages gradually.",
+            "A mature ecosystem: Pinia, Vue Router, Vite and Nuxt."
+          ]
+        ]
+      },
+      {
+        "anchor": "skills",
+        "eyebrow": "Skills",
+        "title": "What to expect from our Vue.js developers.",
+        "body": [
+          "Our Vue.js developers work with the Composition API, TypeScript, Pinia, Vue Router, Vite and component testing. They care about accessibility and performance, and they work comfortably with designers and back-end developers."
+        ]
+      },
+      {
+        "anchor": "models",
+        "eyebrow": "Compare",
+        "title": "Dedicated developer, in-house hire or freelancer?",
+        "body": [
+          "<table><tbody><tr><th></th><th>Dedicated Vue.js developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
+          "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
+        ]
+      }
+    ],
+    "process": "hire",
+    "tech": {
+      "title": "The Vue.js stack we work with.",
+      "groups": [
+        {
+          "title": "Framework",
+          "items": [
+            "Vue 3",
+            "Nuxt",
+            "Pinia",
+            "Vue Router",
+            "Vite"
+          ]
+        },
+        {
+          "title": "UI and styling",
+          "items": [
+            "Tailwind CSS",
+            "Vuetify",
+            "PrimeVue"
+          ]
+        },
+        {
+          "title": "Back ends",
+          "items": [
+            "Laravel",
+            "Node.js",
+            "Firebase",
+            "REST and GraphQL APIs"
+          ]
+        }
+      ]
+    },
+    "hire": "Vue.js developer",
+    "faq": [
+      [
+        "Is the 7-day trial really risk-free?",
+        "Yes. If you are not happy with the Vue.js developer in the first seven days, you do not pay for that time, and we can offer another developer."
+      ],
+      [
+        "Can I interview the Vue.js developer first?",
+        "Yes. We share profiles, and you interview and choose the developer before work starts."
+      ],
+      [
+        "Who owns the code?",
+        "You do. All work is covered by a signed NDA, and the code and accounts belong to you."
+      ],
+      [
+        "How do we communicate?",
+        "Directly with your developer, by Slack, Teams, email or calls, with daily or weekly updates, in hours that overlap with yours."
+      ],
+      [
+        "Can you update an existing Vue.js website?",
+        "Yes, including upgrades from Vue 2 to Vue 3."
+      ],
+      [
+        "Vue.js or React?",
+        "Both are excellent. Vue is often quicker to adopt; React has a larger ecosystem. We advise based on your team and project."
+      ]
+    ],
+    "faqTitle": "Hiring Vue.js developers: FAQs.",
+    "related": [
+      [
+        "Hire Angular developers",
+        "/hire-angular-developers/",
+        "For large, structured front ends."
+      ],
+      [
+        "React development",
+        "/services/react-js-development/",
+        "React projects from our team."
+      ],
+      [
+        "Hire Laravel developers",
+        "/hire-laravel-developers/",
+        "Back ends that pair well with Vue."
+      ]
+    ]
+  },
+  {
+    "path": "/hire-angular-developers/",
+    "title": "Hire Angular Developers",
+    "breadcrumb": "Hire Angular developers",
+    "seo": {
+      "title": "Hire Angular Developers | Dedicated Angular Experts from $20/h",
+      "description": "Hire dedicated Angular developers for enterprise web applications, dashboards and upgrades from AngularJS. Interview first, signed NDA and a 7-day risk-free trial."
+    },
+    "hero": {
+      "eyebrow": "Angular · TypeScript",
+      "lead": "Hire Angular developers for large, structured web applications, enterprise dashboards and upgrades from AngularJS. Interview them first and start within a week.",
+      "stats": "hire"
+    },
+    "overview": {
+      "title": "Angular developers for structured, large front ends.",
+      "body": [
+        "Angular is a complete front-end framework from Google, built on TypeScript. It includes routing, forms, HTTP and testing out of the box, which makes it a good fit for large applications and teams that want consistent structure.",
+        "Our Angular developers build new applications, maintain existing ones and move old AngularJS projects to modern Angular, working inside your team and process."
+      ]
+    },
+    "offer": {
+      "title": "What our Angular developers do.",
+      "items": [
+        [
+          "Enterprise web applications",
+          "Portals, back-office systems and business tools.",
+          "building"
+        ],
+        [
+          "Dashboards",
+          "Data-rich interfaces with charts, grids and real-time updates.",
+          "chart"
+        ],
+        [
+          "AngularJS migration",
+          "Moving legacy AngularJS apps to modern Angular.",
+          "arrow-up-right"
+        ],
+        [
+          "Progressive web apps",
+          "Installable, offline-ready web apps.",
+          "mobile"
+        ],
+        [
+          "Component libraries",
+          "Reusable UI components and design systems.",
+          "layers"
+        ],
+        [
+          "Testing and maintenance",
+          "Automated tests, upgrades and ongoing support.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why-angular",
+        "eyebrow": "Why Angular",
+        "title": "Why teams choose Angular.",
+        "body": [
+          [
+            "TypeScript throughout, which catches errors early in large codebases.",
+            "Everything included: routing, forms, HTTP and testing tools.",
+            "Consistent structure that helps big teams work together.",
+            "Predictable release schedule and long-term support from Google."
+          ]
+        ]
+      },
+      {
+        "anchor": "skills",
+        "eyebrow": "Skills",
+        "title": "What to expect from our Angular developers.",
+        "body": [
+          "Our Angular developers work with TypeScript, RxJS, NgRx or signals for state, Angular Material and automated testing. They follow Angular's style guide and keep applications up to date with each release."
+        ]
+      },
+      {
+        "anchor": "models",
+        "eyebrow": "Compare",
+        "title": "Dedicated developer, in-house hire or freelancer?",
+        "body": [
+          "<table><tbody><tr><th></th><th>Dedicated Angular developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
+          "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
+        ]
+      }
+    ],
+    "process": "hire",
+    "tech": {
+      "title": "The Angular stack we work with.",
+      "groups": [
+        {
+          "title": "Framework",
+          "items": [
+            "Angular",
+            "TypeScript",
+            "RxJS",
+            "NgRx",
+            "Angular Material"
+          ]
+        },
+        {
+          "title": "Testing",
+          "items": [
+            "Jasmine",
+            "Karma",
+            "Jest",
+            "Cypress"
+          ]
+        },
+        {
+          "title": "Back ends",
+          "items": [
+            "Node.js",
+            ".NET",
+            "Laravel",
+            "Firebase"
+          ]
+        }
+      ]
+    },
+    "hire": "Angular developer",
+    "faq": [
+      [
+        "Is the 7-day trial really risk-free?",
+        "Yes. If you are not happy with the Angular developer in the first seven days, you do not pay for that time, and we can offer another developer."
+      ],
+      [
+        "Can I interview the Angular developer first?",
+        "Yes. We share profiles, and you interview and choose the developer before work starts."
+      ],
+      [
+        "Who owns the code?",
+        "You do. All work is covered by a signed NDA, and the code and accounts belong to you."
+      ],
+      [
+        "How do we communicate?",
+        "Directly with your developer, by Slack, Teams, email or calls, with daily or weekly updates, in hours that overlap with yours."
+      ],
+      [
+        "Can Angular developers work on the back end too?",
+        "Some of our developers also work with Node.js; we match skills to your needs."
+      ],
+      [
+        "Can you migrate our AngularJS app?",
+        "Yes, in planned stages so the application keeps working."
+      ]
+    ],
+    "faqTitle": "Hiring Angular developers: FAQs.",
+    "related": [
+      [
+        "AngularJS development",
+        "/services/angularjs-development/",
+        "Angular projects from our team."
+      ],
+      [
+        "Hire Vue.js developers",
+        "/hire-vuejs-developers/",
+        "For lighter, flexible front ends."
+      ],
+      [
+        "Hire dedicated developers",
+        "/hire-dedicated-developers/",
+        "Teams across many technologies."
+      ]
+    ]
+  },
+  {
+    "path": "/hire-shopify-developers/",
+    "title": "Hire Shopify Developers",
+    "breadcrumb": "Hire Shopify developers",
+    "seo": {
+      "title": "Hire Shopify Developers | Dedicated Shopify Experts from $20/h",
+      "description": "Hire expert Shopify developers for custom themes, apps, integrations and store migrations. Interview first, signed NDA and a 7-day risk-free trial."
+    },
+    "hero": {
+      "eyebrow": "Shopify · Shopify Plus",
+      "lead": "Hire Shopify developers to build, customise and grow your online store: themes, apps, integrations and migrations. Interview them first and try the arrangement risk-free for seven days.",
+      "stats": "hire"
+    },
+    "overview": {
+      "title": "Shopify developers who understand ecommerce.",
+      "body": [
+        "A good Shopify store is more than a theme. It needs fast pages, a clear checkout, the right apps and integrations with your stock, shipping and accounting systems. Our Shopify developers work on all of this, for stores of every size up to Shopify Plus.",
+        "You can hire a developer by the hour for fixes and features, or full-time for ongoing work on your store. Either way, you work with them directly."
+      ]
+    },
+    "offer": {
+      "title": "What our Shopify developers do.",
+      "items": [
+        [
+          "Custom themes",
+          "Online Store 2.0 themes designed for your brand and built for speed.",
+          "palette"
+        ],
+        [
+          "Custom apps",
+          "Private and public Shopify apps that add the features you need.",
+          "code"
+        ],
+        [
+          "Integrations",
+          "ERP, CRM, inventory, shipping, payment and marketing tools.",
+          "workflow"
+        ],
+        [
+          "Store migrations",
+          "Moves from WooCommerce, Magento and other platforms, keeping SEO.",
+          "arrow-up-right"
+        ],
+        [
+          "Speed and conversion",
+          "Performance tuning and checkout improvements.",
+          "chart"
+        ],
+        [
+          "Ongoing support",
+          "Monthly support, app updates and seasonal changes.",
+          "headset"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why-shopify",
+        "eyebrow": "Why Shopify",
+        "title": "Why merchants choose Shopify.",
+        "body": [
+          [
+            "Hosting, security and updates are handled by Shopify.",
+            "A large app ecosystem for almost every feature.",
+            "Reliable checkout with many payment options.",
+            "Scales from a first store to high-volume Shopify Plus."
+          ]
+        ]
+      },
+      {
+        "anchor": "skills",
+        "eyebrow": "Skills",
+        "title": "What to expect from our Shopify developers.",
+        "body": [
+          "Our Shopify developers work with Liquid, Online Store 2.0 sections, the Shopify CLI, the Admin and Storefront APIs, Hydrogen for headless stores and metafields. They test on real devices and check page speed before every release."
+        ]
+      },
+      {
+        "anchor": "models",
+        "eyebrow": "Compare",
+        "title": "Dedicated developer, in-house hire or freelancer?",
+        "body": [
+          "<table><tbody><tr><th></th><th>Dedicated Shopify developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
+          "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
+        ]
+      }
+    ],
+    "process": "hire",
+    "tech": {
+      "title": "The Shopify stack we work with.",
+      "groups": [
+        {
+          "title": "Shopify",
+          "items": [
+            "Liquid",
+            "Online Store 2.0",
+            "Shopify CLI",
+            "Hydrogen",
+            "Checkout extensions"
+          ]
+        },
+        {
+          "title": "APIs",
+          "items": [
+            "Admin API",
+            "Storefront API",
+            "Webhooks",
+            "Metafields"
+          ]
+        },
+        {
+          "title": "Front end",
+          "items": [
+            "JavaScript",
+            "React",
+            "Tailwind CSS"
+          ]
+        }
+      ]
+    },
+    "hire": "Shopify developer",
+    "faq": [
+      [
+        "Is the 7-day trial really risk-free?",
+        "Yes. If you are not happy with the Shopify developer in the first seven days, you do not pay for that time, and we can offer another developer."
+      ],
+      [
+        "Can I interview the Shopify developer first?",
+        "Yes. We share profiles, and you interview and choose the developer before work starts."
+      ],
+      [
+        "Who owns the code?",
+        "You do. All work is covered by a signed NDA, and the code and accounts belong to you."
+      ],
+      [
+        "How do we communicate?",
+        "Directly with your developer, by Slack, Teams, email or calls, with daily or weekly updates, in hours that overlap with yours."
+      ],
+      [
+        "Can you integrate Shopify with other systems?",
+        "Yes: ERPs, CRMs, inventory, shipping, accounting and marketing tools."
+      ],
+      [
+        "Do you offer fixed-price projects?",
+        "Yes. For a defined build or migration we quote a fixed price; for ongoing work, hourly or monthly hiring often suits better."
+      ]
+    ],
+    "faqTitle": "Hiring Shopify developers: FAQs.",
+    "related": [
+      [
+        "Shopify development",
+        "/services/shopify-development-company/",
+        "Complete Shopify stores from our team."
+      ],
+      [
+        "Hire WooCommerce developers",
+        "/hire-woocommerce-developers/",
+        "For WordPress-based stores."
+      ],
+      [
+        "Ecommerce development",
+        "/services/ecommerce-development-services/",
+        "Ecommerce across every platform."
+      ]
+    ],
+    "portfolio": {
+      "title": "Selected Shopify projects.",
+      "items": [
+        "tracki",
+        "faoschwarz"
+      ]
+    }
+  },
+  {
+    "path": "/hire-woocommerce-developers/",
+    "title": "Hire WooCommerce Developers",
+    "breadcrumb": "Hire WooCommerce developers",
+    "seo": {
+      "title": "Hire WooCommerce Developers | Dedicated WooCommerce Experts from $20/h",
+      "description": "Hire WooCommerce developers for custom stores, themes, plugins, integrations and speed fixes. Interview first, signed NDA and a 7-day risk-free trial."
+    },
+    "hero": {
+      "eyebrow": "WooCommerce · WordPress",
+      "lead": "Hire WooCommerce developers to build or improve your WordPress store: custom features, integrations, speed and security. Interview them first and start within a week.",
+      "stats": "hire"
+    },
+    "overview": {
+      "title": "WooCommerce developers for stores that need more.",
+      "body": [
+        "WooCommerce turns WordPress into a full online store, and it is fully under your control: your hosting, your data and no platform fees. That flexibility also means stores need care, with plugin conflicts, slow pages and updates to manage.",
+        "Our WooCommerce developers build custom features, connect your store to other systems and keep it fast and secure, working directly with you."
+      ]
+    },
+    "offer": {
+      "title": "What our WooCommerce developers do.",
+      "items": [
+        [
+          "Custom store builds",
+          "Stores designed around your products and customers.",
+          "cart"
+        ],
+        [
+          "Themes",
+          "Custom and block-based themes built for speed.",
+          "palette"
+        ],
+        [
+          "Custom plugins",
+          "Features that off-the-shelf plugins cannot provide.",
+          "code"
+        ],
+        [
+          "Integrations",
+          "Payment gateways, ERPs, shipping, CRMs and marketplaces.",
+          "workflow"
+        ],
+        [
+          "Speed and security",
+          "Caching, image optimisation, updates and hardening.",
+          "shield"
+        ],
+        [
+          "Migrations",
+          "Moves to WooCommerce from other platforms, keeping SEO.",
+          "arrow-up-right"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why-woocommerce",
+        "eyebrow": "Why WooCommerce",
+        "title": "Why merchants choose WooCommerce.",
+        "body": [
+          [
+            "No platform fees and full ownership of your store and data.",
+            "Content and commerce together on WordPress.",
+            "Thousands of extensions, and anything else can be built.",
+            "Works with almost any hosting and payment provider."
+          ]
+        ]
+      },
+      {
+        "anchor": "skills",
+        "eyebrow": "Skills",
+        "title": "What to expect from our WooCommerce developers.",
+        "body": [
+          "Our WooCommerce developers know WordPress hooks, the WooCommerce APIs, custom post types, block development and performance tuning. They test updates on a staging site before they reach your live store."
+        ]
+      },
+      {
+        "anchor": "models",
+        "eyebrow": "Compare",
+        "title": "Dedicated developer, in-house hire or freelancer?",
+        "body": [
+          "<table><tbody><tr><th></th><th>Dedicated WooCommerce developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
+          "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
+        ]
+      }
+    ],
+    "process": "hire",
+    "tech": {
+      "title": "The WooCommerce stack we work with.",
+      "groups": [
+        {
+          "title": "Platform",
+          "items": [
+            "WordPress",
+            "WooCommerce",
+            "Gutenberg blocks",
+            "WooCommerce REST API"
+          ]
+        },
+        {
+          "title": "Development",
+          "items": [
+            "PHP",
+            "JavaScript",
+            "React",
+            "MySQL"
+          ]
+        },
+        {
+          "title": "Performance",
+          "items": [
+            "Caching",
+            "CDN",
+            "Image optimisation",
+            "Staging environments"
+          ]
+        }
+      ]
+    },
+    "hire": "WooCommerce developer",
+    "faq": [
+      [
+        "Is the 7-day trial really risk-free?",
+        "Yes. If you are not happy with the WooCommerce developer in the first seven days, you do not pay for that time, and we can offer another developer."
+      ],
+      [
+        "Can I interview the WooCommerce developer first?",
+        "Yes. We share profiles, and you interview and choose the developer before work starts."
+      ],
+      [
+        "Who owns the code?",
+        "You do. All work is covered by a signed NDA, and the code and accounts belong to you."
+      ],
+      [
+        "How do we communicate?",
+        "Directly with your developer, by Slack, Teams, email or calls, with daily or weekly updates, in hours that overlap with yours."
+      ],
+      [
+        "Can you integrate WooCommerce with third-party platforms?",
+        "Yes: payments, ERPs, shipping, accounting, CRMs and marketplaces."
+      ],
+      [
+        "Can you speed up my WooCommerce store?",
+        "Yes. We find what slows it down, from plugins to hosting, and fix it."
+      ]
+    ],
+    "faqTitle": "Hiring WooCommerce developers: FAQs.",
+    "related": [
+      [
+        "Hire WordPress developers",
+        "/hire-wordpress-developers/",
+        "For WordPress sites beyond the store."
+      ],
+      [
+        "Hire Shopify developers",
+        "/hire-shopify-developers/",
+        "For hosted Shopify stores."
+      ],
+      [
+        "Ecommerce development",
+        "/services/ecommerce-development-services/",
+        "Ecommerce across every platform."
+      ]
+    ]
+  },
+  {
+    "path": "/hire-wordpress-developers/",
+    "title": "Hire WordPress Developers",
+    "breadcrumb": "Hire WordPress developers",
+    "seo": {
+      "title": "Hire WordPress Developers | Dedicated WordPress Experts from $20/h",
+      "description": "Hire dedicated WordPress developers for custom themes, plugins, speed, security and migrations. Interview first, signed NDA and a 7-day risk-free trial."
+    },
+    "hero": {
+      "eyebrow": "WordPress",
+      "lead": "Hire WordPress developers for custom themes and plugins, faster and safer sites, and migrations. Interview them first and start within a week.",
+      "stats": "hire"
+    },
+    "overview": {
+      "title": "WordPress developers who go beyond themes.",
+      "body": [
+        "WordPress runs a large share of the world's websites because it is easy to edit and endlessly extensible. Getting the most from it, though, takes developers who build clean custom themes and plugins rather than stacking dozens of add-ons.",
+        "Our WordPress developers build sites that are fast, secure and easy for your team to update, and look after existing sites with updates, fixes and improvements."
+      ]
+    },
+    "offer": {
+      "title": "What our WordPress developers do.",
+      "items": [
+        [
+          "Custom themes",
+          "Themes built for your design, with blocks your team can edit.",
+          "palette"
+        ],
+        [
+          "Custom plugins",
+          "Features built cleanly, without plugin bloat.",
+          "code"
+        ],
+        [
+          "Speed optimisation",
+          "Core Web Vitals improvements and caching.",
+          "chart"
+        ],
+        [
+          "Security and updates",
+          "Hardening, backups, updates and malware clean-up.",
+          "shield"
+        ],
+        [
+          "Migrations",
+          "Moves to WordPress, between hosts or to a new design, keeping SEO.",
+          "arrow-up-right"
+        ],
+        [
+          "Headless WordPress",
+          "WordPress as a CMS behind a React or Next.js front end.",
+          "layers"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why-wordpress",
+        "eyebrow": "Why WordPress",
+        "title": "Why businesses choose WordPress.",
+        "body": [
+          [
+            "Easy for non-technical teams to update content.",
+            "Huge ecosystem and developer community.",
+            "Strong SEO foundations.",
+            "Grows from a simple site to a large content platform or store."
+          ]
+        ]
+      },
+      {
+        "anchor": "skills",
+        "eyebrow": "Skills",
+        "title": "What to expect from our WordPress developers.",
+        "body": [
+          "Our WordPress developers work with block themes, custom blocks, ACF, the REST API, WooCommerce and multisite. They use staging sites and version control, so changes are tested before they go live."
+        ]
+      },
+      {
+        "anchor": "models",
+        "eyebrow": "Compare",
+        "title": "Dedicated developer, in-house hire or freelancer?",
+        "body": [
+          "<table><tbody><tr><th></th><th>Dedicated WordPress developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
+          "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
+        ]
+      }
+    ],
+    "process": "hire",
+    "tech": {
+      "title": "The WordPress stack we work with.",
+      "groups": [
+        {
+          "title": "Platform",
+          "items": [
+            "WordPress",
+            "Gutenberg blocks",
+            "ACF",
+            "WooCommerce",
+            "Multisite"
+          ]
+        },
+        {
+          "title": "Development",
+          "items": [
+            "PHP",
+            "JavaScript",
+            "React",
+            "REST API"
+          ]
+        },
+        {
+          "title": "Hosting and speed",
+          "items": [
+            "Caching",
+            "CDN",
+            "Staging",
+            "Backups"
+          ]
+        }
+      ]
+    },
+    "hire": "WordPress developer",
+    "faq": [
+      [
+        "Is the 7-day trial really risk-free?",
+        "Yes. If you are not happy with the WordPress developer in the first seven days, you do not pay for that time, and we can offer another developer."
+      ],
+      [
+        "Can I interview the WordPress developer first?",
+        "Yes. We share profiles, and you interview and choose the developer before work starts."
+      ],
+      [
+        "Who owns the code?",
+        "You do. All work is covered by a signed NDA, and the code and accounts belong to you."
+      ],
+      [
+        "How do we communicate?",
+        "Directly with your developer, by Slack, Teams, email or calls, with daily or weekly updates, in hours that overlap with yours."
+      ],
+      [
+        "Can you fix a slow or hacked WordPress site?",
+        "Yes. We clean, secure and speed up existing sites, then keep them updated."
+      ],
+      [
+        "Will my team be able to edit the site?",
+        "Yes. We build with editable blocks and give your team a short training session."
+      ]
+    ],
+    "faqTitle": "Hiring WordPress developers: FAQs.",
+    "related": [
+      [
+        "WordPress development",
+        "/services/wordpress-development-company/",
+        "Complete WordPress projects from our team."
+      ],
+      [
+        "Hire WooCommerce developers",
+        "/hire-woocommerce-developers/",
+        "For WordPress stores."
+      ],
+      [
+        "Website development packages",
+        "/website-development-packages/",
+        "Fixed-price website packages."
+      ]
+    ],
+    "portfolio": {
+      "title": "Selected WordPress projects.",
+      "items": [
+        "samhi",
+        "monarch"
+      ]
+    }
+  },
+  {
+    "path": "/hire-magento-developers/",
+    "title": "Hire Magento Developers",
+    "breadcrumb": "Hire Magento developers",
+    "seo": {
+      "title": "Hire Magento Developers | Dedicated Magento (Adobe Commerce) Experts",
+      "description": "Hire experienced Magento developers for custom stores, extensions, upgrades, migrations and support on Magento Open Source and Adobe Commerce. Interview first, 7-day risk-free trial."
+    },
+    "hero": {
+      "eyebrow": "Magento · Adobe Commerce",
+      "lead": "Hire Magento developers for complex ecommerce: custom features, extensions, upgrades, performance and migrations on Magento Open Source and Adobe Commerce.",
+      "stats": "hire"
+    },
+    "overview": {
+      "title": "Magento developers for complex stores.",
+      "body": [
+        "Magento, now also sold as Adobe Commerce, suits stores with large catalogues, several store views, B2B features or complex pricing. It is powerful, but it needs experienced developers to keep it fast, secure and up to date.",
+        "Our Magento developers build custom features and extensions, upgrade older versions, tune performance and support live stores, working directly with your team."
+      ]
+    },
+    "offer": {
+      "title": "What our Magento developers do.",
+      "items": [
+        [
+          "Custom Magento development",
+          "Features built for your catalogue, pricing and processes.",
+          "code"
+        ],
+        [
+          "Themes",
+          "Custom themes, including Hyvä, for faster storefronts.",
+          "palette"
+        ],
+        [
+          "Extensions",
+          "Custom modules and third-party extension set-up.",
+          "spark"
+        ],
+        [
+          "Upgrades and migrations",
+          "Upgrades to current versions and moves from other platforms.",
+          "arrow-up-right"
+        ],
+        [
+          "Integrations",
+          "ERP, PIM, CRM, payment and shipping integrations.",
+          "workflow"
+        ],
+        [
+          "Support and security",
+          "Security patches, monitoring and fixes.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why-magento",
+        "eyebrow": "Why Magento",
+        "title": "When Magento is the right platform.",
+        "body": [
+          [
+            "Large or complex catalogues with many attributes.",
+            "Several stores, languages or currencies from one installation.",
+            "B2B features such as company accounts, quotes and custom pricing.",
+            "Full control over hosting, code and data."
+          ]
+        ]
+      },
+      {
+        "anchor": "skills",
+        "eyebrow": "Skills",
+        "title": "What to expect from our Magento developers.",
+        "body": [
+          "Our Magento developers work with Magento 2 architecture, dependency injection, plugins and observers, GraphQL, Hyvä and performance tooling such as Varnish and Redis. They apply security patches promptly and test upgrades on staging first."
+        ]
+      },
+      {
+        "anchor": "models",
+        "eyebrow": "Compare",
+        "title": "Dedicated developer, in-house hire or freelancer?",
+        "body": [
+          "<table><tbody><tr><th></th><th>Dedicated Magento developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
+          "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
+        ]
+      }
+    ],
+    "process": "hire",
+    "tech": {
+      "title": "The Magento stack we work with.",
+      "groups": [
+        {
+          "title": "Platform",
+          "items": [
+            "Magento Open Source",
+            "Adobe Commerce",
+            "Hyvä",
+            "PWA Studio"
+          ]
+        },
+        {
+          "title": "Development",
+          "items": [
+            "PHP",
+            "GraphQL",
+            "Knockout.js",
+            "MySQL"
+          ]
+        },
+        {
+          "title": "Performance",
+          "items": [
+            "Varnish",
+            "Redis",
+            "Elasticsearch",
+            "OpenSearch"
+          ]
+        }
+      ]
+    },
+    "hire": "Magento developer",
+    "faq": [
+      [
+        "Is the 7-day trial really risk-free?",
+        "Yes. If you are not happy with the Magento developer in the first seven days, you do not pay for that time, and we can offer another developer."
+      ],
+      [
+        "Can I interview the Magento developer first?",
+        "Yes. We share profiles, and you interview and choose the developer before work starts."
+      ],
+      [
+        "Who owns the code?",
+        "You do. All work is covered by a signed NDA, and the code and accounts belong to you."
+      ],
+      [
+        "How do we communicate?",
+        "Directly with your developer, by Slack, Teams, email or calls, with daily or weekly updates, in hours that overlap with yours."
+      ],
+      [
+        "Can you upgrade our Magento store?",
+        "Yes, including moves from Magento 1 and older Magento 2 versions, with testing on staging."
+      ],
+      [
+        "Magento or Shopify?",
+        "Magento suits complex catalogues and full control; Shopify suits most stores that want less maintenance. We advise based on your needs."
+      ]
+    ],
+    "faqTitle": "Hiring Magento developers: FAQs.",
+    "related": [
+      [
+        "Magento development",
+        "/services/magento-development/",
+        "Complete Magento projects from our team."
+      ],
+      [
+        "Hire Shopify developers",
+        "/hire-shopify-developers/",
+        "For hosted Shopify stores."
+      ],
+      [
+        "Ecommerce development",
+        "/services/ecommerce-development-services/",
+        "Ecommerce across every platform."
+      ]
+    ]
+  },
+  {
+    "path": "/hire-dedicated-developers/",
+    "title": "Hire Dedicated Developers",
+    "breadcrumb": "Hire dedicated developers",
+    "seo": {
+      "title": "Hire Dedicated Developers | Web, Mobile and Ecommerce Teams",
+      "description": "Hire dedicated developers, designers and project managers from Silver WebBuzz: web, mobile, ecommerce and AI. Interview first, signed NDA and a 7-day risk-free trial."
+    },
+    "hero": {
+      "eyebrow": "Dedicated teams",
+      "lead": "Hire dedicated developers, designers and project managers who work only on your product. Build one role or a whole team, interview everyone first, and scale up or down as you need.",
+      "stats": "hire"
+    },
+    "overview": {
+      "title": "A team that works like your own.",
+      "body": [
+        "Hiring in-house takes months and fixes your costs. Freelancers are flexible but hard to manage at scale. A dedicated team sits in between: people who work only on your project, follow your processes and report to you, while we handle recruitment, equipment, cover and administration.",
+        "You can start with one developer and grow into a full team with designers, testers and a project manager."
+      ]
+    },
+    "offer": {
+      "title": "Who you can hire.",
+      "items": [
+        [
+          "Front-end developers",
+          "React, Vue.js, Angular and Next.js.",
+          "code"
+        ],
+        [
+          "Back-end developers",
+          "Laravel, PHP, Node.js and Python.",
+          "database"
+        ],
+        [
+          "Mobile app developers",
+          "Flutter, React Native, iOS and Android.",
+          "mobile"
+        ],
+        [
+          "Ecommerce developers",
+          "Shopify, WooCommerce, Magento and BigCommerce.",
+          "cart"
+        ],
+        [
+          "UI/UX designers",
+          "Research, wireframes and interface design.",
+          "palette"
+        ],
+        [
+          "Project managers",
+          "Planning, delivery and communication.",
+          "users"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "benefits",
+        "eyebrow": "Benefits",
+        "title": "Why companies hire dedicated teams.",
+        "body": [
+          [
+            "<strong>Speed:</strong> developers can start within about a week.",
+            "<strong>Flexibility:</strong> scale the team up or down as your roadmap changes.",
+            "<strong>Focus:</strong> your team works only on your product.",
+            "<strong>Lower cost:</strong> no recruitment fees, office or equipment.",
+            "<strong>Continuity:</strong> we arrange cover for leave and replacements if needed."
+          ]
+        ]
+      },
+      {
+        "anchor": "engagement",
+        "eyebrow": "Working together",
+        "title": "How day-to-day work runs.",
+        "body": [
+          "Your team joins your tools, such as Slack, Jira and GitHub, and works in hours that overlap with yours. You set priorities; they report progress daily or weekly. A project manager can coordinate larger teams, and our technical leads review code and help with hard problems."
+        ]
+      },
+      {
+        "anchor": "models",
+        "eyebrow": "Compare",
+        "title": "Dedicated developer, in-house hire or freelancer?",
+        "body": [
+          "<table><tbody><tr><th></th><th>Dedicated developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
+          "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
+        ]
+      }
+    ],
+    "process": "hire",
+    "tech": {
+      "title": "Technologies our teams cover.",
+      "groups": [
+        {
+          "title": "Web",
+          "items": [
+            "React",
+            "Next.js",
+            "Vue.js",
+            "Angular",
+            "Laravel",
+            "Node.js"
+          ]
+        },
+        {
+          "title": "Mobile",
+          "items": [
+            "Flutter",
+            "React Native",
+            "Swift",
+            "Kotlin"
+          ]
+        },
+        {
+          "title": "Ecommerce and CMS",
+          "items": [
+            "Shopify",
+            "WooCommerce",
+            "Magento",
+            "WordPress"
+          ]
+        },
+        {
+          "title": "AI and data",
+          "items": [
+            "Python",
+            "OpenAI and Claude APIs",
+            "Machine learning"
+          ]
+        }
+      ]
+    },
+    "hire": "developer",
+    "faq": [
+      [
+        "Is the 7-day trial really risk-free?",
+        "Yes. If you are not happy with the dedicated developer in the first seven days, you do not pay for that time, and we can offer another developer."
+      ],
+      [
+        "Can I interview the dedicated developer first?",
+        "Yes. We share profiles, and you interview and choose the developer before work starts."
+      ],
+      [
+        "Who owns the code?",
+        "You do. All work is covered by a signed NDA, and the code and accounts belong to you."
+      ],
+      [
+        "How do we communicate?",
+        "Directly with your developer, by Slack, Teams, email or calls, with daily or weekly updates, in hours that overlap with yours."
+      ],
+      [
+        "How long must I hire for?",
+        "There is no long lock-in. Monthly engagements can be adjusted with notice."
+      ],
+      [
+        "Do you provide project management?",
+        "Yes. You can add a project manager, or manage the team yourself."
+      ]
+    ],
+    "faqTitle": "Hiring dedicated developers: FAQs.",
+    "related": [
+      [
+        "Hire Laravel developers",
+        "/hire-laravel-developers/",
+        "PHP web application specialists."
+      ],
+      [
+        "Hire Shopify developers",
+        "/hire-shopify-developers/",
+        "Ecommerce specialists."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Complete apps from our team."
+      ]
+    ]
+  }
+]
