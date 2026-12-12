@@ -17,7 +17,7 @@ This guide takes the site from the local machine to www.silverwebbuzz.com, then 
 | Cloudflare | Access to the account that holds silverwebbuzz.com | Existing account |
 | Email sending (SMTP) | Provider account and SMTP credentials, plus access to add DNS records | Amazon SES, Postmark, Brevo or Zoho ZeptoMail |
 | Off-server backups | A storage bucket or second server for `RCLONE_REMOTE` | Backblaze B2, Cloudflare R2, a second server over SFTP |
-| Admin accounts | The email address of each person who needs admin access, and their role | Super admin, editor or sales |
+| Admin accounts | The email address of each person who needs admin access, and their role | Super admin, editor or author |
 | Search engines | Access to Google Search Console and Bing Webmaster Tools, or permission to add the DNS verification record | |
 | Review | Read the privacy policy (/privacy-policy/) and confirm or edit it in the admin | |
 
@@ -81,7 +81,7 @@ The restore copies the build machine's single admin account (`admin@silverwebbuz
 
 ```sh
 C="docker compose -f docker-compose.prod.yml --env-file .env.production"
-$C exec -e ADMIN_EMAIL=owner@example.com php php artisan db:seed --class=RolesAndAdminSeeder --force
+$C exec php php artisan cms:create-admin owner@example.com --name="Owner Name"
 ```
 
 1. The command prints a one-time password. Sign in at `https://www.silverwebbuzz.com/swbadmin`.
@@ -168,7 +168,7 @@ Switch `mode` to `enforce` once TLS reports are clean.
 | Roll back everything | `git checkout <previous-commit> && scripts/ops/deploy.sh`. Database migrations are additive, so the older code still runs. |
 | Logs | `docker compose -f docker-compose.prod.yml --env-file .env.production logs -f --tail=100 php frontend nginx queue` |
 | Laravel log | `… exec php tail -n 100 storage/logs/laravel-$(date +%F).log` |
-| Admin user | `… exec php php artisan make:filament-user` |
+| Admin user | `… exec php php artisan cms:create-admin person@example.com --role=editor` (roles: super_admin, editor, author). It prints a one-time password; two-factor is set up at first sign-in. |
 | Refresh every page | `… exec php php artisan tinker --execute 'App\Jobs\RevalidateFrontend::dispatchSync(["site","pages","paths","sitemap"]);'` |
 | Rebuild the 410 list | After editing `docs/content-plan.csv`: `node scripts/cms/build-gone-map.mjs`, commit, deploy. |
 

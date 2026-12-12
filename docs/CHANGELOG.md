@@ -74,6 +74,7 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - crawled over HTTPS: 356 pages, 349 link targets and 1,815 media files, no problems;
   - headers, robots, sitemaps, 410s, the admin login, the privacy page, the PDF and the form (no console errors) checked.
 - The development site check also passed.
+- New `cms:create-admin {email} --role=` command creates admin accounts on the live server, with a one-time password and two-factor at first sign-in. The old seeder route read `env()`, which returns nothing once production config is cached, so it would silently do nothing. Tested.
 - `docs/launch.md` gains a launch status and owner checklist (server, Cloudflare, SMTP, backup storage, admin emails, search engine access, privacy review), steps to create real admin accounts and remove the development login, and a note that the scheduler must run the retention tasks.
 
 ## 2026-12-12: Portfolio PDF
