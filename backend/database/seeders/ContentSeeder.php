@@ -48,7 +48,7 @@ class ContentSeeder extends Seeder
             Page::query()->firstOrCreate(['path' => $page['path']], [
                 'kind' => $this->kindFor($page['path']),
                 'title' => $page['title'],
-                'status' => ContentStatus::Published,
+                'status' => ContentStatus::from($page['status'] ?? ContentStatus::Published->value),
                 'published_at' => now(),
                 'seo' => array_filter([
                     'title' => $page['seo']['title'] ?? null,
