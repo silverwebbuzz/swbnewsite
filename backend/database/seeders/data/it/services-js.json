@@ -1,0 +1,2090 @@
+[
+  {
+    "path": "/services/react-js-development/",
+    "title": "React Development Services",
+    "breadcrumb": "React development",
+    "hero": {
+      "eyebrow": "React · Next.js",
+      "lead": "Fast, interactive web applications and websites built with React and Next.js: product front ends, dashboards, SaaS and headless storefronts.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Interfaces that feel instant.",
+      "body": [
+        "React is the most widely used JavaScript library for building user interfaces. Its component model lets teams build complex, interactive screens from small, reusable pieces, and Next.js adds server rendering for speed and search engines.",
+        "We build React front ends for SaaS products, dashboards, customer portals, marketing sites and headless ecommerce, and we join existing React projects to add features or improve performance."
+      ]
+    },
+    "offer": {
+      "title": "Our React services.",
+      "items": [
+        [
+          "Web applications",
+          "Single-page and server-rendered apps for products and portals.",
+          "code"
+        ],
+        [
+          "Next.js websites",
+          "Fast, SEO-friendly sites with server rendering.",
+          "globe"
+        ],
+        [
+          "Dashboards",
+          "Data-rich interfaces with charts, tables and filters.",
+          "chart"
+        ],
+        [
+          "Headless commerce",
+          "Custom storefronts on Shopify and other back ends.",
+          "cart"
+        ],
+        [
+          "Component libraries",
+          "Design systems built as reusable components.",
+          "layers"
+        ],
+        [
+          "Migrations and audits",
+          "Upgrades, performance audits and moves from older stacks.",
+          "refresh"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why React",
+        "title": "Why teams choose React.",
+        "body": [
+          [
+            "<strong>Reusable components</strong> keep large interfaces consistent and maintainable.",
+            "<strong>Performance:</strong> efficient rendering, plus server rendering with Next.js.",
+            "<strong>Ecosystem:</strong> mature libraries for routing, state, forms and testing.",
+            "<strong>Talent:</strong> a large developer community, so you are never locked in.",
+            "<strong>One language:</strong> React Native shares knowledge for mobile apps."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Projects we build with React.",
+        "body": [
+          [
+            "SaaS products with complex forms and workflows.",
+            "Analytics dashboards and admin panels.",
+            "Marketing sites that load fast and rank well.",
+            "Customer portals connected to existing back ends.",
+            "Headless storefronts for ecommerce brands."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "quality",
+        "eyebrow": "Quality",
+        "title": "How we keep React code healthy.",
+        "body": [
+          "We use TypeScript, linting and automated tests, keep bundles small with code splitting, and measure Core Web Vitals before release. Components are documented so your team can extend them confidently."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "React or Next.js?",
+        "Next.js is built on React and adds routing, server rendering and performance features. We use it for most websites and many applications."
+      ],
+      [
+        "Can you join our existing React project?",
+        "Yes. We start with a code review, then work in your repository and process."
+      ],
+      [
+        "Is React good for SEO?",
+        "With server rendering through Next.js, yes."
+      ],
+      [
+        "Which back end do you pair with React?",
+        "Node.js, Laravel or your existing APIs."
+      ],
+      [
+        "Do you build React Native apps too?",
+        "Yes. See <a href=\"/services/react-native-development/\">React Native development</a>."
+      ]
+    ],
+    "faqTitle": "React development: FAQs.",
+    "related": [
+      [
+        "React Native development",
+        "/services/react-native-development/",
+        "Mobile apps with React."
+      ],
+      [
+        "Node.js development",
+        "/services/node-js-development/",
+        "Back ends in JavaScript."
+      ],
+      [
+        "Hire Vue.js developers",
+        "/hire-vuejs-developers/",
+        "Another popular front end."
+      ]
+    ],
+    "tech": {
+      "title": "The React stack we use.",
+      "groups": [
+        {
+          "title": "Core",
+          "items": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Vite"
+          ]
+        },
+        {
+          "title": "State and data",
+          "items": [
+            "Redux Toolkit",
+            "Zustand",
+            "TanStack Query",
+            "GraphQL"
+          ]
+        },
+        {
+          "title": "UI and testing",
+          "items": [
+            "Tailwind CSS",
+            "Storybook",
+            "Jest",
+            "Playwright"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/angularjs-development/",
+    "title": "Angular Development Services",
+    "breadcrumb": "Angular development",
+    "hero": {
+      "eyebrow": "Angular · AngularJS",
+      "lead": "Enterprise web applications built with Angular, plus support and migration for legacy AngularJS applications.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Structured front ends for large applications.",
+      "body": [
+        "Angular is a complete front-end framework from Google built on TypeScript. Routing, forms, HTTP and testing are included, which gives large teams a consistent structure for complex applications.",
+        "We build new Angular applications and support older AngularJS (1.x) apps. AngularJS no longer receives official support, so we also plan and carry out migrations to modern Angular."
+      ]
+    },
+    "offer": {
+      "title": "Our Angular services.",
+      "items": [
+        [
+          "Single-page applications",
+          "Fast, app-like interfaces for portals and tools.",
+          "code"
+        ],
+        [
+          "Enterprise dashboards",
+          "Data-heavy screens with grids and charts.",
+          "chart"
+        ],
+        [
+          "AngularJS migration",
+          "Moving legacy AngularJS apps to modern Angular.",
+          "arrow-up-right"
+        ],
+        [
+          "Progressive web apps",
+          "Installable, offline-ready apps.",
+          "mobile"
+        ],
+        [
+          "Component libraries",
+          "Reusable UI built with Angular Material.",
+          "layers"
+        ],
+        [
+          "Support",
+          "Upgrades to each Angular release and ongoing fixes.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why Angular",
+        "title": "What Angular offers.",
+        "body": [
+          [
+            "TypeScript throughout, catching errors before they reach users.",
+            "Everything included: routing, forms, HTTP and testing.",
+            "Strong conventions that help large teams work together.",
+            "Regular releases with long-term support."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "migration",
+        "eyebrow": "Migration",
+        "title": "Leaving AngularJS behind.",
+        "body": [
+          "AngularJS reached the end of official support, which means no more security fixes. We migrate in stages: running old and new code side by side where needed, moving screens one by one and testing each step, so the application keeps working for users throughout."
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Typical Angular projects.",
+        "body": [
+          [
+            "Back-office systems for operations and finance.",
+            "Customer portals for banks, insurers and utilities.",
+            "Internal tools replacing spreadsheets.",
+            "Large forms and multi-step workflows."
+          ]
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "What is the difference between AngularJS and Angular?",
+        "AngularJS (1.x) is the original framework; Angular (2 and later) is a complete rewrite in TypeScript. They are different frameworks."
+      ],
+      [
+        "Is AngularJS still safe to use?",
+        "It no longer receives official updates, so we recommend planning a migration."
+      ],
+      [
+        "Can you upgrade our Angular version?",
+        "Yes, release by release, with tests."
+      ],
+      [
+        "Angular or React?",
+        "Angular suits large, structured teams; React offers more flexibility. We advise based on your project."
+      ]
+    ],
+    "faqTitle": "Angular development: FAQs.",
+    "related": [
+      [
+        "Hire Angular developers",
+        "/hire-angular-developers/",
+        "Dedicated Angular developers."
+      ],
+      [
+        "JavaScript development",
+        "/services/javascript-development/",
+        "Other JavaScript frameworks."
+      ],
+      [
+        "Enterprise applications",
+        "/enterprise-application/",
+        "Business software."
+      ]
+    ],
+    "tech": {
+      "title": "The Angular stack we use.",
+      "groups": [
+        {
+          "title": "Framework",
+          "items": [
+            "Angular",
+            "TypeScript",
+            "RxJS",
+            "NgRx",
+            "Angular Material"
+          ]
+        },
+        {
+          "title": "Legacy",
+          "items": [
+            "AngularJS"
+          ]
+        },
+        {
+          "title": "Testing",
+          "items": [
+            "Jasmine",
+            "Jest",
+            "Cypress"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/javascript-development/",
+    "title": "JavaScript Development Services",
+    "breadcrumb": "JavaScript development",
+    "hero": {
+      "eyebrow": "JavaScript",
+      "lead": "Interactive websites, web applications and back ends built with modern JavaScript and TypeScript, across React, Vue.js, Angular, Svelte and Node.js.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "One language, front to back.",
+      "body": [
+        "JavaScript runs in every browser and, with Node.js, on servers too. That makes it possible to build an entire product, from interactive interfaces to APIs, in one language with a single team.",
+        "We choose the framework to fit your project and team, and we maintain existing JavaScript codebases, including older jQuery, Backbone.js and Ember.js applications."
+      ]
+    },
+    "offer": {
+      "title": "Our JavaScript services.",
+      "items": [
+        [
+          "Front-end development",
+          "Interactive interfaces with modern frameworks.",
+          "code"
+        ],
+        [
+          "Back-end development",
+          "APIs and services with Node.js.",
+          "database"
+        ],
+        [
+          "Full-stack applications",
+          "Front end and back end from one team.",
+          "layers"
+        ],
+        [
+          "Real-time features",
+          "Chat, notifications and live updates.",
+          "refresh"
+        ],
+        [
+          "Legacy modernisation",
+          "Moving jQuery, Backbone or Ember apps to modern frameworks.",
+          "arrow-up-right"
+        ],
+        [
+          "Performance tuning",
+          "Faster load times and smoother interfaces.",
+          "chart"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "frameworks",
+        "eyebrow": "Frameworks",
+        "title": "Frameworks we work with.",
+        "body": [
+          "<table><tbody><tr><th>Framework</th><th>Good for</th></tr><tr><td>React</td><td>Complex interfaces and large ecosystems</td></tr><tr><td>Vue.js</td><td>Approachable, flexible front ends</td></tr><tr><td>Angular</td><td>Large, structured enterprise apps</td></tr><tr><td>Svelte</td><td>Very fast, lightweight interfaces</td></tr><tr><td>Ember.js and Backbone.js</td><td>Maintaining existing applications</td></tr><tr><td>Node.js</td><td>APIs and real-time back ends</td></tr></tbody></table>"
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "why",
+        "eyebrow": "Why JavaScript",
+        "title": "Why JavaScript works well.",
+        "body": [
+          [
+            "Huge ecosystem of libraries and tools.",
+            "Cross-platform: web, server, mobile and desktop.",
+            "Fast feedback while developing.",
+            "Asynchronous by design, ideal for real-time apps.",
+            "Continuous improvement through yearly language updates."
+          ]
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Do you use TypeScript?",
+        "Yes, for most projects. It catches errors early and makes code easier to maintain."
+      ],
+      [
+        "Can you modernise our jQuery code?",
+        "Yes, step by step, moving to a modern framework without a risky big-bang rewrite."
+      ],
+      [
+        "Which framework should we choose?",
+        "It depends on your team, project size and existing code. We recommend one after a short review."
+      ],
+      [
+        "Can one team do front end and back end?",
+        "Yes. Our full-stack JavaScript developers cover both."
+      ]
+    ],
+    "faqTitle": "JavaScript development: FAQs.",
+    "related": [
+      [
+        "React development",
+        "/services/react-js-development/",
+        "React specialists."
+      ],
+      [
+        "Node.js development",
+        "/services/node-js-development/",
+        "JavaScript back ends."
+      ],
+      [
+        "Full-stack development",
+        "/services/full-stack-development/",
+        "Complete web applications."
+      ]
+    ],
+    "tech": {
+      "title": "The JavaScript stack we use.",
+      "groups": [
+        {
+          "title": "Front end",
+          "items": [
+            "React",
+            "Vue.js",
+            "Angular",
+            "Svelte",
+            "TypeScript"
+          ]
+        },
+        {
+          "title": "Back end",
+          "items": [
+            "Node.js",
+            "Express.js",
+            "NestJS"
+          ]
+        },
+        {
+          "title": "Tooling",
+          "items": [
+            "Vite",
+            "Webpack",
+            "Jest",
+            "Playwright"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/node-js-development/",
+    "title": "Node.js Development Services",
+    "breadcrumb": "Node.js development",
+    "hero": {
+      "eyebrow": "Node.js",
+      "lead": "Fast, scalable back ends with Node.js: APIs, real-time applications, microservices and the server side of web and mobile apps.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Back ends that handle real-time and scale.",
+      "body": [
+        "Node.js runs JavaScript on the server. Its event-driven design handles many connections at once, which makes it a strong choice for APIs, real-time features such as chat and live tracking, and microservices.",
+        "We build Node.js back ends for web and mobile apps, SaaS products and integrations, and we take over existing Node.js services to improve performance and reliability."
+      ]
+    },
+    "offer": {
+      "title": "Our Node.js services.",
+      "items": [
+        [
+          "Web application back ends",
+          "Server side for web and mobile apps.",
+          "database"
+        ],
+        [
+          "API development",
+          "REST and GraphQL APIs.",
+          "workflow"
+        ],
+        [
+          "Real-time applications",
+          "Chat, notifications, tracking and live dashboards.",
+          "refresh"
+        ],
+        [
+          "Microservices",
+          "Services that scale and deploy independently.",
+          "layers"
+        ],
+        [
+          "Integrations",
+          "Payments, CRMs, messaging and third-party APIs.",
+          "code"
+        ],
+        [
+          "Performance and support",
+          "Profiling, scaling and monitoring.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why Node.js",
+        "title": "Why teams choose Node.js.",
+        "body": [
+          [
+            "Handles many simultaneous connections efficiently.",
+            "One language across front end and back end.",
+            "A huge package ecosystem.",
+            "Well suited to microservices and serverless deployment."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "What we build with Node.js.",
+        "body": [
+          [
+            "APIs for mobile apps and single-page applications.",
+            "Real-time chat and collaboration tools.",
+            "Live tracking for delivery and ride-hailing apps.",
+            "Data pipelines and integration services.",
+            "Back ends for SaaS products."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "reliability",
+        "eyebrow": "Reliability",
+        "title": "Built for production.",
+        "body": [
+          "We add automated tests, structured logging, monitoring and graceful error handling, and deploy with containers or serverless platforms so services scale with demand. Security basics, such as input validation, rate limiting and dependency checks, are part of every build."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Is Node.js fast enough for large applications?",
+        "Yes. Many high-traffic services run on Node.js. Architecture and caching matter more than the runtime."
+      ],
+      [
+        "Node.js or Laravel?",
+        "Both are excellent. Node.js shines for real-time features and JavaScript teams; Laravel for fast development of business applications."
+      ],
+      [
+        "Do you use frameworks like NestJS?",
+        "Yes, NestJS or Express depending on the project."
+      ],
+      [
+        "Can you improve our slow Node.js API?",
+        "Yes. We profile it, find the bottlenecks and fix them."
+      ]
+    ],
+    "faqTitle": "Node.js development: FAQs.",
+    "related": [
+      [
+        "Express.js development",
+        "/services/express-js-development/",
+        "Lightweight Node.js APIs."
+      ],
+      [
+        "React development",
+        "/services/react-js-development/",
+        "Front ends for your API."
+      ],
+      [
+        "Full-stack development",
+        "/services/full-stack-development/",
+        "Complete applications."
+      ]
+    ],
+    "tech": {
+      "title": "The Node.js stack we use.",
+      "groups": [
+        {
+          "title": "Frameworks",
+          "items": [
+            "Node.js",
+            "Express.js",
+            "NestJS",
+            "Fastify"
+          ]
+        },
+        {
+          "title": "Data",
+          "items": [
+            "PostgreSQL",
+            "MongoDB",
+            "MySQL",
+            "Redis"
+          ]
+        },
+        {
+          "title": "Infrastructure",
+          "items": [
+            "Docker",
+            "AWS",
+            "Serverless",
+            "Socket.IO"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/express-js-development/",
+    "title": "Express.js Development Services",
+    "breadcrumb": "Express.js development",
+    "hero": {
+      "eyebrow": "Express.js · Node.js",
+      "lead": "Lightweight, fast REST APIs and web back ends with Express.js on Node.js, with authentication, real-time features and the middleware your app needs.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Minimal, flexible back ends.",
+      "body": [
+        "Express.js is the most widely used web framework for Node.js. It is small and unopinionated: it handles routing and HTTP and lets you add exactly the middleware you need, which keeps APIs fast and simple.",
+        "We build REST APIs, back ends for web and mobile apps and microservices with Express, and we maintain existing Express applications."
+      ]
+    },
+    "offer": {
+      "title": "Our Express.js services.",
+      "items": [
+        [
+          "REST APIs",
+          "Clean, documented APIs for apps and partners.",
+          "workflow"
+        ],
+        [
+          "Authentication",
+          "JWT, OAuth and session-based login.",
+          "shield"
+        ],
+        [
+          "Real-time with Socket.IO",
+          "Live updates, chat and notifications.",
+          "refresh"
+        ],
+        [
+          "Middleware",
+          "Logging, validation, rate limiting and security.",
+          "layers"
+        ],
+        [
+          "Static and server rendering",
+          "Serving files and templated pages.",
+          "document"
+        ],
+        [
+          "Maintenance",
+          "Upgrades, fixes and performance tuning.",
+          "code"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why Express",
+        "title": "Why developers choose Express.",
+        "body": [
+          [
+            "Minimal and flexible, with no unnecessary structure.",
+            "Very widely adopted, with a large community.",
+            "Easy to extend with middleware.",
+            "Actively maintained."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "when",
+        "eyebrow": "Express or a larger framework?",
+        "title": "When to choose Express.",
+        "body": [
+          "Express suits APIs and services where you want full control and little overhead. For large applications with many developers, a more structured framework such as NestJS (which can run on Express) adds conventions that help. We recommend based on the size of your project and team."
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Typical Express projects.",
+        "body": [
+          [
+            "APIs for React, Vue.js or mobile front ends.",
+            "Webhooks and integration services.",
+            "Microservices within larger systems.",
+            "Real-time features with Socket.IO."
+          ]
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Is Express still a good choice?",
+        "Yes. It is mature, widely used and actively maintained."
+      ],
+      [
+        "Can you document our API?",
+        "Yes, with OpenAPI (Swagger) documentation."
+      ],
+      [
+        "How do you secure Express APIs?",
+        "With validation, authentication, rate limiting, secure headers and dependency checks."
+      ],
+      [
+        "Can you add real-time features?",
+        "Yes, with Socket.IO or WebSockets."
+      ]
+    ],
+    "faqTitle": "Express.js development: FAQs.",
+    "related": [
+      [
+        "Node.js development",
+        "/services/node-js-development/",
+        "Node.js back ends."
+      ],
+      [
+        "JavaScript development",
+        "/services/javascript-development/",
+        "Front end and back end."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Apps that use your API."
+      ]
+    ],
+    "tech": {
+      "title": "The Express stack we use.",
+      "groups": [
+        {
+          "title": "Core",
+          "items": [
+            "Node.js",
+            "Express.js",
+            "TypeScript"
+          ]
+        },
+        {
+          "title": "Features",
+          "items": [
+            "JWT",
+            "OAuth",
+            "Socket.IO",
+            "OpenAPI"
+          ]
+        },
+        {
+          "title": "Data",
+          "items": [
+            "MongoDB",
+            "PostgreSQL",
+            "MySQL",
+            "Redis"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/full-stack-development/",
+    "title": "Full-Stack Development Services",
+    "breadcrumb": "Full-stack development",
+    "hero": {
+      "eyebrow": "Full stack",
+      "lead": "Complete web and mobile products from one team: front end, back end, database, APIs, design and deployment, so nothing falls between suppliers.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "One team for the whole product.",
+      "body": [
+        "Most products need several skills: interface design, front-end and back-end development, databases, APIs, mobile apps and hosting. Hiring separate suppliers means more coordination and more places for things to go wrong.",
+        "Our full-stack teams cover all of it. We plan the architecture, design the interface, build and test every layer, and deploy and support the result, for businesses worldwide, including clients in the UAE."
+      ]
+    },
+    "offer": {
+      "title": "Our full-stack services.",
+      "items": [
+        [
+          "Front-end development",
+          "Interfaces with React, Vue.js or Angular.",
+          "code"
+        ],
+        [
+          "Back-end development",
+          "Business logic with Laravel or Node.js.",
+          "database"
+        ],
+        [
+          "Database design",
+          "Data models that stay fast as you grow.",
+          "layers"
+        ],
+        [
+          "APIs",
+          "REST and GraphQL APIs for apps and partners.",
+          "workflow"
+        ],
+        [
+          "Mobile apps",
+          "Android and iOS apps sharing the same back end.",
+          "mobile"
+        ],
+        [
+          "UI/UX design",
+          "Research and design before development.",
+          "palette"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why full stack",
+        "title": "Why a full-stack team helps.",
+        "body": [
+          [
+            "<strong>One plan:</strong> architecture decisions consider every layer.",
+            "<strong>Faster delivery:</strong> fewer hand-offs between teams.",
+            "<strong>Lower cost:</strong> less coordination and duplicated effort.",
+            "<strong>Quality:</strong> testing covers the whole system, not just parts.",
+            "<strong>One point of contact</strong> for everything."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "What our full-stack teams build.",
+        "body": [
+          [
+            "SaaS products from MVP to scale.",
+            "Marketplaces with buyers, sellers and admins.",
+            "Booking and scheduling platforms.",
+            "Internal business systems with web and mobile access."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "stacks",
+        "eyebrow": "Stacks",
+        "title": "Popular stacks we use.",
+        "body": [
+          "<table><tbody><tr><th>Stack</th><th>Typical use</th></tr><tr><td>Laravel with Vue.js or React</td><td>Business applications and SaaS</td></tr><tr><td>Next.js with Node.js</td><td>Fast websites and JavaScript-only teams</td></tr><tr><td>MERN (MongoDB, Express, React, Node.js)</td><td>Real-time and flexible-data apps</td></tr><tr><td>Flutter with Laravel or Node.js</td><td>Mobile-first products</td></tr></tbody></table>"
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "What is full-stack development?",
+        "Building every layer of a product, from the interface to the server, database and APIs."
+      ],
+      [
+        "Which stack will you use?",
+        "The one that fits your product and team; we explain the trade-offs."
+      ],
+      [
+        "Can you start from just an idea?",
+        "Yes. We help shape the scope, design the product and build a first version."
+      ],
+      [
+        "Do you host and maintain the product?",
+        "We deploy to your cloud account and offer support plans."
+      ]
+    ],
+    "faqTitle": "Full-stack development: FAQs.",
+    "related": [
+      [
+        "Hire dedicated developers",
+        "/hire-dedicated-developers/",
+        "A dedicated full-stack team."
+      ],
+      [
+        "Laravel development",
+        "/services/laravel-development/",
+        "Laravel back ends."
+      ],
+      [
+        "React development",
+        "/services/react-js-development/",
+        "React front ends."
+      ]
+    ],
+    "seo": {
+      "title": "Full-Stack Development Services | Web and Mobile Products",
+      "description": "Full-stack development services from Silver WebBuzz: front end, back end, database, APIs, mobile apps and design from one team, for businesses worldwide."
+    },
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Front end",
+          "items": [
+            "React",
+            "Next.js",
+            "Vue.js",
+            "Angular"
+          ]
+        },
+        {
+          "title": "Back end",
+          "items": [
+            "Laravel",
+            "Node.js",
+            "Express.js",
+            "Python"
+          ]
+        },
+        {
+          "title": "Data and cloud",
+          "items": [
+            "MySQL",
+            "PostgreSQL",
+            "MongoDB",
+            "AWS",
+            "Docker"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/mobile-app-development/",
+    "title": "Mobile App Development Company",
+    "breadcrumb": "Mobile app development",
+    "hero": {
+      "eyebrow": "Android · iOS",
+      "lead": "Android and iOS apps designed, built and launched by one team: native and cross-platform development, back ends, store release and support.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Apps people keep using.",
+      "body": [
+        "Customers spend most of their time on their phones in apps. A good app makes repeat business easier, from ordering and booking to tracking and support, and push notifications bring people back.",
+        "We plan, design and build mobile apps for start-ups and established businesses: native apps where performance matters most, and cross-platform apps with Flutter or React Native when one codebase for both platforms makes sense."
+      ]
+    },
+    "offer": {
+      "title": "Our mobile app services.",
+      "items": [
+        [
+          "Planning and strategy",
+          "Features, users and business model defined.",
+          "spark"
+        ],
+        [
+          "UX and UI design",
+          "Flows and screens tested as prototypes.",
+          "palette"
+        ],
+        [
+          "App development",
+          "Native and cross-platform apps.",
+          "mobile"
+        ],
+        [
+          "Back ends and APIs",
+          "Servers, databases and admin panels.",
+          "database"
+        ],
+        [
+          "Testing",
+          "Real-device, security and performance testing.",
+          "shield"
+        ],
+        [
+          "Launch and support",
+          "Store release, updates and new features.",
+          "refresh"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "native-vs-cross",
+        "eyebrow": "Native or cross-platform?",
+        "title": "Choosing the right approach.",
+        "body": [
+          "<table><tbody><tr><th></th><th>Native (Swift, Kotlin)</th><th>Cross-platform (Flutter, React Native)</th></tr><tr><td>Codebases</td><td>One per platform</td><td>One for both</td></tr><tr><td>Cost and time</td><td>Higher</td><td>Lower</td></tr><tr><td>Performance</td><td>Best</td><td>Very good for most apps</td></tr><tr><td>Device features</td><td>Full access</td><td>Most features, native code where needed</td></tr></tbody></table>",
+          "Most business apps work very well cross-platform. We recommend native for graphics-heavy apps or those that depend on the newest platform features."
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "ideas",
+        "eyebrow": "App ideas",
+        "title": "Apps we have planned in detail.",
+        "body": [
+          [
+            "<a href=\"/cab-booking-applications/\">Cab booking</a>, <a href=\"/home-services-applications/\">home services</a> and <a href=\"/booking-applications/\">travel booking</a> apps.",
+            "<a href=\"/ecommerce-applications/\">Ecommerce</a>, <a href=\"/restaurant-management-applications/\">restaurant</a> and <a href=\"/event-booking-applications/\">event</a> apps.",
+            "<a href=\"/education-applications/\">Education</a>, <a href=\"/health-fitness-applications/\">fitness</a> and <a href=\"/pharma-doctor-applications/\">healthcare</a> apps.",
+            "<a href=\"/job-portal-applications/\">Job portal</a>, <a href=\"/property-applications/\">real estate</a> and <a href=\"/dating-applications/\">dating</a> apps."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "cost",
+        "eyebrow": "Cost",
+        "title": "What affects the cost of an app.",
+        "body": [
+          "The number of screens and user roles, back-end and admin features, integrations, and whether you need one platform or two. Our <a href=\"/mobile-developments-packages/\">mobile app packages</a> give starting prices by size, and each app idea page shows a typical timeline and starting price."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "app",
+    "faq": [
+      [
+        "How long does it take to build an app?",
+        "Most apps take two to four months from design to launch; complex platforms take longer."
+      ],
+      [
+        "Do you publish apps to the stores?",
+        "Yes. We prepare listings and handle submission to Google Play and the App Store."
+      ],
+      [
+        "Who owns the app?",
+        "You do: code, designs and store accounts."
+      ],
+      [
+        "Do you build the admin panel and back end?",
+        "Yes, as part of the project."
+      ],
+      [
+        "Do you support apps after launch?",
+        "Yes, including updates for new Android and iOS versions."
+      ]
+    ],
+    "faqTitle": "Mobile app development: FAQs.",
+    "related": [
+      [
+        "Flutter development",
+        "/services/flutter-development/",
+        "Cross-platform apps."
+      ],
+      [
+        "Mobile app packages",
+        "/mobile-developments-packages/",
+        "Starting prices by size."
+      ],
+      [
+        "UI/UX design",
+        "/services/ui-ux-development/",
+        "App design."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Cross-platform",
+          "items": [
+            "Flutter",
+            "React Native",
+            "Ionic"
+          ]
+        },
+        {
+          "title": "Native",
+          "items": [
+            "Swift",
+            "SwiftUI",
+            "Kotlin",
+            "Jetpack Compose"
+          ]
+        },
+        {
+          "title": "Back end",
+          "items": [
+            "Laravel",
+            "Node.js",
+            "Firebase"
+          ]
+        }
+      ]
+    },
+    "portfolio": {
+      "title": "Selected work.",
+      "items": [
+        "leelphone",
+        "tracki"
+      ]
+    }
+  },
+  {
+    "path": "/services/android-development/",
+    "title": "Android App Development Company",
+    "breadcrumb": "Android app development",
+    "hero": {
+      "eyebrow": "Android",
+      "lead": "Native and cross-platform Android apps for phones, tablets and other devices, built with Kotlin or Flutter, tested on real devices and released on Google Play.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Apps for the world's most used mobile platform.",
+      "body": [
+        "Android runs on most of the world's smartphones, across thousands of device models. Reaching those users well means apps that perform on everything from budget phones to flagships.",
+        "We build native Android apps in Kotlin and cross-platform apps with Flutter, including the back end, admin panel and Google Play release."
+      ]
+    },
+    "offer": {
+      "title": "Our Android services.",
+      "items": [
+        [
+          "Native Android development",
+          "Kotlin apps with Jetpack Compose.",
+          "mobile"
+        ],
+        [
+          "Cross-platform development",
+          "Android and iOS from one Flutter codebase.",
+          "layers"
+        ],
+        [
+          "UI/UX design",
+          "Material Design interfaces.",
+          "palette"
+        ],
+        [
+          "APIs and back ends",
+          "Servers, feeds and admin panels.",
+          "database"
+        ],
+        [
+          "Enterprise mobility",
+          "Apps for field teams and operations.",
+          "briefcase"
+        ],
+        [
+          "QA and maintenance",
+          "Device testing, updates and fixes.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "testing",
+        "eyebrow": "Quality",
+        "title": "Built for a world of devices.",
+        "body": [
+          [
+            "Testing on real devices across screen sizes and Android versions.",
+            "Performance tuning for low-memory phones.",
+            "Offline support where connectivity is unreliable.",
+            "Following Google Play policies for a smooth review."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Android apps we build.",
+        "body": [
+          [
+            "Consumer apps for booking, shopping and services.",
+            "Field service and delivery apps for staff.",
+            "Apps for kiosks, tablets and dedicated devices.",
+            "Companion apps for hardware and IoT devices."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "release",
+        "eyebrow": "Release",
+        "title": "Getting onto Google Play.",
+        "body": [
+          "We prepare the store listing, screenshots and privacy details, set up testing tracks for your team and handle the review process. After launch we monitor crashes and reviews and release updates as Android evolves."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "app",
+    "faq": [
+      [
+        "Native Kotlin or Flutter?",
+        "Flutter suits most apps that need both Android and iOS. Native Kotlin suits apps that rely heavily on Android-specific features."
+      ],
+      [
+        "Can you update our existing Android app?",
+        "Yes, including moving older Java code to Kotlin."
+      ],
+      [
+        "Do you publish to Google Play?",
+        "Yes, using your developer account."
+      ],
+      [
+        "How long does an Android app take?",
+        "Usually two to four months, depending on features."
+      ]
+    ],
+    "faqTitle": "Android app development: FAQs.",
+    "related": [
+      [
+        "iOS app development",
+        "/services/ios-app-developmet/",
+        "Apps for Apple devices."
+      ],
+      [
+        "Flutter development",
+        "/services/flutter-development/",
+        "One codebase for both."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Complete app projects."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Native",
+          "items": [
+            "Kotlin",
+            "Jetpack Compose",
+            "Java"
+          ]
+        },
+        {
+          "title": "Cross-platform",
+          "items": [
+            "Flutter",
+            "React Native"
+          ]
+        },
+        {
+          "title": "Services",
+          "items": [
+            "Firebase",
+            "Google Maps",
+            "Google Play Billing"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/ios-app-developmet/",
+    "title": "iOS App Development Company",
+    "breadcrumb": "iOS app development",
+    "hero": {
+      "eyebrow": "iPhone · iPad",
+      "lead": "iPhone and iPad apps built with Swift and SwiftUI, or cross-platform with Flutter, designed for Apple's standards and released on the App Store.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Apps that feel at home on Apple devices.",
+      "body": [
+        "iPhone users expect apps that are polished, fast and consistent with how iOS works. Meeting those expectations, and Apple's App Store review, takes experience with Apple's design guidelines and tools.",
+        "We build native iOS apps with Swift and SwiftUI, and cross-platform apps with Flutter when you also need Android, including back ends and App Store release."
+      ]
+    },
+    "offer": {
+      "title": "Our iOS services.",
+      "items": [
+        [
+          "iOS app development",
+          "Native apps in Swift and SwiftUI.",
+          "mobile"
+        ],
+        [
+          "UI/UX design for iOS",
+          "Designs that follow Apple's guidelines.",
+          "palette"
+        ],
+        [
+          "iPad and Apple Watch",
+          "Apps across Apple devices.",
+          "layers"
+        ],
+        [
+          "Integrations",
+          "Apple Pay, HealthKit, Maps and more.",
+          "workflow"
+        ],
+        [
+          "Back ends",
+          "APIs, databases and admin panels.",
+          "database"
+        ],
+        [
+          "Support",
+          "Updates for every new iOS release.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "quality",
+        "eyebrow": "Quality",
+        "title": "Built for Apple's standards.",
+        "body": [
+          [
+            "Interfaces that follow Apple's Human Interface Guidelines.",
+            "Privacy labels and permissions handled correctly.",
+            "Accessibility features such as Dynamic Type and VoiceOver.",
+            "Testing on current and older iPhones and iPads."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "iOS apps we build.",
+        "body": [
+          [
+            "Consumer apps for commerce, booking and services.",
+            "Health and fitness apps using HealthKit.",
+            "Business apps for teams using iPads.",
+            "Companion apps for connected devices."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "review",
+        "eyebrow": "App Store",
+        "title": "Getting through App Store review.",
+        "body": [
+          "Apple reviews every app and update. We prepare listings, privacy details and test accounts, check the app against Apple's guidelines before submission and handle any questions from the review team."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "app",
+    "faq": [
+      [
+        "Swift or Flutter?",
+        "Swift for apps focused on Apple devices or deep iOS features; Flutter when you need Android too at lower cost."
+      ],
+      [
+        "Do you handle App Store submission?",
+        "Yes, using your Apple developer account."
+      ],
+      [
+        "Can you update an older iOS app?",
+        "Yes, including moving from Objective-C or UIKit to Swift and SwiftUI."
+      ],
+      [
+        "How long does an iOS app take?",
+        "Usually two to four months, depending on features."
+      ]
+    ],
+    "faqTitle": "iOS app development: FAQs.",
+    "related": [
+      [
+        "Android app development",
+        "/services/android-development/",
+        "Apps for Android."
+      ],
+      [
+        "Flutter development",
+        "/services/flutter-development/",
+        "One codebase for both."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Complete app projects."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Native",
+          "items": [
+            "Swift",
+            "SwiftUI",
+            "UIKit",
+            "Combine"
+          ]
+        },
+        {
+          "title": "Apple services",
+          "items": [
+            "Apple Pay",
+            "HealthKit",
+            "CloudKit",
+            "Push notifications"
+          ]
+        },
+        {
+          "title": "Cross-platform",
+          "items": [
+            "Flutter",
+            "React Native"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/flutter-development/",
+    "title": "Flutter App Development",
+    "breadcrumb": "Flutter development",
+    "hero": {
+      "eyebrow": "Flutter",
+      "lead": "Beautiful, fast Android and iOS apps from a single Flutter codebase, plus web and desktop where you need them, with back ends and store release.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Two platforms, one codebase.",
+      "body": [
+        "Flutter, from Google, builds apps for Android, iOS, web and desktop from one codebase. Its own rendering engine gives consistent, smooth interfaces on every device, and hot reload makes development fast.",
+        "For most business apps, Flutter cuts cost and time compared with two native apps, without a noticeable difference for users. We build Flutter apps from scratch and take over existing ones."
+      ]
+    },
+    "offer": {
+      "title": "Our Flutter services.",
+      "items": [
+        [
+          "Flutter app development",
+          "Android and iOS apps from one codebase.",
+          "mobile"
+        ],
+        [
+          "UI and animation",
+          "Custom widgets and smooth motion.",
+          "palette"
+        ],
+        [
+          "Native integrations",
+          "Camera, maps, payments and device features.",
+          "workflow"
+        ],
+        [
+          "Web and desktop",
+          "The same app on more platforms.",
+          "globe"
+        ],
+        [
+          "Back ends",
+          "Firebase, Laravel or Node.js back ends.",
+          "database"
+        ],
+        [
+          "Maintenance",
+          "Updates, fixes and new features.",
+          "refresh"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why Flutter",
+        "title": "Why we often recommend Flutter.",
+        "body": [
+          [
+            "<strong>One codebase</strong> for Android and iOS cuts cost and time.",
+            "<strong>Hot reload</strong> speeds up development and design changes.",
+            "<strong>Rich widgets</strong> for consistent, polished interfaces.",
+            "<strong>High performance</strong> with compiled code.",
+            "<strong>Access to native features</strong> through plugins and platform code."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Flutter apps we build.",
+        "body": [
+          [
+            "MVPs that must launch on both stores quickly.",
+            "Booking, delivery and marketplace apps.",
+            "Fitness, education and content apps.",
+            "Business apps for staff and customers."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "limits",
+        "eyebrow": "Honest advice",
+        "title": "When Flutter is not the best fit.",
+        "body": [
+          "Apps that depend on the very newest platform features on launch day, or on heavy 3D graphics, may be better native. We say so up front rather than force a tool onto the wrong job."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "app",
+    "faq": [
+      [
+        "Is Flutter good for production apps?",
+        "Yes. Many large companies run Flutter apps in production."
+      ],
+      [
+        "Will a Flutter app feel native?",
+        "Yes. Flutter apps can follow Material and Apple design conventions."
+      ],
+      [
+        "Can you add a Flutter app to an existing back end?",
+        "Yes, through your APIs."
+      ],
+      [
+        "Flutter or React Native?",
+        "Both are strong. Flutter gives more consistent UI; React Native suits teams already using React."
+      ]
+    ],
+    "faqTitle": "Flutter development: FAQs.",
+    "related": [
+      [
+        "React Native development",
+        "/services/react-native-development/",
+        "The other cross-platform option."
+      ],
+      [
+        "Mobile app packages",
+        "/mobile-developments-packages/",
+        "Starting prices."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Complete app projects."
+      ]
+    ],
+    "tech": {
+      "title": "The Flutter stack we use.",
+      "groups": [
+        {
+          "title": "Flutter",
+          "items": [
+            "Dart",
+            "Flutter",
+            "Riverpod",
+            "Bloc"
+          ]
+        },
+        {
+          "title": "Back end",
+          "items": [
+            "Firebase",
+            "Laravel",
+            "Node.js",
+            "Supabase"
+          ]
+        },
+        {
+          "title": "Services",
+          "items": [
+            "Google Maps",
+            "Stripe",
+            "Push notifications"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/react-native-development/",
+    "title": "React Native App Development",
+    "breadcrumb": "React Native development",
+    "hero": {
+      "eyebrow": "React Native",
+      "lead": "Cross-platform Android and iOS apps with React Native, sharing most code across platforms and with your React web app, with native modules where needed.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Native apps with React.",
+      "body": [
+        "React Native builds real native apps for Android and iOS using React. Most of the code is shared between platforms, and teams that already use React on the web can share knowledge and sometimes code.",
+        "We build new React Native apps, take over existing ones and add native modules when an app needs features beyond what React Native provides."
+      ]
+    },
+    "offer": {
+      "title": "Our React Native services.",
+      "items": [
+        [
+          "Cross-platform apps",
+          "Android and iOS from one codebase.",
+          "mobile"
+        ],
+        [
+          "Native modules",
+          "Swift and Kotlin code for special features.",
+          "code"
+        ],
+        [
+          "UI development",
+          "Native interfaces that feel right on each platform.",
+          "palette"
+        ],
+        [
+          "Back ends",
+          "APIs, databases and admin panels.",
+          "database"
+        ],
+        [
+          "Upgrades",
+          "Moving apps to current React Native versions.",
+          "arrow-up-right"
+        ],
+        [
+          "Support",
+          "Fixes, updates and new features.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why React Native",
+        "title": "Why teams choose React Native.",
+        "body": [
+          [
+            "Most code shared across Android and iOS.",
+            "Native interfaces, not web views.",
+            "Fast refresh for quick development.",
+            "A large library ecosystem.",
+            "Shared skills with React web teams."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "React Native apps we build.",
+        "body": [
+          [
+            "Companion apps for existing React web products.",
+            "Commerce, booking and content apps.",
+            "Internal apps for staff.",
+            "MVPs launching on both stores."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "upgrades",
+        "eyebrow": "Upgrades",
+        "title": "Keeping React Native apps current.",
+        "body": [
+          "React Native and its libraries move quickly. We upgrade apps in planned steps, replace unmaintained libraries and test on real devices, so apps keep passing store reviews and working on new OS versions."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "app",
+    "faq": [
+      [
+        "How much code is shared between Android and iOS?",
+        "Usually most of it; platform-specific parts are kept small."
+      ],
+      [
+        "Can you upgrade our old React Native app?",
+        "Yes. We plan the upgrade and test on real devices."
+      ],
+      [
+        "React Native or Flutter?",
+        "React Native suits teams using React; Flutter gives more consistent UI. Both are good choices."
+      ],
+      [
+        "Can you add native features?",
+        "Yes, with native modules in Swift or Kotlin."
+      ]
+    ],
+    "faqTitle": "React Native development: FAQs.",
+    "related": [
+      [
+        "Flutter development",
+        "/services/flutter-development/",
+        "The other cross-platform option."
+      ],
+      [
+        "React development",
+        "/services/react-js-development/",
+        "React for the web."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Complete app projects."
+      ]
+    ],
+    "tech": {
+      "title": "The React Native stack we use.",
+      "groups": [
+        {
+          "title": "Core",
+          "items": [
+            "React Native",
+            "Expo",
+            "TypeScript"
+          ]
+        },
+        {
+          "title": "Libraries",
+          "items": [
+            "React Navigation",
+            "Redux Toolkit",
+            "TanStack Query"
+          ]
+        },
+        {
+          "title": "Native",
+          "items": [
+            "Swift",
+            "Kotlin"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/ionic-development/",
+    "title": "Ionic App Development",
+    "breadcrumb": "Ionic development",
+    "hero": {
+      "eyebrow": "Ionic",
+      "lead": "Cross-platform apps and progressive web apps built with Ionic and web technologies, using Angular, React or Vue.js with Capacitor for native features.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Apps from web technologies.",
+      "body": [
+        "Ionic builds mobile apps and progressive web apps with HTML, CSS and JavaScript, using Angular, React or Vue.js. Capacitor gives access to native device features, so one codebase can run on Android, iOS and the web.",
+        "Ionic suits teams with web skills and apps that are mostly forms, content and data. We build new Ionic apps and maintain existing ones, including moves from Cordova to Capacitor."
+      ]
+    },
+    "offer": {
+      "title": "Our Ionic services.",
+      "items": [
+        [
+          "Ionic app development",
+          "Android, iOS and web from one codebase.",
+          "mobile"
+        ],
+        [
+          "Progressive web apps",
+          "Installable web apps that work offline.",
+          "globe"
+        ],
+        [
+          "Branded design",
+          "Themes and components in your brand.",
+          "palette"
+        ],
+        [
+          "Native features",
+          "Camera, location and storage with Capacitor.",
+          "workflow"
+        ],
+        [
+          "Cordova to Capacitor",
+          "Modernising older Ionic apps.",
+          "arrow-up-right"
+        ],
+        [
+          "Support",
+          "Updates, fixes and improvements.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why Ionic",
+        "title": "What Ionic offers.",
+        "body": [
+          [
+            "A library of ready-made, mobile-friendly components.",
+            "Works with Angular, React or Vue.js.",
+            "Theming for a consistent brand.",
+            "Native features through Capacitor.",
+            "Quick time to market for form- and content-heavy apps."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "fit",
+        "eyebrow": "Fit",
+        "title": "When Ionic is the right choice.",
+        "body": [
+          "Ionic is a good fit for business apps, internal tools and content apps, especially when your team already builds for the web. For graphics-heavy or performance-critical apps, we usually recommend Flutter or native development."
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Ionic apps we build.",
+        "body": [
+          [
+            "Internal business apps and dashboards.",
+            "Customer portals with a mobile app.",
+            "Content and catalogue apps.",
+            "Progressive web apps for quick reach."
+          ]
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "app",
+    "faq": [
+      [
+        "Is Ionic still maintained?",
+        "Yes. Ionic and Capacitor are actively developed."
+      ],
+      [
+        "Can an Ionic app access the camera and GPS?",
+        "Yes, through Capacitor plugins."
+      ],
+      [
+        "Can you move our app from Cordova to Capacitor?",
+        "Yes, as a planned upgrade."
+      ],
+      [
+        "Ionic or Flutter?",
+        "Ionic suits web teams and form-heavy apps; Flutter suits apps that need the smoothest UI."
+      ]
+    ],
+    "faqTitle": "Ionic development: FAQs.",
+    "related": [
+      [
+        "Flutter development",
+        "/services/flutter-development/",
+        "Cross-platform apps."
+      ],
+      [
+        "Angular development",
+        "/services/angularjs-development/",
+        "Angular for web and Ionic."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Complete app projects."
+      ]
+    ],
+    "tech": {
+      "title": "The Ionic stack we use.",
+      "groups": [
+        {
+          "title": "Core",
+          "items": [
+            "Ionic",
+            "Capacitor",
+            "TypeScript"
+          ]
+        },
+        {
+          "title": "Frameworks",
+          "items": [
+            "Angular",
+            "React",
+            "Vue.js"
+          ]
+        },
+        {
+          "title": "Legacy",
+          "items": [
+            "Cordova"
+          ]
+        }
+      ]
+    }
+  }
+]
