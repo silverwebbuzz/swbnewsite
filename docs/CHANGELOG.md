@@ -63,6 +63,11 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
 - Batch 1, hire pages (10):
   - Laravel, PHP, Symfony, Vue.js, Angular, Shopify, WooCommerce, WordPress, Magento and dedicated developers, rewritten in plain English with new SEO descriptions.
   - The old PHP page offered a 15-day trial while every other page said 7 days, so 7 days is used throughout.
+- Batch 2, app pages (15):
+  - Booking, cab, car marketplace, dating, ecommerce, education, event, fitness, home services, job portal, news, doctor and pharmacy, real estate and restaurant apps, plus enterprise applications.
+  - Slogan headings ("Best way to Find cab") replaced with descriptive H1s, and the old user-facing FAQs replaced with buyer FAQs.
+  - Each page keeps its own starting price and week-by-week timeline from the old site, and the monthly support tiers (40 h $800, 80 h $1,500, 160 h $2,500). The crossed-out "before" prices are not shown.
+  - The package lists only what the old pages stated: Figma designs and Android and iOS apps.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
