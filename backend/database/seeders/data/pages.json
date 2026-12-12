@@ -1280,7 +1280,7 @@
           "intro": "UAE setup or a new website, start with a free, no-obligation conversation. 100% confidential.",
           "formKey": "contact",
           "submitLabel": "Send message",
-          "consent": "We use your details only to reply to this enquiry. See our privacy policy [PLACEHOLDER: privacy policy page needed].",
+          "consent": "We use your details only to reply to this enquiry. See our privacy policy.",
           "fields": [
             {
               "name": "name",
@@ -2002,6 +2002,142 @@
               "variant": "light"
             }
           ]
+        }
+      }
+    ]
+  },
+  {
+    "path": "/privacy-policy/",
+    "title": "Privacy policy",
+    "seo": {
+      "title": "Privacy Policy | Silver WebBuzz",
+      "description": "How Silver WebBuzz collects, uses, shares and protects your personal data, how long we keep it and your rights."
+    },
+    "blocks": [
+      {
+        "id": "hero",
+        "type": "hero",
+        "settings": {},
+        "data": {
+          "title": "Privacy policy",
+          "lead": "How we collect, use and protect your personal data. Last updated 12 December 2026.",
+          "breadcrumbs": [
+            {
+              "label": "Home",
+              "href": "/"
+            },
+            {
+              "label": "Privacy policy"
+            }
+          ]
+        }
+      },
+      {
+        "id": "privacy-1",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "Who we are",
+          "html": "<p>This policy explains how Silver Webbuzz Pvt Ltd (“Silver WebBuzz”, “we”, “us”) collects and uses personal data when you visit www.silverwebbuzz.com, contact us or use our services. We are based in Ahmedabad, Gujarat, India, and we decide how and why your personal data is used.</p>\n<p>Contact for anything in this policy: <a href=\"mailto:info@silverwebbuzz.com\">info@silverwebbuzz.com</a>.</p>\n<p>Last updated: 12 December 2026.</p>"
+        }
+      },
+      {
+        "id": "privacy-2",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "What we collect",
+          "html": "<h3>When you send an enquiry</h3>\n<p>When you fill in a form on our website, we collect what you enter: usually your name, email address, phone number, the service you are interested in and your message. With it we record:</p>\n<ul><li>the page you sent the form from and the page that referred you;</li><li>campaign tags in the link you followed, if any (for example utm_source);</li><li>your browser’s user-agent (browser and device type);</li><li>a one-way coded version (hash) of your IP address, used only to block abuse. We do not store your IP address itself.</li></ul>\n<h3>When you contact us directly</h3>\n<p>If you email, call or message us on WhatsApp, we keep the details you share and our correspondence with you.</p>\n<h3>When you become a client</h3>\n<p>To provide our services we may collect business and identity documents, such as passport copies, company documents and other information needed by licensed partners and authorities. We tell you what is needed for each service.</p>\n<h3>When you browse</h3>\n<p>We do not use analytics, advertising or tracking cookies, and our public pages set no cookies. Our servers keep standard technical logs (such as IP address, time and page requested) for a short period for security and troubleshooting. When a page cannot be found, we record the address requested and the referring page, not who visited.</p>"
+        }
+      },
+      {
+        "id": "privacy-3",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "How we use your data",
+          "html": "<ul><li>To reply to your enquiry and give you advice or a quote.</li><li>To provide the services you ask for, including coordinating with licensed partners on your behalf.</li><li>To manage our relationship with you, including invoices and support.</li><li>To keep our website and systems secure and to prevent spam and abuse.</li><li>To meet legal, tax and regulatory obligations.</li></ul>\n<p>We use your data because you asked us to (for example, to reply to your enquiry), to carry out a contract with you, because of our legitimate interest in running and protecting our business, or where the law requires it. Where we rely on your consent, you can withdraw it at any time.</p>\n<p>We do not sell your personal data, and we do not use it for automated decisions about you.</p>"
+        }
+      },
+      {
+        "id": "privacy-4",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "Who we share it with",
+          "html": "<ul><li><strong>Licensed partners</strong>, such as UAE company formation agents, PRO and visa service providers, banks and other professionals, when you ask us to proceed with a service. We share only what they need.</li><li><strong>Service providers</strong> who help us run our business, such as our hosting provider and email delivery service. They may only use your data to provide their service to us.</li><li><strong>Authorities</strong>, when the law requires it or to protect our rights.</li></ul>\n<p>Silver WebBuzz is an advisory and referral service. UAE company registration is carried out by licensed partners and the relevant authorities, who handle your data under their own privacy policies.</p>"
+        }
+      },
+      {
+        "id": "privacy-5",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "International transfers",
+          "html": "<p>We are based in India, our partners may be in the United Arab Emirates and elsewhere, and our service providers may store data in other countries. When your data moves between countries, we take steps to protect it, such as using reputable providers and limiting what is shared.</p>"
+        }
+      },
+      {
+        "id": "privacy-6",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "How long we keep it",
+          "html": "<ul><li>Enquiries marked as spam are deleted after 30 days.</li><li>Enquiries that do not lead to work with us are deleted 24 months after we last updated them.</li><li>Client records are kept for as long as we work together and afterwards for as long as the law requires, for example for tax and accounting.</li><li>Server logs are kept for a short period for security.</li></ul>"
+        }
+      },
+      {
+        "id": "privacy-7",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "Your rights",
+          "html": "<p>Depending on where you live, data protection laws, including India’s Digital Personal Data Protection Act 2023, the UAE Personal Data Protection Law (Federal Decree-Law No. 45 of 2021) and the EU and UK GDPR, give you rights over your personal data. These include the right to:</p>\n<ul><li>know what personal data we hold about you and receive a copy;</li><li>have inaccurate data corrected;</li><li>have your data deleted, where we do not need to keep it;</li><li>withdraw consent you have given;</li><li>object to or restrict certain uses;</li><li>complain to a data protection authority.</li></ul>\n<p>To use any of these rights, email <a href=\"mailto:info@silverwebbuzz.com\">info@silverwebbuzz.com</a>. We may need to confirm your identity, and we aim to reply within 30 days.</p>"
+        }
+      },
+      {
+        "id": "privacy-8",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "Grievances",
+          "html": "<p>If you have a concern about how we handle your personal data, contact our grievance officer at <a href=\"mailto:info@silverwebbuzz.com\">info@silverwebbuzz.com</a> with the subject line “Privacy”. We will acknowledge your message and work to resolve it. If you are not satisfied, you can contact the data protection authority in your country.</p>"
+        }
+      },
+      {
+        "id": "privacy-9",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "Security",
+          "html": "<p>We protect your data with encrypted connections (HTTPS), restricted staff access with two-factor sign-in, regular updates and backups. No system is completely secure, but we work to keep your data safe and will act quickly if something goes wrong.</p>"
+        }
+      },
+      {
+        "id": "privacy-10",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "Other websites and services",
+          "html": "<p>Our website links to other services, such as WhatsApp and our social media profiles. When you use them, their own privacy policies apply.</p>"
+        }
+      },
+      {
+        "id": "privacy-11",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "Children",
+          "html": "<p>Our services are for businesses and adults. We do not knowingly collect personal data from children under 18.</p>"
+        }
+      },
+      {
+        "id": "privacy-12",
+        "type": "richText",
+        "settings": {},
+        "data": {
+          "title": "Changes to this policy",
+          "html": "<p>We may update this policy from time to time. The date at the top shows when it last changed. Significant changes will be highlighted on this page.</p>"
         }
       }
     ]
