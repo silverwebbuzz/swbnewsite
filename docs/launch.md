@@ -2,6 +2,25 @@
 
 This guide takes the site from the local machine to www.silverwebbuzz.com, then covers day-to-day operations. Commands run from the repository folder on the server, for example `/srv/swb`.
 
+## 0. Launch status and what the owner provides
+
+**Status (12 December 2026):** the site is complete and was rehearsed again end to end on the production stack:
+- restored from the latest development backup and deployed with `scripts/ops/deploy.sh`, prerendering 374 pages in 47 seconds;
+- crawled over HTTPS: 356 sitemap pages, 349 link targets and 1,815 media files, no problems;
+- security headers, robots.txt, sitemaps, 410s, the admin login, the privacy policy, the portfolio PDF and the enquiry form (no browser errors) all checked.
+
+**Needed from the owner before go-live.** Paid services are the owner's choice; options are suggestions.
+
+| Item | What to send or decide | Options |
+|---|---|---|
+| Server | A Linux VPS with root SSH access (section 1 sizes) | Hetzner, DigitalOcean, AWS Lightsail or similar |
+| Cloudflare | Access to the account that holds silverwebbuzz.com | Existing account |
+| Email sending (SMTP) | Provider account and SMTP credentials, plus access to add DNS records | Amazon SES, Postmark, Brevo or Zoho ZeptoMail |
+| Off-server backups | A storage bucket or second server for `RCLONE_REMOTE` | Backblaze B2, Cloudflare R2, a second server over SFTP |
+| Admin accounts | The email address of each person who needs admin access, and their role | Super admin, editor or sales |
+| Search engines | Access to Google Search Console and Bing Webmaster Tools, or permission to add the DNS verification record | |
+| Review | Read the privacy policy (/privacy-policy/) and confirm or edit it in the admin | |
+
 ## 1. What is needed before launch
 
 | Item | Notes |
@@ -58,7 +77,19 @@ scripts/ops/restore.sh backups/db/swb-<stamp>.sql.gz backups/media
 scripts/ops/deploy.sh                                 # builds and starts the site
 ```
 
-Admin users keep their passwords and 2FA. Sign in at `https://www.silverwebbuzz.com/swbadmin`, then remove any test accounts under Admin → Users.
+The restore copies the build machine's single admin account (`admin@silverwebbuzz.test`, a development login). Replace it with real accounts:
+
+```sh
+C="docker compose -f docker-compose.prod.yml --env-file .env.production"
+$C exec -e ADMIN_EMAIL=owner@example.com php php artisan db:seed --class=RolesAndAdminSeeder --force
+```
+
+1. The command prints a one-time password. Sign in at `https://www.silverwebbuzz.com/swbadmin`.
+2. Set up two-factor authentication. It is required for every admin, and the panel asks for it at first sign-in.
+3. Save the recovery codes.
+4. Change the password under Profile.
+5. Add other staff under Admin → Users, with the role each needs.
+6. Delete `admin@silverwebbuzz.test` under Admin → Users.
 
 ## 4. Going live
 
@@ -140,6 +171,12 @@ Switch `mode` to `enforce` once TLS reports are clean.
 | Admin user | `… exec php php artisan make:filament-user` |
 | Refresh every page | `… exec php php artisan tinker --execute 'App\Jobs\RevalidateFrontend::dispatchSync(["site","pages","paths","sitemap"]);'` |
 | Rebuild the 410 list | After editing `docs/content-plan.csv`: `node scripts/cms/build-gone-map.mjs`, commit, deploy. |
+
+**Data retention (privacy policy):** the scheduler container runs these daily:
+- `model:prune`, which deletes spam enquiries after 30 days and non-client enquiries 24 months after their last update;
+- `activitylog:clean`, which removes entries older than 365 days.
+
+Keep the scheduler running; the privacy policy promises these deletions.
 
 **Monitoring:** add a free uptime check (e.g. UptimeRobot, or Cloudflare health checks on a paid plan) for `https://www.silverwebbuzz.com/` and `https://www.silverwebbuzz.com/up` (Laravel health).
 
