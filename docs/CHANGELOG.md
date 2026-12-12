@@ -67,6 +67,15 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - a daily `activitylog:clean` removes activity log entries older than 365 days.
   - Tested.
 
+## 2026-12-12: Launch preparation
+
+- Production rehearsal repeated after the content rollout:
+  - restored from the latest development backup and deployed with `scripts/ops/deploy.sh` (374 pages prerendered in 47 seconds);
+  - crawled over HTTPS: 356 pages, 349 link targets and 1,815 media files, no problems;
+  - headers, robots, sitemaps, 410s, the admin login, the privacy page, the PDF and the form (no console errors) checked.
+- The development site check also passed.
+- `docs/launch.md` gains a launch status and owner checklist (server, Cloudflare, SMTP, backup storage, admin emails, search engine access, privacy review), steps to create real admin accounts and remove the development login, and a note that the scheduler must run the retention tasks.
+
 ## 2026-12-12: Portfolio PDF
 
 - `frontend/public/portfolio/Silver-Webbuzz-Portfolio.pdf` added: the owner's 12-page company portfolio from the old site. It was read before adding and has no scripts. The /portfolio/ page link now works.
