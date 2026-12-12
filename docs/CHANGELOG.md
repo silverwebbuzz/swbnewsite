@@ -67,6 +67,15 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - a daily `activitylog:clean` removes activity log entries older than 365 days.
   - Tested.
 
+## 2026-12-12: Duplicate Q&A removed
+
+- Two "-2" Q&A pages are archived and answer 410:
+  - `/qanda/error-invalid-literal-for-int-with-base-10-2/` was an exact copy of the original.
+  - `/qanda/unindent-does-not-match-any-outer-indentation-level-2/` had an R-language error article under a Python title.
+- The originals stay. No links pointed to the copies.
+- Recorded in `docs/content-plan.csv` as remove-410, and `gone.map` regenerated (110 URLs).
+- This overrides the "keep all Q&A" rule for these two pages only. To restore them, change the decision back and republish.
+
 ## 2026-12-12: IT pages rollout
 
 - New `cms:it-pages` command rebuilds the imported IT pages from specs (`data/it/*.json`) in the structured Shopify layout:
