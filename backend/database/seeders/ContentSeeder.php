@@ -85,6 +85,7 @@ class ContentSeeder extends Seeder
             str_starts_with($path, '/services/') => PageKind::Service,
             str_starts_with($path, '/hire-') => PageKind::Hire,
             str_starts_with($path, '/uae/') => PageKind::Uae,
+            $path === '/privacy-policy/' => PageKind::Legal,
             default => PageKind::Page,
         };
     }

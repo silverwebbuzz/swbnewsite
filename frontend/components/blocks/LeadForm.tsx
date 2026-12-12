@@ -79,7 +79,7 @@ export function LeadForm({ formKey, fields, submitLabel, consent }: { formKey: s
           <input type="text" name="company_website" tabIndex={-1} autoComplete="off" />
         </label>
       </div>
-      {consent ? <p className="text-sm text-ink-500 sm:col-span-2">{consent}</p> : null}
+      {consent ? <p className="text-sm text-ink-500 sm:col-span-2"><ConsentText text={consent} /></p> : null}
       <div className="sm:col-span-2">
         <Button type="submit" size="lg" disabled={pending} className="w-full sm:w-auto">
           {pending ? 'Sending…' : submitLabel}
@@ -90,5 +90,18 @@ export function LeadForm({ formKey, fields, submitLabel, consent }: { formKey: s
         {state.status === 'error' ? state.message : ''}
       </p>
     </form>
+  );
+}
+
+/** Consent is plain text from the CMS; the words "privacy policy" become a link to the policy page. */
+function ConsentText({ text }: { text: string }) {
+  return text.split(/(privacy policy)/i).map((part, index) =>
+    part.toLowerCase() === 'privacy policy' ? (
+      <a key={index} href="/privacy-policy/" className="font-medium text-brand-700 underline underline-offset-2 hover:text-brand-800">
+        {part}
+      </a>
+    ) : (
+      part
+    ),
   );
 }

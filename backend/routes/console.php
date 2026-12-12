@@ -24,6 +24,10 @@ Schedule::call(function (): void {
     }
 })->daily()->name('prune-404-log');
 
+// Data retention promised in the privacy policy: old enquiries (Lead::prunable) and the activity log (365 days).
+Schedule::command('model:prune')->daily()->name('prune-models');
+Schedule::command('activitylog:clean --force')->daily()->name('prune-activity-log');
+
 // Scheduled publishing: when a page, post, case study or Q&A reaches its publish time, refresh the
 // site so it appears in pages, listings and the sitemap (saving it in the admin did that earlier).
 Schedule::call(function (): void {

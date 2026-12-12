@@ -53,6 +53,20 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - The UBO change deadline was previously stated as 15 days. It could not be confirmed against the current resolution, so pages now say to update promptly within the registrar's deadline.
 - All 74 UAE pages are now full guides. The 71 IT service pages are next.
 
+## 2026-12-12: Privacy policy and data retention
+
+- New /privacy-policy/ page (draft for the owner's review), written to match what the site actually does:
+  - enquiry data is stored with a hashed IP;
+  - there are no analytics or tracking cookies, fonts are self-hosted and the 404 log stores no IPs;
+  - data is shared with licensed partners only when the client asks to proceed;
+  - it covers India's DPDP Act 2023, the UAE PDPL (Federal Decree-Law 45 of 2021) and the EU and UK GDPR, with a grievance contact.
+- The form consent line now reads "See our privacy policy". The words become a link automatically, so the CMS text stays plain. The placeholder is gone from the home page and all 74 UAE pages, which were rebuilt.
+- The footer legal menu links to the privacy policy.
+- Retention, enforced as the policy promises:
+  - a daily `model:prune` deletes spam enquiries after 30 days and enquiries that did not become clients 24 months after their last update; clients are kept;
+  - a daily `activitylog:clean` removes activity log entries older than 365 days.
+  - Tested.
+
 ## 2026-12-12: IT pages rollout
 
 - New `cms:it-pages` command rebuilds the imported IT pages from specs (`data/it/*.json`) in the structured Shopify layout:
