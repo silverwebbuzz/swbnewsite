@@ -31,7 +31,7 @@ class ItPagesTest extends TestCase
         $this->assertNotEmpty($builder->paths());
 
         foreach ($builder->paths() as $path) {
-            $page = $builder->build($path, ['title' => 'Current title', 'seo' => []]);
+            $page = $builder->build($path, ['title' => 'Current title', 'seo' => ['description' => 'Kept from the current page']]);
             $types = array_column($page['blocks'], 'type');
 
             $this->assertSame('hero', $types[0], $path);

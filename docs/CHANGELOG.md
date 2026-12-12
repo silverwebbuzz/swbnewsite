@@ -76,6 +76,11 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
     - Custom development: the 40, 80 and 160-hour table ($800, $1,500, $2,500), not the separate $499, $779 and $999 cards.
   - SEO package prices show no billing period, because the old pages did not say whether they are monthly.
 - Hero links to "#hire" and "#pricing" now reach their sections. The hire and app pages were rebuilt for this.
+- Batch 4, web, CMS and ecommerce services (12):
+  - Website development, web design, WordPress, ecommerce, Magento, BigCommerce, PrestaShop, Sitecore, PHP, Laravel, CodeIgniter and UI/UX.
+  - Each page now covers services, use cases, platform and technology choices, cost or timeline factors, process, guarantees and FAQs.
+  - Cost ranges are only those the old pages stated, for example WordPress $500 to $5,000 basic and Magento freelancers $20 to $150 an hour.
+  - Strong existing SEO titles and descriptions are kept, for example BigCommerce with 5,118 impressions in three months.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
