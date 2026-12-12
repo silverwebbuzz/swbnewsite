@@ -1,0 +1,1577 @@
+[
+  {
+    "path": "/services/generative-ai-development/",
+    "title": "Generative AI Development Services",
+    "breadcrumb": "Generative AI development",
+    "hero": {
+      "eyebrow": "Generative AI",
+      "lead": "Practical generative AI for your business: assistants that answer from your documents, content and document automation, and GPT- or Claude-powered features in your products.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Generative AI that does real work.",
+      "body": [
+        "Generative AI models such as GPT, Claude and Gemini can write, summarise, answer questions and extract information. The value comes when they are connected to your data and processes: answering customers from your knowledge base, drafting documents, or turning emails and PDFs into structured data.",
+        "We design, build and integrate generative AI solutions, from proofs of concept to production systems, with attention to accuracy, privacy and running costs."
+      ]
+    },
+    "offer": {
+      "title": "Our generative AI services.",
+      "items": [
+        [
+          "GPT- and Claude-powered solutions",
+          "Features built on leading large language models.",
+          "spark"
+        ],
+        [
+          "Knowledge assistants (RAG)",
+          "Answers grounded in your own documents and data.",
+          "search"
+        ],
+        [
+          "Generative AI chatbots",
+          "Assistants for customers and staff.",
+          "users"
+        ],
+        [
+          "Document automation",
+          "Extract, summarise and draft documents.",
+          "document"
+        ],
+        [
+          "Model fine-tuning",
+          "Models adapted to your domain and tone.",
+          "workflow"
+        ],
+        [
+          "Custom model development",
+          "Models trained for specific tasks.",
+          "code"
+        ],
+        [
+          "System architecture",
+          "Secure, scalable design for AI features.",
+          "layers"
+        ],
+        [
+          "Data engineering",
+          "Pipelines that prepare your data for AI.",
+          "database"
+        ],
+        [
+          "Integration and support",
+          "Connected to your apps, and kept up to date.",
+          "refresh"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Where generative AI pays off.",
+        "body": [
+          [
+            "Customer support that resolves common questions instantly and hands over to people when needed.",
+            "Sales and marketing content drafted in your brand voice for review.",
+            "Contracts, invoices and forms read and turned into structured data.",
+            "Internal assistants that search policies, manuals and past work.",
+            "Product features such as summaries, writing help and smart search."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "safety",
+        "eyebrow": "Accuracy and privacy",
+        "title": "Accurate, safe and private by design.",
+        "body": [
+          "Language models can make mistakes, so we ground answers in your own sources, show citations, test against real questions and keep a person in the loop for important decisions. We choose deployment options that keep your data private, such as enterprise APIs that do not train on your data or models hosted in your own cloud."
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "cost",
+        "eyebrow": "Cost",
+        "title": "What affects the cost.",
+        "body": [
+          "Costs depend on the use case, the amount and condition of your data, integrations and expected usage, since model usage is billed per request. We start with a proof of concept so you can judge value before committing to a full build, and we design for efficient model use to keep running costs predictable."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "How an AI project runs.",
+      "intro": "Small, measurable steps, so you see value before investing more.",
+      "steps": [
+        [
+          "Discovery",
+          "Use cases, data, success measures and risks agreed."
+        ],
+        [
+          "Proof of concept",
+          "A quick prototype on your real data to test feasibility."
+        ],
+        [
+          "Build",
+          "The production solution, with integrations and an interface."
+        ],
+        [
+          "Evaluate",
+          "Accuracy, safety and cost tested against agreed measures."
+        ],
+        [
+          "Launch",
+          "Deployment with monitoring and human oversight where needed."
+        ],
+        [
+          "Improve",
+          "Ongoing tuning as data and models change."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "What is generative AI?",
+        "AI that creates content, such as text, images or code, based on patterns learned from data."
+      ],
+      [
+        "Will our data be used to train public models?",
+        "Not with the set-ups we use. We choose enterprise APIs or private hosting that keep your data out of training."
+      ],
+      [
+        "Which model should we use?",
+        "It depends on the task, cost and privacy needs. We test options on your data and recommend one."
+      ],
+      [
+        "How do you prevent wrong answers?",
+        "By grounding answers in your documents, testing thoroughly, showing sources and keeping people in the loop."
+      ],
+      [
+        "How long does a project take?",
+        "A proof of concept often takes a few weeks; production systems take longer depending on integrations."
+      ],
+      [
+        "Do you support solutions after launch?",
+        "Yes. Models and data change, so we monitor and improve."
+      ]
+    ],
+    "faqTitle": "Generative AI development: FAQs.",
+    "related": [
+      [
+        "AI chatbot development",
+        "/services/ai-chatbot-development-services/",
+        "Customer and staff assistants."
+      ],
+      [
+        "Machine learning",
+        "/services/machine-learning-development/",
+        "Predictions from your data."
+      ],
+      [
+        "AI development",
+        "/services/artificial-intelligence-development-company/",
+        "All our AI services."
+      ]
+    ],
+    "tech": {
+      "title": "AI technology we use.",
+      "groups": [
+        {
+          "title": "Models",
+          "items": [
+            "OpenAI GPT",
+            "Anthropic Claude",
+            "Google Gemini",
+            "Llama",
+            "Mistral"
+          ]
+        },
+        {
+          "title": "Frameworks",
+          "items": [
+            "Python",
+            "LangChain",
+            "LlamaIndex",
+            "PyTorch",
+            "scikit-learn"
+          ]
+        },
+        {
+          "title": "Data and deployment",
+          "items": [
+            "Vector databases",
+            "AWS",
+            "Azure",
+            "Docker"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/artificial-intelligence-development-company/",
+    "title": "Artificial Intelligence Development Company",
+    "breadcrumb": "AI development",
+    "hero": {
+      "eyebrow": "Artificial intelligence",
+      "lead": "Custom AI solutions, from strategy to production: machine learning, natural language processing, computer vision, generative AI, chatbots and AI-powered automation.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "AI built around your business problems.",
+      "body": [
+        "AI is most useful when it targets a clear problem: forecasting demand, answering customer questions, checking documents, spotting defects or automating repetitive work. We start with the problem and the data, not the technology.",
+        "Our team covers consulting, design, development and operations for AI solutions, and integrates them into the software your business already uses."
+      ]
+    },
+    "offer": {
+      "title": "Our AI services.",
+      "items": [
+        [
+          "AI consulting",
+          "Find the use cases worth doing, and plan them.",
+          "spark"
+        ],
+        [
+          "Machine learning",
+          "Models that predict, classify and recommend.",
+          "chart"
+        ],
+        [
+          "Natural language processing",
+          "Understand and generate text.",
+          "document"
+        ],
+        [
+          "Computer vision",
+          "Recognise objects, read documents and inspect images.",
+          "search"
+        ],
+        [
+          "Generative AI",
+          "Assistants and content built on large language models.",
+          "layers"
+        ],
+        [
+          "AI chatbots",
+          "Assistants for customers and staff.",
+          "users"
+        ],
+        [
+          "AI-powered automation",
+          "Workflows that handle routine tasks.",
+          "workflow"
+        ],
+        [
+          "AI products and SaaS",
+          "New products with AI at their core.",
+          "code"
+        ],
+        [
+          "AI security and AIOps",
+          "Secure AI systems and AI for IT operations.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Common AI projects.",
+        "body": [
+          [
+            "Demand and sales forecasting.",
+            "Customer support assistants and ticket routing.",
+            "Invoice, ID and document processing.",
+            "Product recommendations and personalisation.",
+            "Quality inspection from camera images.",
+            "Fraud and anomaly detection."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "readiness",
+        "eyebrow": "Getting ready",
+        "title": "Is your business ready for AI?",
+        "body": [
+          "You need a clear problem, access to relevant data and a way to measure success. Data rarely needs to be perfect to start, but it must be available and reasonably consistent. Our discovery stage checks this and gives you a plan with costs and expected benefits before any large investment."
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "cost",
+        "eyebrow": "Cost",
+        "title": "What AI development costs.",
+        "body": [
+          "Basic AI-powered applications commonly range from $10,000 to $50,000, while advanced applications with machine learning and deep learning can cost $50,000 to $500,000 or more, depending on data, complexity and integrations. A proof of concept is the lowest-risk way to start."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "How an AI project runs.",
+      "intro": "Small, measurable steps, so you see value before investing more.",
+      "steps": [
+        [
+          "Discovery",
+          "Use cases, data, success measures and risks agreed."
+        ],
+        [
+          "Proof of concept",
+          "A quick prototype on your real data to test feasibility."
+        ],
+        [
+          "Build",
+          "The production solution, with integrations and an interface."
+        ],
+        [
+          "Evaluate",
+          "Accuracy, safety and cost tested against agreed measures."
+        ],
+        [
+          "Launch",
+          "Deployment with monitoring and human oversight where needed."
+        ],
+        [
+          "Improve",
+          "Ongoing tuning as data and models change."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Where should we start with AI?",
+        "With one valuable, well-defined use case and a proof of concept on your data."
+      ],
+      [
+        "Do we need a lot of data?",
+        "Not always. Generative AI can work with your documents; predictive models need historical data."
+      ],
+      [
+        "Can AI work with our existing systems?",
+        "Yes. We integrate AI through APIs into your apps, CRM or ERP."
+      ],
+      [
+        "Is our data safe?",
+        "We use private deployments and access controls, and sign an NDA."
+      ],
+      [
+        "Do you maintain AI systems?",
+        "Yes, including monitoring accuracy and retraining when needed."
+      ]
+    ],
+    "faqTitle": "AI development: FAQs.",
+    "related": [
+      [
+        "Generative AI development",
+        "/services/generative-ai-development/",
+        "Language model solutions."
+      ],
+      [
+        "Machine learning",
+        "/services/machine-learning-development/",
+        "Predictive models."
+      ],
+      [
+        "AI chatbot development",
+        "/services/ai-chatbot-development-services/",
+        "Conversational AI."
+      ]
+    ],
+    "tech": {
+      "title": "AI technology we use.",
+      "groups": [
+        {
+          "title": "Models",
+          "items": [
+            "OpenAI GPT",
+            "Anthropic Claude",
+            "Google Gemini",
+            "Llama",
+            "Mistral"
+          ]
+        },
+        {
+          "title": "Frameworks",
+          "items": [
+            "Python",
+            "LangChain",
+            "LlamaIndex",
+            "PyTorch",
+            "scikit-learn"
+          ]
+        },
+        {
+          "title": "Data and deployment",
+          "items": [
+            "Vector databases",
+            "AWS",
+            "Azure",
+            "Docker"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/ai-chatbot-development-services/",
+    "title": "AI Chatbot Development Services",
+    "breadcrumb": "AI chatbot development",
+    "hero": {
+      "eyebrow": "Conversational AI",
+      "lead": "AI chatbots that understand customers, answer from your own content and hand over to people when needed, on your website, WhatsApp, apps and internal tools.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Chatbots that actually help.",
+      "body": [
+        "Old rule-based chatbots frustrated customers with rigid menus. Modern AI chatbots understand natural language, answer from your knowledge base and complete tasks such as booking, tracking an order or qualifying a lead.",
+        "We design and build chatbots for customer service, sales and internal support, connected to your systems and the channels your customers already use."
+      ]
+    },
+    "offer": {
+      "title": "Our chatbot services.",
+      "items": [
+        [
+          "Chatbot design",
+          "Conversation flows and tone that fit your brand.",
+          "palette"
+        ],
+        [
+          "AI-powered assistants",
+          "Natural language understanding with large language models.",
+          "spark"
+        ],
+        [
+          "Knowledge-based answers",
+          "Replies grounded in your own documents.",
+          "search"
+        ],
+        [
+          "Multichannel",
+          "Website, WhatsApp, apps, Slack and Teams.",
+          "globe"
+        ],
+        [
+          "Integrations",
+          "CRM, helpdesk, booking and order systems.",
+          "workflow"
+        ],
+        [
+          "Consultancy",
+          "Use cases, platform choice and success measures.",
+          "users"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "capabilities",
+        "eyebrow": "Capabilities",
+        "title": "What a modern chatbot can do.",
+        "body": [
+          [
+            "Understand what users mean, not just keywords.",
+            "Hold natural, multi-turn conversations.",
+            "Answer in several languages.",
+            "Complete tasks through your systems.",
+            "Hand over to a person with the full conversation.",
+            "Report on common questions and gaps in your content."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Where chatbots help most.",
+        "body": [
+          [
+            "Customer support for common questions, around the clock.",
+            "Lead qualification and appointment booking.",
+            "Order tracking and returns.",
+            "HR and IT help desks for staff.",
+            "Onboarding and product guidance inside apps."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "cost",
+        "eyebrow": "Cost",
+        "title": "What a chatbot costs.",
+        "body": [
+          "A basic rule-based chatbot commonly costs between $2,000 and $5,000, while an advanced AI-powered chatbot with machine learning and custom functions can range from $10,000 to $50,000 or more. Running costs depend on conversation volume and the AI model used."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "How an AI project runs.",
+      "intro": "Small, measurable steps, so you see value before investing more.",
+      "steps": [
+        [
+          "Discovery",
+          "Use cases, data, success measures and risks agreed."
+        ],
+        [
+          "Proof of concept",
+          "A quick prototype on your real data to test feasibility."
+        ],
+        [
+          "Build",
+          "The production solution, with integrations and an interface."
+        ],
+        [
+          "Evaluate",
+          "Accuracy, safety and cost tested against agreed measures."
+        ],
+        [
+          "Launch",
+          "Deployment with monitoring and human oversight where needed."
+        ],
+        [
+          "Improve",
+          "Ongoing tuning as data and models change."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Will the chatbot make things up?",
+        "We ground answers in your approved content, test thoroughly and set it to hand over when unsure."
+      ],
+      [
+        "Can the chatbot work on WhatsApp?",
+        "Yes, through the WhatsApp Business Platform."
+      ],
+      [
+        "Can it speak Arabic and other languages?",
+        "Yes. Modern models handle many languages well."
+      ],
+      [
+        "Can it connect to our CRM or helpdesk?",
+        "Yes, through their APIs."
+      ],
+      [
+        "How long does it take to launch?",
+        "A focused chatbot can launch in a few weeks; complex integrations take longer."
+      ]
+    ],
+    "faqTitle": "AI chatbot development: FAQs.",
+    "related": [
+      [
+        "Generative AI development",
+        "/services/generative-ai-development/",
+        "Language model solutions."
+      ],
+      [
+        "AI development",
+        "/services/artificial-intelligence-development-company/",
+        "All our AI services."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Assistants inside apps."
+      ]
+    ],
+    "tech": {
+      "title": "AI technology we use.",
+      "groups": [
+        {
+          "title": "Models",
+          "items": [
+            "OpenAI GPT",
+            "Anthropic Claude",
+            "Google Gemini",
+            "Llama",
+            "Mistral"
+          ]
+        },
+        {
+          "title": "Frameworks",
+          "items": [
+            "Python",
+            "LangChain",
+            "LlamaIndex",
+            "PyTorch",
+            "scikit-learn"
+          ]
+        },
+        {
+          "title": "Data and deployment",
+          "items": [
+            "Vector databases",
+            "AWS",
+            "Azure",
+            "Docker"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/machine-learning-development/",
+    "title": "Machine Learning Development Services",
+    "breadcrumb": "Machine learning development",
+    "hero": {
+      "eyebrow": "Machine learning",
+      "lead": "Machine learning models that forecast, classify, recommend and detect anomalies in your data, built, tested and integrated into the systems you use.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Turn your data into predictions.",
+      "body": [
+        "Machine learning finds patterns in historical data and uses them to make predictions: which customers may leave, how much stock to order, which transactions look suspicious or which products a shopper may like.",
+        "We handle the full process: preparing data, engineering features, training and testing models, and deploying them so predictions reach the people and systems that act on them."
+      ]
+    },
+    "offer": {
+      "title": "Our machine learning services.",
+      "items": [
+        [
+          "Data processing and cleaning",
+          "Data prepared and made reliable.",
+          "database"
+        ],
+        [
+          "Feature engineering",
+          "The signals that make models accurate.",
+          "layers"
+        ],
+        [
+          "Custom model development",
+          "Models trained and tuned for your task.",
+          "code"
+        ],
+        [
+          "Natural language processing",
+          "Classify, extract and analyse text.",
+          "document"
+        ],
+        [
+          "Predictive and real-time analytics",
+          "Forecasts and live scoring.",
+          "chart"
+        ],
+        [
+          "ML-powered products",
+          "Features such as recommendations and search.",
+          "spark"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Common machine learning projects.",
+        "body": [
+          [
+            "Sales and demand forecasting.",
+            "Customer churn prediction.",
+            "Product recommendations.",
+            "Fraud and anomaly detection.",
+            "Price optimisation.",
+            "Text and document classification."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "mlops",
+        "eyebrow": "In production",
+        "title": "Keeping models accurate over time.",
+        "body": [
+          "Data changes, and models drift. We deploy models with monitoring for accuracy and data quality, schedule retraining and keep versions so changes can be rolled back. That turns a one-off model into a dependable part of your operations."
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "cost",
+        "eyebrow": "Cost",
+        "title": "What machine learning costs.",
+        "body": [
+          "Machine learning projects commonly range from $10,000 to $150,000 or more, depending on scope, data condition, timelines and integration needs. A short discovery and proof of concept shows what accuracy is achievable before a larger investment."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "How an AI project runs.",
+      "intro": "Small, measurable steps, so you see value before investing more.",
+      "steps": [
+        [
+          "Discovery",
+          "Use cases, data, success measures and risks agreed."
+        ],
+        [
+          "Proof of concept",
+          "A quick prototype on your real data to test feasibility."
+        ],
+        [
+          "Build",
+          "The production solution, with integrations and an interface."
+        ],
+        [
+          "Evaluate",
+          "Accuracy, safety and cost tested against agreed measures."
+        ],
+        [
+          "Launch",
+          "Deployment with monitoring and human oversight where needed."
+        ],
+        [
+          "Improve",
+          "Ongoing tuning as data and models change."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "How much data do we need?",
+        "It depends on the problem. A discovery stage checks whether your data is enough."
+      ],
+      [
+        "How accurate will the model be?",
+        "We measure it on data the model has not seen and agree target accuracy with you before building further."
+      ],
+      [
+        "Can models run in real time?",
+        "Yes, as APIs that score requests as they happen."
+      ],
+      [
+        "Do you work with our data team?",
+        "Yes, alongside your analysts and engineers."
+      ],
+      [
+        "What happens after launch?",
+        "We monitor, retrain and improve models as data changes."
+      ]
+    ],
+    "faqTitle": "Machine learning development: FAQs.",
+    "related": [
+      [
+        "AI development",
+        "/services/artificial-intelligence-development-company/",
+        "All our AI services."
+      ],
+      [
+        "Generative AI development",
+        "/services/generative-ai-development/",
+        "Language model solutions."
+      ],
+      [
+        "Fintech development",
+        "/services/fintech-app-development-company/",
+        "ML for financial products."
+      ]
+    ],
+    "tech": {
+      "title": "Machine learning technology we use.",
+      "groups": [
+        {
+          "title": "Languages and libraries",
+          "items": [
+            "Python",
+            "scikit-learn",
+            "PyTorch",
+            "TensorFlow",
+            "XGBoost"
+          ]
+        },
+        {
+          "title": "Data",
+          "items": [
+            "Pandas",
+            "SQL",
+            "Spark",
+            "dbt"
+          ]
+        },
+        {
+          "title": "Deployment",
+          "items": [
+            "MLflow",
+            "Docker",
+            "AWS SageMaker",
+            "Azure ML"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/blockchain-development/",
+    "title": "Blockchain Development Services",
+    "breadcrumb": "Blockchain development",
+    "hero": {
+      "eyebrow": "Blockchain",
+      "lead": "Smart contracts, decentralised apps, tokens and blockchain integrations, built with a focus on security, audits and real business value.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Blockchain where it adds value.",
+      "body": [
+        "A blockchain is a shared, tamper-resistant ledger. It is useful when several parties need to trust the same records without a central owner, for example for digital assets, supply chain tracking or verifiable credentials.",
+        "We build smart contracts, decentralised applications and integrations with existing blockchains, and we are candid when a regular database would serve you better."
+      ]
+    },
+    "offer": {
+      "title": "Our blockchain services.",
+      "items": [
+        [
+          "Smart contracts",
+          "Contracts written, tested and prepared for audit.",
+          "code"
+        ],
+        [
+          "Decentralised apps",
+          "Web and mobile front ends for blockchain apps.",
+          "layers"
+        ],
+        [
+          "Tokens and NFTs",
+          "Token standards and minting platforms.",
+          "gem"
+        ],
+        [
+          "Wallet integration",
+          "Connect apps to popular wallets.",
+          "wallet"
+        ],
+        [
+          "Blockchain integration",
+          "Link blockchains to your existing systems.",
+          "workflow"
+        ],
+        [
+          "Consulting",
+          "Feasibility and platform choice.",
+          "spark"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "choosing",
+        "eyebrow": "Choosing a partner",
+        "title": "What to check before you start.",
+        "body": [
+          [
+            "Experience with the chain and standards you need.",
+            "A clear approach to security and independent audits.",
+            "A realistic timeline and budget, including audits.",
+            "Testing on test networks before anything goes live.",
+            "Regulation that applies to your tokens or payments."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "security",
+        "eyebrow": "Security",
+        "title": "Security first.",
+        "body": [
+          "Smart contracts are hard to change once deployed and often hold value, so mistakes are costly. We write contracts with established libraries, test them extensively, recommend independent audits and use upgrade and pause mechanisms where appropriate."
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Typical blockchain projects.",
+        "body": [
+          [
+            "Tokenised loyalty and rewards.",
+            "Supply chain traceability.",
+            "Digital certificates and credentials.",
+            "NFT platforms and marketplaces."
+          ]
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Do we need a blockchain?",
+        "Only if several parties need shared, tamper-resistant records. Otherwise a database is simpler and cheaper; we will tell you."
+      ],
+      [
+        "Which blockchain do you use?",
+        "Mainly Ethereum and compatible networks such as Polygon, plus others depending on your needs."
+      ],
+      [
+        "Are smart contracts audited?",
+        "We recommend independent audits before launch and prepare code for them."
+      ],
+      [
+        "Do you handle crypto regulation?",
+        "We are not legal advisers. Regulation varies by country, so take legal advice for tokens and payments."
+      ]
+    ],
+    "faqTitle": "Blockchain development: FAQs.",
+    "related": [
+      [
+        "Fintech development",
+        "/services/fintech-app-development-company/",
+        "Financial products."
+      ],
+      [
+        "Metaverse development",
+        "/services/metaverse-app-development/",
+        "Virtual experiences."
+      ],
+      [
+        "Full-stack development",
+        "/services/full-stack-development/",
+        "Web front ends."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Chains",
+          "items": [
+            "Ethereum",
+            "Polygon",
+            "BNB Chain",
+            "Solana"
+          ]
+        },
+        {
+          "title": "Development",
+          "items": [
+            "Solidity",
+            "Hardhat",
+            "Foundry",
+            "OpenZeppelin"
+          ]
+        },
+        {
+          "title": "Front end",
+          "items": [
+            "ethers.js",
+            "wagmi",
+            "React",
+            "WalletConnect"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/metaverse-app-development/",
+    "title": "Metaverse App Development Services",
+    "breadcrumb": "Metaverse development",
+    "hero": {
+      "eyebrow": "Virtual and 3D experiences",
+      "lead": "Immersive 3D and virtual experiences for events, showrooms, training and social spaces, on the web, mobile and VR headsets.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Immersive experiences with a purpose.",
+      "body": [
+        "Metaverse experiences are shared 3D spaces people visit through browsers, phones or headsets. The most useful ones solve a concrete need: a virtual showroom customers can explore, a training simulation, or an event that remote attendees can join.",
+        "We design and build these experiences, from 3D environments and avatars to multiplayer features and integrations with payments and your existing systems."
+      ]
+    },
+    "offer": {
+      "title": "Our metaverse services.",
+      "items": [
+        [
+          "Virtual events and conferences",
+          "Spaces for talks, exhibitions and networking.",
+          "users"
+        ],
+        [
+          "Virtual showrooms and commerce",
+          "Explore products in 3D and buy.",
+          "cart"
+        ],
+        [
+          "Training simulations",
+          "Practise tasks safely in realistic scenes.",
+          "graduation"
+        ],
+        [
+          "3D content and design",
+          "Environments, objects and avatars.",
+          "palette"
+        ],
+        [
+          "Digital assets and payments",
+          "Virtual goods and in-world purchases.",
+          "wallet"
+        ],
+        [
+          "Support and moderation",
+          "Community management and updates.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "How businesses use virtual spaces.",
+        "body": [
+          [
+            "<strong>Virtual commerce:</strong> showrooms for cars, property and furniture.",
+            "<strong>Work and productivity:</strong> collaborative 3D workspaces.",
+            "<strong>Social interaction:</strong> community spaces and branded worlds.",
+            "<strong>Navigation:</strong> virtual tours of venues and campuses.",
+            "<strong>Learning:</strong> immersive training and education."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "platforms",
+        "eyebrow": "Platforms",
+        "title": "Reaching people where they are.",
+        "body": [
+          "Not everyone owns a VR headset, so we usually build experiences that work in a web browser and on phones first, with headset support added where it improves the experience. This keeps reach high and costs under control."
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "responsible",
+        "eyebrow": "Responsible design",
+        "title": "Safety and compliance.",
+        "body": [
+          "Shared spaces need moderation, privacy controls and clear rules, and virtual payments may be regulated. We build in reporting and moderation tools and help you plan for the rules that apply in your markets."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Do users need a VR headset?",
+        "No. We usually build for browsers and phones, with headset support as an option."
+      ],
+      [
+        "Which tools do you use?",
+        "Unity, Unreal Engine and web 3D tools such as Three.js, depending on the project."
+      ],
+      [
+        "Can we sell products in the experience?",
+        "Yes, with payments integrated into your existing commerce systems."
+      ],
+      [
+        "How long does it take?",
+        "A focused experience can take a few months; large worlds take longer."
+      ]
+    ],
+    "faqTitle": "Metaverse development: FAQs.",
+    "related": [
+      [
+        "Blockchain development",
+        "/services/blockchain-development/",
+        "Digital assets."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Apps for phones."
+      ],
+      [
+        "UI/UX design",
+        "/services/ui-ux-development/",
+        "Experience design."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Engines",
+          "items": [
+            "Unity",
+            "Unreal Engine",
+            "Three.js",
+            "Babylon.js"
+          ]
+        },
+        {
+          "title": "Platforms",
+          "items": [
+            "WebXR",
+            "Meta Quest",
+            "Apple Vision Pro",
+            "Mobile AR"
+          ]
+        },
+        {
+          "title": "Back end",
+          "items": [
+            "Node.js",
+            "WebSockets",
+            "Photon"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/fintech-app-development-company/",
+    "title": "FinTech App Development Company",
+    "breadcrumb": "Fintech app development",
+    "hero": {
+      "eyebrow": "Financial technology",
+      "lead": "Secure banking, payments, investment, insurance and personal finance apps, built with strong security, compliance-ready architecture and AI where it helps.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Financial software people can trust.",
+      "body": [
+        "Financial apps must be secure, accurate and easy to use, and they operate under regulation. Getting that balance right takes careful architecture, strong security practice and close work with your compliance team.",
+        "We build mobile and web apps for banks, lenders, insurers, investment platforms and fintech start-ups, and integrate them with payment providers, core systems and data services."
+      ]
+    },
+    "offer": {
+      "title": "Our fintech services.",
+      "items": [
+        [
+          "Banking apps",
+          "Accounts, transfers, cards and statements.",
+          "bank"
+        ],
+        [
+          "Payments and wallets",
+          "Payment flows, wallets and payouts.",
+          "wallet"
+        ],
+        [
+          "Investment apps",
+          "Portfolios, trading and market data.",
+          "chart"
+        ],
+        [
+          "Insurance apps",
+          "Quotes, policies and claims.",
+          "shield"
+        ],
+        [
+          "Personal finance",
+          "Budgeting, goals and spending insights.",
+          "calculator"
+        ],
+        [
+          "AI-enabled finance",
+          "Fraud detection, scoring and assistants.",
+          "spark"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "security",
+        "eyebrow": "Security",
+        "title": "Security and compliance from the start.",
+        "body": [
+          [
+            "Encryption of data in transit and at rest.",
+            "Strong authentication, including biometrics and two-factor sign-in.",
+            "Role-based access and full audit trails.",
+            "Secure coding, penetration testing and dependency checks.",
+            "Architecture that supports KYC, AML and data protection requirements."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "integrations",
+        "eyebrow": "Integrations",
+        "title": "Systems we connect.",
+        "body": [
+          [
+            "Payment gateways and processors.",
+            "Open banking and account aggregation APIs.",
+            "KYC and identity verification providers.",
+            "Core banking and accounting systems.",
+            "Market data and credit bureaus."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "regulation",
+        "eyebrow": "Regulation",
+        "title": "Working with your compliance team.",
+        "body": [
+          "Financial services are regulated differently in each country. We build the technical controls your regulator expects and document them, while licensing and legal decisions stay with you and your advisers."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "app",
+    "faq": [
+      [
+        "Do you build apps for regulated businesses?",
+        "Yes. We build the technical controls; licensing and legal compliance remain your responsibility, with your advisers."
+      ],
+      [
+        "Can you integrate KYC and identity checks?",
+        "Yes, with established verification providers."
+      ],
+      [
+        "How do you protect financial data?",
+        "Encryption, strict access control, audit logs, secure coding and regular testing."
+      ],
+      [
+        "Can you add AI features?",
+        "Yes, such as fraud detection, spending insights and support assistants."
+      ],
+      [
+        "How long does a fintech app take?",
+        "Usually several months, depending on features and integrations."
+      ]
+    ],
+    "faqTitle": "Fintech app development: FAQs.",
+    "related": [
+      [
+        "Machine learning",
+        "/services/machine-learning-development/",
+        "Fraud detection and scoring."
+      ],
+      [
+        "Blockchain development",
+        "/services/blockchain-development/",
+        "Digital assets."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Complete app projects."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Apps",
+          "items": [
+            "Flutter",
+            "React Native",
+            "Swift",
+            "Kotlin",
+            "React"
+          ]
+        },
+        {
+          "title": "Back end",
+          "items": [
+            "Laravel",
+            "Node.js",
+            "Python",
+            "PostgreSQL"
+          ]
+        },
+        {
+          "title": "Security",
+          "items": [
+            "OAuth 2.0",
+            "Biometric login",
+            "Encryption",
+            "Audit logging"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/sports-app-development-company/",
+    "title": "Sports App Development Company",
+    "breadcrumb": "Sports app development",
+    "hero": {
+      "eyebrow": "Sports technology",
+      "lead": "Sports apps for clubs, venues, leagues and fans: club management, facility booking, live streaming, fantasy sports, fixtures, scores and ticketing.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Apps for clubs, venues and fans.",
+      "body": [
+        "Sports organisations juggle members, teams, fixtures, bookings and fans. A good app brings it together: members book courts, coaches manage squads, fans follow live scores and buy tickets.",
+        "We build sports apps for clubs, academies, facilities, leagues and media companies, with admin panels to run everything behind the scenes."
+      ]
+    },
+    "offer": {
+      "title": "Our sports app solutions.",
+      "items": [
+        [
+          "Club management apps",
+          "Members, teams, training and payments.",
+          "users"
+        ],
+        [
+          "Facility management",
+          "Court, pitch and lane booking.",
+          "id-card"
+        ],
+        [
+          "Live streaming",
+          "Matches and events streamed to fans.",
+          "megaphone"
+        ],
+        [
+          "Fantasy sports",
+          "Leagues, teams, scoring and leaderboards.",
+          "star"
+        ],
+        [
+          "Sports gaming",
+          "Games and challenges for fans.",
+          "spark"
+        ],
+        [
+          "Events and ticketing",
+          "Tickets, seating and entry.",
+          "cart"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "panels",
+        "eyebrow": "What is included",
+        "title": "Typical panels in a sports app.",
+        "body": [
+          [
+            "<strong>User panel:</strong> profiles, bookings, payments and notifications.",
+            "<strong>Schedules and fixtures:</strong> calendars, results and live scores.",
+            "<strong>Teams and players:</strong> squads, statistics and profiles.",
+            "<strong>Booking panel:</strong> facilities, coaches and classes.",
+            "<strong>Admin panel:</strong> content, users, payments and reports."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "features",
+        "eyebrow": "Features",
+        "title": "Features fans and members love.",
+        "body": [
+          [
+            "Live scores and push alerts.",
+            "Video highlights and streaming.",
+            "Online membership and payments.",
+            "Leaderboards and challenges.",
+            "Merchandise and ticket sales."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "data",
+        "eyebrow": "Data",
+        "title": "Live data and integrations.",
+        "body": [
+          "We integrate sports data feeds for scores and statistics, streaming providers for video and payment gateways for memberships and tickets, so the app stays current without manual updates."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "app",
+    "faq": [
+      [
+        "Can you build a fantasy sports app?",
+        "Yes, including leagues, scoring and leaderboards. Rules on prizes and paid entry vary by country, so take legal advice."
+      ],
+      [
+        "Can members book and pay in the app?",
+        "Yes, with real-time availability and online payment."
+      ],
+      [
+        "Can you stream matches?",
+        "Yes, through streaming providers integrated into the app."
+      ],
+      [
+        "Do you build admin panels?",
+        "Yes, for content, members, bookings and reports."
+      ],
+      [
+        "How long does a sports app take?",
+        "Usually three to six months, depending on features."
+      ]
+    ],
+    "faqTitle": "Sports app development: FAQs.",
+    "related": [
+      [
+        "Event booking apps",
+        "/event-booking-applications/",
+        "Ticketing and events."
+      ],
+      [
+        "Health and fitness apps",
+        "/health-fitness-applications/",
+        "Training and wellness."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Complete app projects."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Apps",
+          "items": [
+            "Flutter",
+            "React Native",
+            "Swift",
+            "Kotlin"
+          ]
+        },
+        {
+          "title": "Back end",
+          "items": [
+            "Node.js",
+            "Laravel",
+            "Firebase",
+            "WebSockets"
+          ]
+        },
+        {
+          "title": "Integrations",
+          "items": [
+            "Sports data APIs",
+            "Video streaming",
+            "Stripe",
+            "Push notifications"
+          ]
+        }
+      ]
+    }
+  }
+]
