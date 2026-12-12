@@ -93,6 +93,12 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - SEO, digital marketing, PPC, social media, app store optimisation and answer engine optimisation.
   - The /services/ hub now has category cards, a full list of every service, hire and package page, the three ways to work with us, and FAQs.
 - All 70 imported IT pages are now rebuilt in the structured layout. 61 tests pass.
+- Owner confirmed (12 December 2026):
+  - a 7-day trial on every hire page;
+  - Website Startup $449;
+  - Mobile mid-size $6,000;
+  - custom development uses the 40, 80 and 160-hour table;
+  - SEO packages are monthly. The SEO page now shows "/ month" and a billing FAQ.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
