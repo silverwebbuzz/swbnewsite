@@ -67,6 +67,12 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - a daily `activitylog:clean` removes activity log entries older than 365 days.
   - Tested.
 
+## 2026-12-12: Portfolio PDF
+
+- `frontend/public/portfolio/Silver-Webbuzz-Portfolio.pdf` added: the owner's 12-page company portfolio from the old site. It was read before adding and has no scripts. The /portfolio/ page link now works.
+- The PDF confirms platforms, so the portfolio labels are corrected: Leel, Zest & Bark, Monarch Studios and Ventive Hospitality are WordPress, and Peteora is Shopify. The nine IT pages showing them were rebuilt.
+- For the owner: the PDF still lists fake-id.de ("Novelty ID cards"), which was dropped from the case studies.
+
 ## 2026-12-12: Duplicate Q&A removed
 
 - Two "-2" Q&A pages are archived and answer 410:
