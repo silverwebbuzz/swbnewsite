@@ -81,6 +81,9 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - Each page now covers services, use cases, platform and technology choices, cost or timeline factors, process, guarantees and FAQs.
   - Cost ranges are only those the old pages stated, for example WordPress $500 to $5,000 basic and Magento freelancers $20 to $150 an hour.
   - Strong existing SEO titles and descriptions are kept, for example BigCommerce with 5,118 impressions in three months.
+- Batch 5, JavaScript and mobile services (12):
+  - React, Angular, JavaScript, Node.js, Express.js, full stack, mobile apps, Android, iOS, Flutter, React Native and Ionic.
+  - New sections include native versus cross-platform, framework and stack tables, AngularJS end-of-support migration, App Store and Google Play release, and honest "when this is not the best fit" advice.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
