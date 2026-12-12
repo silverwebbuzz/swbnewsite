@@ -1,0 +1,2864 @@
+[
+  {
+    "path": "/cab-booking-applications/",
+    "title": "Cab Booking App Development",
+    "breadcrumb": "Cab booking app",
+    "seo": {
+      "title": "Cab Booking App Development | Taxi App with Driver and Admin Apps",
+      "description": "Cab and taxi booking app development: rider app, driver app and admin panel with live GPS tracking, fare estimates and payments. Starting price, timeline and features."
+    },
+    "hero": {
+      "eyebrow": "Taxi and ride-hailing",
+      "lead": "Launch your own taxi or ride-hailing service with a rider app, a driver app and an admin panel: live tracking, fare estimates, payments and driver management.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "A complete ride-hailing platform.",
+      "body": [
+        "Ride-hailing apps connect three groups: riders who need a trip, drivers who provide it and the operator who runs the service. A working product needs all three to work together in real time, from the moment a rider requests a car to the payment and rating at the end.",
+        "We build the full set: a rider app, a driver app and a web admin panel, with the back end that matches riders to nearby drivers, calculates fares and handles payments. It suits taxi companies going digital, new ride-hailing start-ups and businesses running staff or airport transport."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Ride booking",
+          "Book now or schedule, with pickup and drop-off on the map.",
+          "map-pin"
+        ],
+        [
+          "Live GPS tracking",
+          "Riders follow their driver; operators see the whole fleet.",
+          "truck"
+        ],
+        [
+          "Fare estimates",
+          "Upfront fares by distance, time, vehicle type and surge rules.",
+          "calculator"
+        ],
+        [
+          "Payments",
+          "Cards, wallets and cash, with automatic receipts.",
+          "wallet"
+        ],
+        [
+          "Vehicle choice",
+          "Economy, premium, XL or any categories you define.",
+          "layers"
+        ],
+        [
+          "Driver verification",
+          "Document upload and approval before drivers go live.",
+          "shield"
+        ],
+        [
+          "Ratings and reviews",
+          "Riders and drivers rate each other after every trip.",
+          "star"
+        ],
+        [
+          "Promo codes",
+          "Discounts and referral rewards to grow your rider base.",
+          "spark"
+        ],
+        [
+          "Safety features",
+          "SOS button, trip sharing and support from the app.",
+          "phone"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Rider app:</strong> booking, tracking, payments, trip history and ratings.",
+            "<strong>Driver app:</strong> trip requests, navigation, earnings reports and availability.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 20 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 13 weeks",
+          "The cab booking app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "8,000",
+          "description": "Cab booking app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can drivers see their earnings?",
+        "Yes. The driver app shows trips, earnings and payout history, with reports for the operator."
+      ],
+      [
+        "How much does a cab booking app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a cab booking app?",
+        "About 20 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Cab booking app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Booking apps",
+        "/booking-applications/",
+        "Travel and reservation apps."
+      ],
+      [
+        "Flutter development",
+        "/services/flutter-development/",
+        "One codebase for Android and iOS."
+      ]
+    ]
+  },
+  {
+    "path": "/booking-applications/",
+    "title": "Booking App Development",
+    "breadcrumb": "Booking app",
+    "seo": {
+      "title": "Travel Booking App Development | Hotel, Flight and Ticket Booking Apps",
+      "description": "Booking app development for travel, hotels, transport and tickets: search, real-time availability, seat selection, payments and booking management. Starting price and timeline."
+    },
+    "hero": {
+      "eyebrow": "Travel and reservations",
+      "lead": "Let customers search, compare and book trips, rooms or seats from their phone, with real-time availability, secure payments and easy booking management.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Bookings in a few taps.",
+      "body": [
+        "Travellers expect to search, compare and book in a few taps, and to manage their booking from the same app. A good booking app shows real-time availability, keeps prices clear and makes changes easy.",
+        "We build booking apps for travel agencies, hotels, bus and transport operators and tour companies, connected to your inventory or to third-party supplier systems."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Search and filters",
+          "Search by date, place, price and other filters.",
+          "search"
+        ],
+        [
+          "Real-time availability",
+          "Live inventory so customers never book what is gone.",
+          "refresh"
+        ],
+        [
+          "Detailed listings",
+          "Photos, descriptions, amenities and policies.",
+          "document"
+        ],
+        [
+          "Seat and room selection",
+          "Interactive seat maps and room choices.",
+          "layers"
+        ],
+        [
+          "Payments",
+          "Cards, wallets and local methods, with instant confirmation.",
+          "wallet"
+        ],
+        [
+          "Booking management",
+          "Change, cancel and download tickets from the app.",
+          "id-card"
+        ],
+        [
+          "Maps and directions",
+          "Locations, nearby places and directions.",
+          "map-pin"
+        ],
+        [
+          "Deals and loyalty",
+          "Promotions, coupons and reward points.",
+          "spark"
+        ],
+        [
+          "Alerts",
+          "Booking reminders, schedule changes and offers.",
+          "megaphone"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Customer app:</strong> search, booking, payments, tickets and reviews.",
+            "<strong>Partner panel:</strong> for hotels or operators to manage inventory and prices, where needed.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 11 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 4 weeks",
+          "The booking app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "6,500",
+          "description": "Booking app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can the app connect to our existing booking system?",
+        "Yes. We integrate with your system or supplier APIs, so availability and prices stay in sync."
+      ],
+      [
+        "How much does a booking app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a booking app?",
+        "About 11 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Booking app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Event booking apps",
+        "/event-booking-applications/",
+        "Tickets for events and venues."
+      ],
+      [
+        "Cab booking apps",
+        "/cab-booking-applications/",
+        "Ride-hailing platforms."
+      ]
+    ]
+  },
+  {
+    "path": "/car-store-applications/",
+    "title": "Car Marketplace App Development",
+    "breadcrumb": "Car marketplace app",
+    "seo": {
+      "title": "Car Marketplace App Development | Buy and Sell Car App",
+      "description": "Car marketplace app development for dealers and platforms: listings, search filters, price estimates, test drive booking, financing and buyer-seller chat. Starting price and timeline."
+    },
+    "hero": {
+      "eyebrow": "Automotive",
+      "lead": "Build a car marketplace where buyers search, compare and book test drives, and sellers list vehicles in minutes, with verification, chat and financing options.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "A trusted place to buy and sell cars.",
+      "body": [
+        "Buying a car is a big decision, so trust and good information matter. A car marketplace app helps buyers search and compare, see a vehicle's history and condition, and contact the seller with confidence.",
+        "We build apps for dealerships, used-car platforms and classified marketplaces, with listing tools for sellers and verification features that keep the marketplace honest."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Search and filters",
+          "Make, model, year, price, mileage and location.",
+          "search"
+        ],
+        [
+          "Vehicle listings",
+          "Photos, specifications and seller details.",
+          "document"
+        ],
+        [
+          "Vehicle history",
+          "History and inspection reports where available.",
+          "shield"
+        ],
+        [
+          "Price estimates",
+          "Valuation tools to help buyers and sellers price fairly.",
+          "calculator"
+        ],
+        [
+          "Test drive booking",
+          "Schedule visits and test drives from the app.",
+          "id-card"
+        ],
+        [
+          "Buyer-seller chat",
+          "Messaging without sharing phone numbers.",
+          "phone"
+        ],
+        [
+          "Saved searches",
+          "Alerts when matching cars are listed.",
+          "megaphone"
+        ],
+        [
+          "Financing and insurance",
+          "Loan and insurance options from partners.",
+          "bank"
+        ],
+        [
+          "Payments",
+          "Deposits and booking fees paid securely.",
+          "wallet"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Buyer app:</strong> search, compare, chat, book test drives and pay deposits.",
+            "<strong>Seller and dealer tools:</strong> list vehicles, manage enquiries and track performance.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 11 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 4 weeks",
+          "The car marketplace app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "6,000",
+          "description": "Car marketplace app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can dealers upload their stock in bulk?",
+        "Yes. We can add bulk upload or connect to the dealer's inventory system."
+      ],
+      [
+        "How much does a car marketplace app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a car marketplace app?",
+        "About 11 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Car marketplace app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Ecommerce apps",
+        "/ecommerce-applications/",
+        "Shopping apps for any product."
+      ],
+      [
+        "Property apps",
+        "/property-applications/",
+        "Marketplaces for real estate."
+      ]
+    ]
+  },
+  {
+    "path": "/dating-applications/",
+    "title": "Dating App Development",
+    "breadcrumb": "Dating app",
+    "seo": {
+      "title": "Dating App Development | Matching, Chat and Video Calling",
+      "description": "Dating app development with profiles, location-based matching, swiping, chat, video calls, verification and subscriptions. Starting price, timeline and features."
+    },
+    "hero": {
+      "eyebrow": "Social and dating",
+      "lead": "Build a dating app people trust: rich profiles, smart matching, chat and video calls, with verification, reporting and privacy controls built in.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Matching, conversation and safety.",
+      "body": [
+        "A successful dating app does three things well: it helps people find good matches, makes starting a conversation easy and keeps users safe. Getting the matching and safety features right matters as much as the design.",
+        "We build dating apps for niche communities and broader audiences, with monetisation through subscriptions, boosts and in-app purchases."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Profiles",
+          "Photos, prompts, interests and preferences.",
+          "users"
+        ],
+        [
+          "Location-based matching",
+          "Matches nearby, with adjustable distance.",
+          "map-pin"
+        ],
+        [
+          "Swipe and match",
+          "Simple swiping, mutual matches and filters.",
+          "heart"
+        ],
+        [
+          "Chat and video calls",
+          "Messaging and in-app video calls.",
+          "phone"
+        ],
+        [
+          "Verification",
+          "Photo verification to reduce fake profiles.",
+          "shield"
+        ],
+        [
+          "Blocking and reporting",
+          "Tools that keep the community safe.",
+          "close"
+        ],
+        [
+          "Icebreakers",
+          "Prompts that make the first message easy.",
+          "spark"
+        ],
+        [
+          "Subscriptions and boosts",
+          "Premium plans and in-app purchases.",
+          "wallet"
+        ],
+        [
+          "Notifications",
+          "New matches and messages, instantly.",
+          "megaphone"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>User app:</strong> profiles, matching, chat, video calls and subscriptions.",
+            "<strong>Moderation tools:</strong> review reports, verify profiles and manage bans.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 11 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 4 weeks",
+          "The dating app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "5,500",
+          "description": "Dating app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "How do you keep users safe?",
+        "With photo verification, blocking and reporting, moderation tools and privacy controls. We also follow app store rules for dating apps."
+      ],
+      [
+        "How much does a dating app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a dating app?",
+        "About 11 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Dating app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "UI/UX design",
+        "/services/ui-ux-development/",
+        "Designs that feel right."
+      ],
+      [
+        "AI chatbot development",
+        "/services/ai-chatbot-development-services/",
+        "AI features for your app."
+      ]
+    ]
+  },
+  {
+    "path": "/ecommerce-applications/",
+    "title": "Ecommerce App Development",
+    "breadcrumb": "Ecommerce app",
+    "seo": {
+      "title": "Ecommerce App Development | Shopping Apps for Android and iOS",
+      "description": "Ecommerce app development: product catalogue, cart, secure checkout, payments, order tracking, wishlists and loyalty, connected to your store. Starting price and timeline."
+    },
+    "hero": {
+      "eyebrow": "Mobile commerce",
+      "lead": "Give your customers a fast shopping app with search, wishlists, secure checkout, order tracking and push notifications, connected to your online store.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "A shopping app your customers come back to.",
+      "body": [
+        "Mobile apps turn occasional shoppers into regular customers: saved details make checkout quicker, push notifications bring people back and loyalty features reward repeat orders.",
+        "We build shopping apps on their own or connected to your existing store on Shopify, WooCommerce, Magento or a custom platform, so products, stock and orders stay in sync."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Product catalogue",
+          "Categories, search, filters and rich product pages.",
+          "search"
+        ],
+        [
+          "Cart and checkout",
+          "Quick, secure checkout with saved details.",
+          "cart"
+        ],
+        [
+          "Payments",
+          "Cards, wallets, cash on delivery and local methods.",
+          "wallet"
+        ],
+        [
+          "Order tracking",
+          "Live order status and delivery updates.",
+          "truck"
+        ],
+        [
+          "Wishlists",
+          "Favourites and back-in-stock alerts.",
+          "heart"
+        ],
+        [
+          "Reviews and ratings",
+          "Customer reviews on products.",
+          "star"
+        ],
+        [
+          "Offers and loyalty",
+          "Coupons, points and member pricing.",
+          "spark"
+        ],
+        [
+          "Returns",
+          "Return and refund requests in the app.",
+          "refresh"
+        ],
+        [
+          "Support chat",
+          "Help from your team without leaving the app.",
+          "headset"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Shopping app:</strong> browse, buy, pay, track and review.",
+            "<strong>Store connection:</strong> products, stock and orders synced with your online store.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 11 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 4 weeks",
+          "The ecommerce app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "5,500",
+          "description": "Ecommerce app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can the app use our existing online store?",
+        "Yes. We connect to Shopify, WooCommerce, Magento or your own platform, so you manage products in one place."
+      ],
+      [
+        "How much does a ecommerce app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a ecommerce app?",
+        "About 11 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Ecommerce app: FAQs.",
+    "related": [
+      [
+        "Ecommerce development",
+        "/services/ecommerce-development-services/",
+        "Online stores on every platform."
+      ],
+      [
+        "Shopify development",
+        "/services/shopify-development-company/",
+        "Shopify stores and apps."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ]
+    ]
+  },
+  {
+    "path": "/education-applications/",
+    "title": "Education App Development",
+    "breadcrumb": "Education app",
+    "seo": {
+      "title": "Education App Development | eLearning Apps with Courses and Quizzes",
+      "description": "Education and eLearning app development: course catalogue, video lessons, quizzes, progress tracking, certificates and payments. Starting price, timeline and features."
+    },
+    "hero": {
+      "eyebrow": "eLearning",
+      "lead": "Build an eLearning app with courses, video lessons, quizzes, progress tracking and certificates, for schools, tutors, training companies and course creators.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Learning that fits in a pocket.",
+      "body": [
+        "Learners want to study when it suits them, on the device they have with them. A good education app makes lessons easy to follow, shows progress and keeps learners motivated.",
+        "We build apps for schools, coaching institutes, corporate training and online course businesses, with tools for instructors to publish content and see how learners are doing."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Course catalogue",
+          "Courses by subject, level and instructor.",
+          "document"
+        ],
+        [
+          "Video lessons",
+          "Streaming lessons with notes and downloads.",
+          "spark"
+        ],
+        [
+          "Quizzes and tests",
+          "Interactive quizzes with instant feedback.",
+          "check"
+        ],
+        [
+          "Progress tracking",
+          "Learners and teachers see progress at a glance.",
+          "chart"
+        ],
+        [
+          "Certificates",
+          "Certificates issued on completion.",
+          "graduation"
+        ],
+        [
+          "Discussion forums",
+          "Questions and answers between learners and instructors.",
+          "users"
+        ],
+        [
+          "Payments and trials",
+          "Paid courses, subscriptions and free trials.",
+          "wallet"
+        ],
+        [
+          "Reminders",
+          "Study reminders and new-course alerts.",
+          "megaphone"
+        ],
+        [
+          "Accessibility",
+          "Captions, adjustable text and offline access.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Learner app:</strong> courses, lessons, quizzes, progress and certificates.",
+            "<strong>Instructor tools:</strong> publish courses, set quizzes and track learners.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 11 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 4 weeks",
+          "The education app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "5,500",
+          "description": "Education app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can we sell courses in the app?",
+        "Yes, as one-off purchases or subscriptions, following each app store's payment rules."
+      ],
+      [
+        "How much does a education app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a education app?",
+        "About 11 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Education app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Generative AI development",
+        "/services/generative-ai-development/",
+        "AI tutors and content tools."
+      ],
+      [
+        "UI/UX design",
+        "/services/ui-ux-development/",
+        "Research and design for better apps."
+      ]
+    ]
+  },
+  {
+    "path": "/event-booking-applications/",
+    "title": "Event Booking App Development",
+    "breadcrumb": "Event booking app",
+    "seo": {
+      "title": "Event Booking App Development | Ticketing, Seat Maps and Check-In",
+      "description": "Event booking and ticketing app development: event discovery, seat maps, e-tickets, payments, QR check-in and organiser tools. Starting price, timeline and features."
+    },
+    "hero": {
+      "eyebrow": "Events and ticketing",
+      "lead": "Sell tickets and fill venues with an event app: discovery, seat maps, secure payments, e-tickets and fast QR check-in at the door.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "From discovery to the door.",
+      "body": [
+        "Event-goers want to find something to do, choose their seats and have tickets on their phone. Organisers want sales, attendee data and smooth entry on the day.",
+        "We build ticketing apps for venues, promoters, conferences and event marketplaces, with tools for organisers to create events and track sales."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Event discovery",
+          "Browse by date, place and category, with recommendations.",
+          "search"
+        ],
+        [
+          "Event pages",
+          "Line-ups, schedules, venue details and maps.",
+          "document"
+        ],
+        [
+          "Seat maps",
+          "Choose seats on an interactive venue map.",
+          "layers"
+        ],
+        [
+          "Payments",
+          "Secure checkout with cards and wallets.",
+          "wallet"
+        ],
+        [
+          "E-tickets",
+          "Tickets in the app, with QR codes.",
+          "id-card"
+        ],
+        [
+          "Check-in",
+          "Fast QR scanning at the entrance.",
+          "check"
+        ],
+        [
+          "Reminders",
+          "Alerts before the event and for changes.",
+          "megaphone"
+        ],
+        [
+          "Social sharing",
+          "Share events and plan with friends.",
+          "users"
+        ],
+        [
+          "Event marketing",
+          "Promotions, early-bird pricing and codes.",
+          "spark"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Attendee app:</strong> discover, book, pay and keep tickets.",
+            "<strong>Organiser tools:</strong> create events, set prices and track sales.",
+            "<strong>Check-in app:</strong> scan tickets at the door, even with weak signal.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 12 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 5 weeks",
+          "The event booking app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "5,500",
+          "description": "Event booking app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can organisers create their own events?",
+        "Yes. Organiser tools let them create events, set ticket types and see sales in real time."
+      ],
+      [
+        "How much does a event booking app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a event booking app?",
+        "About 12 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Event booking app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Booking apps",
+        "/booking-applications/",
+        "Travel and reservation apps."
+      ],
+      [
+        "Restaurant apps",
+        "/restaurant-management-applications/",
+        "Reservations and ordering."
+      ]
+    ]
+  },
+  {
+    "path": "/health-fitness-applications/",
+    "title": "Health and Fitness App Development",
+    "breadcrumb": "Health and fitness app",
+    "seo": {
+      "title": "Fitness App Development | Workout, Nutrition and Coaching Apps",
+      "description": "Health and fitness app development: workout plans, exercise library, tracking, nutrition, challenges, coaching and subscriptions. Starting price, timeline and features."
+    },
+    "hero": {
+      "eyebrow": "Health and fitness",
+      "lead": "Build a fitness app that keeps people moving: workout plans, an exercise library, progress tracking, nutrition, challenges and coaching.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Help people reach their goals.",
+      "body": [
+        "People stick with fitness when they can see progress and feel supported. A good fitness app plans workouts, tracks results and adds a little friendly competition.",
+        "We build apps for gyms, personal trainers, studios and fitness brands, with subscriptions and coaching features that create recurring revenue."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Workout plans",
+          "Personalised plans for goals and levels.",
+          "document"
+        ],
+        [
+          "Exercise library",
+          "Video demonstrations for every exercise.",
+          "spark"
+        ],
+        [
+          "Workout tracking",
+          "Sets, reps, weights and history.",
+          "chart"
+        ],
+        [
+          "Nutrition tracking",
+          "Meals, calories and macros.",
+          "utensils"
+        ],
+        [
+          "Challenges and leaderboards",
+          "Community challenges that motivate.",
+          "star"
+        ],
+        [
+          "Coaching",
+          "Virtual coaching and chat with trainers.",
+          "users"
+        ],
+        [
+          "Classes and videos",
+          "Live or on-demand classes.",
+          "megaphone"
+        ],
+        [
+          "Goals and progress",
+          "Goal setting, progress photos and milestones.",
+          "check"
+        ],
+        [
+          "Subscriptions",
+          "Memberships and premium programmes.",
+          "wallet"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Member app:</strong> workouts, tracking, nutrition, classes and challenges.",
+            "<strong>Trainer tools:</strong> build programmes, message clients and track progress.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 12 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 5 weeks",
+          "The fitness app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "5,500",
+          "description": "Fitness app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can the app connect to wearables?",
+        "Yes. We can integrate Apple Health, Google Health Connect and popular wearables."
+      ],
+      [
+        "How much does a fitness app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a fitness app?",
+        "About 12 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Health and fitness app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Health and doctor apps",
+        "/pharma-doctor-applications/",
+        "Telemedicine and pharmacy apps."
+      ],
+      [
+        "Flutter development",
+        "/services/flutter-development/",
+        "One codebase for Android and iOS."
+      ]
+    ]
+  },
+  {
+    "path": "/home-services-applications/",
+    "title": "Home Services App Development",
+    "breadcrumb": "Home services app",
+    "seo": {
+      "title": "Home Services App Development | On-Demand Service Booking App",
+      "description": "On-demand home services app development: service categories, provider listings, booking, live tracking, payments and admin dashboard. Starting price, timeline and features."
+    },
+    "hero": {
+      "eyebrow": "On-demand services",
+      "lead": "Launch an on-demand home services platform: customers book cleaners, plumbers or electricians, providers manage jobs, and you run everything from one dashboard.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "On-demand services, well organised.",
+      "body": [
+        "Customers want to book a trusted professional quickly, know when they will arrive and pay easily. Providers want a steady flow of jobs and fast payment. The platform sits in the middle.",
+        "We build apps for cleaning, repair, beauty, maintenance and multi-service companies, as well as marketplaces that onboard independent providers."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Service categories",
+          "Browse services with clear prices and options.",
+          "layers"
+        ],
+        [
+          "Provider profiles",
+          "Ratings, reviews, skills and availability.",
+          "users"
+        ],
+        [
+          "Booking and scheduling",
+          "Book now or choose a time slot.",
+          "id-card"
+        ],
+        [
+          "Live tracking",
+          "Follow the provider on the way.",
+          "map-pin"
+        ],
+        [
+          "Payments",
+          "Pay in the app, with automatic invoices.",
+          "wallet"
+        ],
+        [
+          "Identity checks",
+          "Verified providers for customer trust.",
+          "shield"
+        ],
+        [
+          "Messaging",
+          "Chat between customer and provider.",
+          "phone"
+        ],
+        [
+          "Loyalty and promotions",
+          "Rewards and offers for repeat customers.",
+          "spark"
+        ],
+        [
+          "Booking history",
+          "Past jobs, receipts and rebooking.",
+          "refresh"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Customer app:</strong> book, track, pay and review.",
+            "<strong>Provider app:</strong> accept jobs, navigate, update status and see earnings.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 14 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 7 weeks",
+          "The home services app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "6,500",
+          "description": "Home services app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can we take a commission from providers?",
+        "Yes. The platform can calculate commissions and provider payouts automatically."
+      ],
+      [
+        "How much does a home services app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a home services app?",
+        "About 14 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Home services app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Cab booking apps",
+        "/cab-booking-applications/",
+        "Ride-hailing platforms."
+      ],
+      [
+        "Booking apps",
+        "/booking-applications/",
+        "Reservation apps."
+      ]
+    ]
+  },
+  {
+    "path": "/job-portal-applications/",
+    "title": "Job Portal App Development",
+    "breadcrumb": "Job portal app",
+    "seo": {
+      "title": "Job Portal App Development | Job Seeker and Employer Apps with ATS",
+      "description": "Job portal app development with job seeker and employer apps: job search, CV builder, applications, applicant tracking, alerts and messaging. Starting price and timeline."
+    },
+    "hero": {
+      "eyebrow": "Recruitment",
+      "lead": "Connect job seekers and employers with a job portal app: search and alerts for candidates, job posting and applicant tracking for employers.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Where candidates and employers meet.",
+      "body": [
+        "A job portal serves two audiences with different needs. Job seekers want relevant openings, a simple way to apply and updates on their applications. Employers want to post jobs quickly and manage applicants without spreadsheets.",
+        "We build job boards for niches, regions and recruitment agencies, with matching, alerts and an applicant tracking system for employers."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Job search",
+          "Search by role, location, salary and more.",
+          "search"
+        ],
+        [
+          "CV builder and upload",
+          "Create or upload CVs and apply in a tap.",
+          "document"
+        ],
+        [
+          "Job alerts",
+          "Notifications for new matching jobs.",
+          "megaphone"
+        ],
+        [
+          "Matching",
+          "Recommendations based on skills and preferences.",
+          "spark"
+        ],
+        [
+          "Company profiles",
+          "Employer pages with jobs, culture and reviews.",
+          "building"
+        ],
+        [
+          "Job posting",
+          "Employers post and manage openings.",
+          "briefcase"
+        ],
+        [
+          "Applicant tracking",
+          "Screen, shortlist and schedule interviews.",
+          "workflow"
+        ],
+        [
+          "Messaging",
+          "Chat between candidates and employers.",
+          "phone"
+        ],
+        [
+          "Salary insights",
+          "Salary ranges to help both sides.",
+          "chart"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Job seeker app:</strong> profile, CV, search, applications and alerts.",
+            "<strong>Employer app:</strong> post jobs, manage applicants and schedule interviews.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 18 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 11 weeks",
+          "The job portal app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "8,000",
+          "description": "Job portal app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can employers pay to post jobs?",
+        "Yes. Paid listings, featured jobs and subscriptions can all be built in."
+      ],
+      [
+        "How much does a job portal app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a job portal app?",
+        "About 18 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Job portal app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Machine learning development",
+        "/services/machine-learning-development/",
+        "Smarter matching with AI."
+      ],
+      [
+        "Education apps",
+        "/education-applications/",
+        "Learning and training apps."
+      ]
+    ]
+  },
+  {
+    "path": "/news-applications/",
+    "title": "News App Development",
+    "breadcrumb": "News app",
+    "seo": {
+      "title": "News App Development | Personalised News Apps with Push Alerts",
+      "description": "News app development for publishers: categories, real-time updates, personalised feed, video, offline reading, push notifications and subscriptions. Starting price and timeline."
+    },
+    "hero": {
+      "eyebrow": "Media and publishing",
+      "lead": "Bring your readers back every day with a news app: personalised feeds, breaking-news alerts, video, offline reading and subscriptions.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Your newsroom, in every pocket.",
+      "body": [
+        "Readers increasingly get their news on their phones. An app gives publishers a direct relationship with readers, with push alerts for breaking news and features that build daily habits.",
+        "We build apps for news publishers, regional media, magazines and niche content platforms, connected to your existing CMS."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Categories",
+          "Sections for every beat and region.",
+          "layers"
+        ],
+        [
+          "Real-time updates",
+          "Breaking news as it happens.",
+          "refresh"
+        ],
+        [
+          "Personalised feed",
+          "Stories ranked by each reader's interests.",
+          "spark"
+        ],
+        [
+          "Multimedia",
+          "Video, galleries and podcasts.",
+          "megaphone"
+        ],
+        [
+          "Offline reading",
+          "Save stories to read without a connection.",
+          "document"
+        ],
+        [
+          "Search and bookmarks",
+          "Find and save stories easily.",
+          "search"
+        ],
+        [
+          "Comments and sharing",
+          "Discussion and social sharing.",
+          "users"
+        ],
+        [
+          "Push notifications",
+          "Alerts by topic, set by the reader.",
+          "phone"
+        ],
+        [
+          "Subscriptions",
+          "Premium content and paywalls.",
+          "wallet"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Reader app:</strong> feed, stories, video, alerts and subscriptions.",
+            "<strong>CMS connection:</strong> stories published from your existing CMS appear in the app.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 12 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 5 weeks",
+          "The news app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "5,500",
+          "description": "News app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can the app use our current CMS?",
+        "Yes. We connect to WordPress and other CMSs, so editors publish once."
+      ],
+      [
+        "How much does a news app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a news app?",
+        "About 12 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "News app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "WordPress development",
+        "/services/wordpress-development-company/",
+        "Publishing sites and CMSs."
+      ],
+      [
+        "Generative AI development",
+        "/services/generative-ai-development/",
+        "AI summaries and tools."
+      ]
+    ]
+  },
+  {
+    "path": "/pharma-doctor-applications/",
+    "title": "Doctor and Pharmacy App Development",
+    "breadcrumb": "Doctor and pharmacy app",
+    "seo": {
+      "title": "Doctor Appointment and Telemedicine App Development",
+      "description": "Healthcare app development: find doctors, appointment booking, video consultations, prescriptions, medication reminders and health records. Starting price and timeline."
+    },
+    "hero": {
+      "eyebrow": "Healthcare",
+      "lead": "Help patients find doctors, book appointments, consult by video and manage prescriptions and reminders, with privacy built in from the start.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Care that starts on the phone.",
+      "body": [
+        "Patients want to find the right doctor, book quickly and, where appropriate, consult from home. Clinics and pharmacies want fewer no-shows and less phone work.",
+        "We build apps for clinics, hospitals, doctor networks and pharmacies. Health data is sensitive, so we design for privacy and security, and follow the rules that apply in your country."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Find doctors",
+          "Search by specialty, location and availability.",
+          "search"
+        ],
+        [
+          "Appointment booking",
+          "Book, reschedule and cancel online.",
+          "id-card"
+        ],
+        [
+          "Video consultations",
+          "Secure telemedicine calls.",
+          "phone"
+        ],
+        [
+          "Prescriptions",
+          "Digital prescriptions and renewal requests.",
+          "document"
+        ],
+        [
+          "Medication reminders",
+          "Reminders so doses are not missed.",
+          "megaphone"
+        ],
+        [
+          "Health records",
+          "History, reports and documents in one place.",
+          "database"
+        ],
+        [
+          "Payments and insurance",
+          "Payments and insurance details.",
+          "wallet"
+        ],
+        [
+          "Ratings and reviews",
+          "Patient feedback on doctors.",
+          "star"
+        ],
+        [
+          "Emergency locator",
+          "Nearby hospitals and pharmacies.",
+          "map-pin"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Patient app:</strong> find doctors, book, consult and manage records.",
+            "<strong>Doctor app:</strong> schedule, consultations, notes and prescriptions.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 11 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 4 weeks",
+          "The healthcare app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "5,500",
+          "description": "Healthcare app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Is patient data kept secure?",
+        "Yes. We encrypt data, control access by role and host in the region you need. Compliance requirements depend on your country, and we design for them."
+      ],
+      [
+        "How much does a healthcare app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a healthcare app?",
+        "About 11 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Doctor and pharmacy app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Health and fitness apps",
+        "/health-fitness-applications/",
+        "Workout and wellness apps."
+      ],
+      [
+        "AI chatbot development",
+        "/services/ai-chatbot-development-services/",
+        "Assistants for patient questions."
+      ]
+    ]
+  },
+  {
+    "path": "/property-applications/",
+    "title": "Real Estate App Development",
+    "breadcrumb": "Real estate app",
+    "seo": {
+      "title": "Real Estate App Development | Property Listing and Search Apps",
+      "description": "Real estate app development: property listings, search and maps, virtual tours, mortgage calculators, agent contact and visit scheduling. Starting price and timeline."
+    },
+    "hero": {
+      "eyebrow": "Real estate",
+      "lead": "Help buyers and renters find the right property with listings, maps, virtual tours and visit scheduling, and give agents a better way to manage leads.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Property search, made easy.",
+      "body": [
+        "Property seekers start on their phones. They want accurate listings, good photos and tours, prices in context and a quick way to arrange a visit.",
+        "We build apps for agencies, developers and property portals, with tools for agents to list properties and manage enquiries."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Property search",
+          "Filters for price, type, size and location.",
+          "search"
+        ],
+        [
+          "Maps",
+          "Properties on a map, with nearby places.",
+          "map-pin"
+        ],
+        [
+          "Virtual tours",
+          "3D walkthroughs and video tours.",
+          "spark"
+        ],
+        [
+          "Listings",
+          "Photos, floor plans and full details.",
+          "home"
+        ],
+        [
+          "Comparisons and favourites",
+          "Save and compare properties.",
+          "heart"
+        ],
+        [
+          "Mortgage calculator",
+          "Estimate monthly payments.",
+          "calculator"
+        ],
+        [
+          "Visit scheduling",
+          "Book viewings with agents.",
+          "id-card"
+        ],
+        [
+          "Agent contact",
+          "Chat or call agents from the listing.",
+          "phone"
+        ],
+        [
+          "Market insights",
+          "Price trends and area information.",
+          "chart"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Buyer and renter app:</strong> search, tours, favourites and viewings.",
+            "<strong>Agent tools:</strong> list properties, manage leads and schedule viewings.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 14 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 7 weeks",
+          "The real estate app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "6,500",
+          "description": "Real estate app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can agents add their own listings?",
+        "Yes. Agent tools let them add, edit and promote listings, with approval by your team if you want it."
+      ],
+      [
+        "How much does a real estate app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a real estate app?",
+        "About 14 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Real estate app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Car marketplace apps",
+        "/car-store-applications/",
+        "Marketplaces for vehicles."
+      ],
+      [
+        "Website development",
+        "/services/website-development/",
+        "Property websites."
+      ]
+    ]
+  },
+  {
+    "path": "/restaurant-management-applications/",
+    "title": "Restaurant App Development",
+    "breadcrumb": "Restaurant app",
+    "seo": {
+      "title": "Restaurant App Development | Reservations, Ordering and Loyalty",
+      "description": "Restaurant app development: table reservations, waitlists, menus and ordering, delivery integration, contactless payment and loyalty. Starting price and timeline."
+    },
+    "hero": {
+      "eyebrow": "Restaurants and hospitality",
+      "lead": "Fill tables and take orders with your own restaurant app: reservations, waitlists, menus, ordering, contactless payment and loyalty rewards.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "More bookings, smoother service.",
+      "body": [
+        "Diners want to reserve a table, skip the queue and order easily. Restaurants want fewer no-shows, faster table turns and a direct relationship with guests rather than paying commission on every order.",
+        "We build apps for single restaurants, groups and food courts, with reservation, ordering and loyalty features, plus integration with delivery platforms where needed."
+      ]
+    },
+    "offer": {
+      "eyebrow": "Features",
+      "title": "Features we build in.",
+      "intro": "Choose the features you need now; more can be added later.",
+      "items": [
+        [
+          "Restaurant discovery",
+          "Search by cuisine, location and offers.",
+          "search"
+        ],
+        [
+          "Table reservations",
+          "Book tables and special occasions.",
+          "id-card"
+        ],
+        [
+          "Waitlist",
+          "Join the queue remotely and get notified.",
+          "refresh"
+        ],
+        [
+          "Menus and ordering",
+          "Order for dine-in, pickup or delivery.",
+          "utensils"
+        ],
+        [
+          "Dietary information",
+          "Allergens and dietary filters.",
+          "shield"
+        ],
+        [
+          "Contactless payment",
+          "Pay at the table from the phone.",
+          "wallet"
+        ],
+        [
+          "Order tracking",
+          "Live updates on orders.",
+          "truck"
+        ],
+        [
+          "Loyalty programme",
+          "Points, rewards and member offers.",
+          "star"
+        ],
+        [
+          "Events and promotions",
+          "Special nights and offers.",
+          "megaphone"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "modules",
+        "eyebrow": "What you get",
+        "title": "Apps and panels we can include.",
+        "body": [
+          [
+            "<strong>Guest app:</strong> reservations, ordering, payment and loyalty.",
+            "<strong>Staff tools:</strong> manage tables, waitlists and orders.",
+            "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "From idea to launch in about 16 weeks.",
+      "intro": "Our typical timeline for this app, in working weeks of five days. Your exact plan depends on the features you choose.",
+      "steps": [
+        [
+          "Design · 3 weeks",
+          "User flows, wireframes and screen designs in Figma, reviewed with you until they are right."
+        ],
+        [
+          "Development · 9 weeks",
+          "The restaurant app, admin panel and back end built in sprints, with demos as features are completed."
+        ],
+        [
+          "Testing · 2 weeks",
+          "Testing on real Android and iOS devices, plus security and performance checks."
+        ],
+        [
+          "Deployment · 1 week",
+          "Servers set up, data and settings configured, and store listings prepared."
+        ],
+        [
+          "Launch · 1 week",
+          "App Store and Google Play release, monitoring and quick fixes after go-live."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Starting prices.",
+      "intro": "A clear starting point. We confirm the final price in writing once the features are agreed.",
+      "currency": "$",
+      "plans": [
+        {
+          "name": "Starting package",
+          "price": "7,000",
+          "description": "Restaurant app with the standard features, designed and built for Android and iOS.",
+          "features": [
+            "Figma designs",
+            "Android and iOS mobile apps",
+            "Scope confirmed in writing"
+          ],
+          "cta": {
+            "label": "Get a detailed quote",
+            "href": "/contact-us/"
+          },
+          "featured": true
+        },
+        {
+          "name": "Monthly support",
+          "price": "800",
+          "period": "month",
+          "description": "Minimum 40 hours a month for fixes, updates and new features.",
+          "features": [
+            "40 hours a month: $800",
+            "80 hours a month: $1,500",
+            "160 hours a month: $2,500"
+          ],
+          "cta": {
+            "label": "Talk about support",
+            "href": "/contact-us/"
+          }
+        }
+      ],
+      "publishedOn": "2026-12-11",
+      "disclaimer": "Starting prices in US dollars, excluding taxes. Extra features, integrations and content are quoted separately."
+    },
+    "faq": [
+      [
+        "Can the app connect to our POS?",
+        "Often yes. We check your POS system's integration options during discovery."
+      ],
+      [
+        "How much does a restaurant app cost?",
+        "Our starting package is shown above. The final price depends on the features, integrations and number of user roles you need. We give you a written quote after a short discovery call."
+      ],
+      [
+        "How long does it take to build a restaurant app?",
+        "About 16 working weeks for the standard scope, from design to launch. A smaller first version can launch sooner."
+      ],
+      [
+        "Who owns the app and the code?",
+        "You do. The code, designs and store accounts belong to you, and we sign an NDA before we start."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes. Monthly support starts at 40 hours a month for fixes, OS updates and new features."
+      ]
+    ],
+    "faqTitle": "Restaurant app: FAQs.",
+    "related": [
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Custom apps for any idea."
+      ],
+      [
+        "Ecommerce apps",
+        "/ecommerce-applications/",
+        "Ordering and shopping apps."
+      ],
+      [
+        "Event booking apps",
+        "/event-booking-applications/",
+        "Ticketing and events."
+      ]
+    ]
+  },
+  {
+    "path": "/enterprise-application/",
+    "title": "Enterprise Application Development",
+    "breadcrumb": "Enterprise applications",
+    "seo": {
+      "title": "Enterprise Application Development | Custom, Integration and Modernisation",
+      "description": "Enterprise application development: custom business software, legacy modernisation, system integration, agile delivery and long-term support across industries."
+    },
+    "hero": {
+      "eyebrow": "Enterprise software",
+      "lead": "Custom software that automates work, connects your systems and replaces ageing applications, delivered in agile stages so value arrives early.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Software that fits how your organisation works.",
+      "body": [
+        "Off-the-shelf software rarely fits every process. Enterprise applications are built around your workflows: approvals, operations, customer service, reporting and the systems you already use.",
+        "We help organisations plan, build and modernise these applications. We start with the processes that cost most time or money, deliver in short stages and integrate with your existing tools so teams adopt the new system quickly."
+      ]
+    },
+    "offer": {
+      "title": "Our enterprise services.",
+      "items": [
+        [
+          "Digital strategy",
+          "Map processes and choose where software brings the biggest gains.",
+          "chart"
+        ],
+        [
+          "Custom application development",
+          "Web and mobile applications built for your workflows.",
+          "code"
+        ],
+        [
+          "Legacy modernisation",
+          "Rebuild or refactor old systems onto modern, supported technology.",
+          "refresh"
+        ],
+        [
+          "Enterprise integration",
+          "Connect ERP, CRM, finance and other systems through APIs.",
+          "workflow"
+        ],
+        [
+          "Agile delivery",
+          "Short cycles with demos, so you see progress and steer.",
+          "layers"
+        ],
+        [
+          "Maintenance and support",
+          "Monitoring, updates, security fixes and improvements.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "benefits",
+        "eyebrow": "Benefits",
+        "title": "What modern enterprise software changes.",
+        "body": [
+          [
+            "<strong>Productivity:</strong> automated steps replace manual work and spreadsheets.",
+            "<strong>Visibility:</strong> dashboards show what is happening across teams.",
+            "<strong>Customer experience:</strong> faster, more personal service through connected data.",
+            "<strong>Scale:</strong> systems built to handle more users and data as you grow.",
+            "<strong>Lower running costs:</strong> less maintenance than patching ageing systems.",
+            "<strong>Security:</strong> modern access control, encryption and monitoring."
+          ]
+        ]
+      },
+      {
+        "anchor": "industries",
+        "eyebrow": "Industries",
+        "title": "Industries we work with.",
+        "body": [
+          "Healthcare, logistics, finance, education, travel, legal, retail, construction, beauty and lifestyle, marketplaces, media and OTT, and IT and telecoms. Every industry has its own rules and workflows; we learn yours before we design."
+        ]
+      }
+    ],
+    "process": "web",
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Back end",
+          "items": [
+            "Laravel",
+            "Node.js",
+            "Python",
+            ".NET"
+          ]
+        },
+        {
+          "title": "Front end and mobile",
+          "items": [
+            "React",
+            "Next.js",
+            "Angular",
+            "Flutter"
+          ]
+        },
+        {
+          "title": "Cloud and data",
+          "items": [
+            "AWS",
+            "Azure",
+            "Docker",
+            "PostgreSQL",
+            "MySQL"
+          ]
+        }
+      ]
+    },
+    "faq": [
+      [
+        "What is an enterprise application?",
+        "Software that supports an organisation's core processes, such as operations, finance, HR, customer service or supply chain, usually used by many people and connected to other systems."
+      ],
+      [
+        "Should we modernise or replace our legacy system?",
+        "It depends on its condition and how well it fits your processes. We review it and recommend refactoring, rebuilding or replacing, with costs and risks for each."
+      ],
+      [
+        "How do you avoid disruption during a migration?",
+        "We move in stages, run old and new systems side by side where needed and migrate data carefully, with testing at each step."
+      ],
+      [
+        "Can you integrate with SAP, Salesforce or Microsoft systems?",
+        "Yes, through their APIs or integration platforms."
+      ],
+      [
+        "Who owns the software?",
+        "You do. We sign an NDA and hand over code, documentation and access."
+      ],
+      [
+        "Do you provide support after launch?",
+        "Yes, with support plans for monitoring, updates and improvements."
+      ]
+    ],
+    "faqTitle": "Enterprise applications: FAQs.",
+    "related": [
+      [
+        "Full-stack development",
+        "/services/full-stack-development/",
+        "Complete web applications."
+      ],
+      [
+        "Hire dedicated developers",
+        "/hire-dedicated-developers/",
+        "Extend your team."
+      ],
+      [
+        "Machine learning development",
+        "/services/machine-learning-development/",
+        "AI for your data."
+      ]
+    ]
+  }
+]
