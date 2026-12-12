@@ -1,0 +1,2237 @@
+[
+  {
+    "path": "/services/website-development/",
+    "title": "Website Development Services",
+    "breadcrumb": "Website development",
+    "hero": {
+      "eyebrow": "Web development",
+      "lead": "Custom websites and web applications that load fast, rank well and are easy to manage, from company websites to portals, stores and SaaS products.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Websites built for performance and growth.",
+      "body": [
+        "Your website is often the first place customers meet your business, and for many companies it is where sales and support happen too. It needs to be fast, secure, easy to use on every device and simple for your team to update.",
+        "We build company websites, ecommerce stores, web applications and portals. We choose the technology to fit the job: a CMS such as WordPress when your team needs to edit content, a framework such as Laravel or Next.js when you need custom features, and a hosted platform such as Shopify when you want to sell with little maintenance."
+      ]
+    },
+    "offer": {
+      "title": "Our web development services.",
+      "items": [
+        [
+          "UI/UX design",
+          "Research, wireframes and designs focused on your users.",
+          "palette"
+        ],
+        [
+          "Front-end development",
+          "Fast, accessible interfaces with React, Next.js and Vue.js.",
+          "code"
+        ],
+        [
+          "Back-end development",
+          "APIs, databases and business logic with Laravel and Node.js.",
+          "database"
+        ],
+        [
+          "Full-stack development",
+          "Complete web applications from one team.",
+          "layers"
+        ],
+        [
+          "CMS websites",
+          "WordPress and headless CMS sites your team can edit.",
+          "document"
+        ],
+        [
+          "Ecommerce",
+          "Stores on Shopify, WooCommerce, Magento and custom platforms.",
+          "cart"
+        ],
+        [
+          "Cloud and hosting",
+          "Deployment, scaling and monitoring on AWS and other clouds.",
+          "globe"
+        ],
+        [
+          "Testing",
+          "Functional, device, performance and security testing.",
+          "shield"
+        ],
+        [
+          "Maintenance",
+          "Updates, backups, fixes and improvements after launch.",
+          "refresh"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "what",
+        "eyebrow": "What we build",
+        "title": "What we build.",
+        "body": [
+          [
+            "<strong>Business websites:</strong> clear, fast sites that turn visitors into enquiries.",
+            "<strong>Ecommerce platforms:</strong> stores that are easy to manage and quick to check out.",
+            "<strong>Web applications:</strong> portals, dashboards, booking systems and SaaS products.",
+            "<strong>Content platforms:</strong> news, publishing and knowledge sites on a CMS."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "quality",
+        "eyebrow": "Quality",
+        "title": "Built to last.",
+        "body": [
+          [
+            "<strong>Performance:</strong> optimised images, caching and clean code for fast loading and good Core Web Vitals.",
+            "<strong>Security:</strong> secure coding, updates, HTTPS and protection against common attacks.",
+            "<strong>SEO foundations:</strong> clean structure, metadata, sitemaps and structured data.",
+            "<strong>Accessibility:</strong> designs and code that work for everyone.",
+            "<strong>Flexible architecture:</strong> easy to extend as your business changes."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Projects we often take on.",
+        "body": [
+          [
+            "A company website rebuilt to load faster and generate more enquiries.",
+            "A customer portal where clients log in to see orders, documents and invoices.",
+            "A booking system for appointments, rooms or equipment.",
+            "A SaaS product, from first version to paying customers.",
+            "An internal tool that replaces spreadsheets and email chains."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "cost",
+        "eyebrow": "Cost and timeline",
+        "title": "What affects cost and timeline.",
+        "body": [
+          "The main drivers are the number of page templates, custom features, integrations with other systems, content work and how much design is needed. A small business website usually takes a few weeks; a web application usually takes a few months, delivered in stages so you can use the first version early.",
+          "For a standard website, our <a href=\"/website-development-packages/\">fixed-price packages</a> start from $449. For custom work we give a written quote after a short discovery call."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "How much does a website cost?",
+        "It depends on size and features. See our <a href=\"/website-development-packages/\">website packages</a> for fixed prices, or ask for a quote for custom work."
+      ],
+      [
+        "How long does a website take?",
+        "A small business website takes a few weeks; web applications take a few months, delivered in stages."
+      ],
+      [
+        "Which technology will you use?",
+        "The one that fits: WordPress for editable content sites, Laravel or Next.js for custom applications, Shopify for many stores."
+      ],
+      [
+        "Will my website work on mobile?",
+        "Yes. Every site is designed and tested for phones, tablets and desktops."
+      ],
+      [
+        "Can you redesign my existing website?",
+        "Yes. We keep your content and search rankings with careful redirects."
+      ],
+      [
+        "Do you offer maintenance?",
+        "Yes: updates, backups, security monitoring and improvements."
+      ]
+    ],
+    "faqTitle": "Website development: FAQs.",
+    "related": [
+      [
+        "Website packages",
+        "/website-development-packages/",
+        "Fixed-price websites."
+      ],
+      [
+        "UI/UX design",
+        "/services/ui-ux-development/",
+        "Design before development."
+      ],
+      [
+        "Hire dedicated developers",
+        "/hire-dedicated-developers/",
+        "Extend your team."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Front end",
+          "items": [
+            "React",
+            "Next.js",
+            "Vue.js",
+            "Angular",
+            "Tailwind CSS"
+          ]
+        },
+        {
+          "title": "Back end",
+          "items": [
+            "Laravel",
+            "PHP",
+            "Node.js",
+            "Python"
+          ]
+        },
+        {
+          "title": "CMS and ecommerce",
+          "items": [
+            "WordPress",
+            "Shopify",
+            "WooCommerce",
+            "Magento"
+          ]
+        },
+        {
+          "title": "Cloud",
+          "items": [
+            "AWS",
+            "Docker",
+            "Vercel",
+            "Cloudflare"
+          ]
+        }
+      ]
+    },
+    "portfolio": {
+      "title": "Selected websites.",
+      "items": [
+        "samhi",
+        "ventive",
+        "monarch"
+      ]
+    }
+  },
+  {
+    "path": "/services/website-designing/",
+    "title": "Website Design Services",
+    "breadcrumb": "Website design",
+    "hero": {
+      "eyebrow": "Web design",
+      "lead": "Website design that looks like your brand, guides visitors to act and works on every screen, from landing pages to complete websites.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Design that works as well as it looks.",
+      "body": [
+        "Good web design is more than a nice layout. It makes your offer clear in seconds, guides visitors to the next step and builds trust with consistent, accessible design on every device.",
+        "We design websites for businesses in many sectors, including ecommerce, food and hospitality, healthcare, transport, construction and manufacturing. Designs are delivered as clickable prototypes you can test before development starts."
+      ]
+    },
+    "offer": {
+      "title": "Our web design services.",
+      "items": [
+        [
+          "Custom website design",
+          "Unique designs built around your brand and goals.",
+          "palette"
+        ],
+        [
+          "Responsive design",
+          "Layouts that adapt to every screen size.",
+          "mobile"
+        ],
+        [
+          "Landing pages",
+          "Focused pages for campaigns and launches.",
+          "megaphone"
+        ],
+        [
+          "Ecommerce design",
+          "Product pages and checkouts that convert.",
+          "cart"
+        ],
+        [
+          "Redesigns",
+          "Modern refreshes that keep what already works.",
+          "refresh"
+        ],
+        [
+          "Design to code",
+          "Figma designs turned into clean, responsive code.",
+          "code"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "principles",
+        "eyebrow": "Principles",
+        "title": "What makes a design effective.",
+        "body": [
+          [
+            "<strong>Clarity:</strong> visitors understand what you offer within seconds.",
+            "<strong>Clear calls to action:</strong> every page leads to a next step.",
+            "<strong>Consistency:</strong> colours, type and components used the same way everywhere.",
+            "<strong>Speed:</strong> designs that load fast, without heavy effects.",
+            "<strong>Accessibility:</strong> readable contrast, sizes and keyboard support."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "deliverables",
+        "eyebrow": "Deliverables",
+        "title": "What you receive.",
+        "body": [
+          [
+            "Moodboard and visual direction agreed before page design starts.",
+            "Designs for desktop, tablet and mobile.",
+            "A clickable prototype to share with your team.",
+            "A component library with colours, type, buttons and forms.",
+            "Exported assets and specifications for developers."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "industries",
+        "eyebrow": "Industries",
+        "title": "Sectors we design for.",
+        "body": [
+          "We have designed for ecommerce brands, restaurants and hotels, pharmaceutical and healthcare companies, transport and technology firms, advertising agencies, construction and manufacturing businesses. Each has different customers and expectations, so we start every project by understanding who the site is for and what they need to do on it."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Do you design in Figma?",
+        "Yes. You receive clickable Figma prototypes to review before development."
+      ],
+      [
+        "Can you design a site our team then builds?",
+        "Yes. We hand over designs, components and guidelines for your developers."
+      ],
+      [
+        "How many revisions are included?",
+        "We agree revision rounds in the proposal, usually two or three per stage."
+      ],
+      [
+        "Will the design be original?",
+        "Yes. Designs are created for your brand, not copied from templates."
+      ],
+      [
+        "Can you redesign without losing SEO?",
+        "Yes. We keep URLs or redirect them and preserve content that ranks."
+      ]
+    ],
+    "faqTitle": "Website design: FAQs.",
+    "related": [
+      [
+        "UI/UX design",
+        "/services/ui-ux-development/",
+        "Research-led product design."
+      ],
+      [
+        "Website development",
+        "/services/website-development/",
+        "We build what we design."
+      ],
+      [
+        "Website packages",
+        "/website-development-packages/",
+        "Fixed-price websites."
+      ]
+    ],
+    "seo": {
+      "title": "Website Design Services | Custom, Responsive Web Design",
+      "description": "Website design services from Silver WebBuzz: custom, responsive designs that reflect your brand, guide visitors to act and work on every device. Figma prototypes first."
+    },
+    "tech": {
+      "title": "Design tools we use.",
+      "groups": [
+        {
+          "title": "Design",
+          "items": [
+            "Figma",
+            "Adobe XD",
+            "Illustrator",
+            "Photoshop"
+          ]
+        },
+        {
+          "title": "Build",
+          "items": [
+            "HTML",
+            "CSS",
+            "Tailwind CSS",
+            "JavaScript"
+          ]
+        }
+      ]
+    },
+    "portfolio": {
+      "title": "Selected designs.",
+      "items": [
+        "zestandbark",
+        "leelphone",
+        "monarch"
+      ]
+    }
+  },
+  {
+    "path": "/services/wordpress-development-company/",
+    "title": "WordPress Development Company",
+    "breadcrumb": "WordPress development",
+    "hero": {
+      "eyebrow": "WordPress",
+      "lead": "WordPress websites that are fast, secure and easy to edit: custom themes, plugins, WooCommerce stores, migrations and ongoing care.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "WordPress, done properly.",
+      "body": [
+        "WordPress powers a large share of the web because content teams find it easy to use. The difference between a good and a bad WordPress site lies in how it is built: clean custom themes and a few well-chosen plugins, rather than a heavy theme and dozens of add-ons.",
+        "We build custom WordPress websites, WooCommerce stores and headless WordPress set-ups, and we look after existing sites with updates, security and speed improvements."
+      ]
+    },
+    "offer": {
+      "title": "Our WordPress services.",
+      "items": [
+        [
+          "Custom theme development",
+          "Block themes built for your design and editors.",
+          "palette"
+        ],
+        [
+          "Custom plugins",
+          "Features built cleanly when no plugin fits.",
+          "code"
+        ],
+        [
+          "WooCommerce",
+          "Online stores on WordPress.",
+          "cart"
+        ],
+        [
+          "SEO foundations",
+          "Fast, well-structured sites with sound technical SEO.",
+          "search"
+        ],
+        [
+          "Integrations",
+          "CRMs, payment gateways, marketing and booking tools.",
+          "workflow"
+        ],
+        [
+          "Support and maintenance",
+          "Updates, backups, monitoring and fixes.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "care",
+        "eyebrow": "Speed and security",
+        "title": "Fast and secure by default.",
+        "body": [
+          [
+            "Lightweight themes, image optimisation and caching for good Core Web Vitals.",
+            "Security hardening, regular updates and backups.",
+            "Staging sites so changes are tested before they go live.",
+            "Editor-friendly blocks so your team can update pages without breaking layouts."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "What we build with WordPress.",
+        "body": [
+          [
+            "Company websites that marketing teams update without developers.",
+            "Content and news sites with many authors and categories.",
+            "WooCommerce stores, from a few products to large catalogues.",
+            "Membership sites, directories and learning platforms.",
+            "Headless set-ups where WordPress powers a React or Next.js front end."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "cost",
+        "eyebrow": "Cost",
+        "title": "What a WordPress site costs.",
+        "body": [
+          "Costs vary widely. A basic WordPress website commonly costs between $500 and $5,000, while a fully customised, enterprise-level site can range from $10,000 to $50,000 or more. Freelance rates range from about $15 to $100 an hour, and agencies usually charge more for design, project management and support.",
+          "Running costs include a domain (around $10 to $50 a year), hosting (around $5 to $50 a month for most sites), and any premium themes or plugins. Our <a href=\"/website-development-packages/\">website packages</a> give fixed prices for standard sites."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "How much does a WordPress website cost?",
+        "Simple sites start with our <a href=\"/website-development-packages/\">website packages</a>; custom builds are quoted on scope."
+      ],
+      [
+        "Can you fix a slow or hacked WordPress site?",
+        "Yes. We clean, secure and speed up existing sites."
+      ],
+      [
+        "Will we be able to edit the site ourselves?",
+        "Yes. We build with editable blocks and train your team."
+      ],
+      [
+        "Do you build WooCommerce stores?",
+        "Yes, from simple shops to complex stores with custom features."
+      ],
+      [
+        "Can you move my site to WordPress?",
+        "Yes, with content migration and redirects to protect your rankings."
+      ],
+      [
+        "Do you offer monthly maintenance?",
+        "Yes: updates, backups, monitoring and small changes."
+      ]
+    ],
+    "faqTitle": "WordPress development: FAQs.",
+    "related": [
+      [
+        "Hire WordPress developers",
+        "/hire-wordpress-developers/",
+        "Dedicated WordPress developers."
+      ],
+      [
+        "Hire WooCommerce developers",
+        "/hire-woocommerce-developers/",
+        "Store specialists."
+      ],
+      [
+        "Website packages",
+        "/website-development-packages/",
+        "Fixed-price websites."
+      ]
+    ],
+    "tech": {
+      "title": "The WordPress stack we use.",
+      "groups": [
+        {
+          "title": "Platform",
+          "items": [
+            "WordPress",
+            "Gutenberg blocks",
+            "ACF",
+            "WooCommerce",
+            "Multisite"
+          ]
+        },
+        {
+          "title": "Development",
+          "items": [
+            "PHP",
+            "JavaScript",
+            "React",
+            "REST API"
+          ]
+        },
+        {
+          "title": "Hosting and speed",
+          "items": [
+            "Caching",
+            "CDN",
+            "Staging",
+            "Backups"
+          ]
+        }
+      ]
+    },
+    "portfolio": {
+      "title": "Selected WordPress projects.",
+      "items": [
+        "samhi",
+        "monarch",
+        "zestandbark"
+      ]
+    }
+  },
+  {
+    "path": "/services/ecommerce-development-services/",
+    "title": "Ecommerce Development Services",
+    "breadcrumb": "Ecommerce development",
+    "hero": {
+      "eyebrow": "Ecommerce",
+      "lead": "Online stores that are fast, secure and easy to run, on Shopify, WooCommerce, Magento, BigCommerce or a custom platform, plus mobile commerce, B2B portals and integrations.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Ecommerce built around how you sell.",
+      "body": [
+        "Selling online well depends on more than a storefront. Customers expect fast pages, accurate stock, easy payment and quick delivery updates; your team needs orders, stock and accounts to flow without manual work.",
+        "We build and improve online stores on the major platforms, connect them to your ERP, CRM, POS and shipping systems, and add mobile apps and B2B portals where they help."
+      ]
+    },
+    "offer": {
+      "title": "Our ecommerce services.",
+      "items": [
+        [
+          "Store development",
+          "New stores designed and built for conversion.",
+          "cart"
+        ],
+        [
+          "Headless commerce",
+          "Custom front ends on Shopify or other back ends.",
+          "layers"
+        ],
+        [
+          "Mobile commerce",
+          "Shopping apps and mobile-first storefronts.",
+          "mobile"
+        ],
+        [
+          "Platform migration",
+          "Moves between platforms, keeping data and SEO.",
+          "arrow-up-right"
+        ],
+        [
+          "B2B portals",
+          "Trade accounts, quotes and custom pricing.",
+          "building"
+        ],
+        [
+          "Integrations",
+          "ERP, CRM, POS, inventory and shipping.",
+          "workflow"
+        ],
+        [
+          "UX and conversion",
+          "Testing and improvements to checkout and product pages.",
+          "chart"
+        ],
+        [
+          "Strategy",
+          "Platform choice, roadmap and growth planning.",
+          "spark"
+        ],
+        [
+          "Support",
+          "Maintenance, monitoring and seasonal readiness.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "platforms",
+        "eyebrow": "Platforms",
+        "title": "Choosing the right platform.",
+        "body": [
+          "<table><tbody><tr><th>Platform</th><th>Best for</th></tr><tr><td>Shopify</td><td>Most stores that want speed to market and low maintenance</td></tr><tr><td>WooCommerce</td><td>Content-rich stores and full control on WordPress</td></tr><tr><td>Magento (Adobe Commerce)</td><td>Large catalogues, several stores and B2B</td></tr><tr><td>BigCommerce</td><td>Growing brands wanting built-in features and multi-channel selling</td></tr><tr><td>PrestaShop and OpenCart</td><td>Cost-conscious stores that want open source</td></tr><tr><td>Custom</td><td>Unusual models such as marketplaces and subscriptions</td></tr></tbody></table>"
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "growth",
+        "eyebrow": "Growth",
+        "title": "Features that grow online sales.",
+        "body": [
+          [
+            "Fast product pages and search that helps customers find things.",
+            "A short, trustworthy checkout with the payment methods your customers use.",
+            "Reviews, recommendations and bundles that raise order value.",
+            "Abandoned-cart emails and back-in-stock alerts.",
+            "Accurate stock, delivery dates and order tracking."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "cost",
+        "eyebrow": "Cost",
+        "title": "What an online store costs.",
+        "body": [
+          "A basic ecommerce site commonly costs between $1,000 and $5,000, while a custom store can range from $10,000 to $50,000 or more, depending on design, catalogue size, features and integrations. Our <a href=\"/e-commerce-packages/\">e-commerce packages</a> give fixed prices on WordPress, Shopify and Magento.",
+          "Remember the running costs too: platform subscription or hosting, apps or extensions, payment fees and ongoing improvements."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "How much does an ecommerce website cost?",
+        "See our <a href=\"/e-commerce-packages/\">e-commerce packages</a> for fixed prices; custom stores are quoted on scope."
+      ],
+      [
+        "Which platform should I choose?",
+        "It depends on catalogue size, budget, team and growth plans. We recommend one in a short consultation."
+      ],
+      [
+        "Can you migrate my store without losing rankings?",
+        "Yes. We move products, customers and orders where possible and set up redirects."
+      ],
+      [
+        "Can my store connect to our ERP or POS?",
+        "Yes, through the platforms' APIs or integration tools."
+      ],
+      [
+        "Do you build marketplaces?",
+        "Yes, with seller accounts, commissions and payouts."
+      ],
+      [
+        "Do you help after launch?",
+        "Yes: maintenance, improvements and support for busy seasons."
+      ]
+    ],
+    "faqTitle": "Ecommerce development: FAQs.",
+    "related": [
+      [
+        "E-commerce packages",
+        "/e-commerce-packages/",
+        "Fixed-price stores."
+      ],
+      [
+        "Shopify development",
+        "/services/shopify-development-company/",
+        "Shopify specialists."
+      ],
+      [
+        "Ecommerce apps",
+        "/ecommerce-applications/",
+        "Shopping apps for your store."
+      ]
+    ],
+    "tech": {
+      "title": "Ecommerce technology we use.",
+      "groups": [
+        {
+          "title": "Platforms",
+          "items": [
+            "Shopify",
+            "WooCommerce",
+            "Magento",
+            "BigCommerce",
+            "PrestaShop",
+            "OpenCart"
+          ]
+        },
+        {
+          "title": "Front end",
+          "items": [
+            "React",
+            "Next.js",
+            "Hydrogen",
+            "Vue.js"
+          ]
+        },
+        {
+          "title": "Integrations",
+          "items": [
+            "Stripe",
+            "PayPal",
+            "ERP and CRM APIs",
+            "Shipping APIs"
+          ]
+        }
+      ]
+    },
+    "portfolio": {
+      "title": "Selected stores.",
+      "items": [
+        "tracki",
+        "faoschwarz",
+        "peteora"
+      ]
+    }
+  },
+  {
+    "path": "/services/magento-development/",
+    "title": "Magento Development Company",
+    "breadcrumb": "Magento development",
+    "hero": {
+      "eyebrow": "Magento · Adobe Commerce",
+      "lead": "Magento stores built for large catalogues, several store views and B2B selling: custom development, extensions, integrations, upgrades and support.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Magento for complex ecommerce.",
+      "body": [
+        "Magento, also sold as Adobe Commerce, gives growing merchants full control over catalogues, pricing, store views and integrations. That power needs experienced developers to keep stores fast, secure and up to date.",
+        "We build new Magento stores, take over and improve existing ones, upgrade older versions and connect Magento to your ERP, PIM and fulfilment systems."
+      ]
+    },
+    "offer": {
+      "title": "Our Magento services.",
+      "items": [
+        [
+          "Magento store development",
+          "New stores designed and built for your catalogue.",
+          "cart"
+        ],
+        [
+          "Magento design",
+          "Custom themes, including Hyvä, for fast storefronts.",
+          "palette"
+        ],
+        [
+          "Extension development",
+          "Custom modules for features you need.",
+          "spark"
+        ],
+        [
+          "Magento 2 upgrades",
+          "Upgrades and moves from Magento 1 or older versions.",
+          "arrow-up-right"
+        ],
+        [
+          "Integrations",
+          "ERP, PIM, CRM, payment and shipping integrations.",
+          "workflow"
+        ],
+        [
+          "Support",
+          "Security patches, monitoring and fixes.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "process-detail",
+        "eyebrow": "Approach",
+        "title": "How we approach Magento projects.",
+        "body": [
+          "We start with discovery and strategy: your catalogue, pricing rules, integrations and growth plans. Design and UX follow, then development and integration in sprints. Before launch we test functionality, performance and security, and after launch we monitor and improve the store."
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "signs",
+        "eyebrow": "When to call us",
+        "title": "Signs your Magento store needs attention.",
+        "body": [
+          [
+            "Pages load slowly, especially category and search pages.",
+            "You are on an old version that no longer receives security patches.",
+            "Extensions conflict or break after updates.",
+            "Stock, prices or orders are re-keyed manually between systems.",
+            "Checkout errors or abandoned carts are rising."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "cost",
+        "eyebrow": "Cost",
+        "title": "What Magento development costs.",
+        "body": [
+          "Freelance Magento developers typically charge between $20 and $150 an hour, and agencies offer fixed prices or quotes based on scope. A new Magento store usually costs more than a Shopify or WooCommerce store because of its complexity and hosting needs, but it pays off for large catalogues and B2B selling.",
+          "Our <a href=\"/e-commerce-packages/\">Magento package</a> gives a fixed starting price; we quote custom work after discovery."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Is Magento right for my business?",
+        "It suits large or complex catalogues, multiple stores and B2B. Smaller stores are often better on Shopify or WooCommerce."
+      ],
+      [
+        "Can you upgrade our Magento store?",
+        "Yes, with testing on a staging site first."
+      ],
+      [
+        "Can you make our Magento store faster?",
+        "Yes. We review hosting, caching, extensions and front end, and fix the bottlenecks."
+      ],
+      [
+        "Do you work with Adobe Commerce?",
+        "Yes, both Magento Open Source and Adobe Commerce."
+      ],
+      [
+        "Do you offer ongoing Magento support?",
+        "Yes, with monthly support and security patching."
+      ]
+    ],
+    "faqTitle": "Magento development: FAQs.",
+    "related": [
+      [
+        "Hire Magento developers",
+        "/hire-magento-developers/",
+        "Dedicated Magento developers."
+      ],
+      [
+        "Ecommerce development",
+        "/services/ecommerce-development-services/",
+        "Every platform."
+      ],
+      [
+        "E-commerce packages",
+        "/e-commerce-packages/",
+        "Fixed-price stores."
+      ]
+    ],
+    "tech": {
+      "title": "The Magento stack we use.",
+      "groups": [
+        {
+          "title": "Platform",
+          "items": [
+            "Magento Open Source",
+            "Adobe Commerce",
+            "Hyvä",
+            "PWA Studio"
+          ]
+        },
+        {
+          "title": "Development",
+          "items": [
+            "PHP",
+            "GraphQL",
+            "MySQL",
+            "Knockout.js"
+          ]
+        },
+        {
+          "title": "Performance",
+          "items": [
+            "Varnish",
+            "Redis",
+            "OpenSearch"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/big-commerce/",
+    "title": "BigCommerce Development Services",
+    "breadcrumb": "BigCommerce development",
+    "hero": {
+      "eyebrow": "BigCommerce",
+      "lead": "BigCommerce stores set up, designed, customised and integrated by experienced developers, including migrations, apps and headless storefronts.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "BigCommerce for growing brands.",
+      "body": [
+        "BigCommerce is a hosted ecommerce platform with many features built in, such as multi-currency selling, B2B tools and channels like marketplaces and social commerce, so stores need fewer third-party apps.",
+        "We help merchants launch on BigCommerce, design themes that reflect their brand, build custom apps and integrations, and migrate from other platforms."
+      ]
+    },
+    "offer": {
+      "title": "Our BigCommerce services.",
+      "items": [
+        [
+          "Store set-up",
+          "Configuration of products, payments, shipping and taxes.",
+          "cart"
+        ],
+        [
+          "Theme design",
+          "Custom Stencil themes for your brand.",
+          "palette"
+        ],
+        [
+          "Store customisation",
+          "Features and layouts beyond the theme defaults.",
+          "code"
+        ],
+        [
+          "Web and mobile apps",
+          "Custom BigCommerce apps and mobile storefronts.",
+          "mobile"
+        ],
+        [
+          "Migration",
+          "Moves from other platforms with data and SEO preserved.",
+          "arrow-up-right"
+        ],
+        [
+          "API and app management",
+          "Integrations through the BigCommerce APIs.",
+          "workflow"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "features",
+        "eyebrow": "Platform",
+        "title": "Why merchants choose BigCommerce.",
+        "body": [
+          [
+            "<strong>Built-in features:</strong> fewer paid apps for common needs.",
+            "<strong>SEO-friendly:</strong> clean URLs and control over metadata.",
+            "<strong>Multi-channel:</strong> sell on marketplaces and social platforms.",
+            "<strong>Marketing and analytics:</strong> promotions and reports included.",
+            "<strong>Open APIs:</strong> connect any system you need."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Who BigCommerce suits.",
+        "body": [
+          [
+            "Growing brands that want many features without many apps.",
+            "B2B sellers needing customer groups and price lists.",
+            "Merchants selling across marketplaces and social channels.",
+            "Stores moving off self-hosted platforms to reduce maintenance."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "migration",
+        "eyebrow": "Migration",
+        "title": "Moving to BigCommerce safely.",
+        "body": [
+          "A migration moves products, categories, customers and order history, then sets up redirects from old URLs so search rankings carry over. We test the new store with real orders before switching, and launch at a quiet time with the old store kept available as a fallback."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Can you migrate my store to BigCommerce?",
+        "Yes. We move products, customers and orders where possible and keep SEO redirects."
+      ],
+      [
+        "Can BigCommerce work headless?",
+        "Yes. We can build a custom front end with BigCommerce as the back end."
+      ],
+      [
+        "Can you build a custom BigCommerce app?",
+        "Yes, using the BigCommerce APIs."
+      ],
+      [
+        "BigCommerce or Shopify?",
+        "Both are strong hosted platforms. BigCommerce includes more features out of the box; Shopify has a larger app ecosystem."
+      ],
+      [
+        "Do you offer support after launch?",
+        "Yes, with monthly support plans."
+      ]
+    ],
+    "faqTitle": "BigCommerce development: FAQs.",
+    "related": [
+      [
+        "Ecommerce development",
+        "/services/ecommerce-development-services/",
+        "Every platform."
+      ],
+      [
+        "Shopify development",
+        "/services/shopify-development-company/",
+        "Shopify specialists."
+      ],
+      [
+        "E-commerce packages",
+        "/e-commerce-packages/",
+        "Fixed-price stores."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "BigCommerce",
+          "items": [
+            "Stencil",
+            "Catalyst",
+            "Storefront API",
+            "Management API"
+          ]
+        },
+        {
+          "title": "Front end",
+          "items": [
+            "JavaScript",
+            "React",
+            "Next.js"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/prestashop-development/",
+    "title": "PrestaShop Development Services",
+    "breadcrumb": "PrestaShop development",
+    "hero": {
+      "eyebrow": "PrestaShop",
+      "lead": "PrestaShop stores, themes and modules built by experienced developers, plus migrations, multi-language and multi-currency set-up, and support.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Open-source ecommerce with PrestaShop.",
+      "body": [
+        "PrestaShop is an open-source ecommerce platform popular in Europe and with cost-conscious merchants. It offers multi-language and multi-currency selling out of the box and a large library of modules.",
+        "We build new PrestaShop stores, design themes, develop custom modules and look after existing stores, including upgrades and migrations."
+      ]
+    },
+    "offer": {
+      "title": "Our PrestaShop services.",
+      "items": [
+        [
+          "Store development",
+          "Stores built around your catalogue and markets.",
+          "cart"
+        ],
+        [
+          "Theme development",
+          "Custom, responsive themes.",
+          "palette"
+        ],
+        [
+          "Module development",
+          "Custom modules and module set-up.",
+          "spark"
+        ],
+        [
+          "Migration",
+          "Moves to PrestaShop, or between versions.",
+          "arrow-up-right"
+        ],
+        [
+          "International selling",
+          "Languages, currencies, taxes and shipping zones.",
+          "globe"
+        ],
+        [
+          "Support",
+          "Updates, security and fixes.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "features",
+        "eyebrow": "Platform",
+        "title": "Why merchants choose PrestaShop.",
+        "body": [
+          [
+            "Open source, with no platform fees.",
+            "Strong product management and customisation.",
+            "Multi-language and multi-currency selling.",
+            "Built-in marketing and promotion tools.",
+            "Flexible payment and shipping options."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Who PrestaShop suits.",
+        "body": [
+          [
+            "Merchants selling in several European countries and languages.",
+            "Cost-conscious stores that want open source and no platform fees.",
+            "Shops needing custom features through modules."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "upgrades",
+        "eyebrow": "Upgrades",
+        "title": "Keeping PrestaShop up to date.",
+        "body": [
+          "Older PrestaShop versions miss security fixes and features. We upgrade stores on a staging copy, check themes and modules for compatibility, fix what breaks and switch over once everything works, so customers never see a broken store."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Is PrestaShop free?",
+        "The software is free; you pay for hosting, premium modules and development."
+      ],
+      [
+        "Can you upgrade our PrestaShop store?",
+        "Yes, with testing on staging before going live."
+      ],
+      [
+        "Can you build a custom module?",
+        "Yes, for features that existing modules do not cover."
+      ],
+      [
+        "Can you migrate from PrestaShop to another platform?",
+        "Yes, if another platform suits you better, with data and SEO preserved."
+      ],
+      [
+        "Do you provide support?",
+        "Yes, with monthly support plans."
+      ]
+    ],
+    "faqTitle": "PrestaShop development: FAQs.",
+    "related": [
+      [
+        "Ecommerce development",
+        "/services/ecommerce-development-services/",
+        "Every platform."
+      ],
+      [
+        "PHP development",
+        "/services/php-development/",
+        "Custom PHP work."
+      ],
+      [
+        "E-commerce packages",
+        "/e-commerce-packages/",
+        "Fixed-price stores."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Platform",
+          "items": [
+            "PrestaShop",
+            "Smarty",
+            "Symfony components"
+          ]
+        },
+        {
+          "title": "Development",
+          "items": [
+            "PHP",
+            "MySQL",
+            "JavaScript"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/sitecore-development/",
+    "title": "Sitecore Development Services",
+    "breadcrumb": "Sitecore development",
+    "hero": {
+      "eyebrow": "Sitecore",
+      "lead": "Sitecore development for enterprise websites: content management, personalisation, multilingual sites and integrations with your marketing and business systems.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Enterprise content and personalisation.",
+      "body": [
+        "Sitecore is an enterprise digital experience platform. It combines content management with personalisation, analytics and marketing tools, which makes it a choice for large organisations running many sites, languages and campaigns.",
+        "We help teams build and extend Sitecore sites, set up personalisation and integrate Sitecore with CRM, commerce and analytics systems."
+      ]
+    },
+    "offer": {
+      "title": "Our Sitecore services.",
+      "items": [
+        [
+          "Sitecore development",
+          "Components, templates and site builds.",
+          "code"
+        ],
+        [
+          "Personalisation",
+          "Targeting and segmentation for visitors.",
+          "users"
+        ],
+        [
+          "Multilingual sites",
+          "Content in many languages and markets.",
+          "globe"
+        ],
+        [
+          "Integrations",
+          "CRM, commerce, analytics and marketing tools.",
+          "workflow"
+        ],
+        [
+          "Headless and XM Cloud",
+          "Modern front ends with Next.js.",
+          "layers"
+        ],
+        [
+          "Support",
+          "Upgrades, fixes and improvements.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why Sitecore",
+        "title": "What Sitecore offers.",
+        "body": [
+          [
+            "Content management for many sites and brands.",
+            "Personalisation based on visitor behaviour and segments.",
+            "Analytics and reporting on content performance.",
+            "Multichannel delivery to web, apps and other channels.",
+            "Strong security and enterprise integrations."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Typical Sitecore projects.",
+        "body": [
+          [
+            "Corporate websites for groups with several brands and regions.",
+            "Personalised experiences for different customer segments.",
+            "Moving from Sitecore XP to XM Cloud with a headless front end.",
+            "Integrating Sitecore with CRM and marketing automation."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "headless",
+        "eyebrow": "Headless",
+        "title": "Sitecore and modern front ends.",
+        "body": [
+          "Newer Sitecore projects often separate content from presentation: editors work in Sitecore, and a front end built with Next.js delivers fast pages. This makes sites quicker and easier to change, and lets the same content serve apps and other channels."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Is Sitecore right for us?",
+        "It suits large organisations with complex content and personalisation needs. Smaller sites are often better served by WordPress or a headless CMS."
+      ],
+      [
+        "Do you work with Sitecore XM Cloud?",
+        "Yes, including headless front ends built with Next.js."
+      ],
+      [
+        "Can you integrate Sitecore with our CRM?",
+        "Yes, through Sitecore's APIs and connectors."
+      ],
+      [
+        "Can you support an existing Sitecore site?",
+        "Yes, starting with a review of the current set-up."
+      ]
+    ],
+    "faqTitle": "Sitecore development: FAQs.",
+    "related": [
+      [
+        "Website development",
+        "/services/website-development/",
+        "Custom websites."
+      ],
+      [
+        "Enterprise applications",
+        "/enterprise-application/",
+        "Business software."
+      ],
+      [
+        "React development",
+        "/services/react-js-development/",
+        "Front ends for headless CMSs."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Sitecore",
+          "items": [
+            "Sitecore XP",
+            "XM Cloud",
+            "JSS",
+            "Experience Edge"
+          ]
+        },
+        {
+          "title": "Development",
+          "items": [
+            ".NET",
+            "C#",
+            "Next.js",
+            "React"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/php-development/",
+    "title": "PHP Development Services",
+    "breadcrumb": "PHP development",
+    "hero": {
+      "eyebrow": "PHP",
+      "lead": "Custom PHP websites, web applications, portals and APIs built on modern PHP frameworks, plus upgrades and support for existing PHP systems.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Modern PHP for the web.",
+      "body": [
+        "PHP runs a large share of the web, from WordPress to custom business applications. Modern PHP is fast and well structured, and frameworks such as Laravel, Symfony and CodeIgniter make it quick to build secure, maintainable software.",
+        "We build new PHP applications and look after existing ones, including older systems that need upgrading or securing."
+      ]
+    },
+    "offer": {
+      "title": "Our PHP development services.",
+      "items": [
+        [
+          "Custom PHP development",
+          "Applications built to your requirements.",
+          "code"
+        ],
+        [
+          "CMS development",
+          "WordPress and other CMS sites and plugins.",
+          "document"
+        ],
+        [
+          "Ecommerce",
+          "Stores and custom shopping features.",
+          "cart"
+        ],
+        [
+          "Business applications",
+          "Internal tools, CRMs and dashboards.",
+          "briefcase"
+        ],
+        [
+          "Portals and directories",
+          "Listing sites, trading portals and communities.",
+          "users"
+        ],
+        [
+          "APIs and integrations",
+          "APIs and connections to other systems.",
+          "workflow"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "frameworks",
+        "eyebrow": "Frameworks",
+        "title": "PHP frameworks we use.",
+        "body": [
+          [
+            "<strong>Laravel:</strong> for most new web applications. See <a href=\"/services/laravel-development/\">Laravel development</a>.",
+            "<strong>Symfony:</strong> for large, long-lived enterprise applications.",
+            "<strong>CodeIgniter:</strong> for lightweight applications and existing CodeIgniter projects.",
+            "<strong>CakePHP:</strong> for maintaining existing CakePHP systems."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "What we build with PHP.",
+        "body": [
+          [
+            "Business applications such as CRMs, ERPs and dashboards.",
+            "Online trading portals, directories and marketplaces.",
+            "Social and community platforms.",
+            "Blogs and content sites on PHP CMSs.",
+            "APIs for mobile apps and partners."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "rescue",
+        "eyebrow": "Older systems",
+        "title": "Taking over an older PHP system.",
+        "body": [
+          "Many businesses depend on PHP applications written years ago. We start with a review of code, security and hosting, fix urgent risks first, then upgrade PHP and dependencies in safe steps with tests. Where a rebuild makes more sense, we plan it so the business keeps running throughout."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Is PHP still a good choice?",
+        "Yes. Modern PHP is fast and secure, with excellent frameworks and a huge developer pool."
+      ],
+      [
+        "Can you upgrade our old PHP application?",
+        "Yes. We review the code and upgrade PHP and dependencies step by step."
+      ],
+      [
+        "Which framework should we use?",
+        "Laravel for most new projects; we recommend based on your needs."
+      ],
+      [
+        "Do you build APIs in PHP?",
+        "Yes, REST and GraphQL APIs."
+      ],
+      [
+        "Do you maintain PHP applications?",
+        "Yes, with monthly support plans."
+      ]
+    ],
+    "faqTitle": "PHP development: FAQs.",
+    "related": [
+      [
+        "Hire PHP developers",
+        "/hire-php-developers/",
+        "Dedicated PHP developers."
+      ],
+      [
+        "Laravel development",
+        "/services/laravel-development/",
+        "Laravel specialists."
+      ],
+      [
+        "CodeIgniter development",
+        "/services/codeigniter-development/",
+        "Lightweight PHP apps."
+      ]
+    ],
+    "tech": {
+      "title": "The PHP stack we use.",
+      "groups": [
+        {
+          "title": "Frameworks",
+          "items": [
+            "Laravel",
+            "Symfony",
+            "CodeIgniter",
+            "CakePHP"
+          ]
+        },
+        {
+          "title": "Data",
+          "items": [
+            "MySQL",
+            "PostgreSQL",
+            "Redis"
+          ]
+        },
+        {
+          "title": "Front end",
+          "items": [
+            "Vue.js",
+            "React",
+            "Tailwind CSS"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/laravel-development/",
+    "title": "Laravel Development Company",
+    "breadcrumb": "Laravel development",
+    "hero": {
+      "eyebrow": "Laravel",
+      "lead": "Custom Laravel web applications, APIs and ecommerce, built to scale and easy to maintain, plus upgrades, integrations and ongoing support.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Laravel applications built to last.",
+      "body": [
+        "Laravel is the most popular PHP framework for custom web applications. It includes authentication, queues, caching, mail and testing tools, so development is fast and the code stays clean.",
+        "We build SaaS products, portals, dashboards and APIs on Laravel, and we take over existing Laravel applications for upgrades and support."
+      ]
+    },
+    "offer": {
+      "title": "Our Laravel services.",
+      "items": [
+        [
+          "Custom web applications",
+          "SaaS, portals and internal tools.",
+          "code"
+        ],
+        [
+          "API development",
+          "REST and GraphQL APIs for apps and partners.",
+          "workflow"
+        ],
+        [
+          "Third-party integrations",
+          "Payments, CRMs, ERPs and other services.",
+          "layers"
+        ],
+        [
+          "Laravel ecommerce",
+          "Custom stores and marketplaces.",
+          "cart"
+        ],
+        [
+          "Migration and upgrades",
+          "Upgrades between Laravel versions and moves from other frameworks.",
+          "arrow-up-right"
+        ],
+        [
+          "Maintenance and support",
+          "Monitoring, fixes and improvements.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why Laravel",
+        "title": "Why we often recommend Laravel.",
+        "body": [
+          [
+            "<strong>Built-in features:</strong> authentication, queues, mail, caching and scheduling.",
+            "<strong>Faster development:</strong> less boilerplate, more features.",
+            "<strong>Structured code:</strong> clear conventions that any Laravel developer can follow.",
+            "<strong>Testing:</strong> first-class support for automated tests.",
+            "<strong>Database migrations:</strong> safe, versioned database changes.",
+            "<strong>Clean queries:</strong> Eloquent makes data access readable."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "What we build with Laravel.",
+        "body": [
+          [
+            "SaaS products with subscriptions and team accounts.",
+            "Customer and partner portals.",
+            "Booking, scheduling and workflow systems.",
+            "APIs for mobile apps.",
+            "Marketplaces and custom ecommerce."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "timeline",
+        "eyebrow": "Timeline",
+        "title": "How long a Laravel project takes.",
+        "body": [
+          "A simple web application often takes four to six weeks, while more complex projects with custom features take several months. We plan a first version that delivers value early, then add features in sprints based on real use.",
+          "The main cost drivers are the number of user roles and screens, integrations with other systems and the level of reporting needed."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "How long does a Laravel project take?",
+        "An MVP often takes two to three months; larger platforms are delivered in stages."
+      ],
+      [
+        "Can you take over our Laravel application?",
+        "Yes. We start with a code review and a plan."
+      ],
+      [
+        "Can you upgrade our Laravel version?",
+        "Yes, step by step, with tests."
+      ],
+      [
+        "Do you build admin panels?",
+        "Yes, often with Filament or Nova."
+      ],
+      [
+        "Can you build the front end too?",
+        "Yes, with Livewire, Inertia, Vue.js or React."
+      ],
+      [
+        "Do you offer support after launch?",
+        "Yes, with monthly support plans."
+      ]
+    ],
+    "faqTitle": "Laravel development: FAQs.",
+    "related": [
+      [
+        "Hire Laravel developers",
+        "/hire-laravel-developers/",
+        "Dedicated Laravel developers."
+      ],
+      [
+        "PHP development",
+        "/services/php-development/",
+        "Other PHP frameworks."
+      ],
+      [
+        "Full-stack development",
+        "/services/full-stack-development/",
+        "Complete web applications."
+      ]
+    ],
+    "tech": {
+      "title": "The Laravel stack we use.",
+      "groups": [
+        {
+          "title": "Framework",
+          "items": [
+            "Laravel",
+            "Livewire",
+            "Inertia",
+            "Filament",
+            "Horizon"
+          ]
+        },
+        {
+          "title": "Front end",
+          "items": [
+            "Vue.js",
+            "React",
+            "Tailwind CSS",
+            "Alpine.js"
+          ]
+        },
+        {
+          "title": "Infrastructure",
+          "items": [
+            "MySQL",
+            "PostgreSQL",
+            "Redis",
+            "AWS",
+            "Docker"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/codeigniter-development/",
+    "title": "CodeIgniter Development Services",
+    "breadcrumb": "CodeIgniter development",
+    "hero": {
+      "eyebrow": "CodeIgniter",
+      "lead": "Fast, lightweight web applications with CodeIgniter, plus upgrades from CodeIgniter 3 to 4 and support for existing CodeIgniter systems.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Lightweight PHP applications.",
+      "body": [
+        "CodeIgniter is a small, fast PHP framework with minimal configuration. It suits lightweight applications and teams that want simplicity, and many businesses still run important systems built on it.",
+        "We build new CodeIgniter applications, upgrade CodeIgniter 3 projects to CodeIgniter 4 and maintain existing systems."
+      ]
+    },
+    "offer": {
+      "title": "Our CodeIgniter services.",
+      "items": [
+        [
+          "Custom development",
+          "Web applications built with CodeIgniter 4.",
+          "code"
+        ],
+        [
+          "CodeIgniter 3 to 4 upgrades",
+          "Upgrades to a supported version.",
+          "arrow-up-right"
+        ],
+        [
+          "APIs",
+          "REST APIs for apps and integrations.",
+          "workflow"
+        ],
+        [
+          "Ecommerce and portals",
+          "Stores, portals and directories.",
+          "cart"
+        ],
+        [
+          "Performance",
+          "Query tuning and caching.",
+          "chart"
+        ],
+        [
+          "Maintenance",
+          "Fixes, security updates and improvements.",
+          "shield"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "why",
+        "eyebrow": "Why CodeIgniter",
+        "title": "Why teams choose CodeIgniter.",
+        "body": [
+          [
+            "MVC structure that keeps code organised.",
+            "Minimal configuration and a small footprint.",
+            "Built-in libraries, including form validation and database tools.",
+            "Fast performance on modest hosting.",
+            "A short learning curve."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "use-cases",
+        "eyebrow": "Use cases",
+        "title": "Typical CodeIgniter work.",
+        "body": [
+          [
+            "Upgrading CodeIgniter 3 applications to CodeIgniter 4.",
+            "Adding features to existing business systems.",
+            "Lightweight portals and admin tools.",
+            "Security reviews and fixes for older applications."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "upgrade",
+        "eyebrow": "Upgrading",
+        "title": "Moving from CodeIgniter 3 to 4.",
+        "body": [
+          "CodeIgniter 4 is a substantial rewrite, so upgrades need planning. We map the application, upgrade it module by module on a separate branch, test each part and switch over once everything works. For some systems we recommend moving to Laravel instead; we explain the trade-offs."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": "web",
+    "faq": [
+      [
+        "Should we stay on CodeIgniter or move to Laravel?",
+        "For small systems, upgrading to CodeIgniter 4 is often enough. For growing platforms, Laravel may suit better. We advise after a review."
+      ],
+      [
+        "Can you upgrade CodeIgniter 3 to 4?",
+        "Yes. It needs code changes, so we plan and test it carefully."
+      ],
+      [
+        "Do you support old CodeIgniter projects?",
+        "Yes, starting with a code and security review."
+      ],
+      [
+        "Can you build APIs with CodeIgniter?",
+        "Yes."
+      ]
+    ],
+    "faqTitle": "CodeIgniter development: FAQs.",
+    "related": [
+      [
+        "PHP development",
+        "/services/php-development/",
+        "Other PHP frameworks."
+      ],
+      [
+        "Laravel development",
+        "/services/laravel-development/",
+        "For larger platforms."
+      ],
+      [
+        "Hire PHP developers",
+        "/hire-php-developers/",
+        "Dedicated PHP developers."
+      ]
+    ],
+    "tech": {
+      "title": "Technology we use.",
+      "groups": [
+        {
+          "title": "Framework",
+          "items": [
+            "CodeIgniter 4",
+            "CodeIgniter 3"
+          ]
+        },
+        {
+          "title": "Data",
+          "items": [
+            "MySQL",
+            "PostgreSQL"
+          ]
+        },
+        {
+          "title": "Front end",
+          "items": [
+            "JavaScript",
+            "Bootstrap",
+            "Tailwind CSS"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/services/ui-ux-development/",
+    "title": "UI/UX Design Services",
+    "breadcrumb": "UI/UX design",
+    "hero": {
+      "eyebrow": "UI/UX",
+      "lead": "User research, wireframes, prototypes and interface design for websites, apps and software, so products are easy to use and good to look at.",
+      "stats": "services"
+    },
+    "overview": {
+      "title": "Design that starts with your users.",
+      "body": [
+        "People judge a product within seconds and abandon it when it is confusing. UI/UX design makes products clear, efficient and pleasant to use, which means more sign-ups, sales and satisfied users.",
+        "We design websites, mobile apps, dashboards and SaaS products, from research and wireframes to polished interfaces and design systems your developers can build from."
+      ]
+    },
+    "offer": {
+      "title": "Our UI/UX services.",
+      "items": [
+        [
+          "UX research",
+          "Interviews, analytics and reviews to understand users.",
+          "search"
+        ],
+        [
+          "Wireframing and prototyping",
+          "Structure and flows tested before visual design.",
+          "layers"
+        ],
+        [
+          "UI design",
+          "Polished interfaces in your brand.",
+          "palette"
+        ],
+        [
+          "Product design",
+          "End-to-end design for apps and SaaS.",
+          "spark"
+        ],
+        [
+          "Design systems",
+          "Reusable components and guidelines.",
+          "workflow"
+        ],
+        [
+          "Usability testing",
+          "Testing with real users to find problems early.",
+          "users"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "anchor": "principles",
+        "eyebrow": "Principles",
+        "title": "What good UI/UX delivers.",
+        "body": [
+          [
+            "<strong>Clear calls to action</strong> that lead users forward.",
+            "<strong>Simplicity:</strong> only what users need, where they expect it.",
+            "<strong>Consistency</strong> across every screen.",
+            "<strong>Responsive layouts</strong> for every device.",
+            "<strong>Original designs</strong> made for your brand.",
+            "<strong>Transparency:</strong> you see work in progress and give feedback at every stage."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "deliverables",
+        "eyebrow": "Deliverables",
+        "title": "What you receive.",
+        "body": [
+          [
+            "Research findings and user personas.",
+            "User flows and wireframes.",
+            "High-fidelity screens for every device.",
+            "A clickable prototype.",
+            "A design system with components and guidelines."
+          ]
+        ],
+        "at": "middle"
+      },
+      {
+        "anchor": "value",
+        "eyebrow": "Why it pays",
+        "title": "Why design pays for itself.",
+        "body": [
+          "Fixing a usability problem in design costs far less than fixing it after development. Clear, tested designs also reduce support requests, improve conversion and make development faster, because developers build from complete specifications instead of guessing."
+        ],
+        "at": "end"
+      },
+      {
+        "anchor": "guarantees",
+        "eyebrow": "Working with us",
+        "title": "What every engagement includes.",
+        "at": "end",
+        "body": [
+          [
+            "<strong>A signed NDA</strong> before we see your idea or code.",
+            "<strong>You own everything:</strong> code, designs and accounts are yours.",
+            "<strong>Flexible models:</strong> fixed price, hourly or a dedicated team.",
+            "<strong>Resource substitution:</strong> if a team member is not the right fit, we replace them.",
+            "<strong>Clear communication:</strong> a single point of contact and regular demos."
+          ]
+        ]
+      }
+    ],
+    "process": {
+      "title": "How a design project runs.",
+      "intro": "Design in stages, with your feedback at each one.",
+      "steps": [
+        [
+          "Research",
+          "Users, goals, competitors and analytics."
+        ],
+        [
+          "Information architecture",
+          "Structure, navigation and user flows."
+        ],
+        [
+          "Wireframes",
+          "Low-fidelity layouts to agree structure."
+        ],
+        [
+          "Visual design",
+          "Polished screens in your brand."
+        ],
+        [
+          "Prototype and test",
+          "Clickable prototypes tested with users."
+        ],
+        [
+          "Handover",
+          "Design system and specifications for development."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "What is the difference between UI and UX?",
+        "UX is how the product works and feels: flows, structure and ease of use. UI is how it looks: layout, colour, type and components."
+      ],
+      [
+        "Which tools do you use?",
+        "Mainly Figma, with clickable prototypes for review."
+      ],
+      [
+        "Can you improve an existing product?",
+        "Yes. We review it, find the biggest problems and redesign step by step."
+      ],
+      [
+        "Do you hand over designs to our developers?",
+        "Yes, with components, specifications and a design system."
+      ],
+      [
+        "Can you build the designs too?",
+        "Yes. Our developers build web and mobile products from our designs."
+      ]
+    ],
+    "faqTitle": "UI/UX design: FAQs.",
+    "related": [
+      [
+        "Website design",
+        "/services/website-designing/",
+        "Designs for websites."
+      ],
+      [
+        "Mobile app development",
+        "/services/mobile-app-development/",
+        "Apps built from our designs."
+      ],
+      [
+        "Website development",
+        "/services/website-development/",
+        "We build what we design."
+      ]
+    ],
+    "tech": {
+      "title": "Design tools we use.",
+      "groups": [
+        {
+          "title": "Design",
+          "items": [
+            "Figma",
+            "FigJam",
+            "Adobe XD",
+            "Illustrator"
+          ]
+        },
+        {
+          "title": "Research",
+          "items": [
+            "Hotjar",
+            "Google Analytics",
+            "Maze"
+          ]
+        }
+      ]
+    }
+  }
+]
