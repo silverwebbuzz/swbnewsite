@@ -89,6 +89,10 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - Sections cover accuracy and privacy, readiness, keeping models accurate after launch, smart contract security and fintech compliance (technical controls only, not legal advice).
   - Cost ranges are only those the old pages stated: chatbots $2,000 to $5,000 basic and $10,000 to $50,000+ advanced, AI apps $10,000 to $500,000+, machine learning $10,000 to $150,000+.
   - The old "100% refund policy*" is not repeated, because its conditions were never stated.
+- Batch 7, marketing services and the services hub (7):
+  - SEO, digital marketing, PPC, social media, app store optimisation and answer engine optimisation.
+  - The /services/ hub now has category cards, a full list of every service, hire and package page, the three ways to work with us, and FAQs.
+- All 70 imported IT pages are now rebuilt in the structured layout. 61 tests pass.
 
 ## 2026-12-11: Content depth pilot (3 UAE pages)
 
