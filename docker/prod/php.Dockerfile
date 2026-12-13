@@ -1,6 +1,6 @@
 # Production image for the Laravel backend (php-fpm, queue worker and scheduler).
 # Build from the repository root: docker compose -f docker-compose.prod.yml build
-FROM php:8.5-fpm-alpine AS base
+FROM php:8.6-fpm-alpine AS base
 COPY --from=mlocati/php-extension-installer:latest /usr/bin/install-php-extensions /usr/local/bin/
 RUN install-php-extensions pdo_mysql intl zip gd exif bcmath opcache pcntl redis imagick \
  && apk add --no-cache mysql-client libavif libwebp
