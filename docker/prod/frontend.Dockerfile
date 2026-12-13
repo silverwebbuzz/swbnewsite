@@ -1,6 +1,6 @@
 # Production image for the Next.js site. The build itself (next build) runs inside the compose
 # network, because prerendering reads the CMS API: see scripts/deploy.sh.
-FROM node:24-alpine
+FROM node:26-alpine
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 COPY frontend/package.json frontend/package-lock.json ./
