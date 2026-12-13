@@ -27,7 +27,7 @@ jobs:
           php-version: '8.5'
           extensions: pdo_sqlite, intl, zip, gd, exif, bcmath, redis, imagick
           coverage: none
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: ~/.composer/cache
           key: composer-${{ hashFiles('backend/composer.lock') }}
