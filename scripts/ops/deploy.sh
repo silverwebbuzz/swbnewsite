@@ -1,10 +1,23 @@
 #!/usr/bin/env bash
-# Deploys the current checkout to the production stack (docs/launch.md).
-#   scripts/ops/deploy.sh
+# Pulls the latest code from GitHub and deploys it to the production stack (docs/launch.md).
+#   scripts/ops/deploy.sh             pull, then build and switch to the new release
+#   scripts/ops/deploy.sh --no-pull   deploy the current checkout as it is (rollbacks, rehearsals)
 # Order: build images -> migrate -> backend up -> build the site into a new release folder while
 # the old release keeps serving -> switch the site to the new release (a second or two) -> prune.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
+
+if [ "${1:-}" != "--no-pull" ]; then
+  echo "==> Pulling the latest code"
+  if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+    echo "Local changes in this checkout. Commit, push and pull them, or discard them, then run again." >&2
+    git status --short --untracked-files=no >&2
+    exit 1
+  fi
+  git pull --ff-only
+  # Run the freshly pulled copy of this script, in case it changed.
+  exec "$0" --no-pull
+fi
 
 COMPOSE=(docker compose -f docker-compose.prod.yml --env-file .env.production)
 RELEASE="$(git rev-parse --short HEAD)-$(date -u +%Y%m%d%H%M%S)"

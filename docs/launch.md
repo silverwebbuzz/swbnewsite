@@ -36,7 +36,7 @@ This guide takes the site from the local machine to www.silverwebbuzz.com, then 
 1. Install Docker Engine with the Compose plugin, git and (for off-server backups) rclone.
 2. Firewall: allow SSH from your IP only, and ports 80/443 only from Cloudflare's IP ranges (listed in `docker/prod/cloudflare-ips.conf`). Deny everything else.
 3. Turn on automatic security updates (`unattended-upgrades` on Ubuntu).
-4. Clone the repository to `/srv/swb`.
+4. Clone the repository to `/srv/swb`: `git clone https://github.com/silverwebbuzz/swbnewsite.git /srv/swb`. The repository is public, so the server needs no GitHub login to pull. If it is made private, add a read-only deploy key on GitHub and clone over SSH instead.
 
 ## 3. First install
 
@@ -74,7 +74,7 @@ C="docker compose -f docker-compose.prod.yml --env-file .env.production"
 $C build php && $C up -d mysql redis php            # database and backend only
 $C exec php php artisan migrate --force
 scripts/ops/restore.sh backups/db/swb-<stamp>.sql.gz backups/media
-scripts/ops/deploy.sh                                 # builds and starts the site
+scripts/ops/deploy.sh --no-pull                       # builds and starts the site
 ```
 
 The restore copies the build machine's single admin account (`admin@silverwebbuzz.test`, a development login). Replace it with real accounts:
@@ -162,10 +162,10 @@ Switch `mode` to `enforce` once TLS reports are clean.
 
 | Task | Command |
 |---|---|
-| Deploy a new version | `git pull && scripts/ops/deploy.sh`. The site build uses 2 workers so the CMS is never flooded; on a server with more PHP workers, `NEXT_BUILD_CPUS=3 scripts/ops/deploy.sh` (keep workers × 6 below `pm.max_children`, 16). |
+| Deploy a new version | `scripts/ops/deploy.sh`. It pulls the latest code from GitHub (fast-forward only; it stops if the server has local edits), then builds and switches. `--no-pull` deploys the checkout as it is. The site build uses 2 workers so the CMS is never flooded; on a server with more PHP workers, `NEXT_BUILD_CPUS=3 scripts/ops/deploy.sh` (keep workers × 6 below `pm.max_children`, 16). |
 | Replace the portfolio PDF | Overwrite `frontend/public/portfolio/Silver-Webbuzz-Portfolio.pdf`, commit, deploy. |
 | Roll back the site only | Set `FRONTEND_RELEASE` in `.env.production` to an earlier folder (`docker compose -f docker-compose.prod.yml --env-file .env.production exec frontend ls builds`), then `… up -d frontend`. The three newest releases are kept. |
-| Roll back everything | `git checkout <previous-commit> && scripts/ops/deploy.sh`. Database migrations are additive, so the older code still runs. |
+| Roll back everything | `git checkout <previous-commit> && scripts/ops/deploy.sh --no-pull`. Database migrations are additive, so the older code still runs. |
 | Logs | `docker compose -f docker-compose.prod.yml --env-file .env.production logs -f --tail=100 php frontend nginx queue` |
 | Laravel log | `… exec php tail -n 100 storage/logs/laravel-$(date +%F).log` |
 | Admin user | `… exec php php artisan cms:create-admin person@example.com --role=editor` (roles: super_admin, editor, author). It prints a one-time password; two-factor is set up at first sign-in. |

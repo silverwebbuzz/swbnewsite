@@ -11,13 +11,9 @@ vendor/
 !.env.production.example
 .DS_Store
 
-# Large scraped binaries are kept on disk (never deleted) but not committed.
-# JSON page data, REST dumps, globals and manifests ARE committed.
-/scripts/output/media/**
-!/scripts/output/media/manifest.json
-!/scripts/output/media/manifest.csv
-/scripts/output/raw/
-/scripts/output/crawl.log
+# Crawl of the old WordPress site: read once by cms:import-legacy (finished). It stays on the build
+# machine (never deleted) but is not needed to run or deploy the site. Earlier copies remain in git history.
+/scripts/output/
 
 # Owner-supplied WordPress uploads backup (large, kept on disk only)
 /scripts/input/
@@ -32,3 +28,13 @@ vendor/
 /backups/
 /frontend/builds/
 graphify-out/
+
+# Personal editor and AI-assistant settings: stay on each machine, never needed to run the site.
+.vscode/
+.idea/
+.claude/
+.ai/
+CLAUDE.md
+AGENTS.md
+boost.json
+.mcp.json

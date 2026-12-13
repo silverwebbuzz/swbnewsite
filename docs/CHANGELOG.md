@@ -67,6 +67,18 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
   - a daily `activitylog:clean` removes activity log entries older than 365 days.
   - Tested.
 
+## 2026-12-13: Repository clean-up and one-command deploy
+
+- Untracked from git, still on the build machine and in git history:
+  - `scripts/output/`, the old-site crawl (106 MB), read once by the finished import and not needed to run or deploy;
+  - AI and editor tooling: `backend/.claude/`, `CLAUDE.md`, `AGENTS.md` and `boost.json`.
+- `.gitignore` now covers `scripts/output/`, `.vscode/`, `.idea/`, `.claude/`, `.ai/`, `CLAUDE.md`, `AGENTS.md`, `boost.json` and `.mcp.json`.
+- `scripts/ops/deploy.sh` now pulls first:
+  - it runs `git pull --ff-only` and stops if the server has local edits, then runs the freshly pulled copy of itself, builds and switches releases;
+  - `--no-pull` deploys the checkout as it is, for rollbacks and rehearsals.
+- The runbook is updated, including how the server clones the public repository.
+- The code is pushed to github.com/silverwebbuzz/swbnewsite.
+
 ## 2026-12-12: Launch preparation
 
 - Production rehearsal repeated after the content rollout:
