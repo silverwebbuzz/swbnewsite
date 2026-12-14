@@ -66,6 +66,20 @@ node scripts/qa/site-check.mjs http://silverwebbuzz.test:8090  # crawl the sitem
 
 Production deploys, backups and restores: see docs/launch.md.
 
+### Fast local site (preview mode)
+The frontend runs in one of two modes, saved as `FRONTEND_MODE` in `.env`:
+
+| Mode | Command | Speed | Use it for |
+|---|---|---|---|
+| preview | `scripts/dev/frontend-mode.sh preview` | pages in about 20–50 ms, like live | browsing the site, editing content in /swbadmin |
+| dev | `scripts/dev/frontend-mode.sh dev` | each page compiles on its first visit (about 5 s), then about 1 s | changing frontend code (hot reload) |
+
+- Preview builds every page from the CMS once (about two minutes), then serves them from the cache, like production.
+- Admin saves still show at once in preview: the CMS refreshes the saved page (`POST /revalidate`).
+- Frontend code changes do not show in preview until you run `frontend-mode.sh preview` again.
+- `scripts/dev/frontend-mode.sh` with no argument prints the current mode.
+- In dev mode, restart the frontend (`docker compose restart frontend nginx`) if it gets slow after running for many hours.
+
 If the PHP container is recreated (`docker compose up -d php`), restart nginx too (`docker compose restart nginx`). Otherwise nginx keeps the old container address and answers 502.
 
 Emails go to Mailpit locally: http://localhost:8026. `REVALIDATE_SECRET` in `.env` must equal `FRONTEND_REVALIDATE_SECRET` in `backend/.env`.

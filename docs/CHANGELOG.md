@@ -79,6 +79,12 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
 - The runbook is updated, including how the server clones the public repository.
 - The code is pushed to github.com/silverwebbuzz/swbnewsite.
 
+## 2026-12-14: Fast local preview mode
+
+- Local dev was slow (10–86 s a page) because `next dev` compiles each page and renders every request without the cache. A dev server that had run for 17 hours had slowed down further.
+- A production rehearsal on the same Mac served all 356 sitemap pages in 18 ms median and 130 ms at most, every one a cache hit. The deploy took 138 s.
+- New `scripts/dev/frontend-mode.sh preview|dev` switches the local frontend between the production build (cached, 20–50 ms a page, admin edits still show at once) and the dev server (hot reload for code work). See docs/cms.md.
+
 ## 2026-12-12: Launch preparation
 
 - Production rehearsal repeated after the content rollout:
