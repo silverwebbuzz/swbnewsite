@@ -85,6 +85,34 @@ The approved pilot approach is now rolling out to all UAE pages, in batches. Eve
 - A production rehearsal on the same Mac served all 356 sitemap pages in 18 ms median and 130 ms at most, every one a cache hit. The deploy took 138 s.
 - New `scripts/dev/frontend-mode.sh preview|dev` switches the local frontend between the production build (cached, 20–50 ms a page, admin edits still show at once) and the dev server (hot reload for code work). See docs/cms.md.
 
+## 2026-12-14: Live server without Docker (Webuzo)
+
+The owner chose to run the live site directly on the existing Webuzo server (AlmaLinux 9.9, Apache 2.4, MariaDB 10.9), with no Docker. Two read-only reports of the server (`scripts/ops/server-check.sh`, `server-check-2.sh`) found:
+- the current WordPress site and the client folders in the domain's document root;
+- PHP 8.5 and Node 24 already installed;
+- ports 3000 and 3001 in use by other apps.
+
+The setup was designed around these:
+- **Routing:** Apache rules in Webuzo's custom file for the domain (`deploy/apache/site.conf.tpl`, installed by `scripts/ops/apache-config.sh`).
+  - Laravel paths go to an internal listener on 127.0.0.1:8081 running PHP 8.5; everything else goes to Next.js on 127.0.0.1:3100.
+  - The client folders and the domain's PHP 8.3 stay as they are.
+  - Go-live and rollback are each one command.
+  - A test subdomain can be routed first.
+- **Processes:** the site user's own PM2 runs the site, queue worker and scheduler (`deploy/pm2.config.cjs`).
+- **Cache, sessions and queue:** the database (the server's Redis is not running).
+- **Scripts:** new `scripts/ops/server-setup.sh` (one-time), `pm2.sh` and `artisan.sh`. `deploy.sh`, `backup.sh` and `restore.sh` were rewritten for the server; the last two keep a `--docker` mode for the build machine. A deploy checks that the new release answers, and puts the previous one back if not.
+- **Visitor IP:** Laravel gets exactly one address, taken from CF-Connecting-IP only for requests from Cloudflare's ranges. Forged forwarding headers are dropped.
+- **Tested on the build machine:**
+  - Apache 2.4 in front of the real Laravel and Next.js: routing, client folders, 410s, the apex redirect, security headers, media and the IP handling.
+  - The latest content backup imported into MariaDB 10.9, with the same API output as on MySQL.
+- **Fix:** the `not_found_hits` migration failed on a fresh MariaDB 10.9 (two required timestamps without a default). Both columns now default to the current time. All 64 tests pass on MariaDB and SQLite.
+- **Git:**
+  - Production Docker files removed.
+  - The local Docker setup (`docker-compose.yml`, `docker/`, `scripts/dev/`) is no longer tracked; it stays on the build machine.
+  - The 410 list is now also generated for Apache (`deploy/apache/gone.txt`).
+- **CI:** the nginx check is replaced by an Apache config check, plus a test run on MariaDB 10.9.
+- **docs/launch.md** rewritten for the Webuzo server.
+
 ## 2026-12-12: Launch preparation
 
 - Production rehearsal repeated after the content rollout:

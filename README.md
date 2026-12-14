@@ -29,11 +29,18 @@ Tests: `docker compose exec php php artisan test --compact`.
 
 ## Production
 
-Production runs the same stack from `docker-compose.prod.yml` (prebuilt images, TLS behind Cloudflare, security headers, no bind mounts). Everything needed is in **docs/launch.md**:
-- server setup and first install;
+The live site runs on the Webuzo server (AlmaLinux, Apache, MariaDB) without Docker: Laravel on PHP 8.5 FPM, the Next.js site and the queue worker under PM2, and Apache routing set up in Webuzo's custom config files. The Docker files above are for local development only and are not in git. Everything needed is in **docs/launch.md**:
+- server preparation and first install (`scripts/ops/server-setup.sh`);
 - moving the content from this machine;
+- testing on a subdomain, going live and rolling back (`scripts/ops/apache-config.sh`);
 - Cloudflare and email DNS settings;
 - deploys and rollbacks: `scripts/ops/deploy.sh`;
 - daily backups: `scripts/ops/backup.sh`, restored with `scripts/ops/restore.sh`.
 
-CI (`.github/workflows/ci.yml`) runs the backend tests and code style, frontend types and lint, both dependency audits and an nginx config check on every push. Dependabot proposes weekly dependency updates.
+CI (`.github/workflows/ci.yml`) runs on every push:
+- the backend tests, on SQLite and on MariaDB 10.9 (the live server's database), and the code style check;
+- frontend type checks and lint;
+- both dependency audits;
+- a check that the live server's Apache configuration is valid.
+
+Dependabot proposes weekly dependency updates.

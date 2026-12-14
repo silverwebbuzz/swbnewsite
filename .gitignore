@@ -38,3 +38,12 @@ CLAUDE.md
 AGENTS.md
 boost.json
 .mcp.json
+
+# Local development only (Docker on the build machine); the live server runs without Docker.
+/docker-compose.yml
+/docker/
+/.dockerignore
+/scripts/dev/
+
+# Site releases built on the server by scripts/ops/deploy.sh.
+/frontend/builds/

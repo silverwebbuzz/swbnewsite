@@ -1,5 +1,5 @@
-# Checks on every push and pull request: backend tests and style, frontend types and lint,
-# dependency audits, and the nginx configuration.
+# Checks on every push and pull request: backend tests and style (also on MariaDB 10.9, the live
+# server's database), frontend types and lint, dependency audits, and the Apache configuration.
 name: CI
 
 on:
@@ -60,18 +60,59 @@ jobs:
       - name: Dependency audit
         run: npm audit --omit=dev --audit-level=high
 
-  nginx:
+  backend-mariadb:
+    runs-on: ubuntu-latest
+    services:
+      mariadb:
+        image: mariadb:10.9
+        env:
+          MARIADB_ROOT_PASSWORD: ci
+          MARIADB_DATABASE: swb_test
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd="healthcheck.sh --connect --innodb_initialized"
+          --health-interval=5s --health-timeout=5s --health-retries=20
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          extensions: pdo_mysql, intl, zip, gd, exif, bcmath, imagick
+          coverage: none
+      - uses: actions/cache@v4
+        with:
+          path: ~/.composer/cache
+          key: composer-${{ hashFiles('backend/composer.lock') }}
+      - run: composer install --no-interaction --prefer-dist --no-progress
+      - run: cp .env.example .env && php artisan key:generate
+      - name: Tests on MariaDB 10.9
+        env:
+          DB_CONNECTION: mariadb
+          DB_HOST: 127.0.0.1
+          DB_PORT: 3306
+          DB_DATABASE: swb_test
+          DB_USERNAME: root
+          DB_PASSWORD: ci
+        run: php artisan test --compact
+
+  apache:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Production nginx config is valid
+      - name: Live server Apache config is valid
         run: |
-          mkdir -p certs
-          openssl req -x509 -newkey rsa:2048 -nodes -days 1 -subj "/CN=www.silverwebbuzz.com" -keyout certs/origin.key -out certs/origin.pem 2>/dev/null
-          docker run --rm \
-            --add-host php:127.0.0.1 --add-host frontend:127.0.0.1 \
-            -v "$PWD/docker/prod/nginx.conf:/etc/nginx/conf.d/default.conf:ro" \
-            -v "$PWD/docker/prod:/etc/nginx/snippets:ro" \
-            -v "$PWD/docker/nginx/gone.map:/etc/nginx/gone.map:ro" \
-            -v "$PWD/certs:/etc/nginx/certs:ro" \
-            nginx:1.29-alpine nginx -t
+          cp .env.production.example .env.production
+          printf '#!/bin/sh\necho 8.5\n' > /tmp/php && chmod +x /tmp/php
+          sed -i 's#^PHP_BIN=.*#PHP_BIN=/tmp/php#' .env.production
+          scripts/ops/apache-config.sh show silverwebbuzz.com > /tmp/site.conf
+          scripts/ops/apache-config.sh show-internal > /tmp/internal.conf
+          ! grep -n '@@' /tmp/site.conf /tmp/internal.conf
+          printf 'Include /tmp/internal.conf\n<VirtualHost *:80>\nServerName www.silverwebbuzz.com\nInclude /tmp/site.conf\n</VirtualHost>\n' > /tmp/test.conf
+          docker run --rm -v "$PWD:$PWD:ro" -v /tmp:/tmp:ro httpd:2.4 sh -c '
+            sed -i -E "s/^#(LoadModule (proxy_module|proxy_http_module|proxy_fcgi_module|rewrite_module|headers_module))/\1/" conf/httpd.conf &&
+            mkdir -p /usr/local/apps/apache2/logs &&
+            echo "Include /tmp/test.conf" >> conf/httpd.conf &&
+            httpd -t'

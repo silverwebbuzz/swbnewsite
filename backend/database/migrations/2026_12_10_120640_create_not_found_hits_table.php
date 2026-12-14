@@ -14,8 +14,8 @@ return new class extends Migration
             $table->char('path_hash', 64)->unique();
             $table->unsignedInteger('hits')->default(0);
             $table->string('last_referrer', 500)->nullable();
-            $table->timestamp('first_seen_at');
-            $table->timestamp('last_seen_at')->index();
+            $table->timestamp('first_seen_at')->useCurrent();
+            $table->timestamp('last_seen_at')->useCurrent()->index();
         });
     }
 
