@@ -77,7 +77,7 @@ The frontend runs in one of two modes, saved as `FRONTEND_MODE` in `.env`:
 - Preview builds every page from the CMS once (about two minutes), then serves them from the cache, like production.
 - Admin saves still show at once in preview: the CMS refreshes the saved page (`POST /revalidate`).
 - Frontend code changes do not show in preview until you run `frontend-mode.sh preview` again.
-- `scripts/dev/frontend-mode.sh` with no argument prints the current mode.
+- Preview is the default. `scripts/dev/frontend-mode.sh` with no argument prints the current mode.
 - In dev mode, restart the frontend (`docker compose restart frontend nginx`) if it gets slow after running for many hours.
 
 If the PHP container is recreated (`docker compose up -d php`), restart nginx too (`docker compose restart nginx`). Otherwise nginx keeps the old container address and answers 502.

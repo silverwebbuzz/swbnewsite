@@ -9,7 +9,7 @@ set -euo pipefail
 cd "$(dirname "$0")/../.."
 current="$(grep -E '^FRONTEND_MODE=' .env 2>/dev/null | cut -d= -f2 || true)"
 mode="${1:-}"
-if [ -z "$mode" ]; then echo "Frontend mode: ${current:-dev}"; exit 0; fi
+if [ -z "$mode" ]; then echo "Frontend mode: ${current:-preview}"; exit 0; fi
 if [ "$mode" != dev ] && [ "$mode" != preview ]; then echo "Usage: $0 [dev|preview]" >&2; exit 1; fi
 
 if grep -qE '^FRONTEND_MODE=' .env; then

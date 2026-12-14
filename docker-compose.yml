@@ -42,7 +42,7 @@ services:
     restart: unless-stopped
 
   # Next.js public site. node_modules and .next live in volumes so Linux-native packages never mix
-  # with the macOS ones in ./frontend. FRONTEND_MODE in .env (set by scripts/dev/frontend-mode.sh):
+  # with the macOS ones in ./frontend. FRONTEND_MODE in .env (default preview; scripts/dev/frontend-mode.sh):
   #   dev      next dev: hot reload for code work; every page compiles on first visit and renders per request
   #   preview  the production build, cached like live: pages load in milliseconds, admin edits still
   #            show at once (the CMS revalidates them); code changes need `frontend-mode.sh preview` again
@@ -61,7 +61,7 @@ services:
           exec npm run dev -- -H 0.0.0.0 -p 3000
         fi
     environment:
-      FRONTEND_MODE: ${FRONTEND_MODE:-dev}
+      FRONTEND_MODE: ${FRONTEND_MODE:-preview}
       NEXT_TELEMETRY_DISABLED: "1"
       CMS_API_URL: http://nginx/api/v1
       REVALIDATE_SECRET: ${REVALIDATE_SECRET:?set REVALIDATE_SECRET in .env}
