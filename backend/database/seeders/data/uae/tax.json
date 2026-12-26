@@ -22,7 +22,8 @@
         "VAT is charged at 5%. Registration is mandatory once taxable supplies exceed AED 375,000 in 12 months and voluntary from AED 187,500. E-invoicing becomes mandatory in phases from 2027.",
         "<table><tbody><tr><th>Obligation</th><th>Who</th><th>When</th></tr><tr><td>Corporate tax registration</td><td>Most companies, free zone companies included; individuals with business turnover above AED 1 million</td><td>New companies: within three months of incorporation</td></tr><tr><td>Corporate tax return and payment</td><td>Every registered person</td><td>Within nine months of the end of the tax period</td></tr><tr><td>VAT registration</td><td>Businesses above AED 375,000 of taxable supplies and imports in 12 months</td><td>Within 30 days of passing the threshold</td></tr><tr><td>VAT return and payment</td><td>Every VAT-registered business</td><td>Within 28 days of the end of each tax period</td></tr><tr><td>E-invoicing</td><td>Businesses making B2B and B2G supplies</td><td>From 1 January 2027 for the largest, in phases after</td></tr><tr><td>Audited accounts</td><td>Revenue above AED 50 million, and qualifying free zone persons</td><td>With the corporate tax return</td></tr></tbody></table>",
         "Facts checked against the Federal Tax Authority and Ministry of Finance on 11 December 2026. Tax rules change; we confirm the current position for your company."
-      ]
+      ],
+      "photo": "desk-calculator"
     },
     "points": {
       "title": "Our tax and accounting services.",
@@ -83,7 +84,18 @@
           "/uae/audit-support/"
         ]
       ],
-      "note": "Where UAE law requires a registered tax agent or licensed auditor, the work is carried out by one of our licensed partners."
+      "note": "Where UAE law requires a registered tax agent or licensed auditor, the work is carried out by one of our licensed partners.",
+      "photos": [
+        "coffee-notebook",
+        "man-laptop-office",
+        "free-zone-towers",
+        "small-shop",
+        "receipts-spike",
+        "developer-laptop",
+        "pen-mug-desk",
+        "open-plan-office",
+        "meeting-room"
+      ]
     },
     "related": [
       "/uae/compliance-calendar/",
@@ -158,7 +170,11 @@
         "Is this tax advice?",
         "Our pages are general information. We give you advice for your situation, with licensed tax agents where needed."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-business-bay-night",
+      "form": "downtown-dubai-night"
+    }
   },
   {
     "path": "/uae/corporate-tax/registration/",
@@ -177,7 +193,8 @@
       "body": [
         "<table><tbody><tr><th>Who</th><th>Must register?</th><th>Deadline</th></tr><tr><td>UAE company (mainland or free zone) incorporated on or after 1 March 2024</td><td>Yes</td><td>Within three months of incorporation</td></tr><tr><td>Company incorporated before 1 March 2024</td><td>Yes</td><td>Deadlines set by licence issue month; all have passed</td></tr><tr><td>Foreign company managed and controlled in the UAE</td><td>Yes</td><td>Within three months of the end of its financial year</td></tr><tr><td>Individual with UAE business turnover above AED 1 million in a calendar year</td><td>Yes</td><td>By 31 March of the following year</td></tr><tr><td>Individual with salary, personal investments or property income only</td><td>No</td><td>Not applicable</td></tr></tbody></table>",
         "Registration is free and gives you a corporate tax registration number (TRN). Facts checked against FTA Decision No. 3 of 2024 and the FTA's public clarification on 11 December 2026."
-      ]
+      ],
+      "photo": "coffee-notebook"
     },
     "checklist": {
       "title": "What we need from you.",
@@ -245,7 +262,8 @@
             "If the company closes, you deregister after the final return."
           ],
           "See <a href=\"/uae/corporate-tax/return-filing/\">corporate tax return filing</a> for the next step."
-        ]
+        ],
+        "photo": "consultant-office"
       }
     ],
     "steps": {
@@ -272,6 +290,10 @@
           "Your corporate tax registration number and certificate."
         ]
       ]
+    },
+    "photos": {
+      "hero": "dubai-towers-aerial",
+      "form": "dubai-night-aerial"
     }
   },
   {
@@ -352,7 +374,8 @@
       "body": [
         "The return starts from your financial statements and adjusts the accounting profit into taxable income. Every registered person files, even with no tax to pay. For a calendar-year company, the return and payment for 2025 were due on 30 September 2026; for 2026 they are due on 30 September 2027.",
         "Facts checked against the Federal Tax Authority and Ministry of Finance on 11 December 2026."
-      ]
+      ],
+      "photo": "man-laptop-office"
     },
     "sections": [
       {
@@ -365,7 +388,8 @@
             "Audited financial statements are required if revenue exceeds AED 50 million in the tax period, and for every qualifying free zone person. Ministerial Decision No. 84 of 2025 sets this rule for tax periods from 1 January 2025, with a separate test for tax groups.",
             "Small and medium businesses below these thresholds may not need an audit for tax, though banks and free zones can still ask for one."
           ]
-        ]
+        ],
+        "photo": "desk-calculator"
       },
       {
         "anchor": "adjustments",
@@ -413,6 +437,10 @@
         "Loan agreements and interest details",
         "Prior-year losses and tax computations, if any"
       ]
+    },
+    "photos": {
+      "hero": "downtown-dubai-night",
+      "form": "burj-khalifa-night"
     }
   },
   {
@@ -440,7 +468,8 @@
           "it prepares audited financial statements."
         ],
         "If it qualifies, qualifying income is taxed at 0% and other taxable income at 9%. Facts checked against the Corporate Tax Law, Cabinet Decision No. 100 of 2023 and Ministerial Decision No. 229 of 2025 on 11 December 2026."
-      ]
+      ],
+      "photo": "free-zone-towers"
     },
     "points": {
       "title": "Where we help.",
@@ -494,7 +523,8 @@
           ],
           "<h3>Excluded activities</h3>",
           "Excluded activities include most transactions with individuals (natural persons), regulated banking, most insurance and finance and leasing activities, owning or exploiting UAE immovable property other than certain commercial property dealings with free zone persons, and certain intellectual property income."
-        ]
+        ],
+        "photo": "cargo-port"
       },
       {
         "anchor": "de-minimis",
@@ -567,7 +597,11 @@
         "Does selling to individuals count?",
         "Transactions with individuals are generally an excluded activity, with limited exceptions."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "marina-towers-aerial",
+      "form": "dubai-business-bay-night"
+    }
   },
   {
     "path": "/uae/tax-residency-certificate/",
@@ -604,7 +638,8 @@
       "body": [
         "The UAE has tax treaties with many countries. A foreign tax authority or payer will usually ask for a TRC before applying treaty rates to dividends, interest, royalties or salaries, or before accepting that you are no longer resident there.",
         "The FTA issues two kinds: a certificate for use under a specific tax treaty, and a domestic certificate for countries without a treaty. Facts checked against the FTA's TRC service page and Cabinet Decision No. 85 of 2022 on 11 December 2026."
-      ]
+      ],
+      "photo": "partners-laptop"
     },
     "sections": [
       {
@@ -628,7 +663,8 @@
         "body": [
           "A company incorporated in the UAE, or managed and controlled in the UAE, is a UAE tax resident. The FTA asks that the company has been established for at least 12 months. A company can apply once at least three months of the 12-month period it wants certified have passed, or after the period ends.",
           "Some treaty partners look at substance as well as incorporation, so a company with real management, staff and accounts in the UAE has an easier time using a treaty."
-        ]
+        ],
+        "photo": "glass-building"
       },
       {
         "anchor": "validity",
@@ -686,7 +722,11 @@
         "Does a TRC stop tax in my home country?",
         "Not by itself. Your home country applies its own residence rules and the treaty's tie-breaker. Take advice in both countries."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "burj-al-arab-coast",
+      "form": "wing-sunset"
+    }
   },
   {
     "path": "/uae/transfer-pricing/",
@@ -705,7 +745,8 @@
       "body": [
         "Sales, services, loans, guarantees, royalties and cost sharing between group companies, and payments to owners, directors and their relatives, are within scope. Prices must match what independent parties would agree in similar circumstances.",
         "Transfer pricing matters even for small businesses: a founder's salary, a loan from a shareholder or a management fee to a parent company are all related-party transactions. Facts checked against the Corporate Tax Law, Ministerial Decision No. 97 of 2023 and the FTA's transfer pricing guide on 11 December 2026."
-      ]
+      ],
+      "photo": "meeting-room"
     },
     "related": [
       "/uae/corporate-tax/return-filing/",
@@ -733,7 +774,8 @@
           "<table><tbody><tr><th>Requirement</th><th>Who</th></tr><tr><td>Transfer pricing disclosure form</td><td>Taxpayers with related-party and connected-person transactions above the thresholds set by the FTA, filed with the return</td></tr><tr><td>Master file and local file</td><td>Revenue of AED 200 million or more in the tax period, or part of a multinational group with consolidated revenue of at least AED 3.15 billion</td></tr><tr><td>Supporting documents on request</td><td>Any taxpayer, within 30 days of an FTA request</td></tr></tbody></table>",
           "Businesses that elect Small Business Relief are exempt from the disclosure and the files for that period.",
           "The local file covers transactions with non-residents, exempt persons and certain resident persons; most transactions with other UAE taxable residents are left out."
-        ]
+        ],
+        "photo": "books-window"
       },
       {
         "anchor": "methods",
@@ -792,7 +834,11 @@
         "How quickly must I give documents to the FTA?",
         "Within 30 days of a request."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "difc-aerial",
+      "form": "downtown-dubai-night"
+    }
   },
   {
     "path": "/uae/vat/registration/",
@@ -813,7 +859,8 @@
         "VAT has applied in the UAE since 1 January 2018 at a standard rate of 5%. Businesses collect it on their sales, recover the VAT they pay on business costs and pay the difference to the Federal Tax Authority (FTA). Only registered businesses can charge VAT and claim it back, and registration is how you get the Tax Registration Number (TRN) that has to appear on your invoices.",
         "Two numbers decide whether you need to act. Above <strong>AED 375,000</strong> of taxable supplies and imports, registration is mandatory. Above <strong>AED 187,500</strong>, you may register voluntarily. Applying through EmaraTax, the FTA's online portal, is free, and the FTA aims to decide a complete application within 20 business days.",
         "Figures on this page were checked against the FTA website on 11 December 2026."
-      ]
+      ],
+      "photo": "small-shop"
     },
     "sections": [
       {
@@ -854,7 +901,8 @@
           "Two or more related UAE companies under common control can apply to register as one tax group. The group files a single return and supplies between its members are ignored for VAT. Each member stays jointly responsible for the group's VAT. Note that the group's number cannot be used for e-invoicing: each member needs its own identifier for that.",
           "<h3>Businesses that only make zero-rated sales</h3>",
           "If all your taxable sales are zero-rated, for example a pure exporter of goods, you can ask the FTA for an exception from registration. You would no longer need to file returns, but you also could not recover VAT on your costs, so it is worth running the numbers first."
-        ]
+        ],
+        "photo": "container-ship"
       },
       {
         "anchor": "examples",
@@ -939,7 +987,7 @@
     "table": {
       "title": "Mandatory or voluntary: side by side.",
       "columns": [
-          "Mandatory registration",
+        "Mandatory registration",
         "Voluntary registration"
       ],
       "rows": [
@@ -1017,7 +1065,11 @@
       "/uae/corporate-tax/registration/",
       "/uae/accounting/",
       "/uae/tax-accounting/"
-    ]
+    ],
+    "photos": {
+      "hero": "gold-souk",
+      "form": "burj-khalifa-night"
+    }
   },
   {
     "path": "/uae/vat/return-filing/",
@@ -1067,7 +1119,8 @@
       "body": [
         "Each return reports output VAT on your sales, input VAT on your purchases and imports, and the net amount payable or refundable. Most businesses file quarterly; the FTA assigns some to monthly periods. A return is due even when there is nothing to report.",
         "Facts checked against the FTA's VAT guides and public clarification VATP046 on 11 December 2026."
-      ]
+      ],
+      "photo": "receipts-spike"
     },
     "sections": [
       {
@@ -1161,7 +1214,11 @@
         "What happened to self-invoicing for imports?",
         "From 1 January 2026 you no longer issue a tax invoice to yourself under the reverse charge, but you still report the VAT."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-dawn",
+      "form": "dubai-night-aerial"
+    }
   },
   {
     "path": "/uae/vat/refunds/",
@@ -1180,7 +1237,8 @@
       "body": [
         "Exporters, businesses with large start-up costs and companies with mostly zero-rated sales often recover more VAT than they charge. The excess sits as a credit on your EmaraTax account. The FTA first offsets it against any VAT or penalties you owe; you can then use it later or apply for a refund.",
         "Facts checked against the FTA's refund guides and public clarification VATP046 on 11 December 2026."
-      ]
+      ],
+      "photo": "pen-mug-desk"
     },
     "related": [
       "/uae/vat/return-filing/",
@@ -1204,7 +1262,8 @@
         "body": [
           "The FTA aims to decide within 20 business days of a complete application, and can extend this for complex claims. Once approved, it aims to pay within five business days to the bank account on your EmaraTax profile.",
           "Large or unusual claims often get questions: invoices, contracts, proof of payment and export evidence. Clean records shorten the review."
-        ]
+        ],
+        "photo": "coffee-notebook"
       },
       {
         "anchor": "other-schemes",
@@ -1279,7 +1338,11 @@
         "Can a foreign company claim UAE VAT?",
         "In some cases, through the business visitor refund scheme, subject to conditions."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-downtown-sunrise",
+      "form": "dubai-business-bay-night"
+    }
   },
   {
     "path": "/uae/vat/deregistration/",
@@ -1328,7 +1391,8 @@
       "body": [
         "<table><tbody><tr><th>Situation</th><th>Deregistration</th></tr><tr><td>You stop making taxable supplies (for example, the business closes)</td><td>Mandatory</td></tr><tr><td>Taxable supplies over the last 12 months fell below AED 187,500 and will not exceed it in the next 30 days</td><td>Mandatory</td></tr><tr><td>Taxable supplies fell below AED 375,000 but stayed above AED 187,500</td><td>Voluntary, if you choose</td></tr><tr><td>You registered voluntarily less than 12 months ago</td><td>Not usually allowed yet</td></tr></tbody></table>",
         "Facts checked against the FTA's VAT guides on 11 December 2026."
-      ]
+      ],
+      "photo": "office-private"
     },
     "sections": [
       {
@@ -1350,13 +1414,51 @@
         ]
       },
       {
+        "anchor": "assets",
+        "eyebrow": "Stock and assets",
+        "title": "Valuing what you still hold.",
+        "body": [
+          "The final return is where most of the work sits. Before the effective date, list everything the business still owns on which input VAT was recovered:",
+          [
+            "unsold stock in the warehouse, shop or with a fulfilment partner;",
+            "equipment, furniture, computers and vehicles still in use;",
+            "goods you bought for the business and have not yet resold or used."
+          ],
+          "Record how you valued each item and keep the supporting invoices and stock counts. If you are selling the assets or the whole business, the sale terms affect the VAT treatment, so tell us before anything is signed."
+        ]
+      },
+      {
+        "anchor": "delays",
+        "eyebrow": "Delays",
+        "title": "Why applications get held up.",
+        "body": [
+          "The FTA does not approve deregistration while anything is open on the account. The usual causes are:",
+          [
+            "a return from an earlier period that was never filed;",
+            "penalties or VAT still unpaid;",
+            "an effective date that does not match the licence cancellation or the sales records;",
+            "missing evidence, such as the sales figures behind a below-threshold claim."
+          ],
+          "We review the whole EmaraTax account before filing, settle what is open, and keep filing returns until approval arrives. If one member of a tax group stops trading, the group registration is usually amended rather than cancelled; we confirm which applies to you."
+        ]
+      },
+      {
+        "anchor": "order",
+        "eyebrow": "Order of steps",
+        "title": "The order that avoids penalties.",
+        "body": [
+          "<ol><li>Agree the effective date with your accountant and, if you are closing, with the licence authority timetable.</li><li>Value the remaining stock and assets.</li><li>Apply for deregistration within 20 business days.</li><li>File the final return and pay what is due.</li><li>Keep records for the period the law requires after deregistration.</li></ol>"
+        ]
+      },
+      {
         "anchor": "closing",
         "eyebrow": "Closing a company",
         "title": "Closing the company.",
         "at": "end",
         "body": [
           "Licence authorities usually ask for a VAT clearance before they cancel a trade licence. Plan deregistration, the final corporate tax return and corporate tax deregistration together. See our <a href=\"/uae/licence-cancellation/\">licence cancellation</a> service."
-        ]
+        ],
+        "photo": "meeting-room"
       }
     ],
     "checklist": {
@@ -1389,8 +1491,20 @@
       [
         "How long does the FTA take?",
         "It aims to process complete applications within 20 business days."
+      ],
+      [
+        "Do I still need to keep records after deregistering?",
+        "Yes. Keep your VAT records for the period the law requires; we tell you what to keep."
+      ],
+      [
+        "What if one company in our tax group stops trading?",
+        "The group registration is usually amended rather than cancelled. We check which applies."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-creek-abra",
+      "form": "wing-sunset"
+    }
   },
   {
     "path": "/uae/e-invoicing/",
@@ -1410,7 +1524,8 @@
         "As published by the Ministry of Finance and checked on 11 December 2026 (Ministerial Decision No. 244 of 2025, as amended by Ministerial Decision No. 66 of 2026):",
         "<table><tbody><tr><th>Who</th><th>Appoint a provider by</th><th>E-invoicing mandatory from</th></tr><tr><td>Revenue of AED 50 million or more</td><td>30 October 2026</td><td>1 January 2027</td></tr><tr><td>Revenue below AED 50 million</td><td>31 March 2027</td><td>1 July 2027</td></tr><tr><td>Government entities</td><td>31 March 2027</td><td>1 October 2027</td></tr></tbody></table>",
         "A pilot started on 1 July 2026. Business-to-consumer sales are outside the system until the Minister decides otherwise. Dates can be amended by ministerial decision; we check the latest position with you before planning."
-      ]
+      ],
+      "photo": "developer-laptop"
     },
     "points": {
       "title": "How we help you get ready.",
@@ -1452,7 +1567,8 @@
         "body": [
           "An e-invoice is not a PDF. It is structured data that systems can read automatically. Your system sends the invoice to your accredited service provider (ASP), which checks it and passes it to the buyer's ASP, which delivers it to the buyer. Invoice data is reported to the FTA in parallel. The network is based on the international Peppol standard.",
           "The Ministry of Finance publishes the mandatory data fields and technical guidelines. Many invoices will need more data than today, such as buyer tax numbers and item classifications."
-        ]
+        ],
+        "photo": "man-laptop-office"
       },
       {
         "anchor": "vat",
@@ -1527,6 +1643,10 @@
         "Can I still recover input VAT on paper invoices?",
         "Not where the supplier was required to issue an e-invoice. Check your suppliers' readiness."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-tram-tracks",
+      "form": "dubai-night-aerial"
+    }
   }
 ]

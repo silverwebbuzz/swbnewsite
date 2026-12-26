@@ -6,12 +6,14 @@ use App\Enums\PageKind;
 use App\Enums\UserRole;
 use App\Filament\Resources\Pages\Pages\EditPage;
 use App\Jobs\RevalidateFrontend;
+use App\Models\Media;
 use App\Models\Page;
 use App\Models\User;
 use App\Support\It\ItPageBuilder;
 use Database\Seeders\RolesAndAdminSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Bus;
+use Illuminate\Support\Facades\File;
 use Livewire\Livewire;
 use Tests\TestCase;
 
@@ -40,6 +42,36 @@ class ItPagesTest extends TestCase
             $this->assertNotEmpty($page['seo']['description'] ?? null, "{$path} has no meta description");
             $this->assertSame(count($types), count(array_unique(array_column($page['blocks'], 'id'))), "{$path} has duplicate block ids");
         }
+    }
+
+    public function test_photos_from_the_library_are_placed_and_missing_ones_are_left_out(): void
+    {
+        $photo = Media::factory()->create(['path' => 'media/2026/12/sector-it-6f6c66.jpg']);
+        $directory = storage_path('framework/testing/it-specs');
+        File::ensureDirectoryExists($directory);
+        File::copy(database_path('seeders/data/it/_defaults.json'), $directory.'/_defaults.json');
+        File::put($directory.'/test.json', (string) json_encode([[
+            'path' => '/services/test-development/',
+            'title' => 'Test development',
+            'seo' => ['description' => 'Test'],
+            'photos' => ['hero' => 'developer-laptop'],
+            'overview' => ['title' => 'Overview.', 'body' => ['Text.'], 'photo' => 'developer-laptop'],
+            'offer' => ['title' => 'Offer.', 'items' => [['One', 'Text.'], ['Two', 'Text.']], 'photos' => ['developer-laptop']],
+            'sections' => [['anchor' => 'guide', 'title' => 'Guide.', 'body' => ['Text.'], 'photo' => 'burj-khalifa-day']],
+            'faq' => [['Question?', 'Answer.']],
+        ]]));
+
+        try {
+            $blocks = collect((new ItPageBuilder($directory))->build('/services/test-development/')['blocks'])->keyBy('id');
+        } finally {
+            File::deleteDirectory($directory);
+        }
+
+        $this->assertSame($photo->id, $blocks['hero']['data']['background']);
+        $this->assertSame($photo->id, $blocks['overview']['data']['image']);
+        $this->assertSame($photo->id, $blocks['offer']['data']['items'][0]['image']);
+        $this->assertArrayNotHasKey('image', $blocks['offer']['data']['items'][1]);
+        $this->assertArrayNotHasKey('image', $blocks['guide']['data']);
     }
 
     public function test_command_rebuilds_untouched_imported_pages_and_keeps_the_old_content_as_a_revision(): void

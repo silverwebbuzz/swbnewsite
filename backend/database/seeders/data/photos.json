@@ -1,0 +1,602 @@
+{
+  "dubai-night-water": {
+    "file": "media/2026/12/cs-hero-dubai-night-f9ff0e.jpg",
+    "alt": "Dubai skyline with the Burj Khalifa at night across the water"
+  },
+  "burj-khalifa-day": {
+    "file": "media/2026/12/cs-why-uae-burj-day-6970b9.jpg",
+    "alt": "Burj Khalifa and Downtown Dubai on a clear day"
+  },
+  "free-zone-towers": {
+    "file": "media/2026/12/cs-free-zone-towers-7689ad.jpg",
+    "alt": "Business towers in a Dubai free zone district"
+  },
+  "dubai-city-aerial": {
+    "file": "media/2026/12/cs-mainland-city-531993.jpg",
+    "alt": "Aerial view of Dubai city and Sheikh Zayed Road"
+  },
+  "dubai-marina-aerial": {
+    "file": "media/2026/12/cs-offshore-marina-57f47f.jpg",
+    "alt": "Aerial view of a marina and waterfront in Dubai"
+  },
+  "office-coworking": {
+    "file": "media/2026/12/cs-office-flexi-cc3f98.jpg",
+    "alt": "Founder working at a shared desk in a coworking space"
+  },
+  "office-private": {
+    "file": "media/2026/12/cs-office-private-4920a3.jpg",
+    "alt": "Bright private office with a meeting table"
+  },
+  "warehouse": {
+    "file": "media/2026/12/cs-office-warehouse-264c4c.jpg",
+    "alt": "Warehouse with stocked shelves and pallets"
+  },
+  "abu-dhabi-skyline": {
+    "file": "media/2026/12/cs-abu-dhabi-skyline-3d0803.jpg",
+    "alt": "Abu Dhabi skyline seen across the water"
+  },
+  "burj-khalifa-night": {
+    "file": "media/2026/12/cs-contact-burj-lights-43bec2.jpg",
+    "alt": "Burj Khalifa and Downtown Dubai lit up at night"
+  },
+  "airport-dusk": {
+    "file": "media/2026/12/vs-hero-airport-evening-e503dc.jpg",
+    "alt": "Passenger jet at an airport gate at dusk"
+  },
+  "airport-hall": {
+    "file": "media/2026/12/vs-intro-airport-hall-5849bb.jpg",
+    "alt": "Modern airport terminal hall with a glass roof"
+  },
+  "partners-laptop": {
+    "file": "media/2026/12/vs-investor-062dff.jpg",
+    "alt": "Business partners reviewing plans on a laptop"
+  },
+  "open-plan-office": {
+    "file": "media/2026/12/vs-employment-671673.jpg",
+    "alt": "Employee working in an open-plan office"
+  },
+  "family-beach": {
+    "file": "media/2026/12/vs-family-d10913.jpg",
+    "alt": "Family walking hand in hand on a beach"
+  },
+  "desert-dunes-gold": {
+    "file": "media/2026/12/vs-golden-4808d6.jpg",
+    "alt": "Golden sand dunes in the desert"
+  },
+  "freelancer-laptop": {
+    "file": "media/2026/12/vs-freelance-1db2d1.jpg",
+    "alt": "Freelancer working on a laptop"
+  },
+  "aircraft-runway": {
+    "file": "media/2026/12/vs-renewal-6bb511.jpg",
+    "alt": "Aircraft on the runway ready for departure"
+  },
+  "wing-sunset": {
+    "file": "media/2026/12/vs-contact-wing-sunset-86eada.jpg",
+    "alt": "Aircraft wing at sunset seen from the cabin window"
+  },
+  "dubai-business-bay-night": {
+    "file": "media/2026/12/dubai-business-bay-night-fd4af5.jpg",
+    "alt": "Dubai skyline at night with the Burj Khalifa reflected in the water"
+  },
+  "dubai-downtown-sunrise": {
+    "file": "media/2026/12/dubai-downtown-sunrise-fc5674.jpg",
+    "alt": "Downtown Dubai at sunrise seen from above"
+  },
+  "business-consultation": {
+    "file": "media/2026/12/business-consultation-c21de2.jpg",
+    "alt": "Two business people discussing a plan over a laptop"
+  },
+  "dubai-night-aerial": {
+    "file": "media/2026/12/dubai-night-aerial-414084.jpg",
+    "alt": "Aerial view of Dubai at night with Sheikh Zayed Road lit up"
+  },
+  "cargo-port": {
+    "file": "media/2026/12/sector-trading-33c44c.jpg",
+    "alt": "Shipping containers stacked at a large cargo port"
+  },
+  "small-shop": {
+    "file": "media/2026/12/sector-ecommerce-ce346b.jpg",
+    "alt": "Clothing on a rail behind a potted cactus in a small shop"
+  },
+  "developer-laptop": {
+    "file": "media/2026/12/sector-it-6f6c66.jpg",
+    "alt": "Developer writing code on a laptop"
+  },
+  "consultant-office": {
+    "file": "media/2026/12/sector-consultancy-d45e5a.jpg",
+    "alt": "Consultant working on a laptop in a bright office"
+  },
+  "residential-tower": {
+    "file": "media/2026/12/sector-real-estate-c2cdc7.jpg",
+    "alt": "Residential high-rise building against a blue sky"
+  },
+  "restaurant-kitchen": {
+    "file": "media/2026/12/sector-restaurants-583f8b.jpg",
+    "alt": "Chefs working in a restaurant kitchen"
+  },
+  "stethoscope": {
+    "file": "media/2026/12/sector-healthcare-a1e2dc.jpg",
+    "alt": "Stethoscope resting on a patient form"
+  },
+  "delivery-truck": {
+    "file": "media/2026/12/sector-logistics-018e77.jpg",
+    "alt": "Delivery truck on a city street at sunrise"
+  },
+  "camera-tripod": {
+    "file": "media/2026/12/sector-media-a93c72.jpg",
+    "alt": "Professional camera on a tripod"
+  },
+  "lecture-room": {
+    "file": "media/2026/12/sector-education-5c40da.jpg",
+    "alt": "Modern lecture room with rows of desks"
+  },
+  "fashion-store": {
+    "file": "media/2026/12/sector-fashion-ac4e62.jpg",
+    "alt": "Clothing rails in a fashion store"
+  },
+  "manufacturing-plant": {
+    "file": "media/2026/12/sector-manufacturing-926ca5.jpg",
+    "alt": "Inside a heavy manufacturing plant"
+  },
+  "sharjah-qasba-wheel": {
+    "source": "https://commons.wikimedia.org/wiki/File:Al_Qasba,_Sharjah,_United_Arab_Emirates_(Unsplash_1IVC4wneYYw).jpg",
+    "alt": "The Eye of the Emirates wheel at Al Qasba, Sharjah, at night",
+    "width": 2400
+  },
+  "dubai-towers-aerial": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai,_United_Arab_Emirates_(Unsplash_XWKNM4TsWAQ).jpg",
+    "alt": "Aerial view of Dubai's towers and road interchanges",
+    "width": 2400
+  },
+  "burj-khalifa-aerial": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai,_United_Arab_Emirates_(Unsplash_suv4vuJsH6g).jpg",
+    "alt": "Burj Khalifa rising above Downtown Dubai, seen from the air",
+    "width": 1400
+  },
+  "jumeirah-marina-aerial": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jumeirah,_Dubai,_United_Arab_Emirates_(Unsplash).jpg",
+    "alt": "Aerial view of waterfront apartments and a marina in Jumeirah, Dubai",
+    "width": 2400
+  },
+  "freeway-aerial": {
+    "source": "https://commons.wikimedia.org/wiki/File:Top_view_of_a_freeway_(Unsplash).jpg",
+    "alt": "Multi-lane highway in Dubai seen from above",
+    "width": 1400
+  },
+  "dubai-dawn": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_at_sunrise_(Unsplash).jpg",
+    "alt": "Dubai's towers at dawn under a violet sky",
+    "width": 2400
+  },
+  "downtown-dubai-night": {
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Dubai_(Unsplash_Zf8fagTPYTo).jpg",
+    "alt": "Downtown Dubai and the Burj Khalifa lit up at night",
+    "width": 2400
+  },
+  "jebel-jais": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jebel_Jais_Mountain_Ranges_as_viewed_from_Ras_Al_Khaimah,_United_Arab_Emirates.jpg",
+    "alt": "Jebel Jais mountain range in Ras Al Khaimah",
+    "width": 2400
+  },
+  "gold-souk": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gold_Souk_in_Deira_Dubai.JPG",
+    "alt": "Shoppers in the covered Gold Souk in Deira, Dubai",
+    "width": 2400
+  },
+  "spice-shop": {
+    "source": "https://commons.wikimedia.org/wiki/File:Spice_shop_in_Dubai.JPG",
+    "alt": "Spice shop with baskets of spices in Dubai",
+    "width": 1400
+  },
+  "dubai-creek-abra": {
+    "source": "https://commons.wikimedia.org/wiki/File:Abra_with_passengers_in_Dubai_Creek.jpg",
+    "alt": "Passengers crossing Dubai Creek on a wooden abra",
+    "width": 2400
+  },
+  "beach-aerial": {
+    "source": "https://commons.wikimedia.org/wiki/File:Coastline_(Unsplash).jpg",
+    "alt": "Aerial view of a sandy beach and the turquoise sea",
+    "width": 2400
+  },
+  "desert-open": {
+    "source": "https://commons.wikimedia.org/wiki/File:Desert_in_Dubai.jpg",
+    "alt": "Open desert dunes under a clear sky",
+    "width": 1400
+  },
+  "dubai-tram-tracks": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tram_tracks_in_Dubai.jpg",
+    "alt": "Tram tracks running between traffic and towers in Dubai",
+    "width": 2400
+  },
+  "burj-al-arab-coast": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_coastline_(Unsplash_aEiu9nilN_c).jpg",
+    "alt": "Dubai's coastline and the Burj Al Arab seen from the air",
+    "width": 2400
+  },
+  "desk-calculator": {
+    "source": "https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg",
+    "alt": "Desk with a laptop, a calculator and a notepad",
+    "width": 1400
+  },
+  "packing-parcel": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ships_out_today_(Unsplash).jpg",
+    "alt": "Person packing an order into a cardboard box",
+    "width": 1400
+  },
+  "boxes-hand-truck": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pushing_It_(Unsplash).jpg",
+    "alt": "Worker moving cardboard boxes on a hand truck",
+    "width": 2400
+  },
+  "meeting-room": {
+    "source": "https://commons.wikimedia.org/wiki/File:Large_meeting_room_(Unsplash).jpg",
+    "alt": "Large meeting room with a long table and chairs",
+    "width": 1400
+  },
+  "container-ship": {
+    "source": "https://commons.wikimedia.org/wiki/File:Container_ship_in_Koper_2013.jpg",
+    "alt": "Loaded container ship at sea",
+    "width": 1400
+  },
+  "glass-building": {
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_building_corner_(Unsplash).jpg",
+    "alt": "Glass office building against a blue sky",
+    "width": 1400
+  },
+  "coffee-notebook": {
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee,_notebooks_and_pen_(Unsplash).jpg",
+    "alt": "Notebooks, a pen and a coffee on a wooden table",
+    "width": 1400
+  },
+  "card-payment": {
+    "source": "https://commons.wikimedia.org/wiki/File:Card_Payment_(176811287).jpeg",
+    "alt": "Bank card in a payment terminal",
+    "width": 1400
+  },
+  "phone-photo": {
+    "source": "https://commons.wikimedia.org/wiki/File:Person_snapping_food_(Unsplash).jpg",
+    "alt": "Person taking a photo of food with a smartphone",
+    "width": 1400
+  },
+  "dubai-marina-towers": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_Marina_4.jpg",
+    "alt": "Residential and office towers in Dubai Marina on a clear day",
+    "width": 1400
+  },
+  "marina-towers-aerial": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_Marina_The_Observatory.jpg",
+    "alt": "Dubai Marina's towers and yacht harbour seen from above",
+    "width": 2400
+  },
+  "difc-aerial": {
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_DIFC_from_At_The_Top_Burj_Khalifa.jpg",
+    "alt": "The DIFC district and Sheikh Zayed Road seen from the Burj Khalifa",
+    "width": 2400
+  },
+  "dubai-airport-plane": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_1.jpg",
+    "alt": "Passenger jet on the apron at Dubai International Airport",
+    "width": 2400
+  },
+  "books-lamps": {
+    "source": "https://commons.wikimedia.org/wiki/File:Books_in_stack_with_lamps_(Unsplash).jpg",
+    "alt": "Stack of books on a desk beside two reading lamps",
+    "width": 2400
+  },
+  "books-window": {
+    "source": "https://commons.wikimedia.org/wiki/File:Books_on_a_window_ledge_(Unsplash).jpg",
+    "alt": "Books stacked on a sunny window ledge",
+    "width": 1400
+  },
+  "camera-books": {
+    "source": "https://commons.wikimedia.org/wiki/File:Camera_on_stack_of_books_(Unsplash).jpg",
+    "alt": "Film camera resting on a stack of books",
+    "width": 1400
+  },
+  "abu-dhabi-sunset": {
+    "source": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Sunset_(Unsplash).jpg",
+    "alt": "The sun setting behind a domed building in Abu Dhabi",
+    "width": 2400
+  },
+  "sharjah-waterfront-night": {
+    "source": "https://commons.wikimedia.org/wiki/File:SHARJAH-CREEK-02.JPG",
+    "alt": "Sharjah's waterfront and a domed building lit up at night",
+    "width": 2400
+  },
+  "sharjah-buhaira": {
+    "source": "https://commons.wikimedia.org/wiki/File:Buhaira_corniche_April_2010.JPG",
+    "alt": "Buhaira Corniche in Sharjah, with towers across the water",
+    "width": 1400
+  },
+  "desert-dunes-wide": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai,_United_Arab_Emirates_(Unsplash_nivUcf9H3PI).jpg",
+    "alt": "Rolling sand dunes in the UAE desert",
+    "width": 2400
+  },
+  "receipts-spike": {
+    "source": "https://commons.wikimedia.org/wiki/File:StBalmainCoffee(byCarliJeen).jpg",
+    "alt": "Paper receipts on a spike beside a coffee and a bell on a wooden counter",
+    "width": 1400
+  },
+  "man-laptop-office": {
+    "source": "https://commons.wikimedia.org/wiki/File:Man_at_a_laptop_in_an_office_(Unsplash).jpg",
+    "alt": "Man working on a laptop at a wooden desk by a window",
+    "width": 1400
+  },
+  "pen-mug-desk": {
+    "source": "https://commons.wikimedia.org/wiki/File:Office_supplies_and_coffee_(Unsplash_xxeAftHHq6E).jpg",
+    "alt": "Coffee mug, pen and paper clips on a white desk",
+    "width": 1400
+  },
+  "rubber-stamp": {
+    "source": "https://commons.wikimedia.org/wiki/File:Stempel,_Stempelkissen,_Stempelfarbe.jpg",
+    "alt": "Wooden rubber stamp with an ink pad and a bottle of ink",
+    "width": 1400
+  },
+  "writing-fountain-pen": {
+    "source": "https://commons.wikimedia.org/wiki/File:Writing_with_a_fountain_pen_(Unsplash).jpg",
+    "alt": "Fountain pen writing on lined paper",
+    "width": 1400
+  },
+  "fountain-pen-ink": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fountain-pen-1393979.jpg",
+    "alt": "Fountain pen nib on paper beside an ink bottle",
+    "width": 1400
+  },
+  "pen-on-notebook": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pen_on_a_notebook_(Unsplash).jpg",
+    "alt": "Pen resting on a closed notebook",
+    "width": 1400
+  },
+  "calendar-year": {
+    "source": "https://commons.wikimedia.org/wiki/File:Calendar_Year_(Unsplash).jpg",
+    "alt": "Person holding a calendar page showing the first of January",
+    "width": 2400
+  },
+  "passport-desk": {
+    "source": "https://commons.wikimedia.org/wiki/File:Passport_documents_desk_(Unsplash).jpg",
+    "alt": "Passport and travel documents on a dark desk",
+    "width": 1400
+  },
+  "businessman-laptop": {
+    "source": "https://commons.wikimedia.org/wiki/File:Businessman_typing_on_a_laptop_(Unsplash).jpg",
+    "alt": "Businessman typing on a laptop with a leather bag beside him",
+    "width": 1400
+  },
+  "piggy-bank": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cute_piggy_bank_(Unsplash).jpg",
+    "alt": "Pink piggy bank on a white background",
+    "width": 1400
+  },
+  "signing-papers": {
+    "source": "https://commons.wikimedia.org/wiki/File:Man_writing_while_standing_(Unsplash).jpg",
+    "alt": "Person signing papers at a desk",
+    "width": 1400
+  },
+  "modern-building": {
+    "source": "https://commons.wikimedia.org/wiki/File:Farm_Credit_Bank_Building_2016_(Unsplash).jpg",
+    "alt": "Modern office building with layered glass floors against the sky",
+    "width": 2400
+  },
+  "code-monitor": {
+    "source": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg",
+    "alt": "Lines of code on a computer monitor",
+    "width": 2400
+  },
+  "coding-workstation": {
+    "source": "https://commons.wikimedia.org/wiki/File:Coding_workstation_(Unsplash).jpg",
+    "alt": "Developer workstation with two monitors showing code",
+    "width": 1400
+  },
+  "laptop-coding": {
+    "source": "https://commons.wikimedia.org/wiki/File:Laptop_coding_programs_(Unsplash).jpg",
+    "alt": "Developer working on code on a laptop",
+    "width": 1400
+  },
+  "businessman-notes": {
+    "source": "https://commons.wikimedia.org/wiki/File:Businessman_working_and_writing_notes_in_office_(Unsplash).jpg",
+    "alt": "Businessman writing notes beside a laptop",
+    "width": 1400
+  },
+  "hands-laptop": {
+    "source": "https://commons.wikimedia.org/wiki/File:Hands_on_a_laptop_keyboard_(Unsplash).jpg",
+    "alt": "Hands typing on a laptop on a wooden desk, seen from above",
+    "width": 1400
+  },
+  "open-office-desks": {
+    "source": "https://commons.wikimedia.org/wiki/File:Desks_in_an_open_office_space_(Unsplash).jpg",
+    "alt": "Person working at a desk in an open office space",
+    "width": 1400
+  },
+  "office-wall-calendar": {
+    "source": "https://commons.wikimedia.org/wiki/File:Clean_minimalist_office_(Unsplash).jpg",
+    "alt": "Minimal office desk below a large wall calendar",
+    "width": 2400
+  },
+  "taxi-rank": {
+    "source": "https://commons.wikimedia.org/wiki/File:Taxi_rank_on_city_center_street_(Unsplash).jpg",
+    "alt": "Taxis waiting at a rank on a city street between tall buildings",
+    "width": 2400
+  },
+  "taxi-street": {
+    "source": "https://commons.wikimedia.org/wiki/File:Yellow_Ford_taxi_car_on_a_sunny_avenue_(Unsplash).jpg",
+    "alt": "Yellow taxis driving down a tree-lined street",
+    "width": 1400
+  },
+  "car-show": {
+    "source": "https://commons.wikimedia.org/wiki/File:Classic_car_show_(Unsplash).jpg",
+    "alt": "Red classic car on display at a car show",
+    "width": 1400
+  },
+  "garage-workshop": {
+    "source": "https://commons.wikimedia.org/wiki/File:Car_mechanic's_workbench_(Unsplash).jpg",
+    "alt": "Mechanic's workshop with tools on the workbench",
+    "width": 1400
+  },
+  "couple-marina": {
+    "source": "https://commons.wikimedia.org/wiki/File:Couple_at_Boston_marina_(Unsplash).jpg",
+    "alt": "Couple sitting together on a bench by the water",
+    "width": 1400
+  },
+  "online-store-laptop": {
+    "source": "https://commons.wikimedia.org/wiki/File:Online_store_on_a_screen_(Unsplash).jpg",
+    "alt": "Online store open on a laptop screen",
+    "width": 1400
+  },
+  "students-studying": {
+    "source": "https://commons.wikimedia.org/wiki/File:Students_learning_together_(Unsplash).jpg",
+    "alt": "Students reading and taking notes together at a table",
+    "width": 1400
+  },
+  "student-notes": {
+    "source": "https://commons.wikimedia.org/wiki/File:Student's_homework_(Unsplash).jpg",
+    "alt": "Notebook and textbook open on a picnic table",
+    "width": 1400
+  },
+  "concert-stage": {
+    "source": "https://commons.wikimedia.org/wiki/File:Audience_enjoying_a_concert_(Unsplash).jpg",
+    "alt": "Crowd facing a brightly lit stage at a concert",
+    "width": 2400
+  },
+  "concert-crowd": {
+    "source": "https://commons.wikimedia.org/wiki/File:Concert_crowd_(Unsplash).jpg",
+    "alt": "Concert crowd with raised hands in black and white",
+    "width": 1400
+  },
+  "gym-lockers": {
+    "source": "https://commons.wikimedia.org/wiki/File:The_box_room_at_the_gym_Repeat_Fitness.jpg",
+    "alt": "Rows of lockers and benches in a gym changing room",
+    "width": 1400
+  },
+  "fitness-athlete": {
+    "source": "https://commons.wikimedia.org/wiki/File:World_Gym_workout_(Unsplash).jpg",
+    "alt": "Athlete in sportswear against a dark background",
+    "width": 1400
+  },
+  "tools-flatlay": {
+    "source": "https://commons.wikimedia.org/wiki/File:Toolkit_and_tools_(Unsplash).jpg",
+    "alt": "Hand tools laid out on a wooden surface",
+    "width": 1400
+  },
+  "glass-towers": {
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_House_(Unsplash).jpg",
+    "alt": "Glass office towers seen from below",
+    "width": 2400
+  },
+  "restaurant-table": {
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_a_restaurant_(Unsplash).jpg",
+    "alt": "Drinks on a table in a restaurant",
+    "width": 1400
+  },
+  "phone-laptop-desk": {
+    "source": "https://commons.wikimedia.org/wiki/File:Man_with_smartphone_and_laptop_(Unsplash).jpg",
+    "alt": "Person using a smartphone in front of a laptop",
+    "width": 1400
+  },
+  "cafe-laptop-window": {
+    "source": "https://commons.wikimedia.org/wiki/File:Looking_at_computer_and_phone_(Unsplash).jpg",
+    "alt": "People working on laptops in a cafe, seen through the window",
+    "width": 1400
+  },
+  "laptop-keyboard": {
+    "source": "https://commons.wikimedia.org/wiki/File:Backlit_laptop_keyboard_(Unsplash).jpg",
+    "alt": "Close-up of a backlit laptop keyboard",
+    "width": 1400
+  },
+  "designer-screens": {
+    "source": "https://commons.wikimedia.org/wiki/File:Designer's_two-screen_setup_(Unsplash).jpg",
+    "alt": "Two screens showing code and a design on a desk at night",
+    "width": 2400
+  },
+  "web-design-books": {
+    "source": "https://commons.wikimedia.org/wiki/File:Website_design_books_(Unsplash).jpg",
+    "alt": "Books on HTML, CSS and JavaScript beside a cactus",
+    "width": 1400
+  },
+  "sketching-markers": {
+    "source": "https://commons.wikimedia.org/wiki/File:Design_work_(Unsplash).jpg",
+    "alt": "Hand sketching with markers on brown paper",
+    "width": 1400
+  },
+  "wireframe-sketch": {
+    "source": "https://commons.wikimedia.org/wiki/File:Designer_sketching_Wireframes_(Unsplash).jpg",
+    "alt": "Designer sketching wireframes on paper",
+    "width": 1400
+  },
+  "hotel-aerial": {
+    "source": "https://commons.wikimedia.org/wiki/File:Drone_view_of_hotel_terraces_in_Miami_Beach_(Unsplash).jpg",
+    "alt": "Hotel terraces and a pool seen from above",
+    "width": 1400
+  },
+  "cafe-window-night": {
+    "source": "https://commons.wikimedia.org/wiki/File:Busy_people_at_a_coffee_shop_(Unsplash).jpg",
+    "alt": "Customers at tables in a cafe, seen from above at night",
+    "width": 1400
+  },
+  "server-technician": {
+    "source": "https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg",
+    "alt": "Technician with a laptop working on a server rack in a data centre",
+    "width": 1400
+  },
+  "robot-arm-lab": {
+    "source": "https://commons.wikimedia.org/wiki/File:Lexington_Medical,_Inc._Manufacturing_Robot_Arm.jpg",
+    "alt": "Robotic arm handling parts on an automated production line",
+    "width": 1400
+  },
+  "robot-workshop": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mecanum_Wheel_Robot_with_an_Arm.jpg",
+    "alt": "Small wheeled robot with an arm on a workshop table",
+    "width": 1400
+  },
+  "sticky-notes-board": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sticky_notes_at_Hong_Kong_Strategy_Salon.jpg",
+    "alt": "Whiteboard covered with sticky notes from a planning session",
+    "width": 1400
+  },
+  "minimal-meeting-room": {
+    "source": "https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg",
+    "alt": "Bright meeting room with a long white table",
+    "width": 1400
+  },
+  "casual-meeting-room": {
+    "source": "https://commons.wikimedia.org/wiki/File:Casual_Meeting_Room_(Unsplash).jpg",
+    "alt": "Relaxed meeting area with sofas and armchairs",
+    "width": 1400
+  },
+  "stadium-aerial": {
+    "source": "https://commons.wikimedia.org/wiki/File:Drone_aerial_view_of_the_soccer_stadium_(Unsplash).jpg",
+    "alt": "Football stadium seen from directly above",
+    "width": 2400
+  },
+  "finance-tablet": {
+    "source": "https://commons.wikimedia.org/wiki/File:Finance_analytics_over_coffee_(Unsplash).jpg",
+    "alt": "Two people reviewing a finance chart on a tablet over coffee",
+    "width": 1400
+  },
+  "marketing-plan": {
+    "source": "https://commons.wikimedia.org/wiki/File:Marketing_plan_(Unsplash).jpg",
+    "alt": "Hand writing campaign figures in a notebook",
+    "width": 1400
+  },
+  "mobile-optimization": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mobile_optimization_(Unsplash).jpg",
+    "alt": "Hand holding a phone showing an article on mobile optimisation",
+    "width": 1400
+  },
+  "coffee-talk": {
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_Talks_(Unsplash).jpg",
+    "alt": "Two people talking over coffee at a round table",
+    "width": 1400
+  },
+  "browsing-social": {
+    "source": "https://commons.wikimedia.org/wiki/File:Browsing_Instagram_(Unsplash).jpg",
+    "alt": "Person scrolling a social media feed on a phone",
+    "width": 1400
+  },
+  "typewriter-desk": {
+    "source": "https://commons.wikimedia.org/wiki/File:Typography,_coffee_and_roses_(Unsplash).jpg",
+    "alt": "Typewriter, camera and coffee on a wooden desk, seen from above",
+    "width": 1400
+  }
+}

@@ -18,7 +18,8 @@
         "Laravel is the most widely used PHP framework for custom web applications. Its clear structure, built-in security and large ecosystem make it a strong choice for SaaS products, portals, dashboards and APIs.",
         "Our Laravel developers work as part of your team. They follow your processes, use your tools and report to you, while we handle hiring, equipment and cover for leave. You get the output of an in-house developer without the overheads.",
         "Whether you need a new application, an upgrade from an old Laravel version, or someone to look after an existing codebase, we match you with a developer who has done that work before."
-      ]
+      ],
+      "photo": "developer-laptop"
     },
     "offer": {
       "title": "What our Laravel developers do.",
@@ -87,6 +88,33 @@
           "<table><tbody><tr><th></th><th>Dedicated Laravel developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
           "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
         ]
+      },
+      {
+        "anchor": "tasks",
+        "eyebrow": "Typical work",
+        "title": "What clients hire Laravel developers for.",
+        "at": "middle",
+        "body": [
+          [
+            "Building new web applications and APIs.",
+            "Adding features to an existing Laravel app.",
+            "Upgrading old Laravel versions.",
+            "Admin panels and reporting.",
+            "Integrations with payment gateways, CRMs and other services."
+          ]
+        ],
+        "photo": "coding-workstation"
+      },
+      {
+        "anchor": "first-week",
+        "eyebrow": "First week",
+        "title": "Your developer's first week.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Day one: introductions, access to your tools, code and documentation.</li><li>Days two and three: the developer reviews the code and asks questions, and you agree the first tasks.</li><li>By the end of the week: the first changes are delivered for review.</li></ol>",
+          "The first week falls within the trial, so you can judge the fit on real work."
+        ],
+        "photo": "coffee-talk"
       }
     ],
     "process": "hire",
@@ -169,7 +197,10 @@
         "/hire-vuejs-developers/",
         "Front-end developers for Laravel apps."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "code-monitor"
+    }
   },
   {
     "path": "/hire-php-developers/",
@@ -189,7 +220,8 @@
       "body": [
         "PHP powers a large share of the web, from WordPress and WooCommerce to custom applications built on Laravel, Symfony and CodeIgniter. That also means many businesses run PHP code that needs care: older versions, missing documentation, or a developer who has moved on.",
         "Our PHP developers build new applications and take over existing ones. They work in your tools and time zone, report to you directly, and are backed by our team for reviews and cover."
-      ]
+      ],
+      "photo": "laptop-coding"
     },
     "offer": {
       "title": "What our PHP developers do.",
@@ -257,6 +289,33 @@
           "<table><tbody><tr><th></th><th>Dedicated PHP developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
           "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
         ]
+      },
+      {
+        "anchor": "tasks",
+        "eyebrow": "Typical work",
+        "title": "What clients hire PHP developers for.",
+        "at": "middle",
+        "body": [
+          [
+            "Maintaining and extending existing PHP websites and systems.",
+            "Upgrading to supported PHP versions.",
+            "Building APIs and integrations.",
+            "Fixing bugs, security issues and slow pages.",
+            "Moving older code to a modern framework."
+          ]
+        ],
+        "photo": "laptop-keyboard"
+      },
+      {
+        "anchor": "first-week",
+        "eyebrow": "First week",
+        "title": "Your developer's first week.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Day one: introductions, access to your tools, code and documentation.</li><li>Days two and three: the developer reviews the code and asks questions, and you agree the first tasks.</li><li>By the end of the week: the first changes are delivered for review.</li></ol>",
+          "The first week falls within the trial, so you can judge the fit on real work."
+        ],
+        "photo": "casual-meeting-room"
       }
     ],
     "process": "hire",
@@ -338,7 +397,10 @@
         "/hire-symfony-developers/",
         "Developers for enterprise PHP applications."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "designer-screens"
+    }
   },
   {
     "path": "/hire-symfony-developers/",
@@ -358,7 +420,8 @@
       "body": [
         "Symfony is a PHP framework built for large, long-lived applications. Its reusable components, strict structure and long-term support releases make it popular for enterprise platforms, APIs and products that many developers will work on over years.",
         "Our Symfony developers join your team, follow your standards and report to you directly. We take care of hiring, equipment and cover, so you can focus on the product."
-      ]
+      ],
+      "photo": "man-laptop-office"
     },
     "offer": {
       "title": "What our Symfony developers do.",
@@ -425,6 +488,33 @@
           "<table><tbody><tr><th></th><th>Dedicated Symfony developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
           "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
         ]
+      },
+      {
+        "anchor": "tasks",
+        "eyebrow": "Typical work",
+        "title": "What clients hire Symfony developers for.",
+        "at": "middle",
+        "body": [
+          [
+            "Large business applications with complex rules.",
+            "APIs built with API Platform.",
+            "Upgrading between Symfony versions.",
+            "Integrations with enterprise systems.",
+            "Improving tests and code quality in existing projects."
+          ]
+        ],
+        "photo": "coding-workstation"
+      },
+      {
+        "anchor": "first-week",
+        "eyebrow": "First week",
+        "title": "Your developer's first week.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Day one: introductions, access to your tools, code and documentation.</li><li>Days two and three: the developer reviews the code and asks questions, and you agree the first tasks.</li><li>By the end of the week: the first changes are delivered for review.</li></ol>",
+          "The first week falls within the trial, so you can judge the fit on real work."
+        ],
+        "photo": "open-office-desks"
       }
     ],
     "process": "hire",
@@ -506,7 +596,10 @@
         "/services/full-stack-development/",
         "Complete web applications from our team."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "glass-towers"
+    }
   },
   {
     "path": "/hire-vuejs-developers/",
@@ -526,7 +619,8 @@
       "body": [
         "Vue.js is a JavaScript framework for building user interfaces. It is approachable, fast and flexible: it can power a single widget on an existing site or a complete single-page application, and with Nuxt it can render pages on the server for speed and search engines.",
         "Our Vue.js developers build new front ends, add features to existing ones and connect them to your back end, whether that is Laravel, Node.js or a third-party API."
-      ]
+      ],
+      "photo": "hands-laptop"
     },
     "offer": {
       "title": "What our Vue.js developers do.",
@@ -593,6 +687,33 @@
           "<table><tbody><tr><th></th><th>Dedicated Vue.js developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
           "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
         ]
+      },
+      {
+        "anchor": "tasks",
+        "eyebrow": "Typical work",
+        "title": "What clients hire Vue.js developers for.",
+        "at": "middle",
+        "body": [
+          [
+            "Interactive dashboards and web apps.",
+            "Websites built with Nuxt.",
+            "Moving from Vue 2 to Vue 3.",
+            "Component libraries and design systems.",
+            "Connecting front ends to APIs and back ends."
+          ]
+        ],
+        "photo": "laptop-coding"
+      },
+      {
+        "anchor": "first-week",
+        "eyebrow": "First week",
+        "title": "Your developer's first week.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Day one: introductions, access to your tools, code and documentation.</li><li>Days two and three: the developer reviews the code and asks questions, and you agree the first tasks.</li><li>By the end of the week: the first changes are delivered for review.</li></ol>",
+          "The first week falls within the trial, so you can judge the fit on real work."
+        ],
+        "photo": "coffee-talk"
       }
     ],
     "process": "hire",
@@ -672,7 +793,10 @@
         "/hire-laravel-developers/",
         "Back ends that pair well with Vue."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "code-monitor"
+    }
   },
   {
     "path": "/hire-angular-developers/",
@@ -692,7 +816,8 @@
       "body": [
         "Angular is a complete front-end framework from Google, built on TypeScript. It includes routing, forms, HTTP and testing out of the box, which makes it a good fit for large applications and teams that want consistent structure.",
         "Our Angular developers build new applications, maintain existing ones and move old AngularJS projects to modern Angular, working inside your team and process."
-      ]
+      ],
+      "photo": "coding-workstation"
     },
     "offer": {
       "title": "What our Angular developers do.",
@@ -759,6 +884,33 @@
           "<table><tbody><tr><th></th><th>Dedicated Angular developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
           "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
         ]
+      },
+      {
+        "anchor": "tasks",
+        "eyebrow": "Typical work",
+        "title": "What clients hire Angular developers for.",
+        "at": "middle",
+        "body": [
+          [
+            "Enterprise dashboards and portals.",
+            "Moving from AngularJS to modern Angular.",
+            "Upgrading Angular versions.",
+            "Forms-heavy business applications.",
+            "Shared component libraries for several apps."
+          ]
+        ],
+        "photo": "laptop-coding"
+      },
+      {
+        "anchor": "first-week",
+        "eyebrow": "First week",
+        "title": "Your developer's first week.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Day one: introductions, access to your tools, code and documentation.</li><li>Days two and three: the developer reviews the code and asks questions, and you agree the first tasks.</li><li>By the end of the week: the first changes are delivered for review.</li></ol>",
+          "The first week falls within the trial, so you can judge the fit on real work."
+        ],
+        "photo": "minimal-meeting-room"
       }
     ],
     "process": "hire",
@@ -839,7 +991,10 @@
         "/hire-dedicated-developers/",
         "Teams across many technologies."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "designer-screens"
+    }
   },
   {
     "path": "/hire-shopify-developers/",
@@ -859,7 +1014,8 @@
       "body": [
         "A good Shopify store is more than a theme. It needs fast pages, a clear checkout, the right apps and integrations with your stock, shipping and accounting systems. Our Shopify developers work on all of this, for stores of every size up to Shopify Plus.",
         "You can hire a developer by the hour for fixes and features, or full-time for ongoing work on your store. Either way, you work with them directly."
-      ]
+      ],
+      "photo": "online-store-laptop"
     },
     "offer": {
       "title": "What our Shopify developers do.",
@@ -926,6 +1082,33 @@
           "<table><tbody><tr><th></th><th>Dedicated Shopify developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
           "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
         ]
+      },
+      {
+        "anchor": "tasks",
+        "eyebrow": "Typical work",
+        "title": "What clients hire Shopify developers for.",
+        "at": "middle",
+        "body": [
+          [
+            "Custom themes and theme changes.",
+            "Store setup and migrations from other platforms.",
+            "Shopify apps and integrations.",
+            "Speed and conversion improvements.",
+            "Shopify Plus features such as checkout customisation."
+          ]
+        ],
+        "photo": "packing-parcel"
+      },
+      {
+        "anchor": "first-week",
+        "eyebrow": "First week",
+        "title": "Your developer's first week.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Day one: introductions, access to your tools, code and documentation.</li><li>Days two and three: the developer reviews the code and asks questions, and you agree the first tasks.</li><li>By the end of the week: the first changes are delivered for review.</li></ol>",
+          "The first week falls within the trial, so you can judge the fit on real work."
+        ],
+        "photo": "coffee-talk"
       }
     ],
     "process": "hire",
@@ -1012,6 +1195,9 @@
         "tracki",
         "faoschwarz"
       ]
+    },
+    "photos": {
+      "hero": "modern-building"
     }
   },
   {
@@ -1032,7 +1218,8 @@
       "body": [
         "WooCommerce turns WordPress into a full online store, and it is fully under your control: your hosting, your data and no platform fees. That flexibility also means stores need care, with plugin conflicts, slow pages and updates to manage.",
         "Our WooCommerce developers build custom features, connect your store to other systems and keep it fast and secure, working directly with you."
-      ]
+      ],
+      "photo": "small-shop"
     },
     "offer": {
       "title": "What our WooCommerce developers do.",
@@ -1099,6 +1286,33 @@
           "<table><tbody><tr><th></th><th>Dedicated WooCommerce developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
           "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
         ]
+      },
+      {
+        "anchor": "tasks",
+        "eyebrow": "Typical work",
+        "title": "What clients hire WooCommerce developers for.",
+        "at": "middle",
+        "body": [
+          [
+            "New stores and redesigns.",
+            "Custom plugins and checkout changes.",
+            "Integrations with ERP, shipping and payment systems.",
+            "Speed improvements for large catalogues.",
+            "Fixing bugs, conflicts and security issues."
+          ]
+        ],
+        "photo": "card-payment"
+      },
+      {
+        "anchor": "first-week",
+        "eyebrow": "First week",
+        "title": "Your developer's first week.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Day one: introductions, access to your tools, code and documentation.</li><li>Days two and three: the developer reviews the code and asks questions, and you agree the first tasks.</li><li>By the end of the week: the first changes are delivered for review.</li></ol>",
+          "The first week falls within the trial, so you can judge the fit on real work."
+        ],
+        "photo": "casual-meeting-room"
       }
     ],
     "process": "hire",
@@ -1178,7 +1392,10 @@
         "/services/ecommerce-development-services/",
         "Ecommerce across every platform."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "glass-towers"
+    }
   },
   {
     "path": "/hire-wordpress-developers/",
@@ -1198,7 +1415,8 @@
       "body": [
         "WordPress runs a large share of the world's websites because it is easy to edit and endlessly extensible. Getting the most from it, though, takes developers who build clean custom themes and plugins rather than stacking dozens of add-ons.",
         "Our WordPress developers build sites that are fast, secure and easy for your team to update, and look after existing sites with updates, fixes and improvements."
-      ]
+      ],
+      "photo": "typewriter-desk"
     },
     "offer": {
       "title": "What our WordPress developers do.",
@@ -1265,6 +1483,33 @@
           "<table><tbody><tr><th></th><th>Dedicated WordPress developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
           "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
         ]
+      },
+      {
+        "anchor": "tasks",
+        "eyebrow": "Typical work",
+        "title": "What clients hire WordPress developers for.",
+        "at": "middle",
+        "body": [
+          [
+            "Custom themes and block-based page layouts.",
+            "Custom plugins and integrations.",
+            "Speed and security fixes.",
+            "Migrations from other platforms.",
+            "Ongoing updates and content support."
+          ]
+        ],
+        "photo": "hands-laptop"
+      },
+      {
+        "anchor": "first-week",
+        "eyebrow": "First week",
+        "title": "Your developer's first week.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Day one: introductions, access to your tools, code and documentation.</li><li>Days two and three: the developer reviews the code and asks questions, and you agree the first tasks.</li><li>By the end of the week: the first changes are delivered for review.</li></ol>",
+          "The first week falls within the trial, so you can judge the fit on real work."
+        ],
+        "photo": "open-office-desks"
       }
     ],
     "process": "hire",
@@ -1352,6 +1597,9 @@
         "samhi",
         "monarch"
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -1372,7 +1620,8 @@
       "body": [
         "Magento, now also sold as Adobe Commerce, suits stores with large catalogues, several store views, B2B features or complex pricing. It is powerful, but it needs experienced developers to keep it fast, secure and up to date.",
         "Our Magento developers build custom features and extensions, upgrade older versions, tune performance and support live stores, working directly with your team."
-      ]
+      ],
+      "photo": "boxes-hand-truck"
     },
     "offer": {
       "title": "What our Magento developers do.",
@@ -1439,6 +1688,33 @@
           "<table><tbody><tr><th></th><th>Dedicated Magento developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
           "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
         ]
+      },
+      {
+        "anchor": "tasks",
+        "eyebrow": "Typical work",
+        "title": "What clients hire Magento developers for.",
+        "at": "middle",
+        "body": [
+          [
+            "Upgrades and security patches.",
+            "Custom extensions and checkout changes.",
+            "Integrations with ERP, PIM and warehouse systems.",
+            "Performance tuning and hosting changes.",
+            "Migrations from Magento 1 or to another platform."
+          ]
+        ],
+        "photo": "server-technician"
+      },
+      {
+        "anchor": "first-week",
+        "eyebrow": "First week",
+        "title": "Your developer's first week.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Day one: introductions, access to your tools, code and documentation.</li><li>Days two and three: the developer reviews the code and asks questions, and you agree the first tasks.</li><li>By the end of the week: the first changes are delivered for review.</li></ol>",
+          "The first week falls within the trial, so you can judge the fit on real work."
+        ],
+        "photo": "coffee-talk"
       }
     ],
     "process": "hire",
@@ -1518,7 +1794,10 @@
         "/services/ecommerce-development-services/",
         "Ecommerce across every platform."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "designer-screens"
+    }
   },
   {
     "path": "/hire-dedicated-developers/",
@@ -1538,7 +1817,8 @@
       "body": [
         "Hiring in-house takes months and fixes your costs. Freelancers are flexible but hard to manage at scale. A dedicated team sits in between: people who work only on your project, follow your processes and report to you, while we handle recruitment, equipment, cover and administration.",
         "You can start with one developer and grow into a full team with designers, testers and a project manager."
-      ]
+      ],
+      "photo": "open-office-desks"
     },
     "offer": {
       "title": "Who you can hire.",
@@ -1606,6 +1886,33 @@
           "<table><tbody><tr><th></th><th>Dedicated developer</th><th>In-house hire</th><th>Freelancer</th></tr><tr><td>Time to start</td><td>About a week</td><td>Often one to three months</td><td>Days, if available</td></tr><tr><td>Cost</td><td>Monthly fee, no overheads</td><td>Salary, benefits, equipment and office</td><td>Hourly, varies widely</td></tr><tr><td>Commitment</td><td>Flexible; scale up or down</td><td>Long-term employment</td><td>Per task</td></tr><tr><td>Cover for leave</td><td>Replacement developer arranged</td><td>Your responsibility</td><td>Rarely</td></tr><tr><td>Code ownership and NDA</td><td>Yours, under a signed NDA</td><td>Yours</td><td>Depends on the contract</td></tr></tbody></table>",
           "A dedicated developer suits ongoing work where you want control over priorities without the cost and delay of hiring."
         ]
+      },
+      {
+        "anchor": "tasks",
+        "eyebrow": "Typical work",
+        "title": "What clients hire dedicated developers for.",
+        "at": "middle",
+        "body": [
+          [
+            "Extra capacity for an in-house team.",
+            "A full product team for a new build.",
+            "Long-term maintenance of existing software.",
+            "Specialist skills for a fixed period.",
+            "Covering roles while you recruit."
+          ]
+        ],
+        "photo": "sticky-notes-board"
+      },
+      {
+        "anchor": "first-week",
+        "eyebrow": "First week",
+        "title": "Your developer's first week.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Day one: introductions, access to your tools, code and documentation.</li><li>Days two and three: the developer reviews the code and asks questions, and you agree the first tasks.</li><li>By the end of the week: the first changes are delivered for review.</li></ol>",
+          "The first week falls within the trial, so you can judge the fit on real work."
+        ],
+        "photo": "minimal-meeting-room"
       }
     ],
     "process": "hire",
@@ -1695,6 +2002,9 @@
         "/services/mobile-app-development/",
         "Complete apps from our team."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "glass-towers"
+    }
   }
 ]

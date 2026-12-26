@@ -20,7 +20,8 @@
         "Banks must understand who owns your company, where its money comes from, what it does and who it deals with. A short business profile, clear ownership documents and realistic transaction estimates make a big difference.",
         "Central Bank rules require banks to identify the company, its owners and controllers, and everyone who can give instructions on the account, and to understand the ownership structure and business purpose. Owners who live abroad may need their ID copies notarised or attested in their home country and the UAE. Facts checked against the Central Bank rulebook and u.ae on 11 December 2026.",
         "We cannot guarantee that a bank will open an account; the decision is always the bank's. We help you present your business clearly and approach banks that suit it."
-      ]
+      ],
+      "photo": "businessman-laptop"
     },
     "checklist": {
       "title": "Usually requested.",
@@ -31,7 +32,8 @@
         "Expected monthly turnover and transaction types",
         "Proof of address and source of funds",
         "Contracts or invoices, if the business is already trading"
-      ]
+      ],
+      "photo": "passport-desk"
     },
     "blocks": [
       {
@@ -74,7 +76,8 @@
         },
         "data": {
           "title": "Personal bank accounts for new residents.",
-          "html": "<p>Once you hold a UAE residence visa and Emirates ID, you can open a personal account for your salary, rent and daily spending. Banks usually ask for your passport, visa, Emirates ID and proof of income or address.</p><p>We help you choose a bank that fits how you will use the account, and coordinate the introduction.</p>"
+          "html": "<p>Once you hold a UAE residence visa and Emirates ID, you can open a personal account for your salary, rent and daily spending. Banks usually ask for your passport, visa, Emirates ID and proof of income or address.</p><p>We help you choose a bank that fits how you will use the account, and coordinate the introduction.</p>",
+          "image": "photo:card-payment"
         }
       }
     ],
@@ -102,6 +105,10 @@
       [
         "Can a free zone company open an account?",
         "Yes. Banks treat free zone and mainland companies similarly, with checks on substance and activity."
+      ],
+      [
+        "Can I open accounts with more than one bank?",
+        "Yes. Many companies keep a main operating account and a second one for a specific currency or as a backup. Each bank runs its own checks."
       ]
     ],
     "related": [
@@ -126,7 +133,8 @@
             "Signatories without UAE residence, for banks that require it."
           ],
           "Each bank has its own risk appetite. A refusal at one bank does not mean every bank will refuse."
-        ]
+        ],
+        "photo": "signing-papers"
       },
       {
         "anchor": "after",
@@ -136,6 +144,25 @@
         "body": [
           "Banks review accounts regularly. Keep your licence, Emirates IDs and company documents current with the bank, respond quickly to review requests, and tell the bank before large or unusual transactions. Accounts are often restricted when a licence or a signatory's Emirates ID expires."
         ]
+      },
+      {
+        "anchor": "profile",
+        "eyebrow": "Business profile",
+        "title": "Writing a business profile a bank understands.",
+        "at": "middle",
+        "body": [
+          "Most delays start with a bank not understanding what the company does. A one- or two-page profile, written in plain language, answers the questions the relationship manager would otherwise ask one by one.",
+          [
+            "What you sell, to whom, and how customers find you.",
+            "Your main suppliers and customers, and the countries they are in.",
+            "How money comes in and goes out: cards, transfers, cash, and in which currencies.",
+            "Expected monthly turnover and the number of payments, for the first year.",
+            "Who the owners are, what they have done before, and where the starting capital came from.",
+            "Your office or flexi-desk address and who works in the business."
+          ],
+          "Keep the figures realistic. A turnover estimate far above what the business can support raises as many questions as one that is too low."
+        ],
+        "photo": "businessman-notes"
       }
     ],
     "steps": {
@@ -162,6 +189,10 @@
           "Answers to the bank's questions until a decision."
         ]
       ]
+    },
+    "photos": {
+      "hero": "modern-building",
+      "form": "difc-aerial"
     }
   },
   {
@@ -184,7 +215,8 @@
       "body": [
         "Gateways differ in which licences and activities they accept, fees, settlement times, currencies and the payment methods they support. They usually ask for a live website with clear terms, refund and privacy policies.",
         "Because we build websites and stores, we can get your site ready for review and integrate the gateway when it is approved."
-      ]
+      ],
+      "photo": "card-payment"
     },
     "points": {
       "title": "What we help with.",
@@ -209,6 +241,12 @@
           "Webhooks, refunds and reconciliation with your accounts.",
           "headset"
         ]
+      ],
+      "photos": [
+        "businessman-laptop",
+        "laptop-coding",
+        "coding-workstation",
+        "hands-laptop"
       ]
     },
     "related": [
@@ -233,7 +271,8 @@
             "Owner identification and, for some products, extra approvals."
           ],
           "Higher-risk categories, such as subscriptions, digital goods or travel, may face reserves or longer settlement times."
-        ]
+        ],
+        "photo": "packing-parcel"
       },
       {
         "anchor": "compare",
@@ -243,6 +282,46 @@
         "body": [
           "<table><tbody><tr><th>Factor</th><th>What to ask</th></tr><tr><td>Fees</td><td>Per-transaction rate, fixed fee, setup and monthly fees</td></tr><tr><td>Settlement</td><td>How quickly funds reach your bank, and any reserve</td></tr><tr><td>Payment methods</td><td>Cards, wallets, buy-now-pay-later, local methods</td></tr><tr><td>Currencies</td><td>Which currencies you can charge and settle in</td></tr><tr><td>Platform support</td><td>Plugins for your store, APIs, recurring billing</td></tr><tr><td>Disputes</td><td>Chargeback handling and fraud tools</td></tr></tbody></table>"
         ]
+      },
+      {
+        "anchor": "website",
+        "eyebrow": "Website review",
+        "title": "Getting your website ready for review.",
+        "at": "middle",
+        "body": [
+          "Gateways review your site before approving you, and an unfinished site is the most common reason for a delay. Check these before you apply:",
+          [
+            "Every product or service has a clear description, a price and the currency.",
+            "Terms, refund and cancellation, delivery and privacy policies are linked from every page, usually in the footer.",
+            "The company name on the site matches the trade licence.",
+            "A working address, phone number and email address are shown.",
+            "The checkout works end to end, and the site uses HTTPS.",
+            "Nothing on the site falls outside the activities on your licence."
+          ],
+          "If the site is still being built, we can prepare it for review alongside the application, so both are ready together."
+        ]
+      },
+      {
+        "anchor": "integration",
+        "eyebrow": "Integration",
+        "title": "Hosted page, embedded form or direct API.",
+        "at": "middle",
+        "body": [
+          "<table><tbody><tr><th>Option</th><th>How it works</th><th>Suits</th></tr><tr><td>Hosted payment page</td><td>The customer is sent to the gateway's page to pay, then returned to your site</td><td>Quick launches; the gateway handles card data</td></tr><tr><td>Embedded fields</td><td>The gateway's secure fields sit inside your own checkout</td><td>A seamless checkout with limited card-data handling on your side</td></tr><tr><td>Direct API</td><td>Your system sends payment requests to the gateway</td><td>Apps, subscriptions and custom platforms</td></tr></tbody></table>",
+          "The less card data your own systems touch, the smaller your security obligations under the card industry's data security standard (PCI DSS). We help you pick the option that fits your platform and team."
+        ],
+        "photo": "code-monitor"
+      },
+      {
+        "anchor": "after",
+        "eyebrow": "After approval",
+        "title": "Running payments day to day.",
+        "at": "end",
+        "body": [
+          "Once live, payments need the same care as the rest of your accounts. Match each settlement from the gateway to your bank statement and to the orders behind it, record gateway fees as expenses, and handle refunds through the gateway so the records stay linked. Answer chargeback requests quickly with proof of delivery or service.",
+          "We set up webhooks, so orders update automatically when a payment succeeds, fails or is refunded, and connect the gateway to your accounting software where it supports that."
+        ],
+        "photo": "receipts-spike"
       }
     ],
     "faq": [
@@ -265,8 +344,20 @@
       [
         "Do I charge VAT on online sales?",
         "If you are VAT-registered, yes, on taxable sales to UAE customers. Exports may be zero-rated."
+      ],
+      [
+        "What is a chargeback?",
+        "A customer disputes a card payment with their bank, and the amount is taken back from you unless you show the sale was genuine. Clear descriptions, delivery records and responsive support reduce chargebacks."
+      ],
+      [
+        "Can I offer subscriptions or instalments?",
+        "Many gateways support recurring billing, and some offer buy-now-pay-later options. Availability depends on the gateway and your business category."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-night-aerial",
+      "form": "dubai-towers-aerial"
+    }
   },
   {
     "path": "/uae/free-zone-software/",
@@ -319,6 +410,14 @@
           "Leads, pipelines and management dashboards.",
           "chart"
         ]
+      ],
+      "photos": [
+        "writing-fountain-pen",
+        "passport-desk",
+        "airport-hall",
+        "office-wall-calendar",
+        "hands-laptop",
+        "man-laptop-office"
       ]
     },
     "steps": {
@@ -373,7 +472,8 @@
         "body": [
           "Company formation involves many people, documents and deadlines: applications, KYC, payments, visas and renewals across several authorities. When this lives in email and spreadsheets, documents get lost, renewals are missed and clients chase for updates.",
           "Purpose-built software gives each client one place to see progress, gives staff one queue of work, and gives managers a view of revenue, workload and upcoming renewals."
-        ]
+        ],
+        "photo": "open-office-desks"
       },
       {
         "anchor": "security",
@@ -389,6 +489,50 @@
             "Hosting in the region you choose."
           ]
         ]
+      },
+      {
+        "anchor": "first-version",
+        "eyebrow": "First version",
+        "title": "What a typical first version includes.",
+        "at": "middle",
+        "body": [
+          "We usually start with the part of the process that costs you the most time, and release it in weeks rather than waiting for everything. A common first version:",
+          [
+            "A client sign-up and application form that collects the right documents for each package.",
+            "A staff queue showing every application, its stage and who is working on it.",
+            "Automatic emails when documents are missing, approved or due to expire.",
+            "A simple dashboard of new applications, renewals due and revenue.",
+            "Exports for your accounting system."
+          ],
+          "Later releases add the visa tracking, payments, renewals and reporting that build on it."
+        ],
+        "photo": "coding-workstation"
+      },
+      {
+        "anchor": "integrations",
+        "eyebrow": "Integrations",
+        "title": "Systems we often connect.",
+        "at": "middle",
+        "body": [
+          [
+            "Payment gateways, for online fees and invoices.",
+            "E-signature tools, for applications and agreements.",
+            "Accounting software, for invoices and receipts.",
+            "Email, SMS and WhatsApp notifications.",
+            "Identity verification and screening services, for KYC.",
+            "Authority systems, where an official API or file exchange is available."
+          ]
+        ]
+      },
+      {
+        "anchor": "migration",
+        "eyebrow": "Moving over",
+        "title": "Moving from spreadsheets or an old system.",
+        "at": "end",
+        "body": [
+          "Your existing client list, companies, visas and expiry dates are imported before launch, checked against the source and corrected where records disagree. Staff are trained on the new screens, and the old system stays available read-only until everyone is comfortable."
+        ],
+        "photo": "laptop-coding"
       }
     ],
     "faq": [
@@ -411,7 +555,19 @@
       [
         "Do you offer support after launch?",
         "Yes, with support and maintenance plans."
+      ],
+      [
+        "Can the system work in Arabic?",
+        "Yes. Screens can be bilingual, with right-to-left layouts for Arabic."
+      ],
+      [
+        "Where is the data hosted?",
+        "On infrastructure in the region you choose, agreed at the start of the project."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-marina-towers",
+      "form": "difc-aerial"
+    }
   }
 ]

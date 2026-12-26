@@ -2,6 +2,7 @@
 
 namespace App\Support\Uae;
 
+use App\Support\PhotoLibrary;
 use Illuminate\Support\Str;
 use JsonException;
 use RuntimeException;
@@ -13,6 +14,10 @@ use RuntimeException;
  * what is covered, optional extra blocks, steps, document checklist, comparison table,
  * FAQ, related services and the enquiry form. Sections a spec leaves out are skipped.
  * Shared wording (hero note, form consent, contact rows) lives in _defaults.json.
+ *
+ * Photos are named keys from photos.json (see PhotoLibrary): "photos": {"hero", "form"} on the spec,
+ * "photo" on the intro, a section or the checklist, "photos" (one per card) on the points, and
+ * "photo:key" strings anywhere inside an extra block's data. A photo not yet imported is left out.
  */
 class UaePageBuilder
 {
@@ -22,11 +27,14 @@ class UaePageBuilder
     /** @var array<string, mixed> */
     private array $defaults;
 
+    private PhotoLibrary $photos;
+
     /**
      * @throws JsonException
      */
-    public function __construct(?string $directory = null)
+    public function __construct(?string $directory = null, ?PhotoLibrary $photos = null)
     {
+        $this->photos = $photos ?? new PhotoLibrary;
         $directory ??= database_path('seeders/data/uae');
         $this->defaults = self::readJson($directory.'/_defaults.json');
 
@@ -125,6 +133,7 @@ class UaePageBuilder
                     [...$secondary, 'variant' => 'outline-light'],
                 ],
                 'note' => $this->defaults['heroNote'],
+                'background' => $this->photos->id($spec['photos']['hero'] ?? null),
             ]),
         ];
     }
@@ -168,7 +177,7 @@ class UaePageBuilder
             'id' => 'intro',
             'type' => 'richText',
             'settings' => ['eyebrow' => $spec['intro']['eyebrow'] ?? 'Overview', 'anchor' => $spec['intro']['anchor'] ?? null],
-            'data' => ['title' => $spec['intro']['title'], 'html' => self::html($spec['intro']['body'])],
+            'data' => $this->withImage(['title' => $spec['intro']['title'], 'html' => self::html($spec['intro']['body'])], $spec['intro']['photo'] ?? null),
         ];
     }
 
@@ -193,7 +202,7 @@ class UaePageBuilder
                 'id' => $section['anchor'] ?? 'section-'.($index + 1),
                 'type' => 'richText',
                 'settings' => ['eyebrow' => $section['eyebrow'] ?? null, 'anchor' => $section['anchor'] ?? null],
-                'data' => ['title' => $section['title'], 'html' => self::html($section['body'])],
+                'data' => $this->withImage(['title' => $section['title'], 'html' => self::html($section['body'])], $section['photo'] ?? null),
             ];
         }
 
@@ -222,12 +231,13 @@ class UaePageBuilder
                 'variant' => $points['variant'] ?? 'cards',
                 'columns' => $points['columns'] ?? (count($points['items']) % 3 === 0 ? 3 : 2),
                 'note' => $points['note'] ?? null,
-                'items' => array_map(fn (array $item): array => array_filter([
+                'items' => array_map(fn (array $item, int $index): array => array_filter([
                     'title' => $item[0],
                     'text' => $item[1] ?? null,
                     'icon' => $item[2] ?? null,
                     'href' => $item[3] ?? null,
-                ]), $points['items']),
+                    'image' => $this->photos->id($points['photos'][$index] ?? null),
+                ]), $points['items'], array_keys($points['items'])),
             ]),
         ];
     }
@@ -270,10 +280,10 @@ class UaePageBuilder
             'id' => 'checklist',
             'type' => 'richText',
             'settings' => ['eyebrow' => $list['eyebrow'] ?? 'Documents', 'anchor' => $list['anchor'] ?? null],
-            'data' => [
+            'data' => $this->withImage([
                 'title' => $list['title'],
                 'html' => self::html([...$list['intro'] ?? [], $list['items'], ...$list['after'] ?? [$this->defaults['checklistNote']]]),
-            ],
+            ], $list['photo'] ?? null),
         ];
     }
 
@@ -371,7 +381,7 @@ class UaePageBuilder
         return array_map(fn (array $block): array => [
             'id' => $block['id'] ?? null,
             'type' => $block['type'],
-            'data' => $block['data'],
+            'data' => $this->resolvePhotos($block['data']),
             'settings' => $block['settings'] ?? [],
         ], $blocks);
     }
@@ -388,15 +398,53 @@ class UaePageBuilder
             'id' => 'contact',
             'type' => 'contactForm',
             'settings' => ['tone' => 'dark', 'eyebrow' => $form['eyebrow'] ?? 'Free consultation', 'numbered' => true, 'anchor' => $anchor],
-            'data' => [
+            'data' => $this->withImage([
                 'title' => $form['title'] ?? 'Talk to us about '.self::lowerFirstWord($spec['nav']).'.',
                 'intro' => $form['intro'] ?? $this->defaults['formIntro'],
                 'formKey' => 'contact',
                 'submitLabel' => $form['submitLabel'] ?? 'Send message',
                 'consent' => $this->defaults['consent'],
                 'aside' => $this->defaults['aside'],
-            ],
+            ], $spec['photos']['form'] ?? null, 'background'),
         ];
+    }
+
+    /**
+     * Adds the photo's media id under $key, or nothing when there is no photo.
+     *
+     * @param  array<string, mixed>  $data
+     * @return array<string, mixed>
+     */
+    private function withImage(array $data, ?string $photo, string $key = 'image'): array
+    {
+        $id = $this->photos->id($photo);
+
+        return $id === null ? $data : [...$data, $key => $id];
+    }
+
+    /**
+     * Replaces "photo:key" strings with media ids; a photo not yet imported drops its key.
+     *
+     * @param  array<mixed>  $data
+     * @return array<mixed>
+     */
+    private function resolvePhotos(array $data): array
+    {
+        foreach ($data as $key => $value) {
+            if (is_array($value)) {
+                $data[$key] = $this->resolvePhotos($value);
+            } elseif (is_string($value) && str_starts_with($value, 'photo:')) {
+                $id = $this->photos->id(substr($value, 6));
+
+                if ($id === null) {
+                    unset($data[$key]);
+                } else {
+                    $data[$key] = $id;
+                }
+            }
+        }
+
+        return $data;
     }
 
     private function label(string $path): string

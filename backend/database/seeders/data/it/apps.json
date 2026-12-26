@@ -17,7 +17,8 @@
       "body": [
         "Ride-hailing apps connect three groups: riders who need a trip, drivers who provide it and the operator who runs the service. A working product needs all three to work together in real time, from the moment a rider requests a car to the payment and rating at the end.",
         "We build the full set: a rider app, a driver app and a web admin panel, with the back end that matches riders to nearby drivers, calculates fares and handles payments. It suits taxi companies going digital, new ride-hailing start-ups and businesses running staff or airport transport."
-      ]
+      ],
+      "photo": "taxi-street"
     },
     "offer": {
       "eyebrow": "Features",
@@ -83,6 +84,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "Riders compare apps on price, waiting time and trust. These features help on all three:",
+          [
+            "Upfront fares, with surge pricing explained before booking.",
+            "Live driver tracking and trip sharing with family.",
+            "Scheduled rides and rides booked for someone else.",
+            "Several payment options, including cash and wallets.",
+            "Ratings both ways, with driver document checks in the admin panel.",
+            "An SOS button and recorded trip details for safety."
+          ],
+          "We help you choose which to launch with and which to add once the service has riders."
+        ],
+        "photo": "phone-laptop-desk"
       }
     ],
     "process": {
@@ -190,7 +210,10 @@
         "/services/flutter-development/",
         "One codebase for Android and iOS."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "taxi-rank"
+    }
   },
   {
     "path": "/booking-applications/",
@@ -210,7 +233,8 @@
       "body": [
         "Travellers expect to search, compare and book in a few taps, and to manage their booking from the same app. A good booking app shows real-time availability, keeps prices clear and makes changes easy.",
         "We build booking apps for travel agencies, hotels, bus and transport operators and tour companies, connected to your inventory or to third-party supplier systems."
-      ]
+      ],
+      "photo": "hotel-aerial"
     },
     "offer": {
       "eyebrow": "Features",
@@ -276,6 +300,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "A booking app wins when it is faster than a phone call. Features that make it so:",
+          [
+            "Real-time availability, so no double bookings.",
+            "Reminders by notification, email or SMS, to cut no-shows.",
+            "Deposits or full payment at booking.",
+            "Easy rescheduling and cancellation within your rules.",
+            "Staff calendars and opening hours managed in one place.",
+            "Reviews collected after each visit."
+          ],
+          "These suit salons, clinics, studios, rentals and any business that runs on appointments."
+        ],
+        "photo": "office-wall-calendar"
       }
     ],
     "process": {
@@ -383,7 +426,10 @@
         "/cab-booking-applications/",
         "Ride-hailing platforms."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "calendar-year"
+    }
   },
   {
     "path": "/car-store-applications/",
@@ -403,7 +449,8 @@
       "body": [
         "Buying a car is a big decision, so trust and good information matter. A car marketplace app helps buyers search and compare, see a vehicle's history and condition, and contact the seller with confidence.",
         "We build apps for dealerships, used-car platforms and classified marketplaces, with listing tools for sellers and verification features that keep the marketplace honest."
-      ]
+      ],
+      "photo": "car-show"
     },
     "offer": {
       "eyebrow": "Features",
@@ -469,6 +516,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "Buying a car is a big decision, so trust features matter most:",
+          [
+            "Detailed listings with many photos, and a vehicle history report where available.",
+            "Search filters for make, model, year, mileage, price and location.",
+            "Price guidance compared with similar listings.",
+            "Chat and test-drive booking with the seller.",
+            "Finance and insurance enquiries passed to partners.",
+            "Verified dealer badges and reviews."
+          ],
+          "For dealers, bulk stock upload and lead tracking keep the app useful day to day."
+        ],
+        "photo": "garage-workshop"
       }
     ],
     "process": {
@@ -576,7 +642,10 @@
         "/property-applications/",
         "Marketplaces for real estate."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "modern-building"
+    }
   },
   {
     "path": "/dating-applications/",
@@ -596,7 +665,8 @@
       "body": [
         "A successful dating app does three things well: it helps people find good matches, makes starting a conversation easy and keeps users safe. Getting the matching and safety features right matters as much as the design.",
         "We build dating apps for niche communities and broader audiences, with monetisation through subscriptions, boosts and in-app purchases."
-      ]
+      ],
+      "photo": "couple-marina"
     },
     "offer": {
       "eyebrow": "Features",
@@ -662,6 +732,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "Dating apps live or die by safety and the quality of matches:",
+          [
+            "Photo and identity verification.",
+            "Matching based on preferences, location and shared interests.",
+            "Chat with photo sharing and voice notes, with blocking and reporting.",
+            "Video calls inside the app, so numbers need not be shared.",
+            "Moderation tools and clear community rules.",
+            "Subscriptions and boosts for revenue."
+          ],
+          "We design the safety features first, because they shape how the rest of the app works."
+        ],
+        "photo": "browsing-social"
       }
     ],
     "process": {
@@ -769,7 +858,10 @@
         "/services/ai-chatbot-development-services/",
         "AI features for your app."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "glass-towers"
+    }
   },
   {
     "path": "/ecommerce-applications/",
@@ -789,7 +881,8 @@
       "body": [
         "Mobile apps turn occasional shoppers into regular customers: saved details make checkout quicker, push notifications bring people back and loyalty features reward repeat orders.",
         "We build shopping apps on their own or connected to your existing store on Shopify, WooCommerce, Magento or a custom platform, so products, stock and orders stay in sync."
-      ]
+      ],
+      "photo": "online-store-laptop"
     },
     "offer": {
       "eyebrow": "Features",
@@ -855,6 +948,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "A shopping app has to give customers a reason to install it. Features that do:",
+          [
+            "Fast search with filters and recently viewed items.",
+            "Saved cards, wallets and one-tap checkout.",
+            "Push notifications for price drops, restocks and order updates.",
+            "Wishlists and personalised recommendations.",
+            "Order tracking and easy returns.",
+            "App-only offers and loyalty points."
+          ],
+          "The app can share products, stock and orders with your existing online store."
+        ],
+        "photo": "packing-parcel"
       }
     ],
     "process": {
@@ -962,7 +1074,10 @@
         "/services/mobile-app-development/",
         "Custom apps for any idea."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "modern-building"
+    }
   },
   {
     "path": "/education-applications/",
@@ -982,7 +1097,8 @@
       "body": [
         "Learners want to study when it suits them, on the device they have with them. A good education app makes lessons easy to follow, shows progress and keeps learners motivated.",
         "We build apps for schools, coaching institutes, corporate training and online course businesses, with tools for instructors to publish content and see how learners are doing."
-      ]
+      ],
+      "photo": "students-studying"
     },
     "offer": {
       "eyebrow": "Features",
@@ -1048,6 +1164,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "Learners stay when the app keeps them moving forward:",
+          [
+            "Video lessons that can be downloaded for offline viewing.",
+            "Quizzes, assignments and instant feedback.",
+            "Progress tracking and certificates.",
+            "Live classes with chat and recordings.",
+            "Reminders and streaks to build a habit.",
+            "Parent or manager dashboards where needed."
+          ],
+          "Courses can be sold one by one, by subscription or offered free to your students or staff."
+        ],
+        "photo": "student-notes"
       }
     ],
     "process": {
@@ -1155,7 +1290,10 @@
         "/services/ui-ux-development/",
         "Research and design for better apps."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "lecture-room"
+    }
   },
   {
     "path": "/event-booking-applications/",
@@ -1175,7 +1313,8 @@
       "body": [
         "Event-goers want to find something to do, choose their seats and have tickets on their phone. Organisers want sales, attendee data and smooth entry on the day.",
         "We build ticketing apps for venues, promoters, conferences and event marketplaces, with tools for organisers to create events and track sales."
-      ]
+      ],
+      "photo": "concert-crowd"
     },
     "offer": {
       "eyebrow": "Features",
@@ -1242,6 +1381,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "Event apps need to work for buyers, organisers and the team at the door:",
+          [
+            "Event discovery by date, location and category.",
+            "Seat maps and ticket types, from early bird to VIP.",
+            "Secure payments and digital tickets with QR codes.",
+            "Fast check-in scanning, even with a weak connection.",
+            "Waitlists and ticket transfers.",
+            "Sales reports for organisers in real time."
+          ],
+          "We plan for peak moments, such as when popular tickets go on sale, so the app stays up."
+        ],
+        "photo": "phone-photo"
       }
     ],
     "process": {
@@ -1349,7 +1507,10 @@
         "/restaurant-management-applications/",
         "Reservations and ordering."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "concert-stage"
+    }
   },
   {
     "path": "/health-fitness-applications/",
@@ -1369,7 +1530,8 @@
       "body": [
         "People stick with fitness when they can see progress and feel supported. A good fitness app plans workouts, tracks results and adds a little friendly competition.",
         "We build apps for gyms, personal trainers, studios and fitness brands, with subscriptions and coaching features that create recurring revenue."
-      ]
+      ],
+      "photo": "fitness-athlete"
     },
     "offer": {
       "eyebrow": "Features",
@@ -1435,6 +1597,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "Fitness apps succeed when people come back every day:",
+          [
+            "Personal plans based on goals and fitness level.",
+            "Workout videos with timers and progress tracking.",
+            "Connections to wearables and health data, with the user's permission.",
+            "Nutrition logging and reminders.",
+            "Class booking and memberships for gyms and studios.",
+            "Challenges and community features."
+          ],
+          "Health data is sensitive, so it is protected and only collected with clear consent."
+        ],
+        "photo": "gym-lockers"
       }
     ],
     "process": {
@@ -1542,7 +1723,10 @@
         "/services/flutter-development/",
         "One codebase for Android and iOS."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "stadium-aerial"
+    }
   },
   {
     "path": "/home-services-applications/",
@@ -1562,7 +1746,8 @@
       "body": [
         "Customers want to book a trusted professional quickly, know when they will arrive and pay easily. Providers want a steady flow of jobs and fast payment. The platform sits in the middle.",
         "We build apps for cleaning, repair, beauty, maintenance and multi-service companies, as well as marketplaces that onboard independent providers."
-      ]
+      ],
+      "photo": "tools-flatlay"
     },
     "offer": {
       "eyebrow": "Features",
@@ -1628,6 +1813,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "On-demand service apps run smoothly when both customers and providers are looked after:",
+          [
+            "Instant quotes or fixed prices for common jobs.",
+            "Booking by time slot, with live tracking of the provider.",
+            "Provider profiles with ratings, checks and skills.",
+            "In-app chat, photos of the job and payment on completion.",
+            "Automatic job assignment to the nearest available provider.",
+            "Commission and payout management in the admin panel."
+          ],
+          "Cleaning, repairs, beauty, laundry and moving are common starting points."
+        ],
+        "photo": "delivery-truck"
       }
     ],
     "process": {
@@ -1735,7 +1939,10 @@
         "/booking-applications/",
         "Reservation apps."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "residential-tower"
+    }
   },
   {
     "path": "/job-portal-applications/",
@@ -1755,7 +1962,8 @@
       "body": [
         "A job portal serves two audiences with different needs. Job seekers want relevant openings, a simple way to apply and updates on their applications. Employers want to post jobs quickly and manage applicants without spreadsheets.",
         "We build job boards for niches, regions and recruitment agencies, with matching, alerts and an applicant tracking system for employers."
-      ]
+      ],
+      "photo": "minimal-meeting-room"
     },
     "offer": {
       "eyebrow": "Features",
@@ -1821,6 +2029,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "Job apps need to save time for both candidates and employers:",
+          [
+            "Profiles built from an uploaded CV.",
+            "Job alerts matched to skills, location and salary.",
+            "One-tap applications and application status tracking.",
+            "Employer dashboards to filter and shortlist candidates.",
+            "Interview scheduling and messaging inside the app.",
+            "Paid job posts, featured listings and CV search for revenue."
+          ],
+          "Matching can be improved over time with AI that ranks candidates for each job."
+        ],
+        "photo": "businessman-notes"
       }
     ],
     "process": {
@@ -1928,7 +2155,10 @@
         "/education-applications/",
         "Learning and training apps."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "glass-towers"
+    }
   },
   {
     "path": "/news-applications/",
@@ -1948,7 +2178,8 @@
       "body": [
         "Readers increasingly get their news on their phones. An app gives publishers a direct relationship with readers, with push alerts for breaking news and features that build daily habits.",
         "We build apps for news publishers, regional media, magazines and niche content platforms, connected to your existing CMS."
-      ]
+      ],
+      "photo": "typewriter-desk"
     },
     "offer": {
       "eyebrow": "Features",
@@ -2014,6 +2245,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "News apps compete for attention, so speed and relevance matter:",
+          [
+            "Breaking news alerts, with control over topics.",
+            "Personalised feeds based on reading habits.",
+            "Fast loading articles, video and live blogs.",
+            "Saved articles and offline reading.",
+            "Subscriptions, paywalls and ad placements.",
+            "Comments and sharing, with moderation tools."
+          ],
+          "The app can pull content from your current CMS, so the newsroom publishes once."
+        ],
+        "photo": "browsing-social"
       }
     ],
     "process": {
@@ -2121,7 +2371,10 @@
         "/services/generative-ai-development/",
         "AI summaries and tools."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "designer-screens"
+    }
   },
   {
     "path": "/pharma-doctor-applications/",
@@ -2141,7 +2394,8 @@
       "body": [
         "Patients want to find the right doctor, book quickly and, where appropriate, consult from home. Clinics and pharmacies want fewer no-shows and less phone work.",
         "We build apps for clinics, hospitals, doctor networks and pharmacies. Health data is sensitive, so we design for privacy and security, and follow the rules that apply in your country."
-      ]
+      ],
+      "photo": "stethoscope"
     },
     "offer": {
       "eyebrow": "Features",
@@ -2207,6 +2461,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "Healthcare apps must be easy for patients and dependable for doctors:",
+          [
+            "Doctor search by speciality, language and availability.",
+            "Video consultations and secure chat.",
+            "Digital prescriptions and medicine orders from pharmacies.",
+            "Appointment reminders and follow-ups.",
+            "Medical records and test results shared securely.",
+            "Payments and insurance details."
+          ],
+          "We design around the health data rules that apply in your market, with patients' consent at each step."
+        ],
+        "photo": "phone-laptop-desk"
       }
     ],
     "process": {
@@ -2314,7 +2587,10 @@
         "/services/ai-chatbot-development-services/",
         "Assistants for patient questions."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "modern-building"
+    }
   },
   {
     "path": "/property-applications/",
@@ -2334,7 +2610,8 @@
       "body": [
         "Property seekers start on their phones. They want accurate listings, good photos and tours, prices in context and a quick way to arrange a visit.",
         "We build apps for agencies, developers and property portals, with tools for agents to list properties and manage enquiries."
-      ]
+      ],
+      "photo": "dubai-marina-towers"
     },
     "offer": {
       "eyebrow": "Features",
@@ -2400,6 +2677,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "Property apps help people narrow a big choice quickly:",
+          [
+            "Map search with filters for price, size, area and amenities.",
+            "Photo galleries, floor plans and video tours.",
+            "Saved searches with alerts for new listings.",
+            "Enquiries and viewing bookings with agents.",
+            "Mortgage calculators and area information.",
+            "Agent and developer dashboards with lead tracking."
+          ],
+          "Listings can be imported from your existing systems or portal feeds."
+        ],
+        "photo": "office-private"
       }
     ],
     "process": {
@@ -2507,7 +2803,10 @@
         "/services/website-development/",
         "Property websites."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "residential-tower"
+    }
   },
   {
     "path": "/restaurant-management-applications/",
@@ -2527,7 +2826,8 @@
       "body": [
         "Diners want to reserve a table, skip the queue and order easily. Restaurants want fewer no-shows, faster table turns and a direct relationship with guests rather than paying commission on every order.",
         "We build apps for single restaurants, groups and food courts, with reservation, ordering and loyalty features, plus integration with delivery platforms where needed."
-      ]
+      ],
+      "photo": "restaurant-table"
     },
     "offer": {
       "eyebrow": "Features",
@@ -2593,6 +2893,25 @@
             "<strong>Admin panel:</strong> a web dashboard to manage users, content, payments, reports and settings."
           ]
         ]
+      },
+      {
+        "anchor": "stand-out",
+        "eyebrow": "Standing out",
+        "title": "Features that set the app apart.",
+        "at": "middle",
+        "body": [
+          "Restaurant apps should make ordering easier for guests and service smoother for staff:",
+          [
+            "Table reservations with deposits for busy times.",
+            "Online ordering for pickup and delivery.",
+            "QR menus and ordering at the table.",
+            "Kitchen display of orders in sequence.",
+            "Loyalty points and offers for regulars.",
+            "Sales, stock and staff reports for managers."
+          ],
+          "The app can connect to your POS, so orders and payments land in one system."
+        ],
+        "photo": "cafe-window-night"
       }
     ],
     "process": {
@@ -2700,7 +3019,10 @@
         "/event-booking-applications/",
         "Ticketing and events."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "restaurant-kitchen"
+    }
   },
   {
     "path": "/enterprise-application/",
@@ -2720,7 +3042,8 @@
       "body": [
         "Off-the-shelf software rarely fits every process. Enterprise applications are built around your workflows: approvals, operations, customer service, reporting and the systems you already use.",
         "We help organisations plan, build and modernise these applications. We start with the processes that cost most time or money, deliver in short stages and integrate with your existing tools so teams adopt the new system quickly."
-      ]
+      ],
+      "photo": "open-office-desks"
     },
     "offer": {
       "title": "Our enterprise services.",
@@ -2771,7 +3094,8 @@
             "<strong>Lower running costs:</strong> less maintenance than patching ageing systems.",
             "<strong>Security:</strong> modern access control, encryption and monitoring."
           ]
-        ]
+        ],
+        "photo": "minimal-meeting-room"
       },
       {
         "anchor": "industries",
@@ -2780,6 +3104,17 @@
         "body": [
           "Healthcare, logistics, finance, education, travel, legal, retail, construction, beauty and lifestyle, marketplaces, media and OTT, and IT and telecoms. Every industry has its own rules and workflows; we learn yours before we design."
         ]
+      },
+      {
+        "anchor": "approach",
+        "eyebrow": "Approach",
+        "title": "How we deliver enterprise software.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Discovery with each department that will use the system, to map how work really happens.</li><li>A phased roadmap, so the most valuable part goes live first.</li><li>Integration plans for existing systems such as ERP, CRM and identity providers.</li><li>Build and test in short cycles, with users from each department reviewing progress.</li><li>Data migration, training and a supported rollout.</li></ol>",
+          "Security, access control and audit logs are designed in from the start, not added later."
+        ],
+        "photo": "sticky-notes-board"
       }
     ],
     "process": "web",
@@ -2859,6 +3194,9 @@
         "/services/machine-learning-development/",
         "AI for your data."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "glass-towers"
+    }
   }
 ]

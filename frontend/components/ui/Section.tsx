@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
+import { CmsImage } from '@/components/ui/CmsImage';
 import { cn } from '@/lib/cn';
-import type { Tone } from '@/lib/types';
+import type { ImageRef, Tone } from '@/lib/types';
 
 const tones: Record<Tone, string> = {
   light: 'bg-surface text-ink-850',
@@ -24,21 +25,47 @@ type SectionProps = {
   /** Reduce top padding when two sections of the same tone follow each other. */
   tight?: 'top' | 'bottom' | 'both';
   labelledBy?: string;
+  /** Decorative photo behind a dark section, heavily dimmed (ignored on light tones). */
+  background?: ImageRef | null;
 };
 
-export function Section({ children, tone = 'light', id, className, tight, labelledBy }: SectionProps) {
+/**
+ * Decorative full-bleed photo with a dark wash on top. The wash is strong enough that white body
+ * text keeps AA contrast over the brightest part of any photo. Hidden from assistive tech.
+ */
+const washes = {
+  /** Hero: copy on the left, so the photo opens up towards the right. */
+  hero: 'bg-[linear-gradient(100deg,rgb(8_17_32/0.92)_0%,rgb(8_17_32/0.78)_40%,rgb(8_17_32/0.35)_100%)]',
+  /** Content sections: text and cards across the full width, so an even, lighter wash. */
+  section: 'bg-[linear-gradient(180deg,rgb(8_17_32/0.9)_0%,rgb(8_17_32/0.72)_50%,rgb(8_17_32/0.88)_100%)]',
+} as const;
+
+export function BackgroundPhoto({ image, priority, wash = 'section', className }: { image: ImageRef; priority?: boolean; wash?: keyof typeof washes; className?: string }) {
+  return (
+    <div aria-hidden className={cn('pointer-events-none absolute inset-0 -z-10', className)}>
+      <CmsImage src={image.src} alt="" fill priority={priority} sizes="100vw" className="object-cover" />
+      <div className={cn('absolute inset-0', washes[wash])} />
+      <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-ink-950/80 to-transparent" />
+    </div>
+  );
+}
+
+export function Section({ children, tone = 'light', id, className, tight, labelledBy, background }: SectionProps) {
+  const photo = tone === 'dark' && background ? background : null;
   return (
     <section
       id={id}
       aria-labelledby={labelledBy}
       className={cn(
         tones[tone],
+        photo && 'relative isolate overflow-hidden',
         'py-(--spacing-section)',
         (tight === 'top' || tight === 'both') && 'pt-12 md:pt-16',
         (tight === 'bottom' || tight === 'both') && 'pb-12 md:pb-16',
         className,
       )}
     >
+      {photo ? <BackgroundPhoto image={photo} /> : null}
       <Container>{children}</Container>
     </section>
   );

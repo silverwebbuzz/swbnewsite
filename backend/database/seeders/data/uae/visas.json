@@ -51,6 +51,14 @@
           "refresh",
           "/uae/visas/renewal/"
         ]
+      ],
+      "photos": [
+        "partners-laptop",
+        "open-plan-office",
+        "family-beach",
+        "desert-dunes-gold",
+        "freelancer-laptop",
+        "aircraft-runway"
       ]
     },
     "steps": {
@@ -116,7 +124,8 @@
         "Most people in the UAE live on a residence visa sponsored by an employer or by their own company. Long-term routes, such as the golden and green visas, let some people stay without a sponsor. Every resident holds an Emirates ID, which now carries the residence details.",
         "<table><tbody><tr><th>Route</th><th>Sponsor</th><th>Typical term</th></tr><tr><td>Employment visa</td><td>Your employer</td><td>Usually two years</td></tr><tr><td>Investor or partner visa</td><td>Your own company</td><td>Set by the authority; often two years</td></tr><tr><td>Family visa</td><td>A resident family member</td><td>Linked to the sponsor's visa</td></tr><tr><td>Green visa</td><td>No sponsor (skilled employees, freelancers, investors)</td><td>Up to five years</td></tr><tr><td>Golden visa</td><td>No sponsor (investors, talent, others)</td><td>Five or ten years, by category</td></tr><tr><td>Remote work visa</td><td>No UAE sponsor; you work for a business abroad</td><td>One year, renewable</td></tr></tbody></table>",
         "Facts checked against u.ae, ICP and GDRFA Dubai on 11 December 2026. Visa rules change often; we confirm the current position for your case."
-      ]
+      ],
+      "photo": "airport-hall"
     },
     "sections": [
       {
@@ -144,7 +153,11 @@
           "Residents who stay outside the UAE for more than 180 days in a row usually lose their residence, unless they hold a golden visa or an exception applies."
         ]
       }
-    ]
+    ],
+    "photos": {
+      "hero": "airport-dusk",
+      "form": "wing-sunset"
+    }
   },
   {
     "path": "/uae/visas/investor/",
@@ -163,7 +176,8 @@
       "body": [
         "<table><tbody><tr><th>Route</th><th>Typical requirement</th><th>Sponsor</th></tr><tr><td>Investor or partner visa</td><td>A shareholding in a mainland or free zone company with visa allocation</td><td>Your company</td></tr><tr><td>Green visa (investor or partner)</td><td>A contribution to a UAE business, which official guides set at AED 1 million or more, with licences and approvals</td><td>None</td></tr><tr><td>Golden visa (investor)</td><td>Capital or deposit of AED 2 million or more, or a company paying significant taxes</td><td>None</td></tr></tbody></table>",
         "The investor or partner visa is the usual route for new founders. Facts checked against u.ae, ICP and GDRFA Dubai on 11 December 2026. Terms vary between authorities and change over time, so we confirm the current position before you apply."
-      ]
+      ],
+      "photo": "partners-laptop"
     },
     "checklist": {
       "title": "Usually needed.",
@@ -225,7 +239,8 @@
         "title": "Moving to a green or golden visa.",
         "body": [
           "A green or golden visa removes the link to a sponsor, gives longer grace periods and, for the golden visa, lets you stay outside the UAE for long periods without losing residence. Investors usually qualify through the value of their capital or investment. See our <a href=\"/uae/visas/golden/\">golden visa</a> page."
-        ]
+        ],
+        "photo": "desert-dunes-gold"
       },
       {
         "anchor": "keep",
@@ -266,6 +281,10 @@
           "Linked to your Emirates ID."
         ]
       ]
+    },
+    "photos": {
+      "hero": "dubai-business-bay-night",
+      "form": "wing-sunset"
     }
   },
   {
@@ -286,7 +305,8 @@
         "Mainland employers apply for work permits through the Ministry of Human Resources and Emiratisation (MOHRE). Free zone employers usually apply through their free zone authority. Either way, your visa allowance depends on your licence and office.",
         "Employees must be paid in line with their contracts, and many employers must pay salaries through the Wage Protection System. See our <a href=\"/uae/payroll-wps/\">payroll and WPS</a> service.",
         "Facts checked against u.ae, MOHRE and ICP on 11 December 2026."
-      ]
+      ],
+      "photo": "open-plan-office"
     },
     "steps": {
       "title": "Hiring, step by step.",
@@ -332,7 +352,8 @@
         "body": [
           "Mainland contracts follow the UAE Labour Law (Federal Decree-Law No. 33 of 2021) and are fixed-term. They set out the job, salary, working hours, leave and notice. Free zones have their own employment regulations, which follow similar principles. DIFC and ADGM have their own employment laws.",
           "Employees are entitled to annual leave, end-of-service gratuity and other benefits under the applicable law. Get these right in the contract from the start."
-        ]
+        ],
+        "photo": "coffee-notebook"
       },
       {
         "anchor": "emiratisation",
@@ -394,7 +415,11 @@
         "Can I hire part-time staff?",
         "Yes, with the right work permit type. MOHRE offers several permit types, including part-time and temporary."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-towers-aerial",
+      "form": "dubai-night-aerial"
+    }
   },
   {
     "path": "/uae/visas/family/",
@@ -412,8 +437,9 @@
       "title": "Who you can sponsor.",
       "body": [
         "<table><tbody><tr><th>Family member</th><th>Usual rule</th></tr><tr><td>Spouse</td><td>With an attested marriage certificate</td></tr><tr><td>Sons</td><td>Up to 25 years old; older in special cases</td></tr><tr><td>Unmarried daughters</td><td>No age limit</td></tr><tr><td>Children with special needs</td><td>No age limit</td></tr><tr><td>Parents</td><td>Under a separate route with a higher income requirement</td></tr></tbody></table>",
-        "The sponsor must earn at least AED 4,000 a month, or AED 3,000 plus housing provided by the employer, and have housing suitable for the family. Facts checked against u.ae, ICP and GDRFA Dubai on 11 December 2026."
-      ]
+        "The sponsor must earn at least AED 4,000 a month, or AED 3,000 plus housing provided by the employer, and have housing suitable for the family. Facts checked against u.ae, ICP and GDRFA Dubai on 11 December 2026; the salary rule, age limits and medical test rule rechecked on u.ae on 26 December 2026."
+      ],
+      "photo": "family-beach"
     },
     "checklist": {
       "title": "Usually needed.",
@@ -449,7 +475,8 @@
         "title": "Attestation and translation.",
         "body": [
           "Marriage and birth certificates issued outside the UAE normally need attestation in the issuing country and by the UAE Ministry of Foreign Affairs, and legal translation into Arabic where required. This is often the slowest part, so start early. See our <a href=\"/uae/document-attestation/\">attestation</a> and <a href=\"/uae/legal-translation/\">translation</a> services."
-        ]
+        ],
+        "photo": "books-window"
       },
       {
         "anchor": "validity",
@@ -459,6 +486,30 @@
         "body": [
           "A family member's visa is linked to the sponsor's. When the sponsor's visa is renewed or cancelled, family visas follow. Children born in the UAE must be registered and given a residence visa within a set period after birth.",
           "If the sponsor's visa is cancelled, family members get a grace period to change status or leave."
+        ]
+      },
+      {
+        "anchor": "evidence",
+        "eyebrow": "Evidence",
+        "title": "Showing income and housing.",
+        "body": [
+          "The salary rule is checked against documents, not a statement. Employees usually show a salary certificate or the employment contract; owners and partners show the company documents and their own income. Housing is shown with a registered tenancy contract, such as Ejari in Dubai, in the sponsor's name.",
+          "Make sure the salary on your documents matches what the authorities hold. If your contract shows a lower basic salary with allowances on top, ask your employer for a salary certificate showing the full monthly package."
+        ]
+      },
+      {
+        "anchor": "after",
+        "eyebrow": "After approval",
+        "title": "After the visas are issued.",
+        "at": "end",
+        "body": [
+          [
+            "Family members aged 18 and over take the medical fitness test at an approved centre.",
+            "From age 15, each family member gives fingerprints and a signature for the Emirates ID.",
+            "A spouse on a family visa can work with a work permit from the employer.",
+            "Keep every family visa on the same renewal timeline as yours, so no one is left with an expired visa when you renew."
+          ],
+          "We set up the renewal dates for the whole family in one reminder, alongside your own visa and Emirates ID."
         ]
       }
     ],
@@ -511,8 +562,16 @@
       [
         "Do I need to attest my marriage certificate?",
         "If it was issued outside the UAE, usually yes."
+      ],
+      [
+        "Do my children need a medical test?",
+        "Family members aged 18 and over take the medical fitness test."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "jumeirah-marina-aerial",
+      "form": "burj-khalifa-night"
+    }
   },
   {
     "path": "/uae/visas/golden/",
@@ -531,7 +590,8 @@
       "body": [
         "<table><tbody><tr><th>Category</th><th>Main requirement (as published)</th></tr><tr><td>Property investor</td><td>UAE property worth at least AED 2 million, owned in your name; mortgaged property from approved local banks and some off-plan units from approved developers can count</td></tr><tr><td>Public investment</td><td>A deposit of at least AED 2 million in an investment fund or national bank, or a company with capital of at least AED 2 million</td></tr><tr><td>Skilled professional</td><td>A UAE work permit, at least a bachelor's degree, and a monthly salary of at least AED 30,000</td></tr><tr><td>Entrepreneur</td><td>A successful or innovative project, often with approval from an accredited incubator or authority</td></tr><tr><td>Exceptional talent</td><td>Recognition in culture, art, sport, science or digital technology, with a supporting authority</td></tr><tr><td>Outstanding students and graduates</td><td>High grades from UAE schools or approved universities</td></tr></tbody></table>",
         "Terms differ by category and authority: the federal portal lists ten years for public investment and five for property, while Dubai lists ten for property. Facts checked against u.ae, ICP and GDRFA Dubai on 11 December 2026. We confirm the current rules before you apply."
-      ]
+      ],
+      "photo": "burj-khalifa-day"
     },
     "points": {
       "title": "Routes we can help you assess.",
@@ -556,6 +616,12 @@
           "Based on profession, qualifications and salary.",
           "briefcase"
         ]
+      ],
+      "photos": [
+        "residential-tower",
+        "meeting-room",
+        "business-consultation",
+        "stethoscope"
       ]
     },
     "faq": [
@@ -648,6 +714,10 @@
         "Attested degree certificate, for the skilled professional route",
         "Health insurance valid in the UAE"
       ]
+    },
+    "photos": {
+      "hero": "desert-dunes-wide",
+      "form": "downtown-dubai-night"
     }
   },
   {
@@ -666,8 +736,9 @@
       "title": "Three different routes.",
       "body": [
         "A freelance visa is tied to a freelance permit or licence for your own services in the UAE, usually from a free zone. The green visa for freelancers gives five years of residence to qualified freelancers with higher income. A remote work visa is for people employed by, or running, a business outside the UAE who want to live in the UAE.",
-        "Facts checked against u.ae, ICP and GDRFA Dubai on 11 December 2026."
-      ]
+        "Facts checked against u.ae, ICP and GDRFA Dubai on 11 December 2026; green visa and remote work visa conditions rechecked on ICP and u.ae on 26 December 2026."
+      ],
+      "photo": "freelancer-laptop"
     },
     "table": {
       "title": "Which route fits?",
@@ -728,8 +799,10 @@
             "Health insurance valid in the UAE.",
             "A passport valid for at least six months and a medical fitness test."
           ],
-          "It does not allow you to work for UAE clients or employers."
-        ]
+          "It does not allow you to work for UAE clients or employers.",
+          "Applications go to ICP, or to GDRFA for Dubai. Have a salary certificate, proof of your work outside the UAE, health insurance and the medical test result ready."
+        ],
+        "photo": "developer-laptop"
       },
       {
         "anchor": "green",
@@ -737,7 +810,8 @@
         "title": "The green visa for freelancers.",
         "body": [
           "ICP lists three main conditions: a freelance or self-employment permit from MOHRE, at least a bachelor's degree or specialised diploma, and annual freelance income of at least AED 360,000 over the previous two years, or proof of financial solvency for the stay. It gives five years of residence without a sponsor, renewable, and allows family sponsorship."
-        ]
+        ],
+        "photo": "consultant-office"
       },
       {
         "anchor": "free-zone",
@@ -745,6 +819,33 @@
         "title": "Free zone freelance visas.",
         "body": [
           "Several free zones offer freelance licences or permits with a residence visa, for example Ajman Free Zone's sole professional licence, RAKEZ's freelancer licence and DAFZA's Talent Pass. They usually have lower income requirements and let you invoice UAE and foreign clients in your own name. See our <a href=\"/uae/freelance-permit/\">freelance permit</a> page."
+        ],
+        "photo": "office-coworking"
+      },
+      {
+        "anchor": "choose",
+        "eyebrow": "How to choose",
+        "title": "How to choose between the three routes.",
+        "at": "end",
+        "body": [
+          "Start with who pays you. If every client or employer is outside the UAE and you do not plan to invoice UAE clients, the remote work visa is the simplest. If you will invoice UAE clients, you need a UAE permit or licence: a free zone freelance package, or a MOHRE freelance permit with the green visa if you meet its income and education conditions.",
+          "<table><tbody><tr><th>Your situation</th><th>Usually the better fit</th></tr><tr><td>Employed by a company abroad, moving to the UAE</td><td>Remote work visa</td></tr><tr><td>New freelancer, building UAE clients</td><td>Free zone freelance package</td></tr><tr><td>Established freelancer with two years of strong income and a degree</td><td>Green visa with a MOHRE permit</td></tr><tr><td>Planning to hire staff or grow into an agency</td><td>A company instead: see <a href=\"/uae/company-setup/\">company setup</a></td></tr></tbody></table>"
+        ]
+      },
+      {
+        "anchor": "prepare",
+        "eyebrow": "Preparation",
+        "title": "What to prepare for the green visa.",
+        "at": "end",
+        "body": [
+          "ICP asks for annual freelance income of at least AED 360,000 in each of the previous two years. Gather the evidence before you apply:",
+          [
+            "your MOHRE freelance or self-employment permit;",
+            "your degree or specialised diploma, attested where required;",
+            "bank statements and invoices covering the two years;",
+            "proof of stable income or financial solvency for the period of residence."
+          ],
+          "We review the file with you first, so you only apply when the evidence is complete."
         ]
       }
     ],
@@ -768,8 +869,20 @@
       [
         "Can I apply from outside the UAE?",
         "Yes for the first steps. The medical test and biometrics are done in the UAE."
+      ],
+      [
+        "How long is the remote work visa?",
+        "One year, and it can be renewed."
+      ],
+      [
+        "Who issues the freelance permit for the green visa?",
+        "The Ministry of Human Resources and Emiratisation (MOHRE)."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-dawn",
+      "form": "dubai-business-bay-night"
+    }
   },
   {
     "path": "/uae/visas/renewal/",
@@ -818,10 +931,29 @@
       "title": "What has to stay valid.",
       "body": [
         "A residence visa depends on other documents staying valid: the sponsor's trade licence and establishment card, the work permit for employees, health insurance and the Emirates ID. If any of these lapses, renewals get blocked.",
-        "Facts checked against ICP and u.ae on 11 December 2026."
-      ]
+        "Grace periods and overstay facts checked against ICP and u.ae on 11 December 2026; Emirates ID renewal facts checked against u.ae on 26 December 2026."
+      ],
+      "photo": "coffee-notebook"
     },
     "sections": [
+      {
+        "anchor": "order",
+        "eyebrow": "The right order",
+        "title": "Renew in the right order.",
+        "body": [
+          "Renewals fail most often because something further up the chain has lapsed. Work from the top down:",
+          "<ol><li><strong>Trade licence.</strong> Renew it first. An expired licence blocks visa services for everyone the company sponsors.</li><li><strong>Establishment card.</strong> The company's immigration file must be valid before any visa can be renewed.</li><li><strong>Work permit.</strong> For employees, the labour side is renewed through MOHRE, or through the free zone for free zone companies.</li><li><strong>Health insurance.</strong> A policy that is valid for the new visa period.</li><li><strong>Medical test and Emirates ID.</strong> Where required for the category and emirate.</li><li><strong>Family visas.</strong> Renewed after the sponsor's own visa.</li></ol>",
+          "We check each item about three months ahead, so nothing expires while the next step is waiting."
+        ]
+      },
+      {
+        "anchor": "emirates-id",
+        "eyebrow": "Emirates ID",
+        "title": "Renewing the Emirates ID with the visa.",
+        "body": [
+          "The Emirates ID can be renewed as early as six months before it expires. If it is renewed more than one month after expiry, u.ae lists a late fee of AED 20 a day, up to AED 1,000. From age 15, fingerprints and a signature are taken at an ICP service centre. See our <a href=\"/uae/visas/emirates-id/\">Emirates ID</a> page."
+        ]
+      },
       {
         "anchor": "renewal",
         "eyebrow": "Renewal",
@@ -837,8 +969,10 @@
         "title": "Cancelling a visa when someone leaves.",
         "body": [
           "When an employee leaves, the employer cancels the work permit and the residence visa, and settles end-of-service dues. A sponsor cancels family visas before cancelling their own. Cancellation starts the grace period.",
+          "The Emirates ID is cancelled automatically with the residence visa. The sponsor submits the cancellation: through GDRFA for Dubai visas and ICP for the other emirates.",
           "<table><tbody><tr><th>Category</th><th>Grace period (ICP)</th></tr><tr><td>Golden and green visa holders and their families</td><td>180 days</td></tr><tr><td>Skilled workers at levels 1 to 3, property owners</td><td>90 days</td></tr><tr><td>Permits issued with a guarantor or host</td><td>60 days</td></tr><tr><td>Other categories</td><td>30 days</td></tr></tbody></table>"
-        ]
+        ],
+        "photo": "aircraft-runway"
       },
       {
         "anchor": "fines",
@@ -847,6 +981,21 @@
         "at": "end",
         "body": [
           "After the grace period, ICP charges an overstay fine of AED 50 a day. Fines must be paid before changing status or leaving. A resident who stays outside the UAE for more than 180 days in a row usually loses their residence, unless they hold a golden visa or an exception applies."
+        ]
+      },
+      {
+        "anchor": "tracking",
+        "eyebrow": "For employers",
+        "title": "Keeping track of every date.",
+        "at": "end",
+        "body": [
+          "A company with staff holds several dates per person: visa, Emirates ID, work permit, insurance and, for families, each dependant's visa. Keep one register with all of them and the owner responsible for each.",
+          [
+            "Review the register monthly and start renewals three months ahead.",
+            "Record cancellations on the day an employee's last working day is agreed.",
+            "Keep copies of renewed documents with the employee file for audits and bank reviews."
+          ],
+          "If you prefer, we keep the register for you and send reminders before each deadline."
         ]
       }
     ],
@@ -874,8 +1023,20 @@
       [
         "What happens to my family if my visa is cancelled?",
         "Their visas are linked to yours; cancel theirs first or transfer them to a new sponsor."
+      ],
+      [
+        "Is there a fine for renewing the Emirates ID late?",
+        "Yes. After one month past expiry, AED 20 a day, up to AED 1,000."
+      ],
+      [
+        "What should be renewed first?",
+        "The trade licence and establishment card, then work permits and insurance, then visas."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-airport-plane",
+      "form": "dubai-night-aerial"
+    }
   },
   {
     "path": "/uae/visas/emirates-id/",
@@ -893,8 +1054,9 @@
       "title": "Two steps in the UAE.",
       "body": [
         "The medical fitness test is taken at an approved health centre and checks for specific conditions set by the health authorities. The Emirates ID requires biometrics: fingerprints and a photo, taken at a service centre where needed.",
-        "Your Emirates ID is the key document for daily life in the UAE: banking, phone contracts, tenancy and government services. It is renewed with your residence visa. Facts checked against u.ae, MOHAP and DHA on 11 December 2026."
-      ]
+        "Your Emirates ID is the key document for daily life in the UAE: banking, phone contracts, tenancy and government services. It is renewed with your residence visa. Medical test facts checked against u.ae, MOHAP and DHA on 11 December 2026; Emirates ID renewal, replacement and late-fee facts checked against u.ae and ICP on 26 December 2026."
+      ],
+      "photo": "stethoscope"
     },
     "related": [
       "/uae/visas/",
@@ -930,6 +1092,50 @@
             "Needed for banking, phone lines, tenancy, healthcare and government services.",
             "Must be replaced if lost or damaged, through ICP."
           ]
+        ],
+        "photo": "airport-hall"
+      },
+      {
+        "anchor": "renew-replace",
+        "eyebrow": "Renewal and changes",
+        "title": "Renewing, replacing and updating your card.",
+        "at": "end",
+        "body": [
+          "The card follows your residence visa, but it has its own rules once it is issued. u.ae and ICP set out the following:",
+          [
+            "You can renew the card as early as six months before it expires, or after it expires.",
+            "If you renew more than one month after expiry, a late fee of AED 20 a day applies, up to a maximum of AED 1,000.",
+            "From the age of 15, residents give their fingerprints and signature at an ICP service centre when they renew.",
+            "A lost card must be reported to ICP within seven days, and a replacement requested.",
+            "A change in your personal details must be reported within one month of the change."
+          ],
+          "Applications go through ICP's website and the UAEICP app, and new cards can also be applied for through an accredited typing centre. We tell you which channel fits your case and prepare the request."
+        ]
+      },
+      {
+        "anchor": "cancellation",
+        "eyebrow": "Cancellation",
+        "title": "What happens to the card when a visa is cancelled.",
+        "at": "end",
+        "body": [
+          "When a residence visa is cancelled, the Emirates ID is cancelled automatically as part of the same process. The sponsor, either the employer or the family sponsor, submits the cancellation: through GDRFA for Dubai visas and through ICP for the other emirates.",
+          "If you are leaving a job and staying in the UAE, plan the new visa before the old one is cancelled, so your Emirates ID, bank account and phone line are not left without a valid residence behind them."
+        ]
+      },
+      {
+        "anchor": "prepare",
+        "eyebrow": "Before you go",
+        "title": "Getting the day right.",
+        "at": "end",
+        "body": [
+          "Most delays come from small things: a missing entry permit copy, a photo that does not meet the specification, or a booking at a centre in the wrong emirate. Before your appointments, check that:",
+          [
+            "your passport is the one used for your entry permit or visa application;",
+            "you have the application number and a recent photo on a plain white background;",
+            "the medical centre is approved for your visa's emirate and category;",
+            "your mobile number is correct on the application, since results and delivery updates are sent by SMS."
+          ],
+          "We send you a one-page checklist for each appointment and follow the application until the card is delivered."
         ]
       }
     ],
@@ -969,16 +1175,28 @@
       ],
       [
         "Do children need biometrics?",
-        "Fingerprints are taken from a certain age; younger children still need a photo."
+        "Residents who have completed 15 years of age give their fingerprints and signature at an ICP service centre."
       ],
       [
         "What if I lose my Emirates ID?",
-        "Report it and apply for a replacement through ICP."
+        "Report the loss to ICP within seven days and apply for a replacement."
       ],
       [
         "Does the Emirates ID replace my visa?",
         "It carries your residence details, and is the main proof of residence for most purposes."
+      ],
+      [
+        "Is there a fine for renewing late?",
+        "Yes. After one month past expiry, AED 20 a day applies, up to AED 1,000."
+      ],
+      [
+        "How early can I renew my Emirates ID?",
+        "Up to six months before it expires."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "downtown-dubai-night",
+      "form": "burj-khalifa-night"
+    }
   }
 ]

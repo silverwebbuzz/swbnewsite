@@ -13,7 +13,8 @@
       "body": [
         "Search engine optimisation helps the right people find you when they search for what you offer. It combines a technically sound website, content that answers real questions, and links and mentions that show search engines you are trustworthy.",
         "We are an SEO team based in India working with businesses worldwide. We start with an audit and keyword research, fix what holds your site back, then build steady growth through content and links, reporting results in plain language."
-      ]
+      ],
+      "photo": "marketing-plan"
     },
     "offer": {
       "title": "Our SEO services.",
@@ -98,6 +99,17 @@
           "Basic SEO services start at around $200 a month, while enterprise programmes can go beyond $5,000 a month. Small businesses typically invest between $300 and $2,000 a month for professional SEO with steady growth. Our <a href=\"/seo-packages/\">SEO packages</a> set out exactly what each level includes."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "first-months",
+        "eyebrow": "First months",
+        "title": "What happens in the first three months.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Month one: technical audit, keyword research and a review of competitors. Quick fixes go live straight away.</li><li>Month two: page improvements, internal links and a content plan based on what customers search for.</li><li>Month three: new content, local listings and the first outreach for links, with a report on early movement.</li></ol>",
+          "SEO builds over time, so after the first quarter we set targets for the next one from the data."
+        ],
+        "photo": "finance-tablet"
       },
       {
         "anchor": "guarantees",
@@ -190,6 +202,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "glass-towers"
     }
   },
   {
@@ -206,7 +221,8 @@
       "body": [
         "Customers find businesses through search, social media, ads, email and, increasingly, AI assistants. Results come from choosing the right channels for your market and connecting them, so each one supports the others and every pound or dollar is measured.",
         "We plan and run digital marketing for businesses worldwide, from local services to ecommerce brands, with monthly reporting tied to leads and sales."
-      ]
+      ],
+      "photo": "browsing-social"
     },
     "offer": {
       "title": "Our digital marketing services.",
@@ -288,6 +304,31 @@
           "These figures include ad spend in many cases. We recommend starting focused, proving results, then scaling."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "tracking",
+        "eyebrow": "Tracking",
+        "title": "Measuring what matters.",
+        "at": "middle",
+        "body": [
+          "Before spending on any channel, we make sure results can be measured. That means analytics on your website, conversion tracking for enquiries, calls and sales, and a dashboard that shows cost per lead or sale for each channel. Decisions about where to spend more, or less, are then based on numbers rather than impressions."
+        ],
+        "photo": "finance-tablet"
+      },
+      {
+        "anchor": "first-quarter",
+        "eyebrow": "First quarter",
+        "title": "A typical first quarter.",
+        "at": "end",
+        "body": [
+          [
+            "Weeks 1 to 2: audit, goals, tracking and a channel plan.",
+            "Weeks 3 to 6: campaigns launched, website improvements started.",
+            "Weeks 7 to 12: testing ads, offers and pages, moving budget to what works.",
+            "End of quarter: results review and a plan for the next three months."
+          ]
+        ],
+        "photo": "sticky-notes-board"
       },
       {
         "anchor": "guarantees",
@@ -376,6 +417,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "modern-building"
     }
   },
   {
@@ -392,7 +436,8 @@
       "body": [
         "Pay-per-click advertising puts you in front of people at the moment they search or scroll. It brings results quickly, but without careful management, budgets leak into irrelevant searches and low-quality clicks.",
         "We plan, build and manage campaigns focused on cost per lead and return on ad spend, with clear tracking so you see exactly what your budget delivers."
-      ]
+      ],
+      "photo": "finance-tablet"
     },
     "offer": {
       "title": "Our PPC services.",
@@ -461,6 +506,23 @@
           "Your ad budget depends on competition and costs per click in your market. We estimate costs from keyword data before launch, start with a test budget, and scale what proves profitable. Management fees are separate from ad spend, which you pay to the platforms."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "audit",
+        "eyebrow": "Account audit",
+        "title": "What we check in an existing account.",
+        "at": "middle",
+        "body": [
+          [
+            "Conversion tracking: are sales and leads being recorded correctly?",
+            "Search terms: which searches are spending money without results?",
+            "Structure: are campaigns and ad groups organised around what you sell?",
+            "Bids and budgets: is money going to the best-performing areas?",
+            "Ads and landing pages: do they match what people searched for?"
+          ],
+          "Most accounts we review have money that can be saved or moved within the first few weeks."
+        ],
+        "photo": "businessman-notes"
       },
       {
         "anchor": "guarantees",
@@ -578,6 +640,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "glass-towers"
     }
   },
   {
@@ -594,7 +659,8 @@
       "body": [
         "Social media is where many customers discover brands, check reputations and ask questions. Posting regularly is not enough: you need the right platforms, content people want to see and a clear path from followers to customers.",
         "We plan and run social media for brands of every size, combining organic content, community management and paid campaigns, and we tie it to your website, SEO and email marketing."
-      ]
+      ],
+      "photo": "browsing-social"
     },
     "offer": {
       "title": "Our social media services.",
@@ -664,6 +730,16 @@
           "Reach and engagement show whether content resonates, but we focus on what matters to your business: website visits, enquiries, sales and followers who become customers. You get a monthly report with results and the plan for next month."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "calendar",
+        "eyebrow": "Content plan",
+        "title": "How we plan your content.",
+        "at": "middle",
+        "body": [
+          "Each month starts with a content calendar agreed with you: themes, formats and dates, mixed between product posts, useful tips, customer stories and behind-the-scenes content. We prepare the posts in advance for your approval, publish them at the times your audience is most active, and adjust the mix based on what gets saved, shared and clicked."
+        ],
+        "photo": "office-wall-calendar"
       },
       {
         "anchor": "guarantees",
@@ -752,6 +828,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   },
   {
@@ -768,7 +847,8 @@
       "body": [
         "Most app downloads start with a search in Google Play or the App Store. App store optimisation (ASO) improves where your app ranks for relevant searches and how many people who see your listing decide to install it.",
         "We research the keywords your users search, rewrite your listing, improve screenshots and icons, help you earn better ratings and test changes to see what works."
-      ]
+      ],
+      "photo": "mobile-optimization"
     },
     "offer": {
       "title": "Our ASO services.",
@@ -837,6 +917,23 @@
           "Store rankings improve when more people search for and install your app, so web SEO, social media and ads all help. We can coordinate ASO with our <a href=\"/services/seo-company-in-india/\">SEO</a> and <a href=\"/services/ppc-management-service/\">paid campaigns</a>."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "listing",
+        "eyebrow": "Your listing",
+        "title": "What we optimise in a store listing.",
+        "at": "middle",
+        "body": [
+          [
+            "App name and subtitle, with the keywords people search for.",
+            "Description, written for people first and search second.",
+            "Icon, screenshots and preview video that show the main benefit at a glance.",
+            "Ratings and reviews, with prompts at the right moment in the app.",
+            "Localised listings for each market and language."
+          ],
+          "Changes are tested where the stores allow it, so decisions rest on results."
+        ],
+        "photo": "phone-photo"
       },
       {
         "anchor": "guarantees",
@@ -940,6 +1037,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "modern-building"
     }
   },
   {
@@ -956,7 +1056,8 @@
       "body": [
         "People increasingly get answers without clicking: Google shows AI Overviews and featured snippets, voice assistants read one answer aloud, and tools like ChatGPT and Perplexity summarise the web. Answer engine optimisation (AEO) helps your business be the source those answers use.",
         "We restructure content around real questions, add structured data, strengthen signals of expertise and trust, and track where your brand appears in AI-generated answers."
-      ]
+      ],
+      "photo": "typewriter-desk"
     },
     "offer": {
       "title": "Our AEO services.",
@@ -1030,6 +1131,23 @@
           "AI answers change often, so we track a set of important questions over time: whether your pages appear in featured snippets and AI Overviews, and whether AI assistants mention or cite your brand. We report these alongside traffic and enquiries."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "content",
+        "eyebrow": "Content",
+        "title": "Writing content AI assistants can use.",
+        "at": "middle",
+        "body": [
+          [
+            "Answer the question directly near the top of the page, then add detail.",
+            "Use clear headings that match how people ask questions.",
+            "Include facts, figures and sources that can be checked.",
+            "Keep company details consistent across your site and listings.",
+            "Mark up pages with structured data, such as FAQs, products and organisation details."
+          ],
+          "Content written this way also tends to rank better in ordinary search."
+        ],
+        "photo": "businessman-notes"
       },
       {
         "anchor": "guarantees",
@@ -1115,6 +1233,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -1135,7 +1256,8 @@
       "body": [
         "Silver WebBuzz designs, builds and markets digital products. Our teams cover the full journey: planning and design, web and mobile development, AI features, hosting and support, then the SEO, ads and social media that bring customers.",
         "Choose a service below, hire a dedicated developer, or start with a fixed-price package."
-      ]
+      ],
+      "photo": "open-office-desks"
     },
     "offer": {
       "title": "What we do.",
@@ -1291,6 +1413,17 @@
         "body": [
           "<table><tbody><tr><th>Model</th><th>Best for</th></tr><tr><td>Fixed-price project</td><td>A clearly defined website, store or app</td></tr><tr><td>Dedicated developer or team</td><td>Ongoing development under your direction</td></tr><tr><td>Hourly blocks</td><td>Changes and improvements with a flexible scope</td></tr></tbody></table>"
         ]
+      },
+      {
+        "anchor": "how-start",
+        "eyebrow": "Getting started",
+        "title": "How working together starts.",
+        "at": "end",
+        "body": [
+          "<ol><li>A free call to understand your goals, timeline and budget.</li><li>A written proposal with scope, team, timeline and price.</li><li>A signed NDA and agreement.</li><li>A kick-off meeting, and a project plan with regular demos.</li></ol>",
+          "If you are not sure which service you need, start with the call. We will recommend the smallest useful first step."
+        ],
+        "photo": "coffee-talk"
       }
     ],
     "process": "web",
@@ -1341,6 +1474,9 @@
         "/contact-us/",
         "Start a conversation."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "glass-towers"
+    }
   }
 ]

@@ -44,6 +44,8 @@ export type HeroBlock = Block<'hero', {
     | { kind: 'paths'; title: string; items: { label: string; text: string; href: string; icon: IconName; badge?: string }[] };
   breadcrumbs?: { label: string; href?: string }[];
   note?: string;
+  /** Full-bleed photo behind the hero, dimmed so the copy stays readable. */
+  background?: ImageRef | null;
 }>;
 
 export type LogoStripBlock = Block<'logoStrip', {
@@ -71,6 +73,8 @@ export type ServiceGridItem = {
     links?: { label: string; href: string }[];
     badge?: string;
     ctas?: Cta[];
+    /** Photo across the top of the card ("cards" variant only). */
+    image?: ImageRef | null;
 };
 
 /** Directory of places (e.g. UAE free zones by emirate) with headline figures. */
@@ -81,6 +85,8 @@ export type DirectoryBlock = Block<'directory', {
   groups: { title: string; items: { label: string; href?: string }[] }[];
   note?: string;
   ctas?: Cta[];
+  /** Dimmed photo behind a dark section. */
+  background?: ImageRef | null;
 }>;
 
 export type StepsBlock = Block<'steps', {
@@ -144,6 +150,8 @@ export type RichTextBlock = Block<'richText', {
   title?: string;
   /** Sanitised HTML from the CMS. */
   html: string;
+  /** Photo under the heading in the left column (only when there is a title). */
+  image?: ImageRef | null;
 }>;
 
 export type ImageTextBlock = Block<'imageText', {
@@ -225,6 +233,8 @@ export type ContactFormBlock = Block<'contactForm', {
   submitLabel: string;
   consent?: string;
   aside?: { label: string; value: string; href?: string }[];
+  /** Dimmed photo behind a dark section. */
+  background?: ImageRef | null;
 }>;
 
 export type CalculatorOption = { key: string; label: string };

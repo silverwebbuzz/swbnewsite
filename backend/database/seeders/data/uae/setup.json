@@ -40,6 +40,11 @@
           "globe",
           "/uae/offshore/"
         ]
+      ],
+      "photos": [
+        "free-zone-towers",
+        "dubai-city-aerial",
+        "dubai-marina-aerial"
       ]
     },
     "blocks": [
@@ -59,17 +64,20 @@
             {
               "title": "Flexi desk or shared desk",
               "text": "A registered address with occasional desk access. The lowest-cost option, usually with a small visa allowance.",
-              "icon": "office"
+              "icon": "office",
+              "image": "photo:office-coworking"
             },
             {
               "title": "Serviced or private office",
               "text": "A lockable office inside a business centre or free zone building. Needed by many companies that plan to hire.",
-              "icon": "building"
+              "icon": "building",
+              "image": "photo:office-private"
             },
             {
               "title": "Warehouse or industrial unit",
               "text": "For storage, light manufacturing or logistics. Available in specific free zones and industrial areas.",
-              "icon": "factory"
+              "icon": "factory",
+              "image": "photo:warehouse"
             }
           ]
         }
@@ -174,7 +182,8 @@
               "href": "/uae/free-zones/",
               "variant": "light"
             }
-          ]
+          ],
+          "background": "photo:abu-dhabi-skyline"
         }
       }
     ],
@@ -289,7 +298,8 @@
             "<strong>Market access.</strong> A base for the Gulf, with double tax treaties covering a large number of countries."
           ],
           "The trade-offs are real too: every company now files a corporate tax return, banks check new companies carefully, and the cheapest licence often limits your visas or where you can trade. The rest of this guide covers how to choose well."
-        ]
+        ],
+        "photo": "burj-khalifa-day"
       },
       {
         "anchor": "ownership",
@@ -395,7 +405,7 @@
     "table": {
       "title": "Free zone, mainland and offshore compared.",
       "columns": [
-          "Free zone",
+        "Free zone",
         "Mainland",
         "Offshore"
       ],
@@ -450,6 +460,10 @@
         ]
       ],
       "note": "Summary for planning only. Rules differ between zones and emirates, and change. Checked 11 December 2026."
+    },
+    "photos": {
+      "hero": "dubai-night-water",
+      "form": "burj-khalifa-night"
     }
   },
   {
@@ -473,7 +487,8 @@
         "The UAE has around 40 free zones spread across all seven emirates. Each has its own authority that issues licences, registers companies, sponsors visas and rents out offices or warehouses. Some cover almost every activity; others focus on one sector, such as media, logistics, commodities, technology or finance.",
         "Free zones have always allowed 100% foreign ownership, and goods can be imported, stored and re-exported without customs duty while they stay in the zone. In exchange, a free zone company's licence is tied to its zone: selling into the UAE local market needs a distributor, a mainland branch or a permit.",
         "Facts on this page were checked against the UAE government portal (u.ae) and the Dubai Media Office on 11 December 2026."
-      ]
+      ],
+      "photo": "glass-building"
     },
     "points": {
       "title": "How we help you choose a zone.",
@@ -652,7 +667,8 @@
             "<strong>Warehouse or land:</strong> for logistics, storage and light industry, in zones that offer them."
           ],
           "Employment follows the zone's own regulations, which are generally aligned with the federal labour law. DIFC and ADGM have their own employment laws and courts."
-        ]
+        ],
+        "photo": "office-coworking"
       },
       {
         "anchor": "tax",
@@ -679,7 +695,11 @@
           "Our <a href=\"/uae/free-zones/\">free zone comparison</a> covers the zones founders shortlist most often."
         ]
       }
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-dawn",
+      "form": "dubai-business-bay-night"
+    }
   },
   {
     "path": "/uae/mainland/",
@@ -702,7 +722,8 @@
         "The mainland gives you the widest market access. You can invoice any customer in the UAE, run shops, restaurants, clinics and showrooms, employ staff anywhere in the emirate, and take part in government tenders.",
         "Since 2021, most mainland activities can be 100% foreign-owned, which removed the main reason founders used to avoid the mainland. The trade-offs are a physical office lease, a visa quota linked to it, and a process with more approvals than a free zone.",
         "Facts on this page were checked against the UAE government portal (u.ae) on 11 December 2026."
-      ]
+      ],
+      "photo": "freeway-aerial"
     },
     "points": {
       "anchor": "points",
@@ -745,6 +766,14 @@
           "building",
           "/uae/mainland/fujairah-umm-al-quwain/"
         ]
+      ],
+      "photos": [
+        "burj-khalifa-aerial",
+        "abu-dhabi-skyline",
+        "sharjah-qasba-wheel",
+        "beach-aerial",
+        "jebel-jais",
+        "desert-open"
       ]
     },
     "steps": {
@@ -857,7 +886,8 @@
         "body": [
           "A mainland company needs a physical address in the emirate. In Dubai the tenancy contract is registered on Ejari, the official lease register, and the registered lease is part of the licence file.",
           "The size and type of the premises affect how many employees the company can sponsor: the Ministry of Human Resources and Emiratisation (MOHRE) sets a quota for each company. Some emirates and business centres offer smaller serviced offices for new companies; these usually carry a smaller quota."
-        ]
+        ],
+        "photo": "office-private"
       },
       {
         "anchor": "staff",
@@ -949,6 +979,10 @@
         ]
       ],
       "note": "Summary for planning. Checked against u.ae on 11 December 2026."
+    },
+    "photos": {
+      "hero": "dubai-towers-aerial",
+      "form": "dubai-night-aerial"
     }
   },
   {
@@ -997,6 +1031,12 @@
           "Contracting with clients outside the UAE without a UAE operation.",
           "globe"
         ]
+      ],
+      "photos": [
+        "meeting-room",
+        "residential-tower",
+        "developer-laptop",
+        "container-ship"
       ]
     },
     "table": {
@@ -1161,6 +1201,10 @@
         "For corporate shareholders: incorporation certificate, constitutional documents and board resolution, usually attested",
         "A short description of what the company will hold or do"
       ]
+    },
+    "photos": {
+      "hero": "jumeirah-marina-aerial",
+      "form": "burj-khalifa-night"
     }
   },
   {
@@ -1179,7 +1223,8 @@
       "body": [
         "Authority fees, visa costs and office rents change during the year, and free zones run promotions that come and go. A price list on a website goes out of date quickly. We send you a written plan showing each fee, who it is paid to and the date we confirmed it.",
         "Every package below covers our advice and coordination. Government and authority fees are passed on at cost and listed line by line, so you can compare them with any other quote."
-      ]
+      ],
+      "photo": "business-consultation"
     },
     "blocks": [
       {
@@ -1328,7 +1373,11 @@
           "Not sure? Start with the free consultation; we recommend one, and you can change your mind before anything is filed."
         ]
       }
-    ]
+    ],
+    "photos": {
+      "hero": "downtown-dubai-night",
+      "form": "dubai-business-bay-night"
+    }
   },
   {
     "path": "/uae/cost-calculator/",
@@ -1496,7 +1545,8 @@
       "body": [
         "Five things decide most of your first-year cost: the authority you register with, your business activities, the office you choose, how many residence visas you need, and any approvals your activity requires.",
         "Watch for costs that are easy to miss: the establishment card, visa medicals and Emirates ID, tenancy registration on the mainland, and renewal fees in year two. Our written quote lists every item with the date we confirmed it."
-      ]
+      ],
+      "photo": "desk-calculator"
     },
     "faq": [
       [
@@ -1570,7 +1620,11 @@
           ]
         ]
       }
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-downtown-sunrise",
+      "form": "burj-khalifa-night"
+    }
   },
   {
     "path": "/uae/how-to-start-a-business/",
@@ -1593,7 +1647,8 @@
       "body": [
         "Most delays come from doing things in the wrong order: signing a lease before the activity is approved, or applying for visas before the company can sponsor them. This guide walks through the decisions and official steps in the order that works.",
         "It applies whether you live in the UAE or abroad. Where a step needs you in the country, we say so. Facts were checked against the UAE government portal (u.ae) on 11 December 2026."
-      ]
+      ],
+      "photo": "coffee-notebook"
     },
     "steps": {
       "title": "Ten steps to a working UAE company.",
@@ -1758,7 +1813,11 @@
           "Beyond the licence fee, plan for the office or desk, the establishment card, each person's visa and health insurance, the bank's minimum balance, accounting and tax filings, and renewals in year two. Our <a href=\"/uae/cost-calculator/\">cost calculator</a> lists each item for your route."
         ]
       }
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-tram-tracks",
+      "form": "dubai-night-aerial"
+    }
   },
   {
     "path": "/uae/trade-licence/",
@@ -1802,6 +1861,12 @@
           "globe",
           "/uae/ecommerce-licence/"
         ]
+      ],
+      "photos": [
+        "gold-souk",
+        "consultant-office",
+        "manufacturing-plant",
+        "packing-parcel"
       ]
     },
     "faq": [
@@ -1932,7 +1997,11 @@
           "<table><tbody><tr><th></th><th>Mainland licence</th><th>Free zone licence</th></tr><tr><td>Issued by</td><td>Emirate economic department</td><td>Free zone authority</td></tr><tr><td>Where you can trade</td><td>Anywhere in the UAE and abroad</td><td>In the zone, other zones and abroad; local market through distributors, a branch or a permit</td></tr><tr><td>Office</td><td>Registered lease in the emirate</td><td>From a flexi desk, set by the zone</td></tr><tr><td>Activities</td><td>From the emirate's list, with outside approvals where needed</td><td>From the zone's list; often a set number per package</td></tr><tr><td>Validity</td><td>Usually one year</td><td>Usually one year; some zones offer longer</td></tr></tbody></table>"
         ]
       }
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-creek-abra",
+      "form": "burj-khalifa-night"
+    }
   },
   {
     "path": "/uae/ecommerce-licence/",
@@ -1991,6 +2060,14 @@
           "SEO and campaigns to bring the first customers in.",
           "megaphone"
         ]
+      ],
+      "photos": [
+        "coffee-notebook",
+        "card-payment",
+        "developer-laptop",
+        "delivery-truck",
+        "desk-calculator",
+        "phone-photo"
       ]
     },
     "faq": [
@@ -2091,7 +2168,11 @@
           "<ol><li>Choose the route: mainland, free zone or a home-based licence.</li><li>Get the licence with e-commerce and product activities.</li><li>Obtain the TDRA no-objection certificate for the e-activity.</li><li>Open a corporate bank account.</li><li>Apply for a payment gateway with your licence, bank details and live website.</li><li>Register with customs if you import stock.</li><li>Publish clear terms, delivery, refund and privacy policies and your licence details on the site.</li><li>Register for VAT when you approach the threshold, and for corporate tax.</li></ol>"
         ]
       }
-    ]
+    ],
+    "photos": {
+      "hero": "boxes-hand-truck",
+      "form": "dubai-business-bay-night"
+    }
   },
   {
     "path": "/uae/business-activities/",
@@ -2109,7 +2190,8 @@
       "body": [
         "Your licence lists the activities your company may carry out, chosen from the authority's official list. They decide your licence type, sometimes your legal form, the approvals you need, and how much you pay. Banks also compare them with your business plan and invoices before opening an account.",
         "The UAE has more than 2,000 listed activities. Facts on this page were checked against the UAE government portal (u.ae) on 11 December 2026."
-      ]
+      ],
+      "photo": "spice-shop"
     },
     "points": {
       "title": "How we help.",
@@ -2217,7 +2299,11 @@
           "If you are unsure how an activity will look to a bank, ask before the licence is issued: changing it afterwards means an amendment."
         ]
       }
-    ]
+    ],
+    "photos": {
+      "hero": "gold-souk",
+      "form": "dubai-night-aerial"
+    }
   },
   {
     "path": "/uae/faq/",
@@ -2326,6 +2412,10 @@
       "/uae/company-setup/",
       "/uae/visas/",
       "/uae/tax-accounting/"
-    ]
+    ],
+    "photos": {
+      "hero": "burj-al-arab-coast",
+      "form": "burj-khalifa-night"
+    }
   }
 ]

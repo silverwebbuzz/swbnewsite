@@ -13,7 +13,8 @@
       "body": [
         "React is the most widely used JavaScript library for building user interfaces. Its component model lets teams build complex, interactive screens from small, reusable pieces, and Next.js adds server rendering for speed and search engines.",
         "We build React front ends for SaaS products, dashboards, customer portals, marketing sites and headless ecommerce, and we join existing React projects to add features or improve performance."
-      ]
+      ],
+      "photo": "laptop-coding"
     },
     "offer": {
       "title": "Our React services.",
@@ -79,7 +80,8 @@
             "Headless storefronts for ecommerce brands."
           ]
         ],
-        "at": "middle"
+        "at": "middle",
+        "photo": "designer-screens"
       },
       {
         "anchor": "quality",
@@ -89,6 +91,17 @@
           "We use TypeScript, linting and automated tests, keep bundles small with code splitting, and measure Core Web Vitals before release. Components are documented so your team can extend them confidently."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "start",
+        "eyebrow": "Getting started",
+        "title": "How a React project starts.",
+        "at": "end",
+        "body": [
+          "Before any code, we agree what the first release must do and who it is for. A short discovery turns that into screens, a component plan and a list of the APIs the front end needs.",
+          "<ol><li>Discovery: goals, users and the must-have features for the first release.</li><li>Design: clickable screens and a small design system of colours, type and components.</li><li>Architecture: routing, data fetching, state and whether pages should be rendered on the server.</li><li>Build in short cycles, with a working demo at the end of each.</li><li>Launch with monitoring, then improve from real usage.</li></ol>"
+        ],
+        "photo": "sticky-notes-board"
       },
       {
         "anchor": "guarantees",
@@ -127,6 +140,14 @@
       [
         "Do you build React Native apps too?",
         "Yes. See <a href=\"/services/react-native-development/\">React Native development</a>."
+      ],
+      [
+        "Can you speed up a slow React app?",
+        "Usually, yes. We measure first, then fix the common causes: large bundles, unnecessary re-renders, unoptimised images and slow API calls."
+      ],
+      [
+        "Do you write tests?",
+        "Yes. Unit tests for logic and components, and end-to-end tests for the journeys that matter most, such as sign-up and checkout."
       ]
     ],
     "faqTitle": "React development: FAQs.",
@@ -178,6 +199,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -194,7 +218,8 @@
       "body": [
         "Angular is a complete front-end framework from Google built on TypeScript. Routing, forms, HTTP and testing are included, which gives large teams a consistent structure for complex applications.",
         "We build new Angular applications and support older AngularJS (1.x) apps. AngularJS no longer receives official support, so we also plan and carry out migrations to modern Angular."
-      ]
+      ],
+      "photo": "coding-workstation"
     },
     "offer": {
       "title": "Our Angular services.",
@@ -270,6 +295,23 @@
         "at": "end"
       },
       {
+        "anchor": "upgrade-path",
+        "eyebrow": "Upgrade path",
+        "title": "How we move an app to modern Angular.",
+        "at": "end",
+        "body": [
+          "A rewrite all at once is risky for a large application. We prefer a gradual route that keeps the product live:",
+          [
+            "Audit the codebase: modules, dependencies, test coverage and the parts that change most.",
+            "Set up modern Angular alongside the old code, so new features can be built there.",
+            "Move screens over one area at a time, starting with the simplest or most valuable.",
+            "Retire the old framework once nothing depends on it."
+          ],
+          "Each step ships to production, so the team sees progress and problems surface early."
+        ],
+        "photo": "laptop-keyboard"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -302,6 +344,14 @@
       [
         "Angular or React?",
         "Angular suits large, structured teams; React offers more flexibility. We advise based on your project."
+      ],
+      [
+        "Do you use TypeScript with Angular?",
+        "Yes. Angular is built around TypeScript, which makes large codebases easier to keep consistent."
+      ],
+      [
+        "Can you take over an Angular app built by another team?",
+        "Yes. We start with a code review and a short report on what to fix first."
       ]
     ],
     "faqTitle": "Angular development: FAQs.",
@@ -350,6 +400,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   },
   {
@@ -366,7 +419,8 @@
       "body": [
         "JavaScript runs in every browser and, with Node.js, on servers too. That makes it possible to build an entire product, from interactive interfaces to APIs, in one language with a single team.",
         "We choose the framework to fit your project and team, and we maintain existing JavaScript codebases, including older jQuery, Backbone.js and Ember.js applications."
-      ]
+      ],
+      "photo": "developer-laptop"
     },
     "offer": {
       "title": "Our JavaScript services.",
@@ -411,7 +465,8 @@
         "body": [
           "<table><tbody><tr><th>Framework</th><th>Good for</th></tr><tr><td>React</td><td>Complex interfaces and large ecosystems</td></tr><tr><td>Vue.js</td><td>Approachable, flexible front ends</td></tr><tr><td>Angular</td><td>Large, structured enterprise apps</td></tr><tr><td>Svelte</td><td>Very fast, lightweight interfaces</td></tr><tr><td>Ember.js and Backbone.js</td><td>Maintaining existing applications</td></tr><tr><td>Node.js</td><td>APIs and real-time back ends</td></tr></tbody></table>"
         ],
-        "at": "middle"
+        "at": "middle",
+        "photo": "web-design-books"
       },
       {
         "anchor": "why",
@@ -427,6 +482,24 @@
           ]
         ],
         "at": "end"
+      },
+      {
+        "anchor": "audit",
+        "eyebrow": "Code review",
+        "title": "Taking over an existing JavaScript codebase.",
+        "at": "middle",
+        "body": [
+          "Many projects come to us half-built or after the original developers have left. We start with a short review so you know where you stand:",
+          [
+            "How the code is organised, and whether it follows one consistent style.",
+            "Outdated or unmaintained dependencies, and known security issues.",
+            "Test coverage, and how safely the code can be changed.",
+            "Performance: bundle size, load time and slow API calls.",
+            "A prioritised list of fixes, with what each will cost in time."
+          ],
+          "From there we either keep improving the existing code or plan a gradual move to a modern framework."
+        ],
+        "photo": "hands-laptop"
       },
       {
         "anchor": "guarantees",
@@ -461,6 +534,14 @@
       [
         "Can one team do front end and back end?",
         "Yes. Our full-stack JavaScript developers cover both."
+      ],
+      [
+        "Can you work with our in-house developers?",
+        "Yes. We can join your team, follow your conventions and review each other's code."
+      ],
+      [
+        "Do you build browser extensions?",
+        "Yes, for Chrome, Edge and Firefox, using the same JavaScript skills."
       ]
     ],
     "faqTitle": "JavaScript development: FAQs.",
@@ -512,6 +593,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -528,7 +612,8 @@
       "body": [
         "Node.js runs JavaScript on the server. Its event-driven design handles many connections at once, which makes it a strong choice for APIs, real-time features such as chat and live tracking, and microservices.",
         "We build Node.js back ends for web and mobile apps, SaaS products and integrations, and we take over existing Node.js services to improve performance and reliability."
-      ]
+      ],
+      "photo": "server-technician"
     },
     "offer": {
       "title": "Our Node.js services.",
@@ -605,6 +690,23 @@
         "at": "end"
       },
       {
+        "anchor": "api-design",
+        "eyebrow": "API design",
+        "title": "Designing an API that lasts.",
+        "at": "end",
+        "body": [
+          "An API is a contract with every app that uses it, so we design it before building it. We agree resources and endpoints, error formats, authentication and versioning, and publish the documentation as we go, so front-end and mobile developers can start in parallel.",
+          [
+            "Clear, consistent naming and error messages.",
+            "Validation of every input at the edge of the system.",
+            "Rate limits and authentication on every endpoint.",
+            "Versioning, so existing apps keep working when the API changes.",
+            "Automated tests and generated documentation."
+          ]
+        ],
+        "photo": "coding-workstation"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -637,6 +739,10 @@
       [
         "Can you improve our slow Node.js API?",
         "Yes. We profile it, find the bottlenecks and fix them."
+      ],
+      [
+        "Do you build GraphQL APIs?",
+        "Yes, where they suit the product, for example when many different apps need different shapes of the same data."
       ]
     ],
     "faqTitle": "Node.js development: FAQs.",
@@ -688,6 +794,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   },
   {
@@ -704,7 +813,8 @@
       "body": [
         "Express.js is the most widely used web framework for Node.js. It is small and unopinionated: it handles routing and HTTP and lets you add exactly the middleware you need, which keeps APIs fast and simple.",
         "We build REST APIs, back ends for web and mobile apps and microservices with Express, and we maintain existing Express applications."
-      ]
+      ],
+      "photo": "laptop-keyboard"
     },
     "offer": {
       "title": "Our Express.js services.",
@@ -780,6 +890,17 @@
         "at": "end"
       },
       {
+        "anchor": "structure",
+        "eyebrow": "Structure",
+        "title": "Keeping an Express codebase organised.",
+        "at": "end",
+        "body": [
+          "Express gives you freedom, which also means a large Express app can become hard to follow. We set a clear structure from the start: routes kept thin, business logic in separate services, shared middleware for authentication, logging and errors, and configuration kept out of the code. Tests cover each layer, so changes can be made with confidence.",
+          "If your existing Express app has grown messy, we can restructure it step by step without stopping development."
+        ],
+        "photo": "sticky-notes-board"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -812,6 +933,10 @@
       [
         "Can you add real-time features?",
         "Yes, with Socket.IO or WebSockets."
+      ],
+      [
+        "Can you move our Express app to TypeScript?",
+        "Yes, file by file, so the app keeps running throughout."
       ]
     ],
     "faqTitle": "Express.js development: FAQs.",
@@ -862,6 +987,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -878,7 +1006,8 @@
       "body": [
         "Most products need several skills: interface design, front-end and back-end development, databases, APIs, mobile apps and hosting. Hiring separate suppliers means more coordination and more places for things to go wrong.",
         "Our full-stack teams cover all of it. We plan the architecture, design the interface, build and test every layer, and deploy and support the result, for businesses worldwide, including clients in the UAE."
-      ]
+      ],
+      "photo": "open-office-desks"
     },
     "offer": {
       "title": "Our full-stack services.",
@@ -952,7 +1081,20 @@
         "body": [
           "<table><tbody><tr><th>Stack</th><th>Typical use</th></tr><tr><td>Laravel with Vue.js or React</td><td>Business applications and SaaS</td></tr><tr><td>Next.js with Node.js</td><td>Fast websites and JavaScript-only teams</td></tr><tr><td>MERN (MongoDB, Express, React, Node.js)</td><td>Real-time and flexible-data apps</td></tr><tr><td>Flutter with Laravel or Node.js</td><td>Mobile-first products</td></tr></tbody></table>"
         ],
-        "at": "end"
+        "at": "end",
+        "photo": "coding-workstation"
+      },
+      {
+        "anchor": "mvp",
+        "eyebrow": "First release",
+        "title": "From idea to a first release.",
+        "at": "middle",
+        "body": [
+          "For a new product, the aim is to put something real in front of users quickly, then build on what they actually do.",
+          "<ol><li>Workshop: the problem, the users and the smallest set of features worth launching.</li><li>Clickable prototype, tested with a few real users.</li><li>First release: front end, back end, database and admin panel.</li><li>Analytics and feedback in place from day one.</li><li>Regular releases based on what users do and ask for.</li></ol>",
+          "Because one team owns the whole stack, changes that touch the interface, the API and the database can ship together."
+        ],
+        "photo": "wireframe-sketch"
       },
       {
         "anchor": "guarantees",
@@ -987,6 +1129,10 @@
       [
         "Do you host and maintain the product?",
         "We deploy to your cloud account and offer support plans."
+      ],
+      [
+        "Can you work with a designer we already use?",
+        "Yes. We build from your designer's files and agree a hand-over format at the start."
       ]
     ],
     "faqTitle": "Full-stack development: FAQs.",
@@ -1043,6 +1189,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "glass-towers"
     }
   },
   {
@@ -1059,7 +1208,8 @@
       "body": [
         "Customers spend most of their time on their phones in apps. A good app makes repeat business easier, from ordering and booking to tracking and support, and push notifications bring people back.",
         "We plan, design and build mobile apps for start-ups and established businesses: native apps where performance matters most, and cross-platform apps with Flutter or React Native when one codebase for both platforms makes sense."
-      ]
+      ],
+      "photo": "phone-laptop-desk"
     },
     "offer": {
       "title": "Our mobile app services.",
@@ -1105,7 +1255,8 @@
           "<table><tbody><tr><th></th><th>Native (Swift, Kotlin)</th><th>Cross-platform (Flutter, React Native)</th></tr><tr><td>Codebases</td><td>One per platform</td><td>One for both</td></tr><tr><td>Cost and time</td><td>Higher</td><td>Lower</td></tr><tr><td>Performance</td><td>Best</td><td>Very good for most apps</td></tr><tr><td>Device features</td><td>Full access</td><td>Most features, native code where needed</td></tr></tbody></table>",
           "Most business apps work very well cross-platform. We recommend native for graphics-heavy apps or those that depend on the newest platform features."
         ],
-        "at": "middle"
+        "at": "middle",
+        "photo": "mobile-optimization"
       },
       {
         "anchor": "ideas",
@@ -1129,6 +1280,24 @@
           "The number of screens and user roles, back-end and admin features, integrations, and whether you need one platform or two. Our <a href=\"/mobile-developments-packages/\">mobile app packages</a> give starting prices by size, and each app idea page shows a typical timeline and starting price."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "after-launch",
+        "eyebrow": "After launch",
+        "title": "What happens after the app is live.",
+        "at": "end",
+        "body": [
+          "Launch is the start of an app's life, not the end. A healthy app needs:",
+          [
+            "Crash and performance monitoring, with fixes released quickly.",
+            "Updates for each new Android and iOS version, and for store policy changes.",
+            "Analytics on how people use the app, to guide the next features.",
+            "Answers to store reviews, and support for your customers' questions.",
+            "Security updates for libraries and the back end."
+          ],
+          "We offer support plans that cover these, so the app keeps working and keeps improving."
+        ],
+        "photo": "browsing-social"
       },
       {
         "anchor": "guarantees",
@@ -1167,6 +1336,10 @@
       [
         "Do you support apps after launch?",
         "Yes, including updates for new Android and iOS versions."
+      ],
+      [
+        "Can you build an app for both Android and iOS?",
+        "Yes, either with one cross-platform codebase, such as Flutter or React Native, or with two native apps. We recommend one after understanding your features and budget."
       ]
     ],
     "faqTitle": "Mobile app development: FAQs.",
@@ -1223,6 +1396,9 @@
         "leelphone",
         "tracki"
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   },
   {
@@ -1239,7 +1415,8 @@
       "body": [
         "Android runs on most of the world's smartphones, across thousands of device models. Reaching those users well means apps that perform on everything from budget phones to flagships.",
         "We build native Android apps in Kotlin and cross-platform apps with Flutter, including the back end, admin panel and Google Play release."
-      ]
+      ],
+      "photo": "phone-photo"
     },
     "offer": {
       "title": "Our Android services.",
@@ -1315,6 +1492,24 @@
         "at": "end"
       },
       {
+        "anchor": "features",
+        "eyebrow": "Device features",
+        "title": "Using what Android devices can do.",
+        "at": "middle",
+        "body": [
+          [
+            "Camera, barcode and document scanning.",
+            "Location, maps and geofencing.",
+            "Push notifications and background tasks.",
+            "Payments with cards and wallets.",
+            "Bluetooth and connected devices.",
+            "Offline mode that syncs when the connection returns."
+          ],
+          "Each feature is tested on a range of screen sizes and Android versions, because Android devices vary much more than iPhones."
+        ],
+        "photo": "phone-laptop-desk"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -1347,6 +1542,10 @@
       [
         "How long does an Android app take?",
         "Usually two to four months, depending on features."
+      ],
+      [
+        "Will the app work on older phones?",
+        "We agree the oldest Android version to support at the start, balancing reach against the features you need."
       ]
     ],
     "faqTitle": "Android app development: FAQs.",
@@ -1394,6 +1593,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "glass-towers"
     }
   },
   {
@@ -1410,7 +1612,8 @@
       "body": [
         "iPhone users expect apps that are polished, fast and consistent with how iOS works. Meeting those expectations, and Apple's App Store review, takes experience with Apple's design guidelines and tools.",
         "We build native iOS apps with Swift and SwiftUI, and cross-platform apps with Flutter when you also need Android, including back ends and App Store release."
-      ]
+      ],
+      "photo": "mobile-optimization"
     },
     "offer": {
       "title": "Our iOS services.",
@@ -1486,6 +1689,23 @@
         "at": "end"
       },
       {
+        "anchor": "features",
+        "eyebrow": "Apple features",
+        "title": "Using what Apple devices do best.",
+        "at": "middle",
+        "body": [
+          [
+            "Sign in with Apple and Face ID.",
+            "Apple Pay and in-app purchases.",
+            "Widgets, notifications and Live Activities.",
+            "HealthKit, maps, camera and location.",
+            "Apple Watch and iPad versions where they help."
+          ],
+          "We follow Apple's design and privacy guidelines from the start, which makes App Store review smoother."
+        ],
+        "photo": "phone-photo"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -1518,6 +1738,10 @@
       [
         "How long does an iOS app take?",
         "Usually two to four months, depending on features."
+      ],
+      [
+        "Do I need an Apple developer account?",
+        "Yes. The app is published under your own account, so you own it. We help you set it up."
       ]
     ],
     "faqTitle": "iOS app development: FAQs.",
@@ -1567,6 +1791,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "modern-building"
     }
   },
   {
@@ -1583,7 +1810,8 @@
       "body": [
         "Flutter, from Google, builds apps for Android, iOS, web and desktop from one codebase. Its own rendering engine gives consistent, smooth interfaces on every device, and hot reload makes development fast.",
         "For most business apps, Flutter cuts cost and time compared with two native apps, without a noticeable difference for users. We build Flutter apps from scratch and take over existing ones."
-      ]
+      ],
+      "photo": "phone-laptop-desk"
     },
     "offer": {
       "title": "Our Flutter services.",
@@ -1660,6 +1888,17 @@
         "at": "end"
       },
       {
+        "anchor": "project",
+        "eyebrow": "A Flutter project",
+        "title": "What a Flutter project looks like.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Design for both platforms at once, with platform touches where users expect them.</li><li>Set up the app structure, state management and the connection to your back end.</li><li>Build features in short cycles, testing on Android and iOS devices each time.</li><li>Prepare store listings, screenshots and privacy details.</li><li>Release to Google Play and the App Store, then monitor crashes and reviews.</li></ol>",
+          "One codebase means one set of fixes and features for both platforms, which keeps running costs down."
+        ],
+        "photo": "wireframe-sketch"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -1692,6 +1931,10 @@
       [
         "Flutter or React Native?",
         "Both are strong. Flutter gives more consistent UI; React Native suits teams already using React."
+      ],
+      [
+        "Can a Flutter app work offline?",
+        "Yes. Data can be stored on the device and synced with the server when the connection returns."
       ]
     ],
     "faqTitle": "Flutter development: FAQs.",
@@ -1742,6 +1985,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -1758,7 +2004,8 @@
       "body": [
         "React Native builds real native apps for Android and iOS using React. Most of the code is shared between platforms, and teams that already use React on the web can share knowledge and sometimes code.",
         "We build new React Native apps, take over existing ones and add native modules when an app needs features beyond what React Native provides."
-      ]
+      ],
+      "photo": "browsing-social"
     },
     "offer": {
       "title": "Our React Native services.",
@@ -1835,6 +2082,17 @@
         "at": "end"
       },
       {
+        "anchor": "web-team",
+        "eyebrow": "Web and mobile",
+        "title": "Sharing skills with your web team.",
+        "at": "middle",
+        "body": [
+          "React Native uses the same language and many of the same ideas as React on the web. If your website or web app is built with React, the same developers can work on the mobile app, and business logic, validation and API code can often be shared between them.",
+          "That makes React Native a strong choice for companies that already have a React web product and want apps without building a separate team."
+        ],
+        "photo": "laptop-coding"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -1867,6 +2125,10 @@
       [
         "Can you add native features?",
         "Yes, with native modules in Swift or Kotlin."
+      ],
+      [
+        "Can you build the app with Expo?",
+        "Yes. Expo speeds up development and updates for most apps, and we can still add custom native code where it is needed."
       ]
     ],
     "faqTitle": "React Native development: FAQs.",
@@ -1914,6 +2176,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   },
   {
@@ -1930,7 +2195,8 @@
       "body": [
         "Ionic builds mobile apps and progressive web apps with HTML, CSS and JavaScript, using Angular, React or Vue.js. Capacitor gives access to native device features, so one codebase can run on Android, iOS and the web.",
         "Ionic suits teams with web skills and apps that are mostly forms, content and data. We build new Ionic apps and maintain existing ones, including moves from Cordova to Capacitor."
-      ]
+      ],
+      "photo": "cafe-laptop-window"
     },
     "offer": {
       "title": "Our Ionic services.",
@@ -2007,6 +2273,17 @@
         "at": "end"
       },
       {
+        "anchor": "pwa",
+        "eyebrow": "Web and app",
+        "title": "One codebase for app stores and the web.",
+        "at": "middle",
+        "body": [
+          "An Ionic app can be published to Google Play and the App Store and also run in the browser as a progressive web app. Customers who do not want to install anything can use the web version, and those who do get the store app, both from the same code.",
+          "This suits internal tools, customer portals and content apps where reach matters more than heavy graphics."
+        ],
+        "photo": "mobile-optimization"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -2039,6 +2316,10 @@
       [
         "Ionic or Flutter?",
         "Ionic suits web teams and form-heavy apps; Flutter suits apps that need the smoothest UI."
+      ],
+      [
+        "Can our web developers maintain an Ionic app?",
+        "Usually yes, because Ionic apps are built with HTML, CSS and JavaScript or TypeScript, often with Angular, React or Vue."
       ]
     ],
     "faqTitle": "Ionic development: FAQs.",
@@ -2085,6 +2366,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "glass-towers"
     }
   }
 ]

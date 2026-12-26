@@ -13,7 +13,8 @@
       "body": [
         "Your website is often the first place customers meet your business, and for many companies it is where sales and support happen too. It needs to be fast, secure, easy to use on every device and simple for your team to update.",
         "We build company websites, ecommerce stores, web applications and portals. We choose the technology to fit the job: a CMS such as WordPress when your team needs to edit content, a framework such as Laravel or Next.js when you need custom features, and a hosted platform such as Shopify when you want to sell with little maintenance."
-      ]
+      ],
+      "photo": "web-design-books"
     },
     "offer": {
       "title": "Our web development services.",
@@ -78,7 +79,8 @@
             "<strong>Content platforms:</strong> news, publishing and knowledge sites on a CMS."
           ]
         ],
-        "at": "middle"
+        "at": "middle",
+        "photo": "developer-laptop"
       },
       {
         "anchor": "quality",
@@ -93,7 +95,8 @@
             "<strong>Flexible architecture:</strong> easy to extend as your business changes."
           ]
         ],
-        "at": "middle"
+        "at": "middle",
+        "photo": "laptop-keyboard"
       },
       {
         "anchor": "use-cases",
@@ -230,6 +233,9 @@
         "ventive",
         "monarch"
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   },
   {
@@ -246,7 +252,8 @@
       "body": [
         "Good web design is more than a nice layout. It makes your offer clear in seconds, guides visitors to the next step and builds trust with consistent, accessible design on every device.",
         "We design websites for businesses in many sectors, including ecommerce, food and hospitality, healthcare, transport, construction and manufacturing. Designs are delivered as clickable prototypes you can test before development starts."
-      ]
+      ],
+      "photo": "sketching-markers"
     },
     "offer": {
       "title": "Our web design services.",
@@ -312,7 +319,8 @@
             "Exported assets and specifications for developers."
           ]
         ],
-        "at": "middle"
+        "at": "middle",
+        "photo": "typewriter-desk"
       },
       {
         "anchor": "industries",
@@ -322,6 +330,23 @@
           "We have designed for ecommerce brands, restaurants and hotels, pharmaceutical and healthcare companies, transport and technology firms, advertising agencies, construction and manufacturing businesses. Each has different customers and expectations, so we start every project by understanding who the site is for and what they need to do on it."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "brief",
+        "eyebrow": "Your brief",
+        "title": "What helps us design the right site.",
+        "at": "middle",
+        "body": [
+          [
+            "Who your customers are and what they need to find quickly.",
+            "The one action you most want visitors to take, such as calling, booking or buying.",
+            "Websites you like and dislike, and why.",
+            "Your logo, brand colours and fonts, if you have them.",
+            "Photos, product information and the pages you already know you need."
+          ],
+          "Nothing here needs to be polished. A short call usually fills the gaps, and we turn it into a sitemap and a first design direction."
+        ],
+        "photo": "wireframe-sketch"
       },
       {
         "anchor": "guarantees",
@@ -360,6 +385,10 @@
       [
         "Can you redesign without losing SEO?",
         "Yes. We keep URLs or redirect them and preserve content that ranks."
+      ],
+      [
+        "Do you write the website copy?",
+        "We can. Our writers work from a short interview with you, so the copy sounds like your business and is written for search too."
       ]
     ],
     "faqTitle": "Website design: FAQs.",
@@ -414,6 +443,9 @@
         "leelphone",
         "monarch"
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   },
   {
@@ -430,7 +462,8 @@
       "body": [
         "WordPress powers a large share of the web because content teams find it easy to use. The difference between a good and a bad WordPress site lies in how it is built: clean custom themes and a few well-chosen plugins, rather than a heavy theme and dozens of add-ons.",
         "We build custom WordPress websites, WooCommerce stores and headless WordPress set-ups, and we look after existing sites with updates, security and speed improvements."
-      ]
+      ],
+      "photo": "typewriter-desk"
     },
     "offer": {
       "title": "Our WordPress services.",
@@ -508,6 +541,16 @@
         "at": "end"
       },
       {
+        "anchor": "editing",
+        "eyebrow": "Editing",
+        "title": "A site your team can update.",
+        "at": "middle",
+        "body": [
+          "We build WordPress sites around the block editor, with reusable sections set up for your brand. Your team can add pages, swap images and publish posts without breaking the layout or calling a developer. Each client gets a short training session and a written guide to the tasks they do most."
+        ],
+        "photo": "hands-laptop"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -548,6 +591,10 @@
       [
         "Do you offer monthly maintenance?",
         "Yes: updates, backups, monitoring and small changes."
+      ],
+      [
+        "Do you use page builders?",
+        "We usually build with the native block editor, which stays faster and easier to maintain. We can work with an existing page builder where a site already uses one."
       ]
     ],
     "faqTitle": "WordPress development: FAQs.",
@@ -608,6 +655,9 @@
         "monarch",
         "zestandbark"
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -624,7 +674,8 @@
       "body": [
         "Selling online well depends on more than a storefront. Customers expect fast pages, accurate stock, easy payment and quick delivery updates; your team needs orders, stock and accounts to flow without manual work.",
         "We build and improve online stores on the major platforms, connect them to your ERP, CRM, POS and shipping systems, and add mobile apps and B2B portals where they help."
-      ]
+      ],
+      "photo": "online-store-laptop"
     },
     "offer": {
       "title": "Our ecommerce services.",
@@ -684,7 +735,8 @@
         "body": [
           "<table><tbody><tr><th>Platform</th><th>Best for</th></tr><tr><td>Shopify</td><td>Most stores that want speed to market and low maintenance</td></tr><tr><td>WooCommerce</td><td>Content-rich stores and full control on WordPress</td></tr><tr><td>Magento (Adobe Commerce)</td><td>Large catalogues, several stores and B2B</td></tr><tr><td>BigCommerce</td><td>Growing brands wanting built-in features and multi-channel selling</td></tr><tr><td>PrestaShop and OpenCart</td><td>Cost-conscious stores that want open source</td></tr><tr><td>Custom</td><td>Unusual models such as marketplaces and subscriptions</td></tr></tbody></table>"
         ],
-        "at": "middle"
+        "at": "middle",
+        "photo": "card-payment"
       },
       {
         "anchor": "growth",
@@ -710,6 +762,24 @@
           "Remember the running costs too: platform subscription or hosting, apps or extensions, payment fees and ongoing improvements."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "launch",
+        "eyebrow": "Launch checklist",
+        "title": "Before a store goes live.",
+        "at": "end",
+        "body": [
+          [
+            "Test orders placed with every payment method and shipping option.",
+            "Tax, shipping rates and currencies checked against your rules.",
+            "Order emails, invoices and stock updates working.",
+            "Redirects from old URLs in place, so search rankings are kept.",
+            "Analytics and conversion tracking set up.",
+            "Terms, privacy, refund and delivery pages published."
+          ],
+          "We run this list with you before every launch, so the first real order is not the first test."
+        ],
+        "photo": "packing-parcel"
       },
       {
         "anchor": "guarantees",
@@ -813,6 +883,9 @@
         "faoschwarz",
         "peteora"
       ]
+    },
+    "photos": {
+      "hero": "modern-building"
     }
   },
   {
@@ -829,7 +902,8 @@
       "body": [
         "Magento, also sold as Adobe Commerce, gives growing merchants full control over catalogues, pricing, store views and integrations. That power needs experienced developers to keep stores fast, secure and up to date.",
         "We build new Magento stores, take over and improve existing ones, upgrade older versions and connect Magento to your ERP, PIM and fulfilment systems."
-      ]
+      ],
+      "photo": "boxes-hand-truck"
     },
     "offer": {
       "title": "Our Magento services.",
@@ -902,6 +976,16 @@
         "at": "end"
       },
       {
+        "anchor": "hosting",
+        "eyebrow": "Hosting",
+        "title": "Hosting and performance for Magento.",
+        "at": "end",
+        "body": [
+          "Magento needs more from its server than simpler platforms. A fast store depends on the right setup: enough memory and CPU, full-page caching, a search engine such as OpenSearch, a content delivery network for images, and a separate staging copy for testing changes. We review your current hosting, recommend changes where they will make a measurable difference, and set up monitoring so slowdowns are found before customers notice."
+        ],
+        "photo": "server-technician"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -938,6 +1022,10 @@
       [
         "Do you offer ongoing Magento support?",
         "Yes, with monthly support and security patching."
+      ],
+      [
+        "Can you move our Magento store to new hosting?",
+        "Yes. We copy the store, test it on the new server and switch over at a quiet time, with a rollback plan."
       ]
     ],
     "faqTitle": "Magento development: FAQs.",
@@ -988,6 +1076,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "glass-towers"
     }
   },
   {
@@ -1004,7 +1095,8 @@
       "body": [
         "BigCommerce is a hosted ecommerce platform with many features built in, such as multi-currency selling, B2B tools and channels like marketplaces and social commerce, so stores need fewer third-party apps.",
         "We help merchants launch on BigCommerce, design themes that reflect their brand, build custom apps and integrations, and migrate from other platforms."
-      ]
+      ],
+      "photo": "online-store-laptop"
     },
     "offer": {
       "title": "Our BigCommerce services.",
@@ -1081,6 +1173,17 @@
         "at": "end"
       },
       {
+        "anchor": "setup",
+        "eyebrow": "Store setup",
+        "title": "Setting up a BigCommerce store.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Plan the catalogue: categories, product options and filters.</li><li>Design a theme around your brand, or adapt an existing one.</li><li>Configure payments, shipping, tax and checkout.</li><li>Import products, customers and order history.</li><li>Connect apps and systems such as your ERP, marketplaces and email tools.</li><li>Test, train your team and launch.</li></ol>",
+          "Because BigCommerce is hosted, security updates and uptime are handled by the platform, and your team can focus on selling."
+        ],
+        "photo": "packing-parcel"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -1117,6 +1220,10 @@
       [
         "Do you offer support after launch?",
         "Yes, with monthly support plans."
+      ],
+      [
+        "Can BigCommerce sell on marketplaces?",
+        "Yes. It connects to marketplaces and social channels, so products and orders can be managed from one place."
       ]
     ],
     "faqTitle": "BigCommerce development: FAQs.",
@@ -1158,6 +1265,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "modern-building"
     }
   },
   {
@@ -1174,7 +1284,8 @@
       "body": [
         "PrestaShop is an open-source ecommerce platform popular in Europe and with cost-conscious merchants. It offers multi-language and multi-currency selling out of the box and a large library of modules.",
         "We build new PrestaShop stores, design themes, develop custom modules and look after existing stores, including upgrades and migrations."
-      ]
+      ],
+      "photo": "small-shop"
     },
     "offer": {
       "title": "Our PrestaShop services.",
@@ -1250,6 +1361,32 @@
         "at": "end"
       },
       {
+        "anchor": "modules",
+        "eyebrow": "Modules",
+        "title": "Getting the most from modules.",
+        "at": "middle",
+        "body": [
+          "PrestaShop's marketplace has modules for most needs, but too many can slow a store down or conflict after an upgrade. We review the modules a store uses, remove the ones that are no longer needed, and build custom modules where a ready-made one does not fit your process.",
+          [
+            "Payment and shipping modules for your countries.",
+            "Feeds for marketplaces and comparison sites.",
+            "Integrations with your ERP, accounting or warehouse system.",
+            "Custom pricing, B2B accounts and quotes."
+          ]
+        ],
+        "photo": "coding-workstation"
+      },
+      {
+        "anchor": "speed",
+        "eyebrow": "Speed",
+        "title": "Making a PrestaShop store faster.",
+        "at": "end",
+        "body": [
+          "Slow stores lose sales. We profile the store, then work on the usual causes: unoptimised images, heavy themes, too many modules, missing caching and slow hosting. Each change is measured, so you see what made the difference."
+        ],
+        "photo": "laptop-keyboard"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -1286,6 +1423,10 @@
       [
         "Do you provide support?",
         "Yes, with monthly support plans."
+      ],
+      [
+        "Can PrestaShop handle many languages and currencies?",
+        "Yes. Multilingual and multi-currency stores are built in, and we set up translations and pricing rules for each market."
       ]
     ],
     "faqTitle": "PrestaShop development: FAQs.",
@@ -1326,6 +1467,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -1342,7 +1486,8 @@
       "body": [
         "Sitecore is an enterprise digital experience platform. It combines content management with personalisation, analytics and marketing tools, which makes it a choice for large organisations running many sites, languages and campaigns.",
         "We help teams build and extend Sitecore sites, set up personalisation and integrate Sitecore with CRM, commerce and analytics systems."
-      ]
+      ],
+      "photo": "minimal-meeting-room"
     },
     "offer": {
       "title": "Our Sitecore services.",
@@ -1419,6 +1564,31 @@
         "at": "end"
       },
       {
+        "anchor": "team",
+        "eyebrow": "Working together",
+        "title": "How we work with your Sitecore team.",
+        "at": "middle",
+        "body": [
+          "Sitecore projects usually involve marketing, IT and an agency. We fit around your existing setup: working in your repositories and environments, following your release process, and documenting templates and components so your own team can maintain them. For marketers, we set up page templates and personalisation rules they can manage without a developer."
+        ],
+        "photo": "open-office-desks"
+      },
+      {
+        "anchor": "support",
+        "eyebrow": "Support",
+        "title": "Keeping a Sitecore platform healthy.",
+        "at": "end",
+        "body": [
+          [
+            "Upgrades and security patches, tested on staging first.",
+            "Performance tuning for publishing, search and page delivery.",
+            "New components and page types as marketing needs change.",
+            "Monitoring and a clear process for urgent fixes."
+          ]
+        ],
+        "photo": "server-technician"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -1451,6 +1621,10 @@
       [
         "Can you support an existing Sitecore site?",
         "Yes, starting with a review of the current set-up."
+      ],
+      [
+        "Can you move us from Sitecore XP to XM Cloud?",
+        "Yes. We plan the move in stages, starting with content and components, so the site stays live throughout."
       ]
     ],
     "faqTitle": "Sitecore development: FAQs.",
@@ -1493,6 +1667,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "glass-towers"
     }
   },
   {
@@ -1509,7 +1686,8 @@
       "body": [
         "PHP runs a large share of the web, from WordPress to custom business applications. Modern PHP is fast and well structured, and frameworks such as Laravel, Symfony and CodeIgniter make it quick to build secure, maintainable software.",
         "We build new PHP applications and look after existing ones, including older systems that need upgrading or securing."
-      ]
+      ],
+      "photo": "laptop-coding"
     },
     "offer": {
       "title": "Our PHP development services.",
@@ -1586,6 +1764,32 @@
         "at": "end"
       },
       {
+        "anchor": "upgrade",
+        "eyebrow": "Upgrades",
+        "title": "Upgrading an older PHP version.",
+        "at": "middle",
+        "body": [
+          "Applications on old PHP versions stop receiving security fixes and become harder to host. We upgrade step by step:",
+          "<ol><li>Run the code through automated checks to find what breaks on newer versions.</li><li>Add tests around the most important features.</li><li>Update the code and dependencies, one version at a time where needed.</li><li>Test on a staging server, then release with a rollback plan.</li></ol>"
+        ],
+        "photo": "coding-workstation"
+      },
+      {
+        "anchor": "security",
+        "eyebrow": "Security",
+        "title": "Security in every PHP project.",
+        "at": "end",
+        "body": [
+          [
+            "Input validation and prepared database queries, to block injection attacks.",
+            "Password hashing and secure session handling.",
+            "Protection against cross-site scripting and request forgery.",
+            "Dependencies kept up to date and checked for known issues."
+          ]
+        ],
+        "photo": "server-technician"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -1622,6 +1826,10 @@
       [
         "Do you maintain PHP applications?",
         "Yes, with monthly support plans."
+      ],
+      [
+        "Can you integrate our PHP system with other software?",
+        "Yes. We connect PHP applications to payment gateways, CRMs, ERPs and other services through their APIs."
       ]
     ],
     "faqTitle": "PHP development: FAQs.",
@@ -1671,6 +1879,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -1687,7 +1898,8 @@
       "body": [
         "Laravel is the most popular PHP framework for custom web applications. It includes authentication, queues, caching, mail and testing tools, so development is fast and the code stays clean.",
         "We build SaaS products, portals, dashboards and APIs on Laravel, and we take over existing Laravel applications for upgrades and support."
-      ]
+      ],
+      "photo": "developer-laptop"
     },
     "offer": {
       "title": "Our Laravel services.",
@@ -1765,6 +1977,32 @@
           "The main cost drivers are the number of user roles and screens, integrations with other systems and the level of reporting needed."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "admin",
+        "eyebrow": "Admin panels",
+        "title": "Admin panels your team will like.",
+        "at": "middle",
+        "body": [
+          "Most Laravel applications need a back office for staff: managing users, orders, content and reports. We build admin panels with tools such as Filament or Nova, with roles and permissions, audit logs and exports, so your team can run the business without asking a developer for every change."
+        ],
+        "photo": "hands-laptop"
+      },
+      {
+        "anchor": "testing",
+        "eyebrow": "Quality",
+        "title": "How we keep Laravel code reliable.",
+        "at": "end",
+        "body": [
+          [
+            "Automated tests for features and business rules.",
+            "Code style and static analysis checked on every change.",
+            "Queues for slow tasks such as emails and reports.",
+            "Error monitoring and logs in production.",
+            "Regular framework and package updates."
+          ]
+        ],
+        "photo": "laptop-keyboard"
       },
       {
         "anchor": "guarantees",
@@ -1860,6 +2098,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   },
   {
@@ -1876,7 +2117,8 @@
       "body": [
         "CodeIgniter is a small, fast PHP framework with minimal configuration. It suits lightweight applications and teams that want simplicity, and many businesses still run important systems built on it.",
         "We build new CodeIgniter applications, upgrade CodeIgniter 3 projects to CodeIgniter 4 and maintain existing systems."
-      ]
+      ],
+      "photo": "man-laptop-office"
     },
     "offer": {
       "title": "Our CodeIgniter services.",
@@ -1953,6 +2195,30 @@
         "at": "end"
       },
       {
+        "anchor": "review",
+        "eyebrow": "Code review",
+        "title": "Taking over a CodeIgniter project.",
+        "at": "middle",
+        "body": [
+          "Many CodeIgniter applications were built years ago and still run important parts of a business. We start with a review of the code, the PHP version and the server, then give you a clear plan: what to fix now for security, what can wait, and whether an upgrade or a move to Laravel makes sense in the long run."
+        ],
+        "photo": "coding-workstation"
+      },
+      {
+        "anchor": "performance",
+        "eyebrow": "Performance",
+        "title": "Making a CodeIgniter app faster.",
+        "at": "end",
+        "body": [
+          [
+            "Slow database queries found and indexed.",
+            "Caching for pages and query results.",
+            "Upgrading to a supported PHP version, which is often faster on its own.",
+            "Moving heavy tasks into background jobs."
+          ]
+        ]
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -1985,6 +2251,10 @@
       [
         "Can you build APIs with CodeIgniter?",
         "Yes."
+      ],
+      [
+        "Is CodeIgniter 4 secure?",
+        "Yes, when kept up to date and built carefully. It includes protection against common attacks such as cross-site scripting and request forgery."
       ]
     ],
     "faqTitle": "CodeIgniter development: FAQs.",
@@ -2031,6 +2301,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -2047,7 +2320,8 @@
       "body": [
         "People judge a product within seconds and abandon it when it is confusing. UI/UX design makes products clear, efficient and pleasant to use, which means more sign-ups, sales and satisfied users.",
         "We design websites, mobile apps, dashboards and SaaS products, from research and wireframes to polished interfaces and design systems your developers can build from."
-      ]
+      ],
+      "photo": "wireframe-sketch"
     },
     "offer": {
       "title": "Our UI/UX services.",
@@ -2124,6 +2398,27 @@
           "Fixing a usability problem in design costs far less than fixing it after development. Clear, tested designs also reduce support requests, improve conversion and make development faster, because developers build from complete specifications instead of guessing."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "research",
+        "eyebrow": "Research",
+        "title": "How we learn what users need.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Stakeholder interviews: business goals, constraints and what success looks like.</li><li>User interviews or surveys, and a review of analytics and support tickets.</li><li>Journey maps showing where users get stuck today.</li><li>Wireframes tested with real users before any visual design.</li><li>Visual design and a clickable prototype, tested again.</li></ol>",
+          "Research does not have to be long. Even a handful of user conversations often changes what gets built first."
+        ],
+        "photo": "sticky-notes-board"
+      },
+      {
+        "anchor": "accessibility",
+        "eyebrow": "Accessibility",
+        "title": "Design that works for everyone.",
+        "at": "end",
+        "body": [
+          "We design to accessibility guidelines from the start: readable contrast, clear focus states, sensible heading order, text alternatives for images and layouts that work with keyboards and screen readers. Accessible products reach more customers and are usually easier for everyone to use."
+        ],
+        "photo": "sketching-markers"
       },
       {
         "anchor": "guarantees",
@@ -2232,6 +2527,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   }
 ]

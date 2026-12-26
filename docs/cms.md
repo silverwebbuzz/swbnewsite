@@ -57,6 +57,7 @@ docker compose up -d                                   # site, admin, queue, sch
 docker compose exec php php artisan migrate --seed     # tables + roles + Phase 2 content (never overwrites edits)
 docker compose exec php php artisan cms:import-legacy  # Phase 4 import from the old-site crawl (docs/content-import.md)
 docker compose exec php php artisan cms:uae-pages      # Phase 5 UAE pages from data/uae/*.json (docs/uae-pages.md)
+docker compose exec php php artisan cms:photos         # import the page photos listed in data/photos.json (CC0 / public domain only)
 docker compose exec php php artisan cms:it-pages       # IT service, hire, app and package pages from data/it/*.json
 docker compose exec php php artisan cms:mail-test you@example.com  # check outgoing email (SMTP) on a server
 docker compose exec php php artisan test               # 64 tests
@@ -91,3 +92,4 @@ The imported IT pages are rebuilt from specs in `backend/database/seeders/data/i
 - A page is rebuilt only if no signed-in user has changed it since import, or, once built, if it still matches the stored checksum. Edits made in the admin are never overwritten.
 - The previous content is kept as a revision, so any page can be restored from the admin.
 - Add `--only=/path/` to limit the run and `--dry-run` to preview it.
+- Photos are keys from `data/photos.json`, as on the UAE pages: `"photos": {"hero": …}` on the spec, `"photo"` on the overview, a section or `why`, and `"photos"` (one per card) on the offer. Run `cms:photos` first; a photo not yet imported is left out.

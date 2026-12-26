@@ -2,6 +2,7 @@
 
 namespace App\Support\It;
 
+use App\Support\PhotoLibrary;
 use Illuminate\Support\Str;
 use RuntimeException;
 
@@ -12,6 +13,9 @@ use RuntimeException;
  *
  * Shared pieces (testimonials, hiring plans, portfolio items, stats, call to action) live in _defaults.json,
  * so a fact the owner gave once (a rate, a trial, a client quote) is written in one place.
+ *
+ * Photos are named keys from photos.json (see PhotoLibrary): "photos": {"hero"} on the spec, "photo" on the
+ * overview, a section or "why", and "photos" (one per card) on the offer. A photo not yet imported is left out.
  */
 class ItPageBuilder
 {
@@ -21,8 +25,11 @@ class ItPageBuilder
     /** @var array<string, mixed> */
     private array $defaults;
 
-    public function __construct(?string $directory = null)
+    private PhotoLibrary $photos;
+
+    public function __construct(?string $directory = null, ?PhotoLibrary $photos = null)
     {
+        $this->photos = $photos ?? new PhotoLibrary;
         $directory ??= database_path('seeders/data/it');
         $this->defaults = $this->read($directory.'/_defaults.json');
 
@@ -107,6 +114,7 @@ class ItPageBuilder
             'ctas' => $hero['ctas'] ?? $this->defaults['heroCtas'][$spec['ctaSet'] ?? $this->group($spec['path'])],
             'stats' => $stats ? array_map(fn (array $s): array => ['value' => $s[0], 'label' => $s[1]], $stats) : null,
             'media' => $media,
+            'background' => $this->photos->id($spec['photos']['hero'] ?? null),
         ]);
     }
 
@@ -136,10 +144,10 @@ class ItPageBuilder
             return null;
         }
 
-        return $this->block('overview', 'richText', ['eyebrow' => $spec['overview']['eyebrow'] ?? 'Overview'], [
+        return $this->block('overview', 'richText', ['eyebrow' => $spec['overview']['eyebrow'] ?? 'Overview'], $this->withImage([
             'title' => $spec['overview']['title'],
             'html' => self::html($spec['overview']['body']),
-        ]);
+        ], $spec['overview']['photo'] ?? null));
     }
 
     /**
@@ -158,12 +166,13 @@ class ItPageBuilder
             'intro' => $offer['intro'] ?? null,
             'variant' => 'cards',
             'columns' => $offer['columns'] ?? 3,
-            'items' => array_map(fn (array $item): array => array_filter([
+            'items' => array_map(fn (array $item, int $index): array => array_filter([
                 'title' => $item[0],
                 'text' => $item[1],
                 'icon' => $item[2] ?? null,
                 'href' => $item[3] ?? null,
-            ]), $offer['items']),
+                'image' => $this->photos->id($offer['photos'][$index] ?? null),
+            ]), $offer['items'], array_keys($offer['items'])),
         ]);
     }
 
@@ -182,10 +191,10 @@ class ItPageBuilder
                 'eyebrow' => $section['eyebrow'] ?? null,
                 'tone' => $section['tone'] ?? null,
                 'anchor' => $section['anchor'] ?? null,
-            ], [
+            ], $this->withImage([
                 'title' => $section['title'],
                 'html' => self::html($section['body']),
-            ]);
+            ], $section['photo'] ?? null));
         }
 
         return $blocks;
@@ -206,7 +215,7 @@ class ItPageBuilder
         if (empty($why['image'])) {
             $body = [...$why['body'], ...(empty($why['bullets']) ? [] : [$why['bullets']])];
 
-            return $this->block('why', 'richText', $settings, ['title' => $why['title'], 'html' => self::html($body)]);
+            return $this->block('why', 'richText', $settings, $this->withImage(['title' => $why['title'], 'html' => self::html($body)], $why['photo'] ?? null));
         }
 
         return $this->block('why', 'imageText', $settings, [
@@ -364,6 +373,19 @@ class ItPageBuilder
         $cta = [...$this->defaults['cta'], ...($spec['cta'] ?? [])];
 
         return $this->block('cta', 'ctaBanner', ['eyebrow' => 'Interested? Let’s talk'], $cta);
+    }
+
+    /**
+     * Adds the photo's media id as the block's image, or nothing when there is no photo.
+     *
+     * @param  array<string, mixed>  $data
+     * @return array<string, mixed>
+     */
+    private function withImage(array $data, ?string $photo): array
+    {
+        $id = $this->photos->id($photo);
+
+        return $id === null ? $data : [...$data, 'image' => $id];
     }
 
     /**

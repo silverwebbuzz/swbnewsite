@@ -17,7 +17,8 @@
         "Dubai is the UAE's largest commercial market, with the widest choice of offices, staff, suppliers and clients. A mainland licence lets you sell directly to UAE customers, open shops and showrooms, and bid for government contracts without a distributor.",
         "<table><tbody><tr><th>Topic</th><th>Dubai mainland in short</th></tr><tr><td>Licensing authority</td><td>Department of Economy and Tourism (DET)</td></tr><tr><td>Online channel</td><td>Invest in Dubai platform</td></tr><tr><td>Main licence types</td><td>Commercial, professional, industrial and tourism</td></tr><tr><td>Common legal forms</td><td>LLC, sole establishment, civil company, branch</td></tr><tr><td>Ownership</td><td>Up to 100% foreign ownership for most activities</td></tr><tr><td>Office</td><td>A physical office, with the lease registered in Ejari</td></tr></tbody></table>",
         "Facts checked against u.ae, DET and Invest in Dubai on 11 December 2026."
-      ]
+      ],
+      "photo": "burj-khalifa-day"
     },
     "points": {
       "title": "Common Dubai mainland structures.",
@@ -45,6 +46,12 @@
           "layers",
           "/uae/branch-office/"
         ]
+      ],
+      "photos": [
+        "partners-laptop",
+        "consultant-office",
+        "meeting-room",
+        "glass-building"
       ]
     },
     "faq": [
@@ -111,7 +118,8 @@
         "body": [
           "Every mainland licence needs a registered address. For most activities this is a physical office whose lease is registered in Ejari, Dubai's tenancy system. Your office size sets your visa quota, so plan the team before you sign a lease.",
           "After the licence comes the establishment card, then work permits through MOHRE and residence visas through GDRFA Dubai for each person."
-        ]
+        ],
+        "photo": "office-private"
       },
       {
         "anchor": "costs-tax",
@@ -168,6 +176,10 @@
         "Local service agent agreement, for structures that need one",
         "Approvals from other authorities, for regulated activities"
       ]
+    },
+    "photos": {
+      "hero": "dubai-business-bay-night",
+      "form": "dubai-night-aerial"
     }
   },
   {
@@ -188,7 +200,8 @@
         "Abu Dhabi is the UAE's capital and its largest emirate. Government entities, energy companies and large investors are major buyers, and many prefer suppliers based in the emirate. Abu Dhabi also actively promotes priority sectors, including advanced manufacturing, trade and logistics, ICT and space, renewable energy, healthcare and biopharma, and financial services.",
         "<table><tbody><tr><th>Topic</th><th>Abu Dhabi mainland in short</th></tr><tr><td>Licensing authority</td><td>Abu Dhabi Department of Economic Development (ADDED)</td></tr><tr><td>Online channel</td><td>TAMM, the Abu Dhabi government services platform</td></tr><tr><td>Licence types</td><td>Standard, dual, freelancer, virtual, Abu Dhabi Trader and others</td></tr><tr><td>Ownership</td><td>Up to 100% foreign ownership for most activities</td></tr><tr><td>Financial free zone</td><td>ADGM, on Al Maryah Island, is a separate jurisdiction</td></tr></tbody></table>",
         "Facts checked against ADDED and u.ae on 11 December 2026."
-      ]
+      ],
+      "photo": "abu-dhabi-sunset"
     },
     "points": [],
     "related": [
@@ -222,7 +235,8 @@
         "title": "Ownership and legal forms.",
         "body": [
           "Federal law allows up to 100% foreign ownership of most mainland companies; strategic activities keep restrictions. Common legal forms are the LLC, the sole establishment and the branch of a foreign or UAE company. Some activities also need approval from a sector regulator, for example in health, education or food."
-        ]
+        ],
+        "photo": "business-consultation"
       },
       {
         "anchor": "costs-tax",
@@ -296,7 +310,11 @@
         "Do I need an Abu Dhabi company to sell to Abu Dhabi government?",
         "Many tenders favour or require local registration. We check the rules for the buyers you target."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "abu-dhabi-skyline",
+      "form": "wing-sunset"
+    }
   },
   {
     "path": "/uae/mainland/sharjah/",
@@ -316,7 +334,8 @@
         "Sharjah borders Dubai, with ports on both the Gulf and the Gulf of Oman coasts and large industrial areas. Office and warehouse rents are usually lower than in Dubai, and many staff live there already. A Sharjah mainland licence lets you trade across the UAE.",
         "<table><tbody><tr><th>Topic</th><th>Sharjah mainland in short</th></tr><tr><td>Licensing authority</td><td>Sharjah Economic Development Department (SEDD)</td></tr><tr><td>Online channel</td><td>SEDD digital services, plus service centres</td></tr><tr><td>Licence types</td><td>Commercial, industrial, professional, e-commerce, instant</td></tr><tr><td>Lease</td><td>Approved for a new licence and attested at renewal</td></tr><tr><td>Ownership</td><td>Up to 100% foreign ownership for most activities</td></tr></tbody></table>",
         "Facts checked against SEDD and u.ae on 11 December 2026."
-      ]
+      ],
+      "photo": "sharjah-buhaira"
     },
     "points": [],
     "related": [
@@ -355,7 +374,8 @@
             "Businesses that want mainland rights at a lower first-year cost."
           ],
           "If you only need a licence and a small team, a Sharjah free zone such as <a href=\"/uae/free-zones/spc/\">SPC</a> or <a href=\"/uae/free-zones/shams/\">Shams</a> may be simpler."
-        ]
+        ],
+        "photo": "small-shop"
       },
       {
         "anchor": "costs-tax",
@@ -428,7 +448,11 @@
         "Do I need to renew the lease each year?",
         "The lease is attested when the licence is renewed, so keep it valid."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "sharjah-waterfront-night",
+      "form": "sharjah-qasba-wheel"
+    }
   },
   {
     "path": "/uae/mainland/ajman/",
@@ -448,7 +472,8 @@
         "Ajman is the smallest emirate, next to Sharjah and a short drive from Dubai. Rents and licence costs are often lower, which makes it attractive for small trading companies, workshops and service firms.",
         "<table><tbody><tr><th>Topic</th><th>Ajman mainland in short</th></tr><tr><td>Licensing authority</td><td>Ajman Department of Economic Development</td></tr><tr><td>Licence types</td><td>Commercial, professional and industrial</td></tr><tr><td>Legal forms</td><td>LLC, one-person company, sole establishment, civil company, partnerships, branches</td></tr><tr><td>Digital route</td><td>Go Business: a commercial licence in five digital steps with UAE PASS</td></tr><tr><td>Renewal</td><td>Annual</td></tr></tbody></table>",
         "Facts checked against Ajman DED and u.ae on 11 December 2026."
-      ]
+      ],
+      "photo": "desk-calculator"
     },
     "points": [],
     "related": [
@@ -478,7 +503,8 @@
             "Founders who want mainland rights at a lower cost."
           ],
           "Compare with <a href=\"/uae/free-zones/ajman/\">Ajman Free Zone</a> if you do not need to sell directly to UAE customers."
-        ]
+        ],
+        "photo": "fashion-store"
       },
       {
         "anchor": "costs-tax",
@@ -543,7 +569,11 @@
         "Can an Ajman company work in Dubai?",
         "It can sell across the UAE. A physical branch in Dubai needs a Dubai licence."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "beach-aerial",
+      "form": "dubai-night-aerial"
+    }
   },
   {
     "path": "/uae/mainland/ras-al-khaimah/",
@@ -563,7 +593,8 @@
         "Ras Al Khaimah is the northernmost emirate, with ports, quarries, industrial land and a growing tourism sector. Costs are usually lower than in Dubai, and the government actively courts investors in manufacturing, logistics and tourism.",
         "<table><tbody><tr><th>Topic</th><th>Ras Al Khaimah in short</th></tr><tr><td>Licensing authority</td><td>RAK Department of Economic Development</td></tr><tr><td>Licence types</td><td>Commercial, professional, industrial and tourism</td></tr><tr><td>Legal forms</td><td>LLC, one-person LLC, partnerships, joint stock companies, sole establishments</td></tr><tr><td>Online trade</td><td>A virtual trader licence</td></tr><tr><td>Alternative</td><td>RAKEZ non-free zone licences for Ras Al Khaimah</td></tr></tbody></table>",
         "Facts checked against RAK DED, the RAK government portal and RAKEZ on 11 December 2026."
-      ]
+      ],
+      "photo": "container-ship"
     },
     "points": [],
     "related": [
@@ -597,7 +628,8 @@
             "Tourism and hospitality businesses.",
             "Small companies wanting lower overheads and mainland rights."
           ]
-        ]
+        ],
+        "photo": "warehouse"
       },
       {
         "anchor": "costs-tax",
@@ -662,7 +694,11 @@
         "Is Ras Al Khaimah good for manufacturing?",
         "Yes. It is one of the main reasons companies choose the emirate."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "jebel-jais",
+      "form": "burj-khalifa-night"
+    }
   },
   {
     "path": "/uae/mainland/fujairah-umm-al-quwain/",
@@ -681,7 +717,8 @@
       "body": [
         "<table><tbody><tr><th>Topic</th><th>Fujairah</th><th>Umm Al Quwain</th></tr><tr><td>Licensing authority</td><td>Fujairah Municipality</td><td>Umm Al Quwain Department of Economic Development</td></tr><tr><td>Strengths</td><td>Port, bunkering, oil storage, east coast access</td><td>Low costs, industrial land, proximity to Ajman and Sharjah</td></tr><tr><td>Free zone option</td><td>Fujairah Free Zone</td><td>Umm Al Quwain Free Trade Zone</td></tr><tr><td>Online services</td><td>Fujairah government portal</td><td>UAQ DED e-services</td></tr></tbody></table>",
         "Facts checked against u.ae and the Fujairah and Umm Al Quwain government websites on 11 December 2026."
-      ]
+      ],
+      "photo": "desert-open"
     },
     "points": [],
     "related": [
@@ -698,7 +735,8 @@
         "body": [
           "Fujairah's port sits outside the Strait of Hormuz, which makes it a major centre for ship fuelling and oil storage. Every business in Fujairah needs a trade licence. The process starts with initial approval of the name and activity from Fujairah Municipality, then the licence application and payment.",
           "Fujairah suits shipping, marine services, oil and gas services, building materials and businesses serving the east coast."
-        ]
+        ],
+        "photo": "cargo-port"
       },
       {
         "anchor": "uaq",
@@ -707,7 +745,8 @@
         "body": [
           "Umm Al Quwain's Department of Economic Development regulates licences for all economic activities in the emirate and offers e-services. Licences are renewed every year, and late renewal is fined.",
           "Umm Al Quwain suits light industry, workshops and small businesses that want low costs close to Ajman, Sharjah and Dubai."
-        ]
+        ],
+        "photo": "beach-aerial"
       },
       {
         "anchor": "costs-tax",
@@ -772,7 +811,11 @@
         "Is Fujairah good for shipping businesses?",
         "Yes. Its port is a major bunkering and oil storage hub."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "desert-dunes-wide",
+      "form": "downtown-dubai-night"
+    }
   },
   {
     "path": "/uae/local-service-agent/",
@@ -792,7 +835,8 @@
         "Before 2021, most foreign-owned mainland companies needed a UAE national partner holding at least 51%. Federal Decree-Law No. 26 of 2020, carried into the Commercial Companies Law (Federal Decree-Law No. 32 of 2021), removed that rule for most activities. Foreign investors can now own 100% of most LLCs without a local partner or agent.",
         "The Ministry of Economy also cancelled the rule that required branches of foreign companies to appoint a UAE national agent.",
         "A local service agent is still used in some cases, mainly foreign-owned sole establishments and civil (professional) companies. Facts checked against u.ae, the Ministry of Economy and Invest in Dubai on 11 December 2026."
-      ]
+      ],
+      "photo": "business-consultation"
     },
     "points": [],
     "faq": [
@@ -869,7 +913,8 @@
             "how you can end the agreement and replace the agent;",
             "that the agent is reachable and responsive for renewals."
           ]
-        ]
+        ],
+        "photo": "coffee-notebook"
       },
       {
         "anchor": "alternatives",
@@ -906,6 +951,10 @@
           "Drafted, signed, notarised and filed with your licence application."
         ]
       ]
+    },
+    "photos": {
+      "hero": "dubai-towers-aerial",
+      "form": "burj-khalifa-night"
     }
   },
   {
@@ -928,7 +977,8 @@
       "body": [
         "DIFC describes a holding company as an entity whose main business is holding a controlling interest in other companies. In practice UAE holding companies are used to own operating subsidiaries in the UAE and abroad, keep intellectual property in one place, separate assets from trading risk, and plan succession.",
         "The right location depends on what the company holds, where your banks and investors are, and whether you need staff and an office. Facts checked against DIFC, ADGM, RAK ICC and the Federal Tax Authority on 11 December 2026."
-      ]
+      ],
+      "photo": "meeting-room"
     },
     "points": [],
     "faq": [
@@ -971,7 +1021,8 @@
         "title": "Common locations.",
         "body": [
           "<table><tbody><tr><th>Location</th><th>Often used for</th><th>Notes</th></tr><tr><td>DIFC</td><td>Group holding, family holding, investor-facing structures</td><td>Common law courts; holding companies can hire staff if they keep a DIFC office</td></tr><tr><td>ADGM</td><td>Group and fund holding, SPVs</td><td>Common law applied directly; licensed company service providers</td></tr><tr><td>RAK ICC</td><td>Cost-conscious international holding</td><td>No UAE trading; registered agent required</td></tr><tr><td>JAFZA offshore</td><td>International holding</td><td>No UAE trading or visas; registered agent required</td></tr><tr><td>Free zone company</td><td>Holding plus operations, staff and visas</td><td>Can combine holding with other licensed activities</td></tr><tr><td>Mainland</td><td>Holding UAE mainland subsidiaries and property</td><td>Standard tax rates apply</td></tr></tbody></table>"
-        ]
+        ],
+        "photo": "difc-aerial"
       },
       {
         "anchor": "tax",
@@ -1044,6 +1095,10 @@
         "Ultimate beneficial owner details",
         "Source of funds and wealth, for the bank and service provider"
       ]
+    },
+    "photos": {
+      "hero": "downtown-dubai-night",
+      "form": "dubai-business-bay-night"
     }
   },
   {
@@ -1062,7 +1117,8 @@
       "body": [
         "SPVs are passive companies: they hold assets or carry out a single transaction, and they do not trade, hire staff or sponsor visas. Common uses are holding shares in operating companies, owning property or intellectual property, issuing bonds or sukuk, securitisation, co-investment and family structures.",
         "Facts checked against DIFC, ADGM and RAK ICC on 11 December 2026."
-      ]
+      ],
+      "photo": "residential-tower"
     },
     "points": [],
     "related": [
@@ -1083,7 +1139,8 @@
           "ADGM SPVs cannot run operational businesses or hire staff. Non-exempt SPVs need an ADGM-licensed company service provider, and ADGM looks for a real connection to the UAE or the wider region: appointing a UAE service provider alone does not meet that test. ADGM also offers a restricted scope company, which shows less on the public register, subject to criteria and Registrar approval.",
           "<h3>RAK ICC</h3>",
           "RAK ICC companies are used as international holding vehicles at lower cost. They are set up and maintained through a registered agent approved by RAK ICC, and do not trade in the UAE."
-        ]
+        ],
+        "photo": "abu-dhabi-skyline"
       },
       {
         "anchor": "cannot",
@@ -1208,7 +1265,11 @@
         "Do SPVs pay corporate tax?",
         "They register and file. Much SPV income, such as dividends and share gains, can be exempt if the conditions are met."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "burj-al-arab-coast",
+      "form": "dubai-night-aerial"
+    }
   },
   {
     "path": "/uae/foundation/",
@@ -1226,7 +1287,8 @@
       "body": [
         "A foundation owns its assets in its own name. The person who sets it up (the founder) transfers assets into it. A council runs it, following a charter and by-laws that set out its purpose and who benefits. Beneficiaries do not own the foundation; they benefit according to its rules.",
         "Families use foundations to keep assets together across generations, set clear succession rules, separate family wealth from business risk, and support charitable causes. Facts checked against DIFC, ADGM, RAK ICC and the Federal Tax Authority on 11 December 2026."
-      ]
+      ],
+      "photo": "family-beach"
     },
     "points": [],
     "related": [
@@ -1262,7 +1324,8 @@
             "<strong>Privacy:</strong> beneficiaries are not listed on a public register."
           ],
           "Succession law is complex, especially across countries. A foundation should be designed with a lawyer who knows the laws of the countries involved."
-        ]
+        ],
+        "photo": "partners-laptop"
       },
       {
         "anchor": "tax",
@@ -1345,7 +1408,11 @@
         "Do I need a lawyer?",
         "Yes. We coordinate set-up, but the charter, by-laws and succession plan should be drafted with legal advice."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-downtown-sunrise",
+      "form": "burj-khalifa-night"
+    }
   },
   {
     "path": "/uae/branch-office/",
@@ -1363,7 +1430,8 @@
       "body": [
         "A branch is part of the parent company, which stays fully liable for it. A subsidiary is a separate UAE company with its own liability. Branches suit companies that want their established name and track record in the UAE; subsidiaries suit those that want separation or local partners.",
         "A branch can only carry out activities that the parent carries out, and it is run by a manager appointed by the parent. Facts checked against the Ministry of Economy and u.ae on 11 December 2026."
-      ]
+      ],
+      "photo": "glass-building"
     },
     "checklist": {
       "title": "Documents usually needed.",
@@ -1441,7 +1509,8 @@
             "registration within a month of the local licence, renewed every year."
           ],
           "The Ministry has cancelled the old rule that a foreign branch must appoint a UAE national agent, although some of its older service pages still list an agency contract. We confirm the current requirement for your emirate."
-        ]
+        ],
+        "photo": "office-private"
       },
       {
         "anchor": "free-zone",
@@ -1449,7 +1518,8 @@
         "title": "Free zone branches.",
         "body": [
           "Most free zones register branches of foreign and UAE companies, often with simpler steps and no Ministry of Economy registration. A free zone branch follows the zone's rules on activities, office and visas, and sells into the mainland through distributors or mainland routes. Ajman Free Zone, for example, requires a foreign company branch to sell in the UAE through a registered agent or distributor."
-        ]
+        ],
+        "photo": "free-zone-towers"
       },
       {
         "anchor": "tax",
@@ -1516,7 +1586,11 @@
         "Branch or subsidiary for tax?",
         "Both pay UAE corporate tax on UAE profit. The home country's treatment often decides it, so check with a tax adviser."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-dawn",
+      "form": "wing-sunset"
+    }
   },
   {
     "path": "/uae/freelance-permit/",
@@ -1538,7 +1612,8 @@
       "body": [
         "A freelance permit or licence is issued to you as an individual for a defined set of activities. It is simpler and cheaper than a company, but more limited: you usually cannot hire staff, and some clients prefer contracting with a company.",
         "If you plan to grow, hire or sign larger contracts, a small free zone company may fit better from day one. Facts checked against MOHRE, ICP, ADDED and Dubai Development Authority on 11 December 2026."
-      ]
+      ],
+      "photo": "freelancer-laptop"
     },
     "points": {
       "title": "Who it suits.",
@@ -1558,6 +1633,11 @@
           "Trainers, coaches and independent consultants.",
           "graduation"
         ]
+      ],
+      "photos": [
+        "camera-tripod",
+        "developer-laptop",
+        "lecture-room"
       ]
     },
     "related": [
@@ -1590,7 +1670,8 @@
             "annual freelance income of at least AED 360,000 over the previous two years, or proof of financial solvency for the stay."
           ],
           "Freelancers who do not meet these conditions usually get residence through a free zone freelance package instead. See our <a href=\"/uae/visas/freelance/\">freelance visa</a> page."
-        ]
+        ],
+        "photo": "desert-dunes-gold"
       },
       {
         "anchor": "limits",
@@ -1660,6 +1741,10 @@
         "Freelance permit or company?",
         "A permit for working alone with low costs; a company to hire staff, trade goods or win larger contracts."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "jumeirah-marina-aerial",
+      "form": "downtown-dubai-night"
+    }
   }
 ]

@@ -45,6 +45,14 @@
           "Financial statements for tax and audit.",
           "shield"
         ]
+      ],
+      "photos": [
+        "receipts-spike",
+        "piggy-bank",
+        "pen-mug-desk",
+        "businessman-notes",
+        "coffee-notebook",
+        "books-lamps"
       ]
     },
     "related": [
@@ -60,7 +68,8 @@
         "Since corporate tax arrived, every UAE company needs financial statements that support a tax return. VAT returns, refunds, audits, bank reviews and investor questions all start from the same books. Keeping them monthly costs less than rebuilding a year at the deadline.",
         "<table><tbody><tr><th>Rule</th><th>What it means</th></tr><tr><td>Corporate tax records</td><td>Keep records and documents for at least seven years after the tax period</td></tr><tr><td>VAT records</td><td>Keep for at least five years; longer for real estate and some capital assets</td></tr><tr><td>Accounting standard</td><td>IFRS; IFRS for SMEs allowed with revenue of AED 50 million or less</td></tr><tr><td>Audit</td><td>Required for revenue above AED 50 million and qualifying free zone persons; many free zones require it too</td></tr></tbody></table>",
         "Facts checked against the Corporate Tax Law, FTA guides and Ministerial Decision No. 84 of 2025 on 11 December 2026."
-      ]
+      ],
+      "photo": "desk-calculator"
     },
     "sections": [
       {
@@ -70,6 +79,43 @@
         "at": "end",
         "body": [
           "At year end we prepare the financial statements, the fixed asset register, accruals and prepayments, and schedules for the auditor where an audit is needed. The same figures feed the corporate tax return, so we prepare them together."
+        ]
+      },
+      {
+        "anchor": "from-you",
+        "eyebrow": "From you",
+        "title": "What we need from you each month.",
+        "at": "middle",
+        "body": [
+          [
+            "Bank and card statements for every account, or a bank feed into the software.",
+            "Sales invoices issued and purchase invoices received.",
+            "Receipts for expenses paid personally or in cash.",
+            "Payroll changes: joiners, leavers, salary changes and bonuses.",
+            "New contracts, loans or large purchases, so they are recorded correctly."
+          ],
+          "A shared folder or the accounting software's upload tool keeps this to a few minutes a week. We send a short list of open questions each month instead of many separate emails."
+        ],
+        "photo": "hands-laptop"
+      },
+      {
+        "anchor": "catch-up",
+        "eyebrow": "Catching up",
+        "title": "When the books are behind.",
+        "at": "middle",
+        "body": [
+          "Many companies come to us with months or years unrecorded. We start from the bank statements, rebuild the transactions in order, collect missing invoices where they matter for VAT or tax, and agree opening balances. Then monthly bookkeeping starts, so the gap does not reopen.",
+          "If a VAT return or the corporate tax return is close, we work on the periods it needs first."
+        ],
+        "photo": "books-window"
+      },
+      {
+        "anchor": "tax-audit",
+        "eyebrow": "Tax and audit",
+        "title": "One set of books for tax and audit.",
+        "at": "end",
+        "body": [
+          "The same figures support your VAT returns, the corporate tax return and the audit, so we keep them consistent: VAT codes on every transaction, related-party payments recorded separately, and year-end schedules prepared in the format auditors expect. Where an audit is needed, we work alongside the licensed audit firm."
         ]
       }
     ],
@@ -118,8 +164,16 @@
       [
         "Do my records need to be in Arabic?",
         "Records can be kept in English, but the FTA can ask for Arabic translations."
+      ],
+      [
+        "How often do I get reports?",
+        "Every month, usually within a few weeks of the month end, with a short note on anything that needs your attention."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-downtown-sunrise",
+      "form": "dubai-dawn"
+    }
   },
   {
     "path": "/uae/payroll-wps/",
@@ -156,6 +210,12 @@
           "Calculated correctly when an employee leaves.",
           "wallet"
         ]
+      ],
+      "photos": [
+        "open-office-desks",
+        "signing-papers",
+        "calendar-year",
+        "card-payment"
       ]
     },
     "related": [
@@ -169,7 +229,8 @@
       "body": [
         "Establishments registered with MOHRE must pay salaries through the Wage Protection System (WPS), via banks, exchange houses or other institutions authorised by the Central Bank. Under Ministerial Resolution No. 340 of 2026, wages for each month are due on the first day of the following month, and an employer is treated as compliant if it pays at least 85% of total wages due by that date. MOHRE sends alerts after the due date and can suspend services to establishments that do not pay.",
         "Employers bear the cost of the system and cannot pass it to workers. Free zones have their own payroll rules; many also use WPS. Facts checked against MOHRE and u.ae on 11 December 2026."
-      ]
+      ],
+      "photo": "open-plan-office"
     },
     "sections": [
       {
@@ -194,6 +255,33 @@
         "body": [
           "A final settlement includes unpaid salary, accrued leave, gratuity, notice pay where due, and any agreed benefits, less permitted deductions. We calculate it, prepare the payment and keep the records MOHRE or the free zone may ask for."
         ]
+      },
+      {
+        "anchor": "month",
+        "eyebrow": "Payroll month",
+        "title": "A payroll month, step by step.",
+        "at": "middle",
+        "body": [
+          "<ol><li>You send changes before an agreed cut-off: joiners, leavers, salary changes, overtime, unpaid leave and deductions.</li><li>We calculate the payroll and send you a summary to review.</li><li>You approve it.</li><li>We prepare the WPS salary information file for your bank or exchange house.</li><li>The salaries are paid before the due date.</li><li>Payslips go to employees, and the payroll is posted to your books.</li></ol>",
+          "Keeping the same rhythm every month is what keeps an employer compliant: late approvals are the usual cause of late salaries."
+        ],
+        "photo": "businessman-laptop"
+      },
+      {
+        "anchor": "records",
+        "eyebrow": "Records",
+        "title": "Records to keep for each employee.",
+        "at": "end",
+        "body": [
+          [
+            "The signed employment contract and any changes to it.",
+            "Salary, allowances and the basic pay used for gratuity.",
+            "Attendance, overtime and leave taken.",
+            "Payslips and WPS payment confirmations.",
+            "Warnings, resignations, termination letters and final settlements."
+          ],
+          "These records answer most questions from MOHRE, the free zone or an employee, and they are the basis for every final settlement."
+        ]
       }
     ],
     "faq": [
@@ -216,8 +304,16 @@
       [
         "Can you run payroll for a few employees?",
         "Yes. We run payroll for companies of any size."
+      ],
+      [
+        "What is the salary information file?",
+        "The file your bank or exchange house uses to pay salaries through WPS. It lists each employee and the amounts paid, and must match your payroll."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-city-aerial",
+      "form": "downtown-dubai-night"
+    }
   },
   {
     "path": "/uae/cfo-services/",
@@ -254,6 +350,12 @@
           "Preparing for bank and investor conversations.",
           "bank"
         ]
+      ],
+      "photos": [
+        "businessman-notes",
+        "desk-calculator",
+        "partners-laptop",
+        "glass-building"
       ]
     },
     "related": [
@@ -267,7 +369,8 @@
       "body": [
         "Founders usually start with a bookkeeper. As the business grows, questions change: Can we afford to hire? Which clients are profitable? How much cash do we need for the next six months? What will a bank or investor want to see? A part-time CFO answers these without the cost of a full-time hire.",
         "We work from your books, so the numbers you plan with are the numbers you report."
-      ]
+      ],
+      "photo": "meeting-room"
     },
     "sections": [
       {
@@ -300,6 +403,41 @@
             "Bank covenants and documents for financing."
           ]
         ]
+      },
+      {
+        "anchor": "signs",
+        "eyebrow": "Timing",
+        "title": "Signs it is time for CFO support.",
+        "at": "middle",
+        "body": [
+          [
+            "Cash is tight even though sales are growing.",
+            "You are planning to hire, open a branch or enter a new market.",
+            "A bank, investor or buyer has asked for forecasts or a financial model.",
+            "Monthly reports arrive late, or nobody trusts them.",
+            "Corporate tax, VAT and transfer pricing questions are piling up."
+          ]
+        ]
+      },
+      {
+        "anchor": "start",
+        "eyebrow": "Getting started",
+        "title": "How an engagement starts.",
+        "at": "middle",
+        "body": [
+          "<ol><li>We review your books, reports and current plans, and list what is missing.</li><li>We agree the few numbers that matter most for your business, such as cash runway, margin by product and debtor days.</li><li>In the first month you receive a cash forecast and a first management pack.</li><li>From then on, a monthly meeting reviews results against budget and the forecast is updated.</li></ol>"
+        ],
+        "photo": "business-consultation"
+      },
+      {
+        "anchor": "financing",
+        "eyebrow": "Financing",
+        "title": "Preparing for a bank or investor.",
+        "at": "end",
+        "body": [
+          "Lenders and investors look for the same things: books that reconcile, a forecast built on stated assumptions, an explanation of how the money will be used and repaid, and evidence that tax filings are up to date. We prepare the pack, test the numbers before they are shared, and join the meetings where that helps."
+        ],
+        "photo": "signing-papers"
       }
     ],
     "faq": [
@@ -318,8 +456,20 @@
       [
         "Do you give tax advice?",
         "We coordinate with licensed tax advisers for advice."
+      ],
+      [
+        "Is a part-time CFO cheaper than a full-time hire?",
+        "Usually, because you pay only for the time you need. As the business grows, we can help recruit a full-time finance lead and hand over."
+      ],
+      [
+        "Can you build a financial model for a new project?",
+        "Yes. We build models for new branches, products and investments, with the assumptions shown so you can test them."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "difc-aerial",
+      "form": "burj-khalifa-night"
+    }
   },
   {
     "path": "/uae/audit-support/",
@@ -338,7 +488,8 @@
       "body": [
         "<table><tbody><tr><th>Reason</th><th>Who</th></tr><tr><td>Corporate tax</td><td>Revenue above AED 50 million in the tax period (Ministerial Decision No. 84 of 2025), and every qualifying free zone person</td></tr><tr><td>Tax groups</td><td>Groups with consolidated revenue above AED 50 million</td></tr><tr><td>Free zone rules</td><td>Many free zones require audited accounts with the licence renewal</td></tr><tr><td>Banks and investors</td><td>Often required for financing or due diligence</td></tr></tbody></table>",
         "Silver WebBuzz does not issue audit opinions. We prepare for the audit and can introduce licensed audit firms. Facts checked against the Ministry of Finance on 11 December 2026."
-      ]
+      ],
+      "photo": "books-lamps"
     },
     "related": [
       "/uae/accounting/",
@@ -362,7 +513,8 @@
             "Payroll records and gratuity calculation",
             "VAT and corporate tax filings"
           ]
-        ]
+        ],
+        "photo": "receipts-spike"
       },
       {
         "anchor": "timing",
@@ -371,6 +523,34 @@
         "at": "end",
         "body": [
           "The corporate tax return is due nine months after the year end, and audited statements must be ready before it. Free zone renewals may need them sooner. Book the auditor early and close the books within two to three months of year end."
+        ],
+        "photo": "calendar-year"
+      },
+      {
+        "anchor": "findings",
+        "eyebrow": "Common findings",
+        "title": "Issues that slow audits down.",
+        "at": "middle",
+        "body": [
+          [
+            "Bank accounts not reconciled, or balances that differ from bank confirmations.",
+            "Fixed assets without purchase invoices, or not depreciated.",
+            "Balances with owners and related companies that are not documented.",
+            "Stock that was not counted at year end.",
+            "No provision for end-of-service gratuity.",
+            "Sales or costs recorded in the wrong year."
+          ],
+          "Each of these can lead to adjustments, a qualified opinion or extra audit time. Fixing them during the year is cheaper than at the audit."
+        ],
+        "photo": "desk-calculator"
+      },
+      {
+        "anchor": "after-audit",
+        "eyebrow": "After the audit",
+        "title": "After the auditor signs.",
+        "at": "end",
+        "body": [
+          "The audited statements go to the free zone, the bank or with the corporate tax return, as each requires. Auditors often send a management letter with recommendations on controls; we help you act on it, so next year's audit is quicker."
         ]
       }
     ],
@@ -415,8 +595,16 @@
       [
         "How long does an audit take?",
         "A few weeks for a small company with clean books."
+      ],
+      [
+        "What is a management letter?",
+        "A letter from the auditor listing weaknesses found in your records or controls, with recommendations. It is separate from the audit opinion."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-towers-aerial",
+      "form": "dubai-business-bay-night"
+    }
   },
   {
     "path": "/uae/accounting-software/",
@@ -453,6 +641,12 @@
           "Your team trained on daily tasks.",
           "graduation"
         ]
+      ],
+      "photos": [
+        "desk-calculator",
+        "laptop-coding",
+        "coding-workstation",
+        "open-office-desks"
       ]
     },
     "related": [
@@ -466,7 +660,8 @@
       "body": [
         "Good software set up correctly turns bookkeeping into a routine: bank feeds, invoices with the right VAT details, quick VAT returns and reports you can trust. Bad setup creates errors that surface at the VAT return or audit.",
         "From 2027, UAE e-invoicing also requires your system to send invoices as structured data through an accredited service provider, so check your software's e-invoicing plans before you choose."
-      ]
+      ],
+      "photo": "hands-laptop"
     },
     "sections": [
       {
@@ -477,6 +672,31 @@
         "body": [
           "<table><tbody><tr><th>Consider</th><th>Why it matters</th></tr><tr><td>UAE VAT support</td><td>Tax codes, VAT return report and invoice format</td></tr><tr><td>E-invoicing</td><td>Connection to accredited service providers from 2027</td></tr><tr><td>Multi-currency</td><td>For foreign customers and suppliers</td></tr><tr><td>Integrations</td><td>Your store, CRM, payment gateway and payroll</td></tr><tr><td>Users and access</td><td>Roles for staff, accountant and auditor</td></tr><tr><td>Arabic support</td><td>For invoices and records the FTA may ask for</td></tr></tbody></table>"
         ]
+      },
+      {
+        "anchor": "mistakes",
+        "eyebrow": "Mistakes",
+        "title": "Setup mistakes that cause problems later.",
+        "at": "middle",
+        "body": [
+          [
+            "Wrong or missing VAT codes, so the VAT return report is wrong.",
+            "Customers' tax registration numbers missing from their records.",
+            "Opening balances that do not agree with the last financial statements.",
+            "Several people sharing one login, so nobody knows who changed what.",
+            "Bank feeds connected but never reconciled."
+          ]
+        ]
+      },
+      {
+        "anchor": "einvoicing",
+        "eyebrow": "E-invoicing",
+        "title": "Getting ready for e-invoicing.",
+        "at": "end",
+        "body": [
+          "E-invoicing changes how invoices leave your system, so the data behind them needs to be complete. Start now: keep customer names, addresses and tax registration numbers accurate, use consistent item descriptions, and check that invoice numbering has no gaps. Ask your software provider how it will connect to an accredited service provider, and plan the switch before the date that applies to your business."
+        ],
+        "photo": "businessman-laptop"
       }
     ],
     "faq": [
@@ -495,8 +715,45 @@
       [
         "Can you connect it to my online store?",
         "Yes. Our developers build integrations with Shopify, WooCommerce and custom systems."
+      ],
+      [
+        "Do you sell software licences?",
+        "No. You subscribe to the software in your company's name, so you keep control of your data. We set it up and support it."
       ]
-    ]
+    ],
+    "steps": {
+      "title": "How a setup project runs.",
+      "items": [
+        [
+          "Review",
+          "How you invoice, buy, pay and report today."
+        ],
+        [
+          "Configure",
+          "Chart of accounts, VAT codes, invoice templates and users."
+        ],
+        [
+          "Migrate",
+          "Customers, suppliers, items and opening balances."
+        ],
+        [
+          "Integrate",
+          "Bank feeds, store, payment gateway and CRM."
+        ],
+        [
+          "Train",
+          "Your team trained on the daily tasks."
+        ],
+        [
+          "Support",
+          "Help through the first month-end and VAT return."
+        ]
+      ]
+    },
+    "photos": {
+      "hero": "code-monitor",
+      "form": "dubai-night-water"
+    }
   },
   {
     "path": "/uae/ubo-filing/",
@@ -514,7 +771,8 @@
       "body": [
         "Under Cabinet Resolution No. 109 of 2023, a beneficial owner is anyone who ultimately owns or controls the company through direct or indirect ownership of 25% or more of its capital, or 25% or more of voting rights, or who controls it in other ways, such as the right to appoint or remove most of the directors. If no one meets these tests, the person with ultimate management control is recorded.",
         "Ownership is traced through every layer of companies and arrangements. Facts checked against Cabinet Resolution No. 109 of 2023 on 11 December 2026."
-      ]
+      ],
+      "photo": "partners-laptop"
     },
     "related": [
       "/uae/share-transfer/",
@@ -535,7 +793,8 @@
             "Supporting documents."
           ],
           "The register is filed with the licensing authority and kept up to date."
-        ]
+        ],
+        "photo": "rubber-stamp"
       },
       {
         "anchor": "changes",
@@ -544,6 +803,34 @@
         "body": [
           "A change in ownership cannot be registered until the new owner states whether it changes the beneficial owner and provides the new details. Updates must reach the registrar within the deadline in the rules; some free zones set their own, such as DAFZA's 14 days. Late or incorrect filings carry administrative penalties under Cabinet Resolution No. 132 of 2023."
         ]
+      },
+      {
+        "anchor": "layers",
+        "eyebrow": "Example",
+        "title": "Tracing ownership through layers.",
+        "at": "middle",
+        "body": [
+          "Suppose a UAE company is owned 60% by a holding company abroad and 40% by a local partner. The holding company is wholly owned by one person. That person controls the 60% stake, so they are recorded as a beneficial owner, and so is the local partner, whose 40% stake is above the 25% threshold.",
+          "Structures with trusts, foundations, nominees or several holding companies need the same tracing through every level. We draw the chart first, then check each person against the tests."
+        ],
+        "photo": "glass-building"
+      },
+      {
+        "anchor": "documents",
+        "eyebrow": "Documents",
+        "title": "Documents to prepare.",
+        "at": "end",
+        "body": [
+          [
+            "Passport copies of each beneficial owner, and Emirates IDs for UAE residents.",
+            "Proof of address.",
+            "Registers or certificates showing ownership at each level of the structure.",
+            "Nominee agreements, where shares or directorships are held for someone else.",
+            "Trust deeds or foundation charters, where they form part of the chain."
+          ],
+          "Documents from abroad may need attestation and translation before the authority accepts them."
+        ],
+        "photo": "passport-desk"
       }
     ],
     "steps": {
@@ -587,8 +874,16 @@
       [
         "What are the penalties?",
         "Administrative penalties apply for missing or incorrect filings."
+      ],
+      [
+        "Do I file if I am the only shareholder?",
+        "In most cases yes. The register is still kept and filed, with you recorded as the beneficial owner."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "burj-khalifa-aerial",
+      "form": "dubai-dawn"
+    }
   },
   {
     "path": "/uae/aml-compliance/",
@@ -635,6 +930,14 @@
           "Staff training and a named compliance officer.",
           "graduation"
         ]
+      ],
+      "photos": [
+        "businessman-notes",
+        "writing-fountain-pen",
+        "passport-desk",
+        "glass-building",
+        "laptop-coding",
+        "lecture-room"
       ]
     },
     "related": [
@@ -648,7 +951,8 @@
       "body": [
         "UAE anti-money laundering law applies to banks and financial institutions and to designated non-financial businesses and professions (DNFBPs), including real estate agents and brokers, dealers in precious metals and stones, auditors and accountants, lawyers and notaries in some cases, and corporate service providers.",
         "The Ministry of Economy supervises many DNFBPs, including those in commercial free zones. It expects them to register on goAML, the Financial Intelligence Unit's reporting system, as soon as they are licensed, and it has suspended businesses that did not. Facts checked against the Ministry of Economy and the UAE FIU on 11 December 2026."
-      ]
+      ],
+      "photo": "gold-souk"
     },
     "sections": [
       {
@@ -674,6 +978,33 @@
         "body": [
           "Start with a business-wide risk assessment, then write policies that match it: how you identify customers and beneficial owners, when you apply enhanced due diligence, how you screen against sanctions lists, how staff escalate concerns, and how records are kept. Appoint a compliance officer and train staff at least yearly."
         ]
+      },
+      {
+        "anchor": "cdd",
+        "eyebrow": "Due diligence",
+        "title": "Customer due diligence in practice.",
+        "at": "middle",
+        "body": [
+          [
+            "Identify the customer and verify the identity from reliable documents.",
+            "For companies, identify the beneficial owners and the people acting for them.",
+            "Understand the purpose of the relationship and the expected transactions.",
+            "Screen the customer, owners and representatives against sanctions lists.",
+            "Give the customer a risk rating, and apply enhanced checks to higher-risk customers, such as politically exposed persons.",
+            "Monitor transactions and update the file over time."
+          ],
+          "Do not start the relationship or complete the transaction until the checks the policy requires are done."
+        ],
+        "photo": "business-consultation"
+      },
+      {
+        "anchor": "upkeep",
+        "eyebrow": "Upkeep",
+        "title": "Keeping the programme up to date.",
+        "at": "end",
+        "body": [
+          "An AML programme is not a one-off document. Review the risk assessment when your services, customers or countries change and at least once a year, retrain staff, keep due diligence and transaction records for the period the law requires, and test that the procedures are followed. Supervisors inspect businesses and expect to see this evidence."
+        ]
       }
     ],
     "faq": [
@@ -696,8 +1027,16 @@
       [
         "Do you act as our compliance officer?",
         "No. We help set up the programme with licensed compliance partners."
+      ],
+      [
+        "What happens if a customer matches a sanctions list?",
+        "Stop the transaction and follow the steps in your policy, which include the reports the authorities require. We help you handle a match correctly."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "downtown-dubai-night",
+      "form": "dubai-business-bay-night"
+    }
   },
   {
     "path": "/uae/customs-registration/",
@@ -715,7 +1054,8 @@
       "body": [
         "Without a customs code, your goods cannot be cleared in your company's name. Your customs registration also needs to be linked to your VAT number so import VAT is handled correctly.",
         "In Dubai, companies register online through the Dubai Trade portal and receive a business code, issued for the activities on their licence and valid as long as the licence. Other emirates have their own customs authorities. Facts checked against Dubai Customs and FTA guides on 11 December 2026."
-      ]
+      ],
+      "photo": "cargo-port"
     },
     "related": [
       "/uae/vat/registration/",
@@ -731,7 +1071,8 @@
         "body": [
           "Goods imported into the UAE are subject to 5% import VAT, unless they would be zero-rated or exempt. A VAT-registered importer must register its customs number with the FTA before importing; it can do this when registering for VAT or later. It then accounts for import VAT in its VAT return rather than paying it at the border, and recovers it as input tax where allowed.",
           "When a clearing agent clears goods for you, the agent declares your VAT number on the import declaration. If you are not VAT-registered, the agent uses its own number and pays the VAT."
-        ]
+        ],
+        "photo": "boxes-hand-truck"
       },
       {
         "anchor": "free-zones",
@@ -740,6 +1081,32 @@
         "body": [
           "Goods moving into some free zones (designated zones for VAT) are treated as outside the UAE for VAT until they leave for the mainland. Free zone companies still need customs codes to clear goods. We check how your zone is treated."
         ]
+      },
+      {
+        "anchor": "first-shipment",
+        "eyebrow": "First shipment",
+        "title": "Before your first shipment.",
+        "at": "middle",
+        "body": [
+          [
+            "Know the tariff (HS) code for each product, which sets duty and any restrictions.",
+            "Check whether the goods need a permit from another authority before import.",
+            "Prepare a commercial invoice, packing list and, where it helps, a certificate of origin.",
+            "Agree the delivery terms with your supplier, so you know who pays freight and insurance.",
+            "Brief your clearing agent with your customs code and VAT number."
+          ]
+        ],
+        "photo": "packing-parcel"
+      },
+      {
+        "anchor": "restricted",
+        "eyebrow": "Controlled goods",
+        "title": "Restricted and controlled goods.",
+        "at": "end",
+        "body": [
+          "Some goods need approval from another government body before customs releases them, for example food, cosmetics, medicines, medical devices, chemicals and some electronics. Others are prohibited. Check this before you order, because goods can be held at the port until the approval arrives. We check your product list and tell you which approvals apply."
+        ],
+        "photo": "delivery-truck"
       }
     ],
     "steps": {
@@ -783,8 +1150,16 @@
       [
         "Can a service company get a customs code?",
         "Only if its licence covers trading or import activities."
+      ],
+      [
+        "What is an HS code?",
+        "An internationally used number that classifies a product for customs. It decides the duty rate and whether the goods are restricted."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "container-ship",
+      "form": "dubai-airport-plane"
+    }
   },
   {
     "path": "/uae/compliance-calendar/",
@@ -895,6 +1270,35 @@
           "<table><tbody><tr><th>Month</th><th>Typical tasks</th></tr><tr><td>January</td><td>VAT return for the October to December quarter (due 28 January)</td></tr><tr><td>March</td><td>Year-end books closed; auditor booked</td></tr><tr><td>April</td><td>VAT return for January to March (due 28 April)</td></tr><tr><td>June</td><td>Half-year Emiratisation target, where it applies</td></tr><tr><td>July</td><td>VAT return for April to June (due 28 July)</td></tr><tr><td>September</td><td>Corporate tax return and payment for the previous year (due 30 September)</td></tr><tr><td>October</td><td>VAT return for July to September (due 28 October)</td></tr><tr><td>December</td><td>Year-end Emiratisation target; plan the next year</td></tr></tbody></table>",
           "Licence, visa and tenancy dates are specific to each company, so we add them to your own calendar."
         ]
+      },
+      {
+        "anchor": "your-dates",
+        "eyebrow": "Your dates",
+        "title": "Dates that depend on your company.",
+        "at": "end",
+        "body": [
+          [
+            "Trade licence and establishment card renewal.",
+            "Residence visas and Emirates IDs for each employee and family member.",
+            "Office tenancy, and its registration where the emirate requires it.",
+            "Health insurance renewals.",
+            "UBO register updates after any change in ownership or management.",
+            "Audit, where your free zone or the corporate tax rules require it.",
+            "Your financial year end, which moves the corporate tax deadline."
+          ],
+          "We record these when you become a client and set reminders well ahead of each date."
+        ],
+        "photo": "calendar-year"
+      },
+      {
+        "anchor": "how",
+        "eyebrow": "How it works",
+        "title": "How we keep your calendar.",
+        "at": "end",
+        "body": [
+          "Each client has a calendar built from their own licence, visas, tax periods and financial year. Reminders go out in advance, with a list of what each task needs, so documents are ready before the deadline rather than on it. When a rule changes, we update every affected calendar."
+        ],
+        "photo": "office-wall-calendar"
       }
     ],
     "faq": [
@@ -913,7 +1317,15 @@
       [
         "Is this list complete?",
         "It covers the main obligations. Regulated activities and some free zones add more."
+      ],
+      [
+        "Can you handle the tasks as well as remind me?",
+        "Yes. Most tasks on the calendar, from licence renewal to tax returns, are services we coordinate."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "dubai-dawn",
+      "form": "burj-khalifa-day"
+    }
   }
 ]

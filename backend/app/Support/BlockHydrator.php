@@ -17,7 +17,7 @@ use Illuminate\Support\Str;
  */
 class BlockHydrator
 {
-    private const IMAGE_KEYS = ['image', 'desktop', 'mobile', 'photo'];
+    private const IMAGE_KEYS = ['image', 'desktop', 'mobile', 'photo', 'background'];
 
     /** @var Collection<int, Media> */
     private Collection $media;

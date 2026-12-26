@@ -43,7 +43,7 @@ export function ImageText({ id, data, settings, number }: ImageTextBlock & { num
             width={data.image.width}
             height={data.image.height}
             sizes="(min-width: 1024px) 560px, 100vw"
-            className="w-full rounded-2xl border border-line object-cover shadow-card"
+            className={cn('w-full rounded-2xl border object-cover', dark ? 'border-white/10 shadow-shot' : 'border-line shadow-card')}
           />
         </div>
       </div>

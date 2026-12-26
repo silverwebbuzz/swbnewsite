@@ -9,6 +9,11 @@
 - Long guides add `sections`: titled text blocks made of paragraphs, bullet lists (a JSON array), and ready-made `<h3>`, `<ol>` or `<table>` HTML. Each section sits after the overview, unless it sets `"at": "middle"` (after the cards and extra blocks) or `"at": "end"` (after the comparison table).
 - Write HTML the way the admin editor stores it, so an unchanged save in the admin keeps the page identical (and `--refresh` keeps working): a table's header row goes inside `<tbody>` as `<th>` cells (no `<thead>`), and apostrophes are encoded by the builder automatically. In comparison tables, use `true` / `false` for yes and no; they show as tick and cross icons.
 - Writing rule for guide content: the reference sites show which topics a page should cover. The wording, order and examples are our own. Facts come from official sources (FTA, u.ae, the free zone's own site) and carry the date they were checked. Figures we could not confirm are left out or described without a number.
+- Photos: specs name photos by key from `backend/database/seeders/data/photos.json`.
+  - `"photos": {"hero": …, "form": …}` on the spec; `"photo"` on the intro, a section or the checklist; `"photos"` (one key per card, in order) on the points; `"photo:key"` strings inside an extra block's data.
+  - `php artisan cms:photos` imports any listed photo that is not yet in the media library from Wikimedia Commons. It accepts only CC0 and public-domain files and keeps the licence and source link as the caption. Add `--only=key` to limit it.
+  - Alt text describes what the photo shows. Where no photo of a place exists (for example Ajman), a general UAE scene is used and its alt text does not name the place.
+  - A key whose photo is not imported yet is simply left out of the page.
 - `php artisan cms:uae-pages` creates any missing page and never overwrites one:
   - `--refresh` rebuilds only pages nobody has edited since the command wrote them (checked by checksum).
   - `--only=/uae/vat/registration/` limits the run to the given paths.

@@ -2,26 +2,59 @@ import { Section, SectionHeading } from '@/components/ui/Section';
 import { cn } from '@/lib/cn';
 import type { StepsBlock } from '@/lib/types';
 
-/** "How it works": numbered steps on a hairline rail. */
+/**
+ * "How it works": numbered cards that read as a journey. Each card opens with a large step number
+ * and a rail running towards the next step; on wide screens the rail bridges the gap between cards.
+ */
 export function Steps({ id, data, settings, number }: StepsBlock & { number?: number }) {
   const tone = settings?.tone ?? 'muted';
   const dark = tone === 'dark';
   const headingId = `${id}-title`;
-  const cols = data.steps.length === 4 ? 'lg:grid-cols-4' : data.steps.length % 3 === 0 ? 'lg:grid-cols-3' : 'lg:grid-cols-4';
+  const perRow = data.steps.length !== 4 && data.steps.length % 3 === 0 ? 3 : 4;
+  const cols = perRow === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4';
   return (
     <Section tone={tone} id={settings?.anchor} labelledBy={headingId}>
       <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} intro={data.intro} dark={dark} layout="split" />
-      <ol className={cn('grid gap-x-8 gap-y-10 sm:grid-cols-2', cols)}>
-        {data.steps.map((step, i) => (
-          <li key={step.title} className={cn('relative border-t-2 pt-7', dark ? 'border-white/15' : 'border-line-strong')}>
-            <span aria-hidden className="absolute -top-0.5 left-0 h-0.5 w-12 bg-brand-600" />
-            <span className={cn('font-display text-sm font-semibold tabular-nums', dark ? 'text-brand-300' : 'text-brand-600')}>
-              Step {String(i + 1).padStart(2, '0')}
-            </span>
-            <h3 className="mt-3 text-xl leading-snug font-semibold tracking-[-0.015em]">{step.title}</h3>
-            <p className={cn('mt-3 text-[0.9375rem]', dark ? 'text-ink-300' : 'text-ink-600')}>{step.text}</p>
-          </li>
-        ))}
+      <ol className={cn('grid gap-5 sm:grid-cols-2', cols)}>
+        {data.steps.map((step, i) => {
+          const lastInRow = (i + 1) % perRow === 0 || i === data.steps.length - 1;
+          return (
+            <li
+              key={step.title}
+              className={cn(
+                'group relative flex flex-col rounded-2xl border p-7 transition-[border-color,box-shadow] duration-200',
+                dark
+                  ? 'border-white/12 bg-white/[0.03] hover:border-white/25'
+                  : cn('border-line hover:border-ink-200 hover:shadow-card', tone === 'light' ? 'bg-surface-muted' : 'bg-white'),
+              )}
+            >
+              <div className="flex items-center gap-4">
+                <span
+                  aria-hidden
+                  className={cn(
+                    'font-display text-[3.25rem] leading-none font-semibold tracking-[-0.04em] tabular-nums',
+                    'bg-gradient-to-br bg-clip-text text-transparent',
+                    dark ? 'from-white to-brand-300' : 'from-brand-700 to-brand-400',
+                  )}
+                >
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <span aria-hidden className={cn('relative h-px flex-1', dark ? 'bg-white/15' : 'bg-line-strong')}>
+                  <span className="absolute top-1/2 right-0 size-2 -translate-y-1/2 rounded-full bg-brand-500" />
+                </span>
+              </div>
+              {/* Rail across the gap to the next card on wide screens. */}
+              {!lastInRow ? (
+                <span aria-hidden className={cn('absolute top-[3.35rem] -right-5 hidden h-px w-5 lg:block', dark ? 'bg-white/15' : 'bg-line-strong')} />
+              ) : null}
+              <h3 className="mt-6 text-xl leading-snug font-semibold tracking-[-0.015em]">
+                <span className="sr-only">Step {i + 1}: </span>
+                {step.title}
+              </h3>
+              <p className={cn('mt-3 text-[0.9375rem]', dark ? 'text-ink-300' : 'text-ink-600')}>{step.text}</p>
+            </li>
+          );
+        })}
       </ol>
     </Section>
   );

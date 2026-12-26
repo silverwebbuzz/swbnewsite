@@ -17,7 +17,8 @@
       "body": [
         "A website is often the first impression a customer has of your business. Our packages give you a professionally built, mobile-friendly site with the features most businesses need, at a price you know up front.",
         "Each package includes a dynamic website you can update yourself, contact forms, a blog and an SEO plugin. Choose by the number of pages and features you need; anything extra is quoted separately."
-      ]
+      ],
+      "photo": "web-design-books"
     },
     "pricing": {
       "eyebrow": "Packages",
@@ -131,6 +132,17 @@
           "Start with what the site must achieve: enquiries, bookings, sales or information. List the pages and features you need, then pick the smallest package that covers them. Ask about support after launch, and check the provider's portfolio for similar sites.",
           "Not sure? Tell us about your business and we will recommend a package, or quote a custom build."
         ]
+      },
+      {
+        "anchor": "next",
+        "eyebrow": "Next steps",
+        "title": "What happens after you choose a package.",
+        "at": "end",
+        "body": [
+          "<ol><li>Choose a package, or send us your requirements and we will suggest one.</li><li>A short call confirms the scope and timeline.</li><li>We send a written proposal and start once it is approved.</li><li>You review progress at agreed milestones.</li><li>Launch, followed by the support period in your package.</li></ol>",
+          "Content, photos and logins we need from you are listed at the start, so nothing holds up the launch."
+        ],
+        "photo": "coffee-talk"
       }
     ],
     "process": "web",
@@ -185,6 +197,9 @@
         "monarch",
         "zestandbark"
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   },
   {
@@ -205,7 +220,8 @@
       "body": [
         "Our e-commerce packages cover what a new store needs to start selling: product listings and detail pages, search, customer accounts, cart and checkout, payment and shipping set-up, and the pages that build trust, such as testimonials and FAQs.",
         "Choose the platform that suits your business. WordPress with WooCommerce gives you full control at the lowest cost; Shopify is hosted and easy to run; Magento suits larger catalogues and complex needs."
-      ]
+      ],
+      "photo": "online-store-laptop"
     },
     "pricing": {
       "eyebrow": "Packages",
@@ -330,6 +346,17 @@
             "Testing before launch, and support after it."
           ]
         ]
+      },
+      {
+        "anchor": "next",
+        "eyebrow": "Next steps",
+        "title": "What happens after you choose a package.",
+        "at": "end",
+        "body": [
+          "<ol><li>Choose a package, or send us your requirements and we will suggest one.</li><li>A short call confirms the scope and timeline.</li><li>We send a written proposal and start once it is approved.</li><li>You review progress at agreed milestones.</li><li>Launch, followed by the support period in your package.</li></ol>",
+          "Product data can be imported from a spreadsheet or your existing store."
+        ],
+        "photo": "packing-parcel"
       }
     ],
     "process": "web",
@@ -380,6 +407,9 @@
         "faoschwarz",
         "peteora"
       ]
+    },
+    "photos": {
+      "hero": "modern-building"
     }
   },
   {
@@ -400,7 +430,8 @@
       "body": [
         "Apps vary enormously in size, so we package them by the number of screens and the features most apps need. Every package includes a custom admin panel, user accounts and authentication, in-app messaging and a responsive UI/UX design.",
         "Larger packages add payments, analytics, push notifications, location services, e-commerce and chat features. If your idea needs something else, we quote it separately."
-      ]
+      ],
+      "photo": "mobile-optimization"
     },
     "pricing": {
       "eyebrow": "Packages",
@@ -504,6 +535,31 @@
             "<strong>After launch:</strong> hosting, updates for new OS versions and new features."
           ]
         ]
+      },
+      {
+        "anchor": "choose",
+        "eyebrow": "Choosing",
+        "title": "How to choose the right app package.",
+        "at": "end",
+        "body": [
+          [
+            "Start with the features your first users cannot do without.",
+            "Decide whether you need Android, iOS or both at launch.",
+            "Check whether you need an admin panel and a back end, or already have one.",
+            "Plan for updates after launch, not only the first build."
+          ],
+          "If your idea does not fit a package, we scope a custom project instead."
+        ],
+        "photo": "wireframe-sketch"
+      },
+      {
+        "anchor": "next",
+        "eyebrow": "Next steps",
+        "title": "What happens after you choose a package.",
+        "at": "end",
+        "body": [
+          "<ol><li>Choose a package, or send us your requirements and we will suggest one.</li><li>A short call confirms the scope and timeline.</li><li>We send a written proposal and start once it is approved.</li><li>You review progress at agreed milestones.</li><li>Launch, followed by the support period in your package.</li></ol>"
+        ]
       }
     ],
     "process": "app",
@@ -546,7 +602,10 @@
         "/cab-booking-applications/",
         "Ready-planned apps with timelines."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "glass-towers"
+    }
   },
   {
     "path": "/custom-development-packages/",
@@ -566,7 +625,8 @@
       "body": [
         "Some projects do not fit a fixed package: a feature for an existing system, ongoing improvements, or a build whose scope will evolve. For these, you can buy development time in blocks.",
         "The same rates apply across our technologies, from UI/UX design and PHP to React, Node.js and mobile development. You see how the hours are used, and unused hours can be planned into the next sprint."
-      ]
+      ],
+      "photo": "coding-workstation"
     },
     "pricing": {
       "eyebrow": "Packages",
@@ -648,6 +708,16 @@
         "body": [
           "We agree priorities at the start of each block, estimate the tasks, and report hours used and work done every week. If a task will take longer than estimated, we tell you before going over."
         ]
+      },
+      {
+        "anchor": "next",
+        "eyebrow": "Next steps",
+        "title": "Getting started with hourly blocks.",
+        "at": "end",
+        "body": [
+          "<ol><li>Choose a block of hours.</li><li>Tell us the first tasks.</li><li>We confirm estimates for each task before work starts.</li><li>You receive regular reports of hours used and work done.</li></ol>"
+        ],
+        "photo": "office-wall-calendar"
       }
     ],
     "process": "web",
@@ -723,6 +793,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -743,7 +816,8 @@
       "body": [
         "SEO works best as a steady programme: fixing technical issues, publishing useful content, earning links and tracking rankings. Our packages set out exactly what is included, sized by the number of keywords you target.",
         "Every package starts with a business analysis, keyword research and checks for duplicate content and penalties, and includes ranking, analytics and links reports."
-      ]
+      ],
+      "photo": "marketing-plan"
     },
     "pricing": {
       "eyebrow": "Packages",
@@ -865,6 +939,22 @@
             "<strong>Local or global:</strong> local SEO focuses on maps and citations; national and global SEO need more content and links."
           ]
         ]
+      },
+      {
+        "anchor": "first-month",
+        "eyebrow": "First month",
+        "title": "What happens in the first month.",
+        "at": "end",
+        "body": [
+          [
+            "A technical audit of your website, with the fixes listed by priority.",
+            "Keyword research for the products, services and places you want to rank for.",
+            "Analytics and Search Console set up or checked.",
+            "The first page improvements made."
+          ],
+          "After that, monthly work follows the plan in your package, with a report each month."
+        ],
+        "photo": "finance-tablet"
       }
     ],
     "process": "marketing",
@@ -911,7 +1001,10 @@
         "/services/answer-engine-optimization-service/",
         "Visibility in AI search."
       ]
-    ]
+    ],
+    "photos": {
+      "hero": "glass-towers"
+    }
   },
   {
     "path": "/website-seo-packages/",
@@ -931,7 +1024,8 @@
       "body": [
         "A new website only brings business if people can find it. These packages combine a professionally built, mobile-friendly website with an SEO starter programme: keyword research, content, local citations and link building.",
         "They suit new businesses and companies replacing an old site that want search visibility from day one."
-      ]
+      ],
+      "photo": "laptop-keyboard"
     },
     "pricing": {
       "eyebrow": "Packages",
@@ -1063,6 +1157,16 @@
             "One team is responsible for both, so nothing falls between suppliers."
           ]
         ]
+      },
+      {
+        "anchor": "timeline",
+        "eyebrow": "Timeline",
+        "title": "From build to rankings.",
+        "at": "end",
+        "body": [
+          "<ol><li>Keyword research shapes the sitemap and page titles before design starts.</li><li>The website is built with fast pages, clean code and structured data.</li><li>At launch, search tools and analytics are set up, and the site is submitted for indexing.</li><li>After launch, SEO work continues as set out in your package.</li></ol>"
+        ],
+        "photo": "typewriter-desk"
       }
     ],
     "process": "web",
@@ -1113,6 +1217,9 @@
         "monarch",
         "ventive"
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   }
 ]

@@ -14,7 +14,7 @@ export function Directory({ id, data, settings, number }: DirectoryBlock & { num
   const dark = tone === 'dark';
   const headingId = `${id}-title`;
   return (
-    <Section tone={tone} id={settings?.anchor} labelledBy={headingId}>
+    <Section tone={tone} id={settings?.anchor} labelledBy={headingId} background={data.background}>
       <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} intro={data.intro} dark={dark} layout="split" />
 
       {data.stats?.length ? (

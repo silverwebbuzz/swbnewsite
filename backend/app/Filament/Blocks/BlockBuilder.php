@@ -32,7 +32,7 @@ use Illuminate\Support\Str;
  */
 class BlockBuilder
 {
-    private const IMAGE_KEYS = ['image', 'desktop', 'mobile', 'photo', 'images'];
+    private const IMAGE_KEYS = ['image', 'desktop', 'mobile', 'photo', 'images', 'background'];
 
     /** Mirrors IconName in frontend/lib/types.ts. */
     public const ICONS = [
@@ -283,6 +283,7 @@ class BlockBuilder
                 ->columns(2)->defaultItems(0)->maxItems(4)->collapsible()->columnSpanFull(),
             Repeater::make('breadcrumbs')->schema([TextInput::make('label')->required(), TextInput::make('href')->label('Link (leave empty for the current page)')])
                 ->columns(2)->defaultItems(0)->collapsible()->collapsed()->columnSpanFull(),
+            Group::make(self::image('background', 'Background photo (optional, shown dimmed behind the text)'))->columnSpanFull(),
             Section::make('Side panel')->statePath('media')->schema([
                 Select::make('kind')->label('Show')->options(['paths' => '"What do you need help with?" card', 'image' => 'One image', 'showcase' => 'Project screenshots'])->placeholder('Nothing (text only)')->live(),
                 TextInput::make('title')->label('Card title')->visible(fn (Get $get): bool => $get('kind') === 'paths'),
@@ -304,6 +305,7 @@ class BlockBuilder
             self::icon(),
             TextInput::make('badge')->maxLength(40),
             Textarea::make('text')->rows(2)->maxLength(400)->columnSpanFull(),
+            Group::make(self::image('image', 'Photo (cards only, optional)'))->columnSpanFull(),
             Repeater::make('links')->schema([TextInput::make('label')->required(), TextInput::make('href')->label('Link')->required()])
                 ->columns(2)->defaultItems(0)->collapsible()->collapsed()->columnSpanFull(),
         ];
@@ -358,6 +360,7 @@ class BlockBuilder
             ])->itemLabel(fn (array $state): ?string => $state['title'] ?? null)->collapsible()->collapsed()->columnSpanFull(),
             Textarea::make('note')->rows(2)->columnSpanFull(),
             self::ctas(),
+            Group::make(self::image('background', 'Background photo (optional, dark sections only)'))->columnSpanFull(),
         ]);
     }
 
@@ -428,6 +431,7 @@ class BlockBuilder
         return self::block('richText', 'Rich text', 'heroicon-o-document-text', [
             self::title(false),
             RichEditor::make('html')->label('Text')->required()->columnSpanFull(),
+            Group::make(self::image('image', 'Photo under the heading (optional, needs a title)'))->columnSpanFull(),
         ]);
     }
 
@@ -497,6 +501,7 @@ class BlockBuilder
             Textarea::make('consent')->rows(2)->columnSpanFull(),
             Repeater::make('aside')->label('Contact rows beside the form')->schema([TextInput::make('label')->required(), TextInput::make('value')->required(), TextInput::make('href')->label('Link')])
                 ->columns(3)->defaultItems(0)->collapsible()->collapsed()->columnSpanFull(),
+            Group::make(self::image('background', 'Background photo (optional, dark sections only)'))->columnSpanFull(),
         ]);
     }
 

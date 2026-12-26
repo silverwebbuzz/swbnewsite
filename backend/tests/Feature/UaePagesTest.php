@@ -4,10 +4,12 @@ namespace Tests\Feature;
 
 use App\Enums\ContentStatus;
 use App\Enums\PageKind;
+use App\Models\Media;
 use App\Models\Page;
 use App\Models\Setting;
 use App\Support\Uae\UaePageBuilder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Queue;
 use Tests\TestCase;
 
@@ -38,6 +40,31 @@ class UaePagesTest extends TestCase
             $this->assertNotEmpty($page['seo']['description'], $path);
             $this->assertSame(count($types), count(array_unique(array_column($page['blocks'], 'id'))), "{$path} has duplicate block ids");
         }
+    }
+
+    public function test_photos_from_the_library_are_placed_and_missing_ones_are_left_out(): void
+    {
+        $hero = Media::factory()->create(['path' => 'media/2026/12/cs-hero-dubai-night-f9ff0e.jpg']);
+        $card = Media::factory()->create(['path' => 'media/2026/12/cs-free-zone-towers-7689ad.jpg']);
+
+        $blocks = collect((new UaePageBuilder)->build('/uae/company-setup/')['blocks'])->keyBy('id');
+
+        $this->assertSame($hero->id, $blocks['hero']['data']['background']);
+        $this->assertSame($card->id, $blocks['points']['data']['items'][0]['image']);
+        $this->assertArrayNotHasKey('image', $blocks['points']['data']['items'][1]);
+        $this->assertArrayNotHasKey('background', $blocks['contact']['data']);
+        $this->assertArrayNotHasKey('background', $blocks['free-zones']['data']);
+    }
+
+    public function test_photo_import_refuses_files_that_are_not_public_domain(): void
+    {
+        Http::fake(['commons.wikimedia.org/*' => Http::response(['query' => ['pages' => ['1' => ['imageinfo' => [[
+            'thumburl' => 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/x.jpg/2400px-x.jpg',
+            'extmetadata' => ['LicenseShortName' => ['value' => 'CC BY-SA 4.0']],
+        ]]]]]])]);
+
+        $this->artisan('cms:photos', ['--only' => ['dubai-dawn']])->assertFailed();
+        $this->assertDatabaseCount('media', 0);
     }
 
     public function test_command_creates_published_pages_and_never_overwrites_edits(): void

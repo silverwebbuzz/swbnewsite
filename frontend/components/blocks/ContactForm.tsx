@@ -17,7 +17,7 @@ export function ContactForm({ id, data, settings, number }: ContactFormBlock & {
   const dark = tone === 'dark';
   const headingId = `${id}-title`;
   return (
-    <Section tone={tone} id={settings?.anchor ?? 'contact'} labelledBy={headingId}>
+    <Section tone={tone} id={settings?.anchor ?? 'contact'} labelledBy={headingId} background={data.background}>
       <div className="grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-20">
         <div>
           {settings?.eyebrow ? <Eyebrow number={number} dark={dark} className="mb-5">{settings.eyebrow}</Eyebrow> : null}

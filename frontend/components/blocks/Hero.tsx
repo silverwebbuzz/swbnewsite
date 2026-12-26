@@ -2,7 +2,7 @@ import { CmsImage as Image } from '@/components/ui/CmsImage';
 import Link from 'next/link';
 import { Icon } from '@/components/ui/Icon';
 import { CtaGroup } from '@/components/ui/Button';
-import { Container, Eyebrow } from '@/components/ui/Section';
+import { BackgroundPhoto, Container, Eyebrow } from '@/components/ui/Section';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import { cn } from '@/lib/cn';
 import type { HeroBlock, ImageRef } from '@/lib/types';
@@ -20,8 +20,9 @@ export function Hero({ data, settings }: HeroBlock) {
       className={cn('relative isolate overflow-hidden', dark ? 'dark-tone bg-ink-950 text-white' : 'bg-surface-muted text-ink-850')}
       aria-labelledby="page-title"
     >
+      {dark && data.background ? <BackgroundPhoto image={data.background} wash="hero" priority /> : null}
       {showcase ? <Showcase images={showcase} /> : null}
-      {paths ? (
+      {paths && !data.background ? (
         // Soft brand glow as plain gradients (cheaper to paint than blur filters).
         <div
           aria-hidden

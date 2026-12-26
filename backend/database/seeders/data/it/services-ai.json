@@ -13,7 +13,8 @@
       "body": [
         "Generative AI models such as GPT, Claude and Gemini can write, summarise, answer questions and extract information. The value comes when they are connected to your data and processes: answering customers from your knowledge base, drafting documents, or turning emails and PDFs into structured data.",
         "We design, build and integrate generative AI solutions, from proofs of concept to production systems, with attention to accuracy, privacy and running costs."
-      ]
+      ],
+      "photo": "robot-workshop"
     },
     "offer": {
       "title": "Our generative AI services.",
@@ -79,7 +80,8 @@
             "Product features such as summaries, writing help and smart search."
           ]
         ],
-        "at": "middle"
+        "at": "middle",
+        "photo": "businessman-laptop"
       },
       {
         "anchor": "safety",
@@ -98,6 +100,17 @@
           "Costs depend on the use case, the amount and condition of your data, integrations and expected usage, since model usage is billed per request. We start with a proof of concept so you can judge value before committing to a full build, and we design for efficient model use to keep running costs predictable."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "pilot",
+        "eyebrow": "Pilot first",
+        "title": "Start with a pilot.",
+        "at": "middle",
+        "body": [
+          "The fastest way to learn whether generative AI helps is a small pilot on one real task, with real data and real users.",
+          "<ol><li>Pick one task where time or quality matters, such as answering support emails or drafting reports.</li><li>Agree how success will be measured before building anything.</li><li>Build a working version in a few weeks, connected to your own documents or data.</li><li>Test it with a small group and compare results against the current way of working.</li><li>Decide, with evidence, whether to roll it out, change it or stop.</li></ol>"
+        ],
+        "photo": "sticky-notes-board"
       },
       {
         "anchor": "guarantees",
@@ -222,6 +235,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -238,7 +254,8 @@
       "body": [
         "AI is most useful when it targets a clear problem: forecasting demand, answering customer questions, checking documents, spotting defects or automating repetitive work. We start with the problem and the data, not the technology.",
         "Our team covers consulting, design, development and operations for AI solutions, and integrates them into the software your business already uses."
-      ]
+      ],
+      "photo": "robot-arm-lab"
     },
     "offer": {
       "title": "Our AI services.",
@@ -326,6 +343,23 @@
         "at": "end"
       },
       {
+        "anchor": "first-project",
+        "eyebrow": "First project",
+        "title": "Choosing a first AI project.",
+        "at": "middle",
+        "body": [
+          "A good first project is small enough to finish quickly and valuable enough to matter. Look for tasks that are:",
+          [
+            "Repeated often, by people who would rather spend the time elsewhere.",
+            "Based on data or documents you already have.",
+            "Easy to check, so a person can confirm the AI's output.",
+            "Measurable, in time saved, errors avoided or sales won."
+          ],
+          "Common first projects are sorting incoming documents, answering routine customer questions and forecasting demand."
+        ],
+        "photo": "minimal-meeting-room"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -391,6 +425,10 @@
       [
         "Do you maintain AI systems?",
         "Yes, including monitoring accuracy and retraining when needed."
+      ],
+      [
+        "Do we need to hire data scientists?",
+        "Not to start. We provide the AI expertise and train your team to run and improve what we build."
       ]
     ],
     "faqTitle": "AI development: FAQs.",
@@ -444,6 +482,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "glass-towers"
     }
   },
   {
@@ -460,7 +501,8 @@
       "body": [
         "Old rule-based chatbots frustrated customers with rigid menus. Modern AI chatbots understand natural language, answer from your knowledge base and complete tasks such as booking, tracking an order or qualifying a lead.",
         "We design and build chatbots for customer service, sales and internal support, connected to your systems and the channels your customers already use."
-      ]
+      ],
+      "photo": "phone-laptop-desk"
     },
     "offer": {
       "title": "Our chatbot services.",
@@ -539,6 +581,16 @@
         "at": "end"
       },
       {
+        "anchor": "handover",
+        "eyebrow": "Human handover",
+        "title": "When the chatbot hands over to a person.",
+        "at": "middle",
+        "body": [
+          "A good chatbot knows its limits. We design clear rules for when a conversation moves to your team: when the customer asks for a person, when the question is outside what the bot knows, when a complaint or payment is involved, or when the bot is not confident in its answer. The conversation history passes with it, so the customer does not have to repeat themselves."
+        ],
+        "photo": "cafe-laptop-window"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -604,6 +656,10 @@
       [
         "How long does it take to launch?",
         "A focused chatbot can launch in a few weeks; complex integrations take longer."
+      ],
+      [
+        "How do we update what the chatbot knows?",
+        "By updating the documents and pages it draws on. We set up a simple process, so your team can add or change answers without a developer."
       ]
     ],
     "faqTitle": "AI chatbot development: FAQs.",
@@ -657,6 +713,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "designer-screens"
     }
   },
   {
@@ -673,7 +732,8 @@
       "body": [
         "Machine learning finds patterns in historical data and uses them to make predictions: which customers may leave, how much stock to order, which transactions look suspicious or which products a shopper may like.",
         "We handle the full process: preparing data, engineering features, training and testing models, and deploying them so predictions reach the people and systems that act on them."
-      ]
+      ],
+      "photo": "server-technician"
     },
     "offer": {
       "title": "Our machine learning services.",
@@ -744,6 +804,23 @@
           "Machine learning projects commonly range from $10,000 to $150,000 or more, depending on scope, data condition, timelines and integration needs. A short discovery and proof of concept shows what accuracy is achievable before a larger investment."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "data",
+        "eyebrow": "Data",
+        "title": "Getting your data ready.",
+        "at": "middle",
+        "body": [
+          [
+            "Collect the data you have from every system that holds it.",
+            "Check for gaps, duplicates and errors, and agree how to fix them.",
+            "Define exactly what the model should predict, and how you will judge it.",
+            "Keep some data aside to test the model fairly.",
+            "Set up a pipeline, so new data keeps flowing to the model."
+          ],
+          "Data preparation often takes longer than building the model, and it matters more to the result."
+        ],
+        "photo": "finance-tablet"
       },
       {
         "anchor": "guarantees",
@@ -863,6 +940,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "code-monitor"
     }
   },
   {
@@ -879,7 +959,8 @@
       "body": [
         "A blockchain is a shared, tamper-resistant ledger. It is useful when several parties need to trust the same records without a central owner, for example for digital assets, supply chain tracking or verifiable credentials.",
         "We build smart contracts, decentralised applications and integrations with existing blockchains, and we are candid when a regular database would serve you better."
-      ]
+      ],
+      "photo": "laptop-keyboard"
     },
     "offer": {
       "title": "Our blockchain services.",
@@ -956,6 +1037,17 @@
         "at": "end"
       },
       {
+        "anchor": "build",
+        "eyebrow": "How we build",
+        "title": "From idea to a deployed contract.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Clarify why the product needs a blockchain, and what must happen on-chain and off-chain.</li><li>Choose the network based on cost, speed, users and the tools available.</li><li>Write and test the smart contracts, including failure cases.</li><li>Arrange an independent security audit before launch.</li><li>Deploy to a test network, then to the main network, with monitoring.</li></ol>",
+          "Smart contracts are hard to change once deployed, so testing and review take a large share of the work."
+        ],
+        "photo": "coding-workstation"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -988,6 +1080,10 @@
       [
         "Do you handle crypto regulation?",
         "We are not legal advisers. Regulation varies by country, so take legal advice for tokens and payments."
+      ],
+      [
+        "Can you build the web or mobile app around the contracts?",
+        "Yes. We build the wallets, dashboards and apps people use to interact with the blockchain."
       ]
     ],
     "faqTitle": "Blockchain development: FAQs.",
@@ -1039,6 +1135,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "glass-towers"
     }
   },
   {
@@ -1055,7 +1154,8 @@
       "body": [
         "Metaverse experiences are shared 3D spaces people visit through browsers, phones or headsets. The most useful ones solve a concrete need: a virtual showroom customers can explore, a training simulation, or an event that remote attendees can join.",
         "We design and build these experiences, from 3D environments and avatars to multiplayer features and integrations with payments and your existing systems."
-      ]
+      ],
+      "photo": "designer-screens"
     },
     "offer": {
       "title": "Our metaverse services.",
@@ -1127,6 +1227,16 @@
         "at": "end"
       },
       {
+        "anchor": "project",
+        "eyebrow": "A project",
+        "title": "What an immersive project involves.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Define the purpose: training, a showroom, an event or a game, and how you will measure it.</li><li>Choose where people will use it: VR headsets, phones or web browsers.</li><li>Design the space and interactions, and test early versions with users.</li><li>Build 3D assets and the experience, keeping performance in mind for the weakest supported device.</li><li>Launch, then improve from usage data.</li></ol>"
+        ],
+        "photo": "sticky-notes-board"
+      },
+      {
         "anchor": "guarantees",
         "eyebrow": "Working with us",
         "title": "What every engagement includes.",
@@ -1159,6 +1269,10 @@
       [
         "How long does it take?",
         "A focused experience can take a few months; large worlds take longer."
+      ],
+      [
+        "Can the experience run in a web browser?",
+        "Yes. Web-based 3D lets people join from a link, without installing an app or owning a headset."
       ]
     ],
     "faqTitle": "Metaverse development: FAQs.",
@@ -1209,6 +1323,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "concert-stage"
     }
   },
   {
@@ -1225,7 +1342,8 @@
       "body": [
         "Financial apps must be secure, accurate and easy to use, and they operate under regulation. Getting that balance right takes careful architecture, strong security practice and close work with your compliance team.",
         "We build mobile and web apps for banks, lenders, insurers, investment platforms and fintech start-ups, and integrate them with payment providers, core systems and data services."
-      ]
+      ],
+      "photo": "finance-tablet"
     },
     "offer": {
       "title": "Our fintech services.",
@@ -1301,6 +1419,24 @@
           "Financial services are regulated differently in each country. We build the technical controls your regulator expects and document them, while licensing and legal decisions stay with you and your advisers."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "features",
+        "eyebrow": "Features",
+        "title": "Features fintech customers expect.",
+        "at": "middle",
+        "body": [
+          [
+            "Fast sign-up with identity checks inside the app.",
+            "Clear balances, transaction history and statements.",
+            "Instant notifications for every payment.",
+            "Strong sign-in with biometrics and two-factor authentication.",
+            "Cards, transfers and bill payments through licensed partners.",
+            "Support chat and dispute handling in the app."
+          ],
+          "Each feature is designed with your compliance team, so it works within your licence and your partners' rules."
+        ],
+        "photo": "card-payment"
       },
       {
         "anchor": "guarantees",
@@ -1391,6 +1527,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "modern-building"
     }
   },
   {
@@ -1407,7 +1546,8 @@
       "body": [
         "Sports organisations juggle members, teams, fixtures, bookings and fans. A good app brings it together: members book courts, coaches manage squads, fans follow live scores and buy tickets.",
         "We build sports apps for clubs, academies, facilities, leagues and media companies, with admin panels to run everything behind the scenes."
-      ]
+      ],
+      "photo": "fitness-athlete"
     },
     "offer": {
       "title": "Our sports app solutions.",
@@ -1483,6 +1623,16 @@
           "We integrate sports data feeds for scores and statistics, streaming providers for video and payment gateways for memberships and tickets, so the app stays current without manual updates."
         ],
         "at": "end"
+      },
+      {
+        "anchor": "project",
+        "eyebrow": "A project",
+        "title": "How a sports app project runs.",
+        "at": "middle",
+        "body": [
+          "<ol><li>Agree who the app is for: fans, members, players or venue staff.</li><li>Map the features each group needs, and the data sources for scores, fixtures and bookings.</li><li>Design and test the main screens with real users.</li><li>Build the app, the admin panel and the integrations.</li><li>Launch before the season or event, with extra capacity for match days.</li></ol>"
+        ],
+        "photo": "concert-crowd"
       },
       {
         "anchor": "guarantees",
@@ -1572,6 +1722,9 @@
           ]
         }
       ]
+    },
+    "photos": {
+      "hero": "stadium-aerial"
     }
   }
 ]

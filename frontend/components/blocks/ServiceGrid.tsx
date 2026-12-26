@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { CmsImage } from '@/components/ui/CmsImage';
 import { CtaGroup } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
 import { Section, SectionHeading } from '@/components/ui/Section';
@@ -122,13 +123,34 @@ export function ServiceGrid({ id, data, settings, number }: Props) {
               <article
                 className={cn(
                   'group relative flex h-full flex-col rounded-xl border p-7 transition-[border-color,box-shadow] duration-200',
+                  item.image && 'overflow-hidden pt-0',
                   dark ? 'border-white/12 bg-white/[0.03] hover:border-white/30' : 'border-line bg-white hover:border-ink-200 hover:shadow-card',
                 )}
               >
+                {item.image ? (
+                  <div className="relative -mx-7 mb-0 aspect-[16/10] overflow-hidden bg-surface-subtle">
+                    <CmsImage
+                      src={item.image.src}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1024px) 300px, (min-width: 640px) 50vw, 100vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                    />
+                  </div>
+                ) : null}
                 {item.icon ? (
-                  <span className={cn('mb-6 grid size-11 place-items-center rounded-lg', dark ? 'bg-brand-600/20 text-brand-300' : 'bg-brand-50 text-brand-600')}>
+                  <span
+                    className={cn(
+                      'grid size-11 place-items-center rounded-lg',
+                      item.image ? 'relative -mt-5.5 mb-5 shadow-card ring-4' : 'mb-6',
+                      item.image && (dark ? 'ring-ink-900' : 'ring-white'),
+                      dark ? 'bg-brand-600/20 text-brand-300' : 'bg-brand-50 text-brand-600',
+                    )}
+                  >
                     <Icon name={item.icon} className="size-5" />
                   </span>
+                ) : item.image ? (
+                  <span className="mb-6" />
                 ) : null}
                 {item.badge ? (
                   <span className={cn('mb-3 inline-block rounded-full px-2.5 py-0.5 text-xs font-semibold', item.badge.startsWith('UAE') ? 'bg-logo-red/10 text-[#b3121d]' : dark ? 'bg-white/10 text-ink-100' : 'bg-surface-subtle text-ink-600')}>
@@ -162,6 +184,10 @@ export function ServiceGrid({ id, data, settings, number }: Props) {
                     Explore<span className="sr-only"> {item.title.toLowerCase()}</span>
                     <Icon name="arrow-right" className="size-4" />
                   </Link>
+                ) : item.href && item.image ? (
+                  <span aria-hidden className="absolute top-4 right-4 grid size-8 place-items-center rounded-full bg-white/90 text-ink-700 shadow-card transition group-hover:bg-white group-hover:text-brand-600">
+                    <Icon name="arrow-up-right" className="size-4" />
+                  </span>
                 ) : item.href ? (
                   <Icon name="arrow-up-right" className="absolute top-7 right-7 size-4 text-ink-400 transition group-hover:text-brand-600" />
                 ) : null}
