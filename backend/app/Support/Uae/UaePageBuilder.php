@@ -398,14 +398,15 @@ class UaePageBuilder
             'id' => 'contact',
             'type' => 'contactForm',
             'settings' => ['tone' => 'dark', 'eyebrow' => $form['eyebrow'] ?? 'Free consultation', 'numbered' => true, 'anchor' => $anchor],
-            'data' => $this->withImage([
+            'data' => $this->withImage(array_filter([
                 'title' => $form['title'] ?? 'Talk to us about '.self::lowerFirstWord($spec['nav']).'.',
                 'intro' => $form['intro'] ?? $this->defaults['formIntro'],
-                'formKey' => 'contact',
+                'formKey' => $form['formKey'] ?? 'contact',
                 'submitLabel' => $form['submitLabel'] ?? 'Send message',
+                'successMessage' => $form['successMessage'] ?? null,
                 'consent' => $this->defaults['consent'],
                 'aside' => $this->defaults['aside'],
-            ], $spec['photos']['form'] ?? null, 'background'),
+            ], fn (mixed $value): bool => $value !== null), $spec['photos']['form'] ?? null, 'background'),
         ];
     }
 

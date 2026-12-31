@@ -6,6 +6,7 @@ import { ComparisonTable } from './ComparisonTable';
 import { ContactForm } from './ContactForm';
 import { CtaBanner } from './CtaBanner';
 import { Directory } from './Directory';
+import { Eligibility } from './Eligibility';
 import { Faq } from './Faq';
 import { Gallery } from './Gallery';
 import { Hero } from './Hero';
@@ -66,6 +67,8 @@ export function BlockRenderer({ blocks, path = '/' }: { blocks: PageBlock[]; /**
         return <ContactForm key={block.id} {...block} number={number} />;
       case 'calculator':
         return <Calculator key={block.id} {...block} number={number} />;
+      case 'eligibility':
+        return <Eligibility key={block.id} {...block} number={number} />;
       default: {
         // Unknown block types from a newer CMS are skipped rather than breaking the page.
         const unknown: never = block;

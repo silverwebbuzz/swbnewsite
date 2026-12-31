@@ -55,6 +55,8 @@ Every /uae/ URL linked from the menus, footer and home page (revision 4). All 74
 - /uae/packages/
 - /uae/payment-gateway/
 - /uae/payroll-wps/
+- /uae/employee-insurance/
+- /uae/request-a-call/
 - /uae/pro-services/
 - /uae/share-transfer/
 - /uae/spv/

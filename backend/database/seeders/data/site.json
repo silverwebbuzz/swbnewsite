@@ -431,6 +431,11 @@
                 "description": "Salaries paid the compliant way"
               },
               {
+                "label": "Employee insurance",
+                "href": "/uae/employee-insurance/",
+                "description": "Health cover, ILOE and more"
+              },
+              {
                 "label": "CFO advisory",
                 "href": "/uae/cfo-services/",
                 "description": "Budgets, cash flow, investors"
@@ -696,6 +701,10 @@
               {
                 "label": "Contact us",
                 "href": "/contact-us/"
+              },
+              {
+                "label": "Request a call",
+                "href": "/uae/request-a-call/"
               }
             ]
           }
@@ -853,6 +862,10 @@
             "href": "/uae/payroll-wps/"
           },
           {
+            "label": "Employee insurance",
+            "href": "/uae/employee-insurance/"
+          },
+          {
             "label": "CFO advisory",
             "href": "/uae/cfo-services/"
           },
@@ -957,6 +970,10 @@
           {
             "label": "Contact us",
             "href": "/contact-us/"
+          },
+          {
+            "label": "Request a call",
+            "href": "/uae/request-a-call/"
           }
         ]
       }

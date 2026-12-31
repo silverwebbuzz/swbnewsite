@@ -4,12 +4,16 @@ namespace Tests\Feature;
 
 use App\Enums\ContentStatus;
 use App\Enums\PageKind;
+use App\Mail\LeadReceived;
+use App\Models\Lead;
 use App\Models\Media;
+use App\Models\Menu;
 use App\Models\Page;
 use App\Models\Setting;
 use App\Support\Uae\UaePageBuilder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Queue;
 use Tests\TestCase;
 
@@ -28,7 +32,7 @@ class UaePagesTest extends TestCase
     public function test_every_linked_uae_page_has_a_spec_with_the_legal_note_and_a_form(): void
     {
         $builder = new UaePageBuilder;
-        $this->assertCount(74, $builder->paths());
+        $this->assertCount(76, $builder->paths());
 
         foreach ($builder->paths() as $path) {
             $page = $builder->build($path);
@@ -123,5 +127,91 @@ class UaePagesTest extends TestCase
 
         $calculator = collect($this->getJson('/api/v1/content?path=/uae/cost-calculator/')->json('data.blocks'))->firstWhere('type', 'calculator');
         $this->assertSame('2026-12-09', $calculator['data']['publishedOn']);
+    }
+
+    public function test_the_calculator_brings_its_form_and_stores_the_answers_on_the_lead(): void
+    {
+        Mail::fake();
+        config(['cms.altcha.enabled' => false]);
+        $this->artisan('cms:uae-pages', ['--only' => ['/uae/cost-calculator/']])->assertSuccessful();
+
+        $calculator = collect($this->getJson('/api/v1/content?path=/uae/cost-calculator/')->assertOk()->json('data.blocks'))->firstWhere('type', 'calculator')['data'];
+        $this->assertSame('setup-estimate', $calculator['formKey']);
+        $this->assertContains('business_activity', array_column($calculator['fields'], 'name'));
+
+        $answers = [
+            'business_activity' => $calculator['activities'][0]['label'],
+            'setup_reason' => $calculator['reasons'][0],
+            'owners' => '2',
+            'setup_route' => $calculator['routes'][0]['label'],
+            'office_type' => $calculator['offices'][0]['label'],
+            'residence_visas' => '3',
+        ];
+        $this->postJson('/api/v1/forms/setup-estimate', ['name' => 'Asha Patel', 'email' => 'asha@example.com', 'service' => 'UAE company setup', ...$answers])->assertCreated();
+
+        $lead = Lead::sole();
+        $this->assertSame('UAE company setup', $lead->service);
+        $this->assertEquals($answers, $lead->data);
+        $html = (new LeadReceived($lead))->render();
+        $this->assertStringContainsString('Business Activity', $html);
+        $this->assertStringContainsString($answers['setup_reason'], $html);
+    }
+
+    public function test_the_golden_visa_check_brings_its_form_and_stores_the_result_on_the_lead(): void
+    {
+        Mail::fake();
+        config(['cms.altcha.enabled' => false]);
+        $this->artisan('cms:uae-pages', ['--only' => ['/uae/visas/golden/']])->assertSuccessful();
+
+        $check = collect($this->getJson('/api/v1/content?path=/uae/visas/golden/')->assertOk()->json('data.blocks'))->firstWhere('type', 'eligibility')['data'];
+        $this->assertSame('golden-visa-check', $check['formKey']);
+        $this->assertCount(7, $check['routes']);
+
+        foreach ($check['routes'] as $route) {
+            foreach ($route['questions'] ?? [] as $question) {
+                foreach ($question['options'] as $option) {
+                    $this->assertContains($option['result'], ['yes', 'maybe', 'no']);
+                    $this->assertTrue($option['result'] === 'yes' || filled($option['note'] ?? null), "No reason given for: {$option['label']}");
+                }
+            }
+        }
+
+        $answers = ['visa_route' => $check['routes'][0]['label'], 'check_result' => 'You may qualify', 'check_answers' => 'Who owns it? Only me'];
+        $this->postJson('/api/v1/forms/golden-visa-check', ['name' => 'Asha Patel', 'email' => 'asha@example.com', 'service' => 'UAE golden visa', ...$answers])->assertCreated();
+        $this->assertEquals($answers, Lead::sole()->data);
+    }
+
+    public function test_the_call_request_page_uses_its_own_form_and_stores_the_chosen_time(): void
+    {
+        Mail::fake();
+        config(['cms.altcha.enabled' => false]);
+        $this->artisan('cms:uae-pages', ['--only' => ['/uae/request-a-call/']])->assertSuccessful();
+
+        $form = collect($this->getJson('/api/v1/content?path=/uae/request-a-call/')->assertOk()->json('data.blocks'))->firstWhere('type', 'contactForm')['data'];
+        $this->assertSame('call-request', $form['formKey']);
+        $this->assertNotEmpty($form['successMessage']);
+        $this->assertContains('call_time', array_column($form['fields'], 'name'));
+
+        $request = ['name' => 'Asha Patel', 'email' => 'asha@example.com', 'phone' => '+971 50 000 0000', 'service' => 'UAE company setup'];
+        $answers = ['location' => 'Dubai', 'call_day' => 'Next week', 'call_time' => 'Morning', 'call_method' => 'WhatsApp call'];
+        $this->postJson('/api/v1/forms/call-request', [...$request, ...$answers, 'call_time' => 'Midnight'])->assertUnprocessable();
+        $this->postJson('/api/v1/forms/call-request', [...$request, ...$answers])->assertCreated();
+        $this->assertEquals($answers, Lead::sole()->data);
+    }
+
+    public function test_menu_migration_adds_the_new_links_once_and_keeps_other_edits(): void
+    {
+        $links = [['label' => 'Payroll', 'href' => '/uae/payroll-wps/'], ['label' => 'My link', 'href' => '/mine/']];
+        Menu::query()->updateOrCreate(['location' => 'header'], ['name' => 'Header', 'items' => [['label' => 'Tax', 'href' => '/uae/tax-accounting/', 'groups' => [['title' => 'Accounting', 'links' => $links]]]]]);
+        Menu::query()->updateOrCreate(['location' => 'footer'], ['name' => 'Footer', 'items' => [['title' => 'Company', 'links' => [['label' => 'Contact us', 'href' => '/contact-us/']]]]]);
+
+        $migration = require database_path('migrations/2026_12_31_110100_add_insurance_and_call_links_to_menus.php');
+        $migration->up();
+        $migration->up();
+
+        $header = Menu::query()->where('location', 'header')->sole()->items;
+        $this->assertSame(['/uae/payroll-wps/', '/uae/employee-insurance/', '/mine/'], array_column($header[0]['groups'][0]['links'], 'href'));
+        $footer = Menu::query()->where('location', 'footer')->sole()->items;
+        $this->assertSame(['/contact-us/', '/uae/request-a-call/'], array_column($footer[0]['links'], 'href'));
     }
 }

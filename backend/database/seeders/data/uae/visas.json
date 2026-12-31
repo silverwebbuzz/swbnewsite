@@ -372,7 +372,7 @@
         "body": [
           [
             "Pay salaries on time, through the Wage Protection System where required.",
-            "Provide health insurance as required by the emirate.",
+            "Arrange health insurance before each residence permit is issued or renewed. See our guide to <a href=\"/uae/employee-insurance/\">employee insurance</a>.",
             "Keep work permits and visas valid, and renew them on time.",
             "Cancel permits and visas correctly when an employee leaves, and pay end-of-service dues."
           ]
@@ -582,14 +582,14 @@
     "parent": "/uae/visas/",
     "lead": "The UAE golden visa is a long-term residence visa, issued for five or ten years depending on the category, for eligible investors, entrepreneurs, skilled professionals, people with exceptional talent, outstanding students and others. We check your eligibility against the current rules and coordinate the application.",
     "seo": {
-      "title": "UAE Golden Visa 2026: Eligibility, Property, Salary, Investment",
+      "title": "UAE Golden Visa: Eligibility Check, Property, Salary, Investment",
       "description": "UAE golden visa explained: categories and requirements for property investors, public investment, entrepreneurs and skilled professionals, benefits, family sponsorship and how to apply."
     },
     "intro": {
       "title": "Main eligibility routes.",
       "body": [
-        "<table><tbody><tr><th>Category</th><th>Main requirement (as published)</th></tr><tr><td>Property investor</td><td>UAE property worth at least AED 2 million, owned in your name; mortgaged property from approved local banks and some off-plan units from approved developers can count</td></tr><tr><td>Public investment</td><td>A deposit of at least AED 2 million in an investment fund or national bank, or a company with capital of at least AED 2 million</td></tr><tr><td>Skilled professional</td><td>A UAE work permit, at least a bachelor's degree, and a monthly salary of at least AED 30,000</td></tr><tr><td>Entrepreneur</td><td>A successful or innovative project, often with approval from an accredited incubator or authority</td></tr><tr><td>Exceptional talent</td><td>Recognition in culture, art, sport, science or digital technology, with a supporting authority</td></tr><tr><td>Outstanding students and graduates</td><td>High grades from UAE schools or approved universities</td></tr></tbody></table>",
-        "Terms differ by category and authority: the federal portal lists ten years for public investment and five for property, while Dubai lists ten for property. Facts checked against u.ae, ICP and GDRFA Dubai on 11 December 2026. We confirm the current rules before you apply."
+        "<table><tbody><tr><th>Category</th><th>Main requirement (as published)</th></tr><tr><td>Property investor</td><td>UAE property worth at least AED 2 million, owned in your name; mortgaged property from approved local banks and some off-plan units from approved developers can count. If you own it jointly, your share must be worth AED 2 million</td></tr><tr><td>Public investment</td><td>A deposit of at least AED 2 million in an investment fund or national bank, or a company with capital of at least AED 2 million</td></tr><tr><td>Skilled professional</td><td>A UAE work permit, at least a bachelor's degree, and a monthly salary of at least AED 30,000</td></tr><tr><td>Entrepreneur</td><td>A successful or innovative project, often with approval from an accredited incubator or authority</td></tr><tr><td>Exceptional talent</td><td>Recognition in culture, art, sport, science or digital technology, with a supporting authority</td></tr><tr><td>Outstanding students and graduates</td><td>95% or more at secondary school, or a university GPA of 3.5 to 3.8 or more depending on the university</td></tr></tbody></table>",
+        "Terms differ by category and authority: the federal portal lists ten years for public investment and five for property, while Dubai lists ten for property. Facts checked against u.ae, ICP and GDRFA Dubai on 11 December 2026, and the amounts, grades and terms again on 31 December 2026. We confirm the current rules before you apply."
       ],
       "photo": "burj-khalifa-day"
     },
@@ -628,6 +628,18 @@
       [
         "Can I get a golden visa with a mortgaged property?",
         "The published rules allow property financed by an approved local bank to count, with conditions. We confirm how your property is treated."
+      ],
+      [
+        "Does the AED 30,000 have to be basic salary?",
+        "The published rule says a monthly salary of at least AED 30,000 and does not say whether allowances count. If you only reach the amount with allowances, we check your case before you apply."
+      ],
+      [
+        "We own the property together. Can we both apply?",
+        "Each owner's own share has to be worth at least AED 2 million under Dubai's rules. A spouse can usually be sponsored as a family member instead."
+      ],
+      [
+        "What are the government fees?",
+        "GDRFA Dubai lists AED 1,100 for the residence permit, two AED 10 charges, AED 500 if you apply from inside the UAE and AED 20 for delivery (checked on 31 December 2026). The medical test, Emirates ID, insurance and any attestation are extra."
       ],
       [
         "Do I need to live in the UAE?",
@@ -706,19 +718,515 @@
       ]
     },
     "checklist": {
-      "title": "Usually needed.",
+      "title": "Documents by route.",
       "items": [
-        "Passport with at least six months' validity",
-        "Passport-style photo",
-        "Evidence for your category: title deed, bank deposit letter, company documents, salary certificate or awards",
-        "Attested degree certificate, for the skilled professional route",
-        "Health insurance valid in the UAE"
+        "Passport copy",
+        "Final certificate and transcript, authenticated in the UAE",
+        "Nomination or recommendation letter",
+        "Current UAE residence permit"
+      ],
+      "intro": [
+        "<h3>Property</h3>",
+        [
+          "Passport copy",
+          "Title deed or property status statement from the land department",
+          "Mortgage details from the bank, if there is one",
+          "Health insurance valid in the UAE"
+        ],
+        "<h3>Investment</h3>",
+        [
+          "Passport copy",
+          "Letter from a UAE bank confirming the deposit, or proof of the fund investment",
+          "Audited financial report, for a share in a company",
+          "Federal Tax Authority letter, for the tax route",
+          "Proof of housing in Dubai, if you apply there with a deposit"
+        ],
+        "<h3>Skilled professional</h3>",
+        [
+          "Passport copy",
+          "Employment contract or salary certificate",
+          "Bank statements showing six months of salary transfers",
+          "Attested degree certificate, recognised in the UAE",
+          "Licence to practise, for regulated professions",
+          "Health insurance valid in the UAE"
+        ],
+        "<h3>Entrepreneur</h3>",
+        [
+          "Passport copy",
+          "Nomination or letter from an incubator or the relevant authority",
+          "Company or project registration",
+          "Proof of the project's income or sale value"
+        ],
+        "<h3>Exceptional talent</h3>",
+        [
+          "Passport copy",
+          "Nomination letter from the authority for your field",
+          "Portfolio, awards, publications or patents",
+          "Degrees or professional licences, where they apply"
+        ],
+        "<h3>Student or graduate</h3>"
       ]
     },
     "photos": {
       "hero": "desert-dunes-wide",
       "form": "downtown-dubai-night"
-    }
+    },
+    "secondaryCta": {
+      "label": "Check if you qualify",
+      "href": "#eligibility"
+    },
+    "blocks": [
+      {
+        "at": "start",
+        "id": "eligibility",
+        "type": "eligibility",
+        "settings": {
+          "eyebrow": "Eligibility check",
+          "anchor": "eligibility"
+        },
+        "data": {
+          "title": "See if you may qualify.",
+          "intro": "Answer a few questions and see how your situation compares with the published rules. No contact details needed to see the result.",
+          "question": "Which sounds most like you?",
+          "service": "UAE golden visa",
+          "submitLabel": "Send my answers",
+          "consent": "We use your details only to reply to this enquiry. See our privacy policy.",
+          "note": "This is a first check against rules published by u.ae and GDRFA Dubai, read on 31 December 2026. It is not a decision or legal advice: the immigration authorities decide every application.",
+          "routes": [
+            {
+              "label": "I own property in the UAE",
+              "text": "One or more properties in your name",
+              "term": "Listed as five years on the federal portal and ten years in Dubai.",
+              "questions": [
+                {
+                  "label": "What is your property worth in total?",
+                  "options": [
+                    {
+                      "label": "AED 2 million or more",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Less than AED 2 million",
+                      "result": "no",
+                      "note": "The published minimum is AED 2 million, across one or more properties."
+                    },
+                    {
+                      "label": "I am not sure",
+                      "result": "maybe",
+                      "note": "The value is proven with a statement or valuation the land department accepts. We can help you find out."
+                    }
+                  ]
+                },
+                {
+                  "label": "Who owns it?",
+                  "options": [
+                    {
+                      "label": "Only me",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Shared, and my share is worth AED 2 million or more",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Shared, and my share is worth less",
+                      "result": "no",
+                      "note": "For joint property, Dubai's rules ask for your own share to be worth at least AED 2 million."
+                    },
+                    {
+                      "label": "I have not bought yet",
+                      "result": "maybe",
+                      "note": "You can apply once you own the property. We can check a purchase against the rules first."
+                    }
+                  ]
+                },
+                {
+                  "label": "What is its status?",
+                  "options": [
+                    {
+                      "label": "Completed, no mortgage",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Completed, with a mortgage",
+                      "result": "maybe",
+                      "note": "Mortgaged property is accepted, but the authority checks the details."
+                    },
+                    {
+                      "label": "Off-plan",
+                      "result": "maybe",
+                      "note": "Whether an off-plan unit counts depends on the developer and the authority."
+                    }
+                  ]
+                }
+              ],
+              "documents": [
+                "Passport copy",
+                "Title deed or property status statement from the land department",
+                "Mortgage details from the bank, if there is one",
+                "Health insurance valid in the UAE"
+              ]
+            },
+            {
+              "label": "I have money invested in the UAE",
+              "text": "A bank deposit, investment fund or company",
+              "term": "Listed as ten years for public investment.",
+              "questions": [
+                {
+                  "label": "What kind of investment is it?",
+                  "options": [
+                    {
+                      "label": "Bank deposit, sukuk or investment bonds",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Investment fund",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Share in a UAE company",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Something else",
+                      "result": "maybe",
+                      "note": "We need to check whether this kind of investment counts."
+                    }
+                  ]
+                },
+                {
+                  "label": "How much is it worth?",
+                  "options": [
+                    {
+                      "label": "AED 2 million or more",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Less than AED 2 million",
+                      "result": "no",
+                      "note": "The published minimum is AED 2 million, unless your company pays at least AED 250,000 a year in tax."
+                    },
+                    {
+                      "label": "Less, but my company pays AED 250,000 or more a year in tax",
+                      "result": "maybe",
+                      "note": "There is a route for companies paying at least AED 250,000 a year in tax. It needs a letter from the Federal Tax Authority."
+                    }
+                  ]
+                },
+                {
+                  "label": "Can the money stay invested?",
+                  "options": [
+                    {
+                      "label": "Yes, for as long as I hold the visa",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "For about two years",
+                      "result": "maybe",
+                      "note": "Dubai's rules ask for a deposit to be frozen for at least two years and not withdrawn while you hold the visa."
+                    },
+                    {
+                      "label": "No",
+                      "result": "no",
+                      "note": "The investment has to stay in place to keep the visa."
+                    }
+                  ]
+                }
+              ],
+              "documents": [
+                "Passport copy",
+                "Letter from a UAE bank confirming the deposit, or proof of the fund investment",
+                "Audited financial report, for a share in a company",
+                "Federal Tax Authority letter, for the tax route",
+                "Proof of housing in Dubai, if you apply there with a deposit"
+              ]
+            },
+            {
+              "label": "I work in the UAE on a high salary",
+              "text": "Skilled professionals and managers",
+              "questions": [
+                {
+                  "label": "What is your monthly salary?",
+                  "options": [
+                    {
+                      "label": "AED 30,000 or more without allowances",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "AED 30,000 or more only with allowances",
+                      "result": "maybe",
+                      "note": "The published rule says a monthly salary of AED 30,000 and does not define allowances, so we check how yours is treated."
+                    },
+                    {
+                      "label": "Less than AED 30,000",
+                      "result": "no",
+                      "note": "The published minimum is a monthly salary of AED 30,000."
+                    }
+                  ]
+                },
+                {
+                  "label": "Do you have a university degree?",
+                  "options": [
+                    {
+                      "label": "Yes, attested for use in the UAE",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Yes, but not attested yet",
+                      "result": "maybe",
+                      "note": "Your degree has to be recognised in the UAE first. We can arrange the attestation."
+                    },
+                    {
+                      "label": "No",
+                      "result": "no",
+                      "note": "This route asks for at least a bachelor's degree."
+                    }
+                  ]
+                },
+                {
+                  "label": "Do you have a UAE employment contract?",
+                  "options": [
+                    {
+                      "label": "Yes",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Not yet",
+                      "result": "no",
+                      "note": "You need a valid UAE employment contract for this route."
+                    }
+                  ]
+                },
+                {
+                  "label": "What is your job level at the labour ministry (MOHRE)?",
+                  "options": [
+                    {
+                      "label": "Level 1 or 2: managers and professionals",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Another level",
+                      "result": "no",
+                      "note": "Dubai's rules ask for the first or second professional level."
+                    },
+                    {
+                      "label": "I am not sure",
+                      "result": "maybe",
+                      "note": "The level is set by the job title on your labour contract. We can check it."
+                    }
+                  ]
+                }
+              ],
+              "documents": [
+                "Passport copy",
+                "Employment contract or salary certificate",
+                "Bank statements showing six months of salary transfers",
+                "Attested degree certificate, recognised in the UAE",
+                "Licence to practise, for regulated professions",
+                "Health insurance valid in the UAE"
+              ]
+            },
+            {
+              "label": "I am an entrepreneur",
+              "text": "Founders of innovative projects",
+              "term": "Listed as five years on the federal portal and ten years in Dubai.",
+              "questions": [
+                {
+                  "label": "Which describes your project best?",
+                  "options": [
+                    {
+                      "label": "Registered, with annual income of AED 1 million or more",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Backed by an incubator, with income of AED 2 million or more",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "I sold a project for AED 7 million or more",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Early stage, with less income",
+                      "result": "maybe",
+                      "note": "Dubai's rules set income levels, while the federal portal asks for proof of an innovative project and its value."
+                    },
+                    {
+                      "label": "No project yet",
+                      "result": "no",
+                      "note": "This route needs an existing project."
+                    }
+                  ]
+                },
+                {
+                  "label": "Do you have a letter from an incubator or authority?",
+                  "options": [
+                    {
+                      "label": "Yes",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Not yet",
+                      "result": "maybe",
+                      "note": "You need a nomination or letter from an accredited incubator or authority. We can explain who issues it."
+                    }
+                  ]
+                }
+              ],
+              "documents": [
+                "Passport copy",
+                "Nomination or letter from an incubator or the relevant authority",
+                "Company or project registration",
+                "Proof of the project's income or sale value"
+              ]
+            },
+            {
+              "label": "I have an exceptional talent",
+              "text": "Science, arts, sport, invention, technology",
+              "term": "Listed as ten years.",
+              "questions": [
+                {
+                  "label": "What is your field?",
+                  "options": [
+                    {
+                      "label": "Science or research",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Culture, arts or media",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Sport",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Inventions or digital technology",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Medicine, health or education",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Another field",
+                      "result": "maybe",
+                      "note": "Each field has its own nominating authority. We need to check which one covers yours."
+                    }
+                  ]
+                },
+                {
+                  "label": "What can you show?",
+                  "options": [
+                    {
+                      "label": "A nomination from a UAE authority",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Awards, publications or a strong portfolio, but no nomination",
+                      "result": "maybe",
+                      "note": "You need a nomination from the authority for your field before you apply."
+                    },
+                    {
+                      "label": "Nothing official yet",
+                      "result": "no",
+                      "note": "This route needs recognised achievements and a nomination from a UAE authority."
+                    }
+                  ]
+                }
+              ],
+              "documents": [
+                "Passport copy",
+                "Nomination letter from the authority for your field",
+                "Portfolio, awards, publications or patents",
+                "Degrees or professional licences, where they apply"
+              ]
+            },
+            {
+              "label": "I am a top student or graduate",
+              "text": "High grades from school or university",
+              "term": "Listed as five or ten years, depending on the level of study and the authority.",
+              "questions": [
+                {
+                  "label": "Where did you study?",
+                  "options": [
+                    {
+                      "label": "Secondary school in the UAE",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "University in the UAE",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "University abroad, ranked in the world's top 100",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "Another school or university abroad",
+                      "result": "no",
+                      "note": "For studies abroad, Dubai's rules accept the world's top 100 universities."
+                    }
+                  ]
+                },
+                {
+                  "label": "What was your final grade?",
+                  "options": [
+                    {
+                      "label": "School: 95% or more",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "University: GPA 3.8 or more",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "University: GPA from 3.5 to 3.79",
+                      "result": "maybe",
+                      "note": "A GPA of 3.5 is enough for the higher-rated UAE universities and top 100 universities abroad. Others need 3.8."
+                    },
+                    {
+                      "label": "Lower than these",
+                      "result": "no",
+                      "note": "The published minimum is 95% at school, or a university GPA of 3.5 to 3.8."
+                    }
+                  ]
+                },
+                {
+                  "label": "When did you graduate?",
+                  "options": [
+                    {
+                      "label": "In the last two years",
+                      "result": "yes"
+                    },
+                    {
+                      "label": "More than two years ago",
+                      "result": "maybe",
+                      "note": "University graduates have to apply within two years of graduating."
+                    },
+                    {
+                      "label": "I am still studying",
+                      "result": "maybe",
+                      "note": "You can apply once you have your final certificate."
+                    }
+                  ]
+                }
+              ],
+              "documents": [
+                "Passport copy",
+                "Final certificate and transcript, authenticated in the UAE",
+                "Nomination or recommendation letter",
+                "Current UAE residence permit"
+              ]
+            },
+            {
+              "label": "I am not sure",
+              "text": "Tell us about yourself and we suggest a route"
+            }
+          ]
+        }
+      }
+    ]
   },
   {
     "path": "/uae/visas/freelance/",

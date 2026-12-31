@@ -15,7 +15,7 @@ export async function SiteFooter() {
       <h2 id="footer-title" className="sr-only">
         Site footer
       </h2>
-      <Container className="pt-16 pb-10 md:pt-20">
+      <Container className="pt-16 pb-24 md:pt-20">
         <div className="grid gap-10 border-b border-white/10 pb-12 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <Link href="/" aria-label={`${site.name} home`} className="inline-block">

@@ -185,6 +185,9 @@ export function MainNav({ items, cta, contacts }: { items: MenuItem[]; cta?: Rea
           <ButtonLink href={contacts.cta.href} size="lg" className="mt-8 w-full">
             {contacts.cta.label}
           </ButtonLink>
+          <ButtonLink href="/uae/request-a-call/" size="lg" variant="outline-light" className="mt-3 w-full">
+            Request a call
+          </ButtonLink>
           <ul className="mt-8 space-y-2 text-sm text-ink-300">
             {contacts.phones.map((p) => (
               <li key={p.href}>

@@ -219,6 +219,7 @@
       ]
     },
     "related": [
+      "/uae/employee-insurance/",
       "/uae/visas/employment/",
       "/uae/accounting/",
       "/uae/compliance-calendar/"
@@ -312,6 +313,209 @@
     ],
     "photos": {
       "hero": "dubai-city-aerial",
+      "form": "downtown-dubai-night"
+    }
+  },
+  {
+    "path": "/uae/employee-insurance/",
+    "nav": "Employee insurance",
+    "title": "Employee insurance in the UAE",
+    "heading": "Employee insurance in the UAE: what employers must arrange.",
+    "summary": "Health cover, job-loss insurance and worker protection for your team.",
+    "eyebrow": "Employee insurance",
+    "parent": "/uae/tax-accounting/",
+    "lead": "Hiring in the UAE comes with up to three kinds of insurance: health cover, job-loss insurance (ILOE) and worker protection cover. We explain which ones apply to your company, who pays for each, and help you line them up with your visa applications.",
+    "seo": {
+      "title": "UAE Employee Insurance 2026: Health Cover, ILOE and Worker Protection",
+      "description": "What UAE employers must arrange for staff: mandatory health insurance for residence permits, ILOE job-loss insurance, and the MOHRE bank guarantee or worker protection policy."
+    },
+    "intro": {
+      "title": "Three covers, and who pays for each.",
+      "body": [
+        "Health insurance has long been compulsory in Abu Dhabi and Dubai. Since 1 January 2025 it applies in every emirate: a private sector employer needs a policy in place before a residence permit is issued or renewed. The same goes for domestic workers.",
+        "Job-loss insurance is the employee's own duty, and worker protection cover is the employer's. The three are bought separately, and one does not replace another.",
+        "Facts on this page were checked against u.ae, MOHRE and the Dubai Health Authority's insurance site on 31 December 2026. This is general information, not insurance or legal advice."
+      ],
+      "photo": "open-plan-office"
+    },
+    "points": {
+      "title": "How we help.",
+      "items": [
+        [
+          "Work out what applies",
+          "We check your emirate, your authority and your team, and list the covers you need.",
+          "shield"
+        ],
+        [
+          "Time it with visas",
+          "Health cover has to be ready before a residence permit is issued or renewed.",
+          "id-card"
+        ],
+        [
+          "Prepare the paperwork",
+          "Employee lists, passport copies and company documents, ready for the insurer.",
+          "document"
+        ],
+        [
+          "Keep track of renewals",
+          "Policy dates go into your compliance calendar beside visas and licences.",
+          "refresh"
+        ]
+      ],
+      "photos": [
+        "business-consultation",
+        "passport-desk",
+        "signing-papers",
+        "calendar-year"
+      ],
+      "note": "Policies are issued by insurers licensed in the UAE. Silver WebBuzz does not sell insurance."
+    },
+    "table": {
+      "title": "The three covers side by side.",
+      "columns": [
+        "Health insurance",
+        "Job-loss insurance (ILOE)",
+        "Worker protection"
+      ],
+      "rows": [
+        [
+          "Who arranges and pays",
+          "Employer",
+          "Employee",
+          "Employer"
+        ],
+        [
+          "What it protects",
+          "Medical care",
+          "Income for up to three months after losing a job",
+          "Unpaid wages, end-of-service pay and travel home"
+        ],
+        [
+          "When you need it",
+          "Before a residence permit is issued or renewed",
+          "While employed",
+          "For each worker, as a policy or a bank guarantee"
+        ]
+      ],
+      "note": "Free zones can have their own arrangements. We check your zone's rules before you hire."
+    },
+    "sections": [
+      {
+        "anchor": "health",
+        "eyebrow": "Health insurance",
+        "title": "Health insurance: the employer's duty.",
+        "at": "middle",
+        "body": [
+          "<h3>All emirates</h3>",
+          "The employer is responsible for the cost of health cover when a private sector employee's residence permit is issued or renewed. MOHRE offers a basic package for workers without other cover, published at AED 320 a year. It is sold as a two-year policy for people aged 1 to 64. Older applicants fill in a medical disclosure form.",
+          "<h3>Dubai</h3>",
+          "Dubai has its own law and sets a minimum plan, the Essential Benefits Plan. Employers must pay the full premium and may not deduct it from salaries. They are encouraged, but not required, to cover spouses and dependants. If the employer does not, the person sponsoring the family must.",
+          "<h3>Abu Dhabi</h3>",
+          "Abu Dhabi also has its own scheme, run by the Department of Health. An employer's duty there can extend to an employee's family, so confirm the current rules before you agree a salary package."
+        ],
+        "photo": "stethoscope"
+      },
+      {
+        "anchor": "iloe",
+        "eyebrow": "Job-loss insurance",
+        "title": "ILOE: insurance against losing a job.",
+        "at": "middle",
+        "body": [
+          "The Involuntary Loss of Employment scheme, known as ILOE, is compulsory for employees in the private sector and the federal government. The employee subscribes and pays:",
+          "<table><tbody><tr><th>Basic salary</th><th>Premium</th><th>Highest monthly payment</th></tr><tr><td>AED 16,000 or less</td><td>Up to AED 5 a month</td><td>AED 10,000</td></tr><tr><td>More than AED 16,000</td><td>Up to AED 10 a month</td><td>AED 20,000</td></tr></tbody></table>",
+          "It pays 60% of the insured salary for up to three months. To claim, an employee must have been subscribed for at least 12 months in a row, must not have resigned or been dismissed for disciplinary reasons, and must apply within 30 days.",
+          "The scheme excludes investors who work in their own company, domestic workers, under-18s, employees on temporary contracts, and some Emirati retirees. According to u.ae, not subscribing brings a fine of AED 400, and so does not paying the premiums. The employer is not the one insured, but it helps to remind new staff to subscribe."
+        ]
+      },
+      {
+        "anchor": "protection",
+        "eyebrow": "Worker protection",
+        "title": "Bank guarantee or worker protection policy.",
+        "at": "middle",
+        "body": [
+          "Companies registered with MOHRE also protect their workers' pay. They choose one of two routes:",
+          [
+            "<strong>A bank guarantee</strong> of at least AED 3,000 for each worker, valid for one year.",
+            "<strong>An insurance policy</strong> for each worker, valid for 30 months. The published price is AED 137.50 for skilled workers, AED 180 for low-skilled workers, and AED 250 at high-risk companies that do not comply with the Wage Protection System."
+          ],
+          "The policy covers up to AED 20,000 per worker, including wages for the last 120 days, end-of-service pay and the cost of returning home. If the insurer pays a worker, the employer has to repay the insurer. It does not include health insurance."
+        ],
+        "photo": "signing-papers"
+      }
+    ],
+    "steps": {
+      "title": "Arranging cover for a new employee.",
+      "items": [
+        [
+          "List your team",
+          "Tell us the emirate, the licensing authority, and each person's role and salary."
+        ],
+        [
+          "Confirm the covers",
+          "We set out which covers apply, who pays, and what the authority will ask for."
+        ],
+        [
+          "Choose a policy",
+          "You compare plans and buy from a licensed insurer or an official channel."
+        ],
+        [
+          "Apply for the visa",
+          "The health policy goes with the residence permit application."
+        ],
+        [
+          "Set reminders",
+          "Renewal dates are added to your calendar, and new staff are reminded about ILOE."
+        ]
+      ]
+    },
+    "checklist": {
+      "title": "Usually needed for a group health policy.",
+      "items": [
+        "Trade licence",
+        "Establishment card",
+        "List of employees with dates of birth, roles and salaries",
+        "Passport and visa or entry permit copies",
+        "Emirates ID copies, for staff who already have one",
+        "Details of any existing policy"
+      ]
+    },
+    "faq": [
+      [
+        "Is health insurance mandatory in every emirate?",
+        "Yes, for private sector employees. Since 1 January 2025 it is needed in all seven emirates before a residence permit is issued or renewed."
+      ],
+      [
+        "Can I deduct health insurance from an employee's salary?",
+        "Not in Dubai, where the law puts the full cost on the employer. MOHRE also makes the employer responsible for the cost when a residence permit is issued or renewed."
+      ],
+      [
+        "Must I insure my employees' families?",
+        "In Dubai it is encouraged but not required, and otherwise the family's sponsor must arrange cover. Abu Dhabi has its own rules, so check before you hire there."
+      ],
+      [
+        "Who pays for ILOE?",
+        "The employee. The premium is up to AED 5 or AED 10 a month, depending on basic salary."
+      ],
+      [
+        "Do I need ILOE as the owner of the company?",
+        "No. Investors who work in the company they own are excluded from the scheme."
+      ],
+      [
+        "Do these rules apply in free zones?",
+        "Employees need health cover for their residence permits. For the other covers, free zones can have their own arrangements, so we confirm them with your zone."
+      ],
+      [
+        "Do you sell insurance?",
+        "No. Policies come from licensed insurers. We help you work out what you need and prepare the documents."
+      ]
+    ],
+    "related": [
+      "/uae/visas/employment/",
+      "/uae/payroll-wps/",
+      "/uae/compliance-calendar/"
+    ],
+    "photos": {
+      "hero": "glass-towers",
       "form": "downtown-dubai-night"
     }
   },

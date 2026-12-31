@@ -1,6 +1,6 @@
 # UAE pages (Phase 5)
 
-74 original pages under `/uae/`: company setup, free zones, mainland emirates, structures, visas, PRO and corporate changes, banking, tax, accounting, compliance and the free zone software offer. All are published as kind "UAE service" and can be edited in /swbadmin like any page.
+76 original pages under `/uae/`: company setup, free zones, mainland emirates, structures, visas, PRO and corporate changes, banking, tax, accounting, compliance and the free zone software offer. All are published as kind "UAE service" and can be edited in /swbadmin like any page.
 
 ## How they are built
 
@@ -24,7 +24,7 @@
 - Every hero carries this note: "Silver WebBuzz is an advisory and referral service. Registrations, licences and visas are processed by licensed UAE partners and the relevant authority." The site-wide footer disclaimer is unchanged.
 - The pages make no claim to be a licensed consultant, authorised free zone partner or government body. Free zone names are listed for information.
 - No prices are invented. The packages page describes what each package covers and quotes in writing.
-- The cost calculator lists the cost items for the chosen route, office and number of visas:
+- The cost calculator asks for the activity, reason, owners, route, office and visas step by step, then lists the cost items that apply. The answers are sent with its form (`setup-estimate`; keep the field keys, the steps fill them in):
   - An amount appears only when an editor enters one on the calculator block (Cost items → amount).
   - Any amount is shown with its "as published on" date. That date is the block's own date, or the site-wide date in Settings.
   - Price cards and the calculator show no date when they hold no prices.
@@ -32,8 +32,9 @@
   - VAT: 5%, registration mandatory from AED 375,000 and voluntary from AED 187,500, returns due 28 days after the period.
   - Corporate tax: 0% up to AED 375,000 and 9% above it; Small Business Relief (AED 3m) extended to periods ending by 31 December 2029.
   - E-invoicing phases: 1 January 2027, 1 July 2027 and 1 October 2027.
-  - Golden visa: AED 2m property route.
+  - Golden visa (checked again on 31 December 2026): AED 2m property or investment, AED 30,000 monthly salary, student grades, and terms of five or ten years. These figures are also in the eligibility check on the page: update the questions there too.
   - UBO updates: due within 15 days.
+  - Employee insurance (31 December 2026): MOHRE basic health package AED 320 a year, ILOE premiums AED 5 or 10 a month with an AED 400 fine, bank guarantee AED 3,000 per worker, or a 30-month policy at AED 137.50, 180 or 250.
 
   Review these figures whenever the rules change.
 

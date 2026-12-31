@@ -231,6 +231,7 @@ export type ContactFormBlock = Block<'contactForm', {
   formKey: string;
   fields: FormField[];
   submitLabel: string;
+  successMessage?: string;
   consent?: string;
   aside?: { label: string; value: string; href?: string }[];
   /** Dimmed photo behind a dark section. */
@@ -259,9 +260,45 @@ export type CalculatorBlock = Block<'calculator', {
   publishedOn?: string;
   /** Anchor of the quote form on the same page. */
   formAnchor?: string;
+  /** Step 1 choices; without them the step is skipped. */
+  activities?: { label: string; text?: string }[];
+  /** Step 2: why the visitor is setting up. */
+  reasons?: string[];
+  /** Form of the last step. "fields" is filled in by the CMS while the form accepts submissions. */
+  formKey?: string;
+  fields?: FormField[];
+  submitLabel?: string;
+  consent?: string;
   routes?: CalculatorOption[];
   offices?: CalculatorOption[];
   lines?: CalculatorLine[];
+}>;
+
+/** One answer of the eligibility check: how it affects the result, and the reason shown for it. */
+export type EligibilityOption = { label: string; result: 'yes' | 'maybe' | 'no'; note?: string };
+
+export type EligibilityRoute = {
+  label: string;
+  text?: string;
+  /** How long the visa is issued for, as published. */
+  term?: string;
+  /** A route without questions ("Not sure") goes straight to the contact form. */
+  questions?: { label: string; options: EligibilityOption[] }[];
+  documents?: string[];
+};
+
+export type EligibilityBlock = Block<'eligibility', {
+  title: string;
+  intro?: string;
+  note?: string;
+  /** Lead "service" value and the first question. */
+  service?: string;
+  question?: string;
+  routes: EligibilityRoute[];
+  formKey?: string;
+  fields?: FormField[];
+  submitLabel?: string;
+  consent?: string;
 }>;
 
 export type PageBlock =
@@ -283,7 +320,8 @@ export type PageBlock =
   | BlogListBlock
   | ContentListBlock
   | ContactFormBlock
-  | CalculatorBlock;
+  | CalculatorBlock
+  | EligibilityBlock;
 
 export type Seo = {
   title: string;

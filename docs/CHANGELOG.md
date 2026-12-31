@@ -1,5 +1,35 @@
 # Changelog
 
+## 2026-12-31: Contact buttons, call requests and employee insurance
+
+- Every page has a round WhatsApp button at the bottom right, and a "Request a call" button from tablet size up (on phones the link is in the menu). The WhatsApp link comes from Settings; clearing it hides the button.
+- New page /uae/request-a-call/: visitors choose a day, a time of day in their own time zone, and a phone or WhatsApp call. Requests go to CRM → Leads and the team email (form `call-request`, added by a migration). No calendar is connected: the team confirms the exact time.
+- New page /uae/employee-insurance/: health insurance, ILOE job-loss insurance, and the MOHRE bank guarantee or worker protection policy.
+  - Read directly on 31 December 2026: u.ae (ILOE; bank guarantee and policy) and the Dubai Health Authority's ISAHD site.
+  - The u.ae and MOHRE health insurance pages did not open, so the AED 320 package and the January 2025 rule come from search extracts of those official pages.
+  - Left out because sources conflict or are old: the permit cutoff date, co-payments, hospital network size, Abu Dhabi family limits and health insurance fine amounts.
+- A migration adds both pages to the header and footer menus and leaves other menu edits alone.
+- Contact form sections have an optional "Message after sending".
+- Corrected: the packages page no longer offers economic substance guidance (filings ended for financial years ending after 31 December 2022), and the IFZA and employment visa pages no longer suggest health insurance depends on the emirate.
+- After deploying, run `cms:uae-pages`, then `cms:uae-pages --refresh` with `--only=` for /uae/payroll-wps/, /uae/packages/, /uae/free-zones/ifza/ and /uae/visas/employment/.
+
+## 2026-12-31: Golden visa eligibility check
+
+- /uae/visas/golden/ now has a three-step check: choose a route, answer two to four questions, see how the answers compare with the published rules, with the reasons and the documents for that route.
+- The result is "You may qualify", "This needs a closer look" or "Probably not yet on this route". It never promises approval.
+- The route, result and answers are saved on the lead and included in the team email (form `golden-visa-check`, added by a migration).
+- New "Eligibility check" section in the page editor: routes, questions, reasons and documents are all editable.
+- Sources read on 31 December 2026: u.ae and GDRFA Dubai. They do not say whether AED 30,000 is basic salary, and do not cover off-plan property, so those answers lead to "needs a closer look".
+- The document list is now grouped by route, and three questions were added to the FAQ.
+- After deploying, run `cms:uae-pages --only=/uae/visas/golden/ --refresh` once on the server.
+
+## 2026-12-31: Step-by-step cost calculator
+
+- /uae/cost-calculator/ now asks one thing at a time: activity, reason and owners, route and office, visas. The last step shows the cost items without asking for contact details, with a short form beside them.
+- The answers are saved on the lead (CRM → Leads → Other answers) and included in the team email.
+- A migration adds the "Setup calculator" form (`setup-estimate`). Activities, reasons, routes and cost items are edited on the calculator block.
+- After deploying, run `cms:uae-pages --only=/uae/cost-calculator/ --refresh` once on the server to load the new questions.
+
 ## 2026-12-31: Responsive check of every page
 
 - New `scripts/qa/responsive.mjs` loads every sitemap page at seven widths (320 to 1440px) and reports sideways scrolling, cut-off content, small text and tap targets, and form fields that make iOS zoom.

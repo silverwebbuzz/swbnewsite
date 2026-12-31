@@ -16,7 +16,18 @@ type State = { status: 'idle' | 'sent' | 'error'; message?: string; errors?: Rec
  * emails the team. Browser validation runs first so most mistakes never leave the page.
  */
 const UTM_KEYS = ['source', 'medium', 'campaign', 'term', 'content'] as const;
-export function LeadForm({ formKey, fields, submitLabel, consent }: { formKey: string; fields: FormField[]; submitLabel: string; consent?: string }) {
+type Props = {
+  formKey: string;
+  fields: FormField[];
+  submitLabel: string;
+  consent?: string;
+  /** Answers collected elsewhere (the cost calculator steps), sent along with the visible fields. */
+  answers?: Record<string, string>;
+  /** Shown under the thank-you heading once the form is sent. */
+  successMessage?: string;
+};
+
+export function LeadForm({ formKey, fields, submitLabel, consent, answers = {}, successMessage }: Props) {
   const proof = useRef<Promise<string> | null>(null);
   const startProof = () => {
     proof.current ??= solveAltcha().catch((e: unknown) => {
@@ -30,6 +41,7 @@ export function LeadForm({ formKey, fields, submitLabel, consent }: { formKey: s
       startProof();
       formData.set('altcha', await proof.current!);
       proof.current = null; // each answer works once
+      for (const [name, value] of Object.entries(answers)) formData.set(name, value);
       formData.set('page_url', window.location.href);
       if (document.referrer) formData.set('referrer', document.referrer);
       const query = new URLSearchParams(window.location.search);
@@ -63,14 +75,14 @@ export function LeadForm({ formKey, fields, submitLabel, consent }: { formKey: s
           <Icon name="check" className="size-7" />
         </span>
         <h3 className="mt-6 text-h3">Thank you, we have your message</h3>
-        <p className="mt-3 text-ink-600">We will get back to you shortly at the email you gave us.</p>
+        <p className="mt-3 text-ink-600">{successMessage || 'We will get back to you shortly at the email you gave us.'}</p>
       </div>
     );
   }
 
   return (
     <form action={action} onFocus={startProof} className="relative grid gap-5 sm:grid-cols-2">
-      {fields.map((f) => (
+      {fields.filter((f) => !(f.name in answers)).map((f) => (
         <Field key={f.name} field={f} error={state.errors?.[f.name]} />
       ))}
       {/* Honeypot: hidden from people and assistive tech; bots that fill it are dropped server-side. */}

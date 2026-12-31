@@ -46,7 +46,7 @@ export function ContactForm({ id, data, settings, number }: ContactFormBlock & {
           ) : null}
         </div>
         <div className="rounded-2xl bg-white p-6 text-ink-850 shadow-lift sm:p-9">
-          <LeadForm formKey={data.formKey} fields={data.fields} submitLabel={data.submitLabel} consent={data.consent} />
+          <LeadForm formKey={data.formKey} fields={data.fields} submitLabel={data.submitLabel} consent={data.consent} successMessage={data.successMessage} />
         </div>
       </div>
     </Section>

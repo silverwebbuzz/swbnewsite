@@ -1277,7 +1277,7 @@
                 "Structure review with your advisers",
                 "Offshore, holding, SPV or foundation options",
                 "Formation coordinated with registered agents",
-                "UBO and economic substance guidance",
+                "UBO register and corporate tax guidance",
                 "Bank account introductions",
                 "Ongoing compliance calendar"
               ],
@@ -1380,12 +1380,99 @@
     }
   },
   {
+    "path": "/uae/request-a-call/",
+    "nav": "Request a call",
+    "title": "Request a call",
+    "heading": "Request a call at a time that suits you.",
+    "summary": "Pick a day and time, and we call you back.",
+    "eyebrow": "Free consultation",
+    "lead": "Tell us what you are planning and when you are free. We call you by phone or on WhatsApp. The first consultation is free, with no obligation.",
+    "seo": {
+      "title": "Request a Call: UAE Setup, Visas, Tax and IT Services",
+      "description": "Choose a day and time for a free call with Silver WebBuzz about UAE company setup, visas, tax, or a website, app or software project."
+    },
+    "primaryCta": "Choose a time",
+    "secondaryCta": {
+      "label": "WhatsApp us",
+      "href": "https://wa.me/918200455497",
+      "external": true
+    },
+    "points": {
+      "eyebrow": "On the call",
+      "title": "What we can go through.",
+      "items": [
+        [
+          "Your UAE setup",
+          "Free zone, mainland or offshore, activities, visas and the costs to plan for.",
+          "building"
+        ],
+        [
+          "Running the company",
+          "Bank account, tax registration, accounting, payroll and renewals.",
+          "receipt"
+        ],
+        [
+          "Your website or app",
+          "Scope, platform, timing and what the project needs from you.",
+          "code"
+        ]
+      ]
+    },
+    "steps": {
+      "title": "What happens next.",
+      "intro": "No long forms, just enough to prepare for your call.",
+      "items": [
+        [
+          "Send your request",
+          "Choose a day and a time of day, in your own time zone."
+        ],
+        [
+          "We confirm the time",
+          "You get a message by email or WhatsApp with the exact time."
+        ],
+        [
+          "We talk",
+          "Bring your questions. You decide what to do next."
+        ]
+      ]
+    },
+    "faq": [
+      [
+        "Does the call cost anything?",
+        "No. The first consultation is free and you do not have to go ahead with anything."
+      ],
+      [
+        "Which time zone do you use?",
+        "Yours. Tell us your country or city, and we confirm the exact time before calling."
+      ],
+      [
+        "What should I have ready?",
+        "A short description of your business or project, your nationality if you need a visa, and any date you are working towards."
+      ],
+      [
+        "Can I talk on WhatsApp instead?",
+        "Yes. Choose a WhatsApp call in the form, or send us a message at any time."
+      ]
+    ],
+    "form": {
+      "title": "Choose a day and time.",
+      "intro": "We confirm the exact time by email or WhatsApp before we call.",
+      "formKey": "call-request",
+      "submitLabel": "Request my call",
+      "successMessage": "We will confirm the exact time by email or WhatsApp before we call."
+    },
+    "photos": {
+      "hero": "minimal-meeting-room",
+      "form": "downtown-dubai-night"
+    }
+  },
+  {
     "path": "/uae/cost-calculator/",
     "nav": "Setup cost calculator",
     "title": "UAE company setup cost calculator",
     "summary": "See every cost item for your route, office and visas, then get a written quote.",
     "eyebrow": "Cost calculator",
-    "lead": "Choose your route, office and number of visas to see the items that make up your first-year cost. Where we hold a recently published fee, it is shown with its date; everything else is confirmed in your written quote.",
+    "lead": "Answer a few questions about your business, route and visas to see the items that make up your first-year cost. Where we hold a recently published fee, it is shown with its date; everything else is confirmed in your written quote.",
     "seo": {
       "title": "UAE Company Setup Cost Calculator",
       "description": "Work out what goes into your UAE company setup cost: licence, registration, office, establishment card, visas and Emirates ID, for free zone, mainland or offshore."
@@ -1405,7 +1492,11 @@
         },
         "data": {
           "title": "Build your first-year cost list.",
-          "intro": "Answer three questions. The list updates as you go.",
+          "intro": "Answer a few short questions to see what goes into your first-year cost. No contact details needed to see the list.",
+          "activities": [{"label": "Consulting and professional services", "text": "Advisory, recruitment, training, design"}, {"label": "Technology and software", "text": "IT services, software, apps, telecoms"}, {"label": "Ecommerce and retail", "text": "Online stores, marketplaces, shops"}, {"label": "Trading, import and export", "text": "General trading, wholesale, logistics"}, {"label": "Food and hospitality", "text": "Restaurants, catering, hotels, tourism"}, {"label": "Construction and real estate", "text": "Contracting, engineering, property"}, {"label": "Marketing and media", "text": "Agencies, content, events, publishing"}, {"label": "Finance and investment", "text": "Holding, funds, insurance, financial services"}, {"label": "Health and education", "text": "Clinics, wellness, schools, research"}, {"label": "Manufacturing and industry", "text": "Production, assembly, warehousing"}, {"label": "Crypto and virtual assets", "text": "Web3, tokens, blockchain services"}, {"label": "Something else or not sure", "text": "Tell us at the last step"}],
+          "reasons": ["Start a new company", "Expand or open a branch", "Move an existing company to the UAE", "Get a residence visa"],
+          "submitLabel": "Send my answers",
+          "consent": "We use your details only to reply to this enquiry. See our privacy policy.",
           "currency": "AED",
           "formAnchor": "recommendation",
           "routes": [
@@ -1420,7 +1511,7 @@
             {
               "key": "offshore",
               "label": "Offshore"
-            }
+            }, { "key": "unsure", "label": "Not sure yet" }
           ],
           "offices": [
             {
@@ -1580,7 +1671,7 @@
       "anchor": "recommendation",
       "eyebrow": "Written quote",
       "title": "Get a written quote for your setup.",
-      "intro": "Tell us the route, office and number of visas you picked. We reply with each fee as published and the date we checked it.",
+      "intro": "Prefer to write instead of using the calculator? Tell us what you are planning. We reply with each fee as published and the date we checked it.",
       "submitLabel": "Request my quote"
     },
     "sections": [

@@ -5,8 +5,8 @@ import type { CalculatorBlock } from '@/lib/types';
 import { CalculatorTool } from './CalculatorTool';
 
 /**
- * UAE setup cost calculator. Visitors pick a route, office and number of visas and see the
- * cost items that apply. Amounts appear only for items the admin has priced, always with the
+ * UAE setup cost calculator. Visitors answer a few questions step by step and see the cost items
+ * that apply, then can send their answers to us as a lead. Amounts appear only for items the admin has priced, always with the
  * "as published on" date; every other item is confirmed in a written quote.
  * Without cost lines it falls back to a simple call to action.
  */
@@ -44,6 +44,9 @@ export function Calculator({ id, data, settings, number }: CalculatorBlock & { n
         lines={data.lines}
         publishedOn={data.publishedOn}
         formHref={formHref}
+        activities={data.activities ?? []}
+        reasons={data.reasons ?? []}
+        form={data.formKey && data.fields?.length ? { key: data.formKey, fields: data.fields, submitLabel: data.submitLabel ?? 'Send my answers', consent: data.consent } : undefined}
       />
       {data.note ? <p className="mt-6 max-w-3xl text-sm text-ink-500">{data.note}</p> : null}
     </Section>

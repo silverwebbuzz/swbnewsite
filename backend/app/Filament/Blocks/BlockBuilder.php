@@ -49,7 +49,7 @@ class BlockBuilder
             ->blocks([
                 self::hero(), self::serviceGrid(), self::steps(), self::stats(), self::directory(), self::comparisonTable(),
                 self::pricingCards(), self::testimonials(), self::faq(), self::ctaBanner(), self::richText(), self::imageText(),
-                self::gallery(), self::portfolioGrid(), self::blogList(), self::contentList(), self::contactForm(), self::logoStrip(), self::calculator(),
+                self::gallery(), self::portfolioGrid(), self::blogList(), self::contentList(), self::contactForm(), self::logoStrip(), self::calculator(), self::eligibility(),
             ])
             ->collapsed()
             ->cloneable()
@@ -498,6 +498,7 @@ class BlockBuilder
             Select::make('formKey')->label('Form')->required()->options(fn (): array => Form::query()->pluck('name', 'key')->all())
                 ->helperText('Fields are edited under CRM → Forms.'),
             TextInput::make('submitLabel')->label('Button text')->required()->default('Send message'),
+            TextInput::make('successMessage')->label('Message after sending (optional)')->maxLength(200)->columnSpanFull(),
             Textarea::make('consent')->rows(2)->columnSpanFull(),
             Repeater::make('aside')->label('Contact rows beside the form')->schema([TextInput::make('label')->required(), TextInput::make('value')->required(), TextInput::make('href')->label('Link')])
                 ->columns(3)->defaultItems(0)->collapsible()->collapsed()->columnSpanFull(),
@@ -522,9 +523,17 @@ class BlockBuilder
             self::title(), self::intro(), Textarea::make('note')->rows(2)->columnSpanFull(),
             TextInput::make('currency')->default('AED')->maxLength(5),
             TextInput::make('formAnchor')->label('Quote form anchor')->default('recommendation')->helperText('The id of the contact form on this page.'),
+            Select::make('formKey')->label('Form for the last step')->options(fn (): array => Form::query()->pluck('name', 'key')->all())
+                ->helperText('Leads arrive under this form, with the calculator answers. Empty uses "Setup calculator".'),
+            TextInput::make('submitLabel')->label('Button text')->maxLength(60),
+            Textarea::make('consent')->label('Consent text under the form')->rows(2)->columnSpanFull(),
             DatePicker::make('publishedOn')->label('Amounts as published on')->native(false)
                 ->helperText('Shown with any amount. Leave empty to use the site-wide date from Settings.'),
-            Repeater::make('routes')->label('Route choices')->schema([TextInput::make('key')->required(), TextInput::make('label')->required()])
+            Repeater::make('activities')->label('Business activities (step 1)')->schema([TextInput::make('label')->required()->maxLength(120), TextInput::make('text')->label('Examples')->maxLength(160)])
+                ->columns(2)->defaultItems(0)->itemLabel(fn (array $state): ?string => $state['label'] ?? null)->collapsible()->collapsed()->columnSpanFull(),
+            self::strings('reasons', 'Reasons for setting up (step 2)'),
+            Repeater::make('routes')->label('Route choices')->helperText('A route with the key "unsure" shows the items that free zone and mainland share.')
+                ->schema([TextInput::make('key')->required(), TextInput::make('label')->required()])
                 ->columns(2)->collapsible()->collapsed()->columnSpanFull(),
             Repeater::make('offices')->label('Office choices')->schema([TextInput::make('key')->required(), TextInput::make('label')->required()])
                 ->columns(2)->collapsible()->collapsed()->columnSpanFull(),
@@ -536,6 +545,35 @@ class BlockBuilder
                 Select::make('offices')->label('Only with office')->multiple()->options($officeOptions),
                 Toggle::make('visasOnly')->label('Only when visas are chosen')->inline(false),
             ])->columns(4)->itemLabel(fn (array $state): ?string => $state['label'] ?? null)->collapsible()->collapsed()->columnSpanFull(),
+        ]);
+    }
+
+    private static function eligibility(): Block
+    {
+        return self::block('eligibility', 'Eligibility check', 'heroicon-o-clipboard-document-check', [
+            self::title(), self::intro(),
+            Textarea::make('note')->label('Note under the check')->rows(2)->columnSpanFull(),
+            TextInput::make('question')->label('First question')->maxLength(160),
+            TextInput::make('service')->label('Service name on the lead')->maxLength(200),
+            Select::make('formKey')->label('Form for the last step')->options(fn (): array => Form::query()->pluck('name', 'key')->all())
+                ->helperText('Leads arrive under this form, with the answers and result. Empty uses "Golden visa check".'),
+            TextInput::make('submitLabel')->label('Button text')->maxLength(60),
+            Textarea::make('consent')->label('Consent text under the form')->rows(2)->columnSpanFull(),
+            Repeater::make('routes')->label('Routes')->schema([
+                TextInput::make('label')->required()->maxLength(120),
+                TextInput::make('text')->label('Short description')->maxLength(200),
+                TextInput::make('term')->label('Visa length, as published')->maxLength(200)->columnSpanFull(),
+                Repeater::make('questions')->schema([
+                    TextInput::make('label')->label('Question')->required()->maxLength(200)->columnSpanFull(),
+                    Repeater::make('options')->label('Answers')->schema([
+                        TextInput::make('label')->label('Answer')->required()->maxLength(160),
+                        Select::make('result')->options(['yes' => 'Meets the rule', 'maybe' => 'Needs a closer look', 'no' => 'Does not meet it'])->default('yes')->required(),
+                        TextInput::make('note')->label('Reason shown in the result')->maxLength(300),
+                    ])->columns(3)->columnSpanFull(),
+                ])->defaultItems(0)->itemLabel(fn (array $state): ?string => $state['label'] ?? null)->collapsible()->collapsed()->columnSpanFull()
+                    ->helperText('The lowest answer decides the result. Leave empty for a "Not sure" route.'),
+                self::strings('documents', 'Documents usually needed'),
+            ])->columns(2)->itemLabel(fn (array $state): ?string => $state['label'] ?? null)->collapsible()->collapsed()->columnSpanFull(),
         ]);
     }
 }
