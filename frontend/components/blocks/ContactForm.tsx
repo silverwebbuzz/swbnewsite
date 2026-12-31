@@ -28,10 +28,10 @@ export function ContactForm({ id, data, settings, number }: ContactFormBlock & {
           {data.aside?.length ? (
             <dl className={dark ? 'mt-10 divide-y divide-white/12 border-y border-white/12' : 'mt-10 divide-y divide-line border-y border-line'}>
               {data.aside.map((row) => (
-                <div key={row.label} className="flex items-center gap-4 py-4">
-                  <Icon name={asideIcon(row.href)} className={dark ? 'size-5 shrink-0 text-brand-300' : 'size-5 shrink-0 text-brand-600'} />
-                  <dt className={dark ? 'w-28 shrink-0 text-sm text-ink-300' : 'w-28 shrink-0 text-sm text-ink-500'}>{row.label}</dt>
-                  <dd className="min-w-0 font-medium">
+                <div key={row.label} className="grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-0.5 py-4 sm:grid-cols-[auto_7rem_1fr]">
+                  <Icon name={asideIcon(row.href)} className={dark ? 'row-span-2 size-5 text-brand-300 sm:row-span-1' : 'row-span-2 size-5 text-brand-600 sm:row-span-1'} />
+                  <dt className={dark ? 'text-sm text-ink-300' : 'text-sm text-ink-500'}>{row.label}</dt>
+                  <dd className="font-medium">
                     {row.href ? (
                       <a href={row.href} className="break-words hover:underline" {...(row.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
                         {row.value}

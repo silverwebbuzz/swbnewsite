@@ -34,7 +34,7 @@ export function CaseStudyTemplate({ page }: { page: Page }) {
             {meta.facts?.length ? (
               <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-3">
                 {meta.facts.map((fact) => (
-                  <div key={fact.label} className="bg-white p-5">
+                  <div key={fact.label} className="bg-white p-4 xl:p-5">
                     <dt className="text-xs font-semibold tracking-[0.12em] text-ink-500 uppercase">{fact.label}</dt>
                     <dd className="mt-2 font-semibold text-ink-850">{fact.value}</dd>
                   </div>

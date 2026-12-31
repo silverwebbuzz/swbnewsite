@@ -25,7 +25,7 @@ export function BrowserFrame({
           <span className="size-2 rounded-full bg-ink-200" />
           <span className="size-2 rounded-full bg-ink-200" />
           <span className="size-2 rounded-full bg-ink-200" />
-          {domain ? <span className="mx-auto truncate rounded-md bg-white px-10 py-0.5 text-xs text-ink-500">{domain}</span> : null}
+          {domain ? <span className="mx-auto truncate rounded-md bg-white px-4 py-0.5 sm:px-10 text-xs text-ink-500">{domain}</span> : null}
         </div>
         <Image
           src={desktop.src}

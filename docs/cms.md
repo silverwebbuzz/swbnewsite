@@ -63,6 +63,7 @@ docker compose exec php php artisan cms:mail-test you@example.com  # check outgo
 docker compose exec php php artisan test               # 64 tests
 node scripts/cms/build-gone-map.mjs                    # rebuild the 410 list after editing docs/content-plan.csv
 node scripts/qa/site-check.mjs http://silverwebbuzz.test:8090  # crawl the sitemap: status, titles, h1, canonical, links, images
+node scripts/qa/responsive.mjs http://silverwebbuzz.test:8090  # every page at 7 widths; --shard=1/2 and 2/2 in parallel is faster
 ```
 
 Production deploys, backups and restores: see docs/launch.md.

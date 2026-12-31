@@ -20,7 +20,7 @@ export function Directory({ id, data, settings, number }: DirectoryBlock & { num
       {data.stats?.length ? (
         <dl className="mb-10 grid gap-4 sm:grid-cols-3">
           {data.stats.map((s) => (
-            <div key={s.label} className={cn('flex flex-col-reverse rounded-xl border p-6', dark ? 'border-white/12 bg-white/[0.04]' : 'border-line bg-white')}>
+            <div key={s.label} className={cn('flex flex-col-reverse justify-end rounded-xl border p-6', dark ? 'border-white/12 bg-white/[0.04]' : 'border-line bg-white')}>
               <dt className={cn('mt-2 text-sm', dark ? 'text-ink-300' : 'text-ink-500')}>{s.label}</dt>
               <dd className="font-display text-[clamp(2.5rem,2rem+2vw,3.5rem)] leading-none font-semibold tracking-[-0.035em]">
                 {s.value.replace(/\+$/, '')}

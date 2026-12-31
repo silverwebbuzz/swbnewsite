@@ -16,7 +16,7 @@ export function PortfolioGrid({ id, data, settings, number }: PortfolioGridBlock
           <li key={item.name}>
             <article className="group">
               <BrowserFrame desktop={item.desktop} mobile={item.mobile} domain={item.domain} sizes="(min-width: 768px) 600px, 100vw" className="transition-transform duration-300 group-hover:-translate-y-1" />
-              <div className="mt-6 flex items-baseline justify-between gap-4">
+              <div className="mt-6 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                 <h3 className="text-xl font-semibold tracking-[-0.015em]">
                   {item.href ? (
                     <Link href={item.href} className="hover:text-brand-600">

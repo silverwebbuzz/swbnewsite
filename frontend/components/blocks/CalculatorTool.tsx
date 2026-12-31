@@ -151,7 +151,7 @@ function Choice({
           <label
             key={option.key}
             className={cn(
-              'flex flex-auto cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-3 whitespace-nowrap text-[0.9375rem] transition-colors has-focus-visible:outline-2 has-focus-visible:outline-brand-600',
+              'flex flex-auto cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-3 sm:whitespace-nowrap text-[0.9375rem] transition-colors has-focus-visible:outline-2 has-focus-visible:outline-brand-600',
               value === option.key ? 'border-brand-600 bg-brand-50 font-semibold text-ink-900' : 'border-line-strong text-ink-700 hover:bg-surface-muted',
             )}
           >

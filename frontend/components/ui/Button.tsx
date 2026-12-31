@@ -16,14 +16,14 @@ const variants: Record<Variant, string> = {
   'outline-light': 'border border-white/30 text-white hover:border-white hover:bg-white/5',
 };
 const sizes: Record<Size, string> = {
-  sm: 'h-10 px-4 text-sm gap-2',
-  md: 'h-12 px-5.5 text-[0.9375rem] gap-2',
-  lg: 'h-14 px-7 text-base gap-2.5',
+  sm: 'min-h-10 px-4 py-1.5 text-sm gap-2',
+  md: 'min-h-12 px-5.5 py-2 text-[0.9375rem] gap-2',
+  lg: 'min-h-14 px-7 py-2.5 text-base gap-2.5',
 };
 
 export function buttonClasses(variant: Variant = 'primary', size: Size = 'md', className?: string) {
   return cn(
-    'inline-flex shrink-0 items-center justify-center rounded-full font-semibold whitespace-nowrap transition-colors duration-200',
+    'inline-flex max-w-full shrink-0 items-center justify-center rounded-full text-center font-semibold sm:whitespace-nowrap transition-colors duration-200',
     'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 disabled:pointer-events-none disabled:opacity-50',
     variants[variant],
     sizes[size],

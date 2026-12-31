@@ -75,7 +75,7 @@ export function Hero({ data, settings }: HeroBlock) {
                     <span className="min-w-0 flex-1">
                       <span className="flex flex-wrap items-center gap-2 font-semibold text-ink-850 group-hover:text-brand-700">
                         {item.label}
-                        {item.badge ? <span className="rounded-full bg-[#c8101b] px-2 py-0.5 text-[0.6875rem] font-semibold tracking-wide text-white uppercase">{item.badge}</span> : null}
+                        {item.badge ? <span className="rounded-full bg-[#c8101b] px-2 py-0.5 text-xs font-semibold tracking-wide text-white uppercase">{item.badge}</span> : null}
                       </span>
                       <span className="mt-0.5 block text-sm text-ink-500">{item.text}</span>
                     </span>

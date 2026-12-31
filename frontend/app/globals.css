@@ -98,6 +98,10 @@
     @apply font-display text-ink-850 font-semibold text-balance;
   }
   p { @apply text-pretty; }
+  /* Long words (error codes, URLs, emails) wrap instead of running off small screens. */
+  body { overflow-wrap: break-word; }
+  /* Grid items may shrink below their content, so one wide child cannot stretch the page. */
+  :where(.grid > *) { min-width: 0; }
   :focus-visible {
     outline: 2px solid var(--color-brand-600);
     outline-offset: 2px;
@@ -137,8 +141,10 @@
   .prose-swb code { @apply rounded bg-surface-subtle px-1.5 py-0.5 font-mono text-[0.875em] text-ink-850; }
   .prose-swb pre { @apply overflow-x-auto rounded-lg bg-ink-900 p-5 text-sm text-ink-100; }
   .prose-swb pre code { @apply bg-transparent p-0 text-inherit; }
-  /* Wide tables scroll sideways on small screens instead of stretching the page. */
-  .prose-swb table { @apply block w-full overflow-x-auto border-collapse text-sm md:table; }
+  /* Wide tables scroll sideways in their own box (lib/html.ts adds the wrapper). */
+  .prose-swb .table-scroll { @apply relative overflow-x-auto; }
+  .prose-swb table { @apply w-full border-collapse text-sm; }
+  .prose-swb small { @apply text-xs; }
   .prose-swb th, .prose-swb td { @apply border-b border-line px-3 py-2.5 text-left align-top; }
   .prose-swb th { @apply font-semibold text-ink-850; }
 }

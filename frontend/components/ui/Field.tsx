@@ -2,8 +2,9 @@ import { useId } from 'react';
 import { cn } from '@/lib/cn';
 import type { FormField } from '@/lib/types';
 
+// 16px text: iOS zooms the page when a smaller field gets focus.
 const control =
-  'block w-full rounded-lg border bg-white px-4 text-[0.9375rem] text-ink-850 placeholder:text-ink-400 transition-colors ' +
+  'block w-full rounded-lg border bg-white px-4 text-base text-ink-850 placeholder:text-ink-400 transition-colors ' +
   'border-line-strong hover:border-ink-400 focus:border-brand-600 focus:shadow-focus focus:outline-none ' +
   'aria-[invalid=true]:border-danger-600';
 

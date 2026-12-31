@@ -1,6 +1,7 @@
 import { CmsImage } from '@/components/ui/CmsImage';
 import { Section, SectionHeading } from '@/components/ui/Section';
 import { cn } from '@/lib/cn';
+import { scrollableTables } from '@/lib/html';
 import type { RichTextBlock } from '@/lib/types';
 
 /**
@@ -14,7 +15,7 @@ export function RichText({ id, data, settings, number }: RichTextBlock & { numbe
   if (!data.title) {
     return (
       <Section tone={tone} id={settings?.anchor} tight="top">
-        <div className="prose-swb mx-auto" dangerouslySetInnerHTML={{ __html: data.html }} />
+        <div className="prose-swb mx-auto" dangerouslySetInnerHTML={{ __html: scrollableTables(data.html) }} />
       </Section>
     );
   }
@@ -34,9 +35,9 @@ export function RichText({ id, data, settings, number }: RichTextBlock & { numbe
             />
           </div>
         ) : (
-          <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} className="lg:sticky lg:top-28 lg:self-start" />
+          <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} flush className="lg:sticky lg:top-28 lg:self-start" />
         )}
-        <div className="prose-swb" dangerouslySetInnerHTML={{ __html: data.html }} />
+        <div className="prose-swb" dangerouslySetInnerHTML={{ __html: scrollableTables(data.html) }} />
       </div>
     </Section>
   );

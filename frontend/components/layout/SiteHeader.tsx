@@ -14,7 +14,7 @@ export async function SiteHeader() {
       >
         Skip to content
       </a>
-      <div className="relative mx-auto flex h-[4.5rem] max-w-[calc(var(--container-site)+4rem)] items-center gap-3 px-5 xl:gap-6 sm:px-8">
+      <div className="relative mx-auto flex h-[4.5rem] max-w-[calc(var(--container-site)+4rem)] items-center gap-3 px-5 max-[359px]:gap-2 max-[359px]:px-4 sm:px-8 xl:gap-6">
         <Link href="/" className="shrink-0" aria-label={`${site.name} home`}>
           <Image src="/brand/swb-logo-on-dark.svg" alt="" width={site.logo.width} height={site.logo.height} priority className="h-8 w-auto md:h-9" />
         </Link>
@@ -22,7 +22,7 @@ export async function SiteHeader() {
           items={menus.header}
           contacts={{ phones: site.phones, email: site.email, cta: site.primaryCta }}
           cta={
-            <ButtonLink href={site.primaryCta.href} size="sm">
+            <ButtonLink href={site.primaryCta.href} size="sm" className="whitespace-nowrap max-[359px]:px-3">
               {site.primaryCta.label}
             </ButtonLink>
           }

@@ -20,14 +20,14 @@ export function PricingCards({ id, data, settings, number }: PricingCardsBlock &
           <li
             key={plan.name}
             className={cn(
-              'relative flex flex-col rounded-2xl border p-8',
+              'relative flex flex-col rounded-2xl border p-6 sm:p-8',
               plan.featured ? 'dark-tone border-ink-900 bg-ink-900 text-white shadow-lift' : 'border-line bg-white',
             )}
           >
-            {plan.featured ? (
-              <span className="absolute top-8 right-8 rounded-full bg-brand-600 px-3 py-1 text-xs font-semibold text-white">Most chosen</span>
-            ) : null}
-            <h3 className={cn('text-lg font-semibold', plan.featured && 'text-white')}>{plan.name}</h3>
+            <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+              <h3 className={cn('text-lg font-semibold', plan.featured && 'text-white')}>{plan.name}</h3>
+              {plan.featured ? <span className="rounded-full bg-brand-600 px-3 py-1 text-xs font-semibold text-white">Most chosen</span> : null}
+            </div>
             {plan.description ? <p className={cn('mt-2 text-[0.9375rem]', plan.featured ? 'text-ink-300' : 'text-ink-600')}>{plan.description}</p> : null}
             {plan.price ? (
               <p className="mt-7 flex items-baseline gap-1.5">

@@ -17,7 +17,7 @@ export function Stats({ id, data, settings, number }: StatsBlock & { number?: nu
       {variant === 'row' ? (
         <dl className={cn('grid grid-cols-2 border-t lg:grid-cols-4', dark ? 'border-white/12' : 'border-line')}>
           {data.items.map((s, i) => (
-            <div key={s.label} className={cn('flex flex-col-reverse py-8 pr-6', i % 2 === 1 && 'pl-6 sm:pl-8', i > 1 && 'border-t lg:border-t-0', i > 0 && 'lg:border-l lg:pl-8', dark ? 'border-white/12' : 'border-line')}>
+            <div key={s.label} className={cn('flex flex-col-reverse justify-end py-8 pr-6', i % 2 === 1 && 'pl-6 sm:pl-8', i > 1 && 'border-t lg:border-t-0', i > 0 && 'lg:border-l lg:pl-8', dark ? 'border-white/12' : 'border-line')}>
               <dt className={cn('mt-3 text-sm', dark ? 'text-ink-300' : 'text-ink-500')}>{s.label}</dt>
               <dd className="font-display text-[clamp(2.5rem,2rem+2vw,3.5rem)] leading-none font-semibold tracking-[-0.035em]">{s.value}</dd>
             </div>

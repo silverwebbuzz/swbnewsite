@@ -11,7 +11,8 @@ export function ComparisonTable({ id, data, settings, number }: ComparisonTableB
   return (
     <Section tone={tone} id={settings?.anchor} labelledBy={headingId}>
       <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} intro={data.intro} layout="split" />
-      <div className="overflow-x-auto rounded-xl border border-line bg-white" role="region" aria-label={`${data.title} (table, scrolls sideways)`} tabIndex={0}>
+      {/* relative: keeps the visually hidden "No" labels inside the scroll box. */}
+      <div className="relative overflow-x-auto rounded-xl border border-line bg-white" role="region" aria-label={`${data.title} (table, scrolls sideways)`} tabIndex={0}>
         <table className="w-full min-w-[40rem] border-collapse text-left text-[0.9375rem]">
           <thead>
             <tr className="border-b border-line">

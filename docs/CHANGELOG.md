@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-31: Responsive check of every page
+
+- New `scripts/qa/responsive.mjs` loads every sitemap page at seven widths (320 to 1440px) and reports sideways scrolling, cut-off content, small text and tap targets, and form fields that make iOS zoom.
+- Fixed: header overflow at 320px, wide tables, forms and long words stretching the page, the "Most chosen" badge covering plan names, and double spacing under section headings on phones and tablets.
+- Form fields use 16px text. Long button labels wrap on phones. The mobile menu closes when a rotated tablet switches to the desktop menu.
+
 ## 2026-12-11: Content depth rollout
 
 The approved pilot approach is now rolling out to all UAE pages, in batches. Every page is checked for: one h1, no accessibility (axe) violations, no broken links, and an unchanged save in the admin keeping the page identical.

@@ -55,8 +55,15 @@ export function MainNav({ items, cta, contacts }: { items: MenuItem[]; cta?: Rea
     document.documentElement.style.overflow = drawer ? 'hidden' : '';
     if (!drawer) return;
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setDrawer(false);
+    // Turning a tablet can switch to the desktop menu: close the drawer so the page scrolls again.
+    const desktop = window.matchMedia('(min-width: 80rem)');
+    const onDesktop = () => desktop.matches && setDrawer(false);
     document.addEventListener('keydown', onKey);
-    return () => document.removeEventListener('keydown', onKey);
+    desktop.addEventListener('change', onDesktop);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      desktop.removeEventListener('change', onDesktop);
+    };
   }, [drawer]);
 
   const isActive = (href: string) => pathname === href || (href !== '/' && pathname.startsWith(href));

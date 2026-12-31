@@ -14,7 +14,7 @@ export function Faq({ id, data, settings, number }: FaqBlock & { number?: number
   return (
     <Section tone={tone} id={settings?.anchor ?? 'faq'} labelledBy={headingId}>
       <div className="grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-20">
-        <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} intro={data.intro} className="lg:sticky lg:top-28 lg:self-start" />
+        <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} intro={data.intro} flush className="lg:sticky lg:top-28 lg:self-start" />
         <div className="divide-y divide-line border-y border-line">
           {data.items.map((item, i) => (
             <details key={item.question} className="group" open={i === 0}>
