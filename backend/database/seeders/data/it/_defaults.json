@@ -84,7 +84,7 @@
     "text": "Tell us about your project and we will reply with ideas, a plan and a free quote.",
     "ctas": [
       { "label": "Get in touch", "href": "/contact-us/", "variant": "light" },
-      { "label": "WhatsApp us", "href": "https://wa.me/918200455497", "variant": "outline-light", "external": true }
+      { "label": "Email us", "href": "mailto:info@silverwebbuzz.com", "variant": "outline-light" }
     ]
   },
   "processes": {

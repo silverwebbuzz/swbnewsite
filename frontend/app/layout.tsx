@@ -41,7 +41,7 @@ export default async function RootLayout({ children }: LayoutProps<'/'>) {
           {children}
         </main>
         <SiteFooter />
-        <QuickContact whatsapp={site.whatsapp} />
+        <QuickContact email={site.email} />
         <JsonLd
           data={{
             '@context': 'https://schema.org',
@@ -64,7 +64,7 @@ export default async function RootLayout({ children }: LayoutProps<'/'>) {
             logo: `${SITE_URL}${site.logo.src}`,
             email: site.email,
             address: { '@type': 'PostalAddress', addressLocality: 'Ahmedabad', addressRegion: 'Gujarat', addressCountry: 'IN' },
-            contactPoint: site.phones.map((p) => ({ '@type': 'ContactPoint', telephone: p.href.replace('tel:', ''), contactType: 'sales', areaServed: p.label === 'USA' ? 'US' : 'IN' })),
+            contactPoint: { '@type': 'ContactPoint', email: site.email, contactType: 'sales', availableLanguage: 'en' },
             sameAs: site.social.map((s) => s.href),
           }}
         />

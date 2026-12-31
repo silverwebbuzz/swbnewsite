@@ -43,30 +43,12 @@ export async function SiteFooter() {
             ) : null}
           </div>
           <ul className="flex flex-wrap gap-x-8 gap-y-3 text-[0.9375rem]">
-            {site.phones.map((p) => (
-              <li key={p.href}>
-                <a href={p.href} className="inline-flex items-center gap-2.5 hover:text-white">
-                  <Icon name="phone" className="size-4 text-brand-300" />
-                  <span>
-                    <span className="text-ink-300">{p.label}:</span> {p.value}
-                  </span>
-                </a>
-              </li>
-            ))}
             <li>
               <a href={`mailto:${site.email}`} className="inline-flex items-center gap-2.5 hover:text-white">
                 <Icon name="mail" className="size-4 text-brand-300" />
                 {site.email}
               </a>
             </li>
-            {site.whatsapp ? (
-              <li>
-                <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2.5 hover:text-white">
-                  <Icon name="whatsapp" className="size-4 text-brand-300" />
-                  WhatsApp us
-                </a>
-              </li>
-            ) : null}
           </ul>
         </div>
 

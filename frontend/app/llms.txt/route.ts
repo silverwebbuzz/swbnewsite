@@ -22,7 +22,7 @@ export async function GET() {
     '',
     settings.disclaimer,
     '',
-    `Contact: ${settings.email}${settings.phones.map((p) => `, ${p.label} ${p.value}`).join('')}`,
+    `Contact: ${settings.email}`,
     '',
     ...section('Pages', 'page'),
     ...section('Case studies', 'caseStudy'),

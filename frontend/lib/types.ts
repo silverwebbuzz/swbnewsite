@@ -392,8 +392,6 @@ export type SiteSettings = {
   url: string;
   logo: { src: string; width: number; height: number; alt: string };
   email: string;
-  phones: { label: string; value: string; href: string }[];
-  whatsapp?: string;
   address: string;
   social: { label: string; href: string }[];
   disclaimer: string;

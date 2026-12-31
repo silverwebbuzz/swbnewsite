@@ -5,9 +5,7 @@ import { LeadForm } from './LeadForm';
 
 function asideIcon(href?: string): IconName {
   if (!href) return 'globe';
-  if (href.startsWith('tel:')) return 'phone';
   if (href.startsWith('mailto:')) return 'mail';
-  if (href.includes('wa.me')) return 'whatsapp';
   return 'globe';
 }
 

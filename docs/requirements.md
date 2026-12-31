@@ -62,4 +62,4 @@ These apply to every phase and are checked again at launch (Phase 6).
 ## 4. Data ownership (owner decision, 2026-12-09)
 - Leads are managed in a **built-in CRM inside the Laravel admin**: pipeline stages, notes, follow-ups, assignment, source/UTM, CSV export. No HubSpot or other third-party CRM.
 - Avoid third-party services that receive visitor or lead data wherever practical: no HubSpot, Crisp or third-party chat; self-hosted captcha. Email still needs an outbound mail provider/SMTP.
-- Contact details (info@silverwebbuzz.com, phones, WhatsApp) are managed in admin → Settings.
+- Contact details (email only since 31 December 2026: info@silverwebbuzz.com) are managed in admin → Settings.

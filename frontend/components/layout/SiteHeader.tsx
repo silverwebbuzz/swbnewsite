@@ -20,7 +20,7 @@ export async function SiteHeader() {
         </Link>
         <MainNav
           items={menus.header}
-          contacts={{ phones: site.phones, email: site.email, cta: site.primaryCta }}
+          contacts={{ email: site.email, cta: site.primaryCta }}
           cta={
             <ButtonLink href={site.primaryCta.href} size="sm" className="whitespace-nowrap max-[359px]:px-3">
               {site.primaryCta.label}

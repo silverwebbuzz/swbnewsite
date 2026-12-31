@@ -1386,16 +1386,15 @@
     "heading": "Request a call at a time that suits you.",
     "summary": "Pick a day and time, and we call you back.",
     "eyebrow": "Free consultation",
-    "lead": "Tell us what you are planning and when you are free. We call you by phone or on WhatsApp. The first consultation is free, with no obligation.",
+    "lead": "Tell us what you are planning and when you are free. We confirm the time by email, then call you. The first consultation is free, with no obligation.",
     "seo": {
       "title": "Request a Call: UAE Setup, Visas, Tax and IT Services",
       "description": "Choose a day and time for a free call with Silver WebBuzz about UAE company setup, visas, tax, or a website, app or software project."
     },
     "primaryCta": "Choose a time",
     "secondaryCta": {
-      "label": "WhatsApp us",
-      "href": "https://wa.me/918200455497",
-      "external": true
+      "label": "Email us",
+      "href": "mailto:info@silverwebbuzz.com"
     },
     "points": {
       "eyebrow": "On the call",
@@ -1428,7 +1427,7 @@
         ],
         [
           "We confirm the time",
-          "You get a message by email or WhatsApp with the exact time."
+          "You get a message by email with the exact time."
         ],
         [
           "We talk",
@@ -1450,16 +1449,16 @@
         "A short description of your business or project, your nationality if you need a visa, and any date you are working towards."
       ],
       [
-        "Can I talk on WhatsApp instead?",
-        "Yes. Choose a WhatsApp call in the form, or send us a message at any time."
+        "Can I write instead of talking?",
+        "Yes. Email info@silverwebbuzz.com at any time and we reply in writing."
       ]
     ],
     "form": {
       "title": "Choose a day and time.",
-      "intro": "We confirm the exact time by email or WhatsApp before we call.",
+      "intro": "We confirm the exact time by email before we call.",
       "formKey": "call-request",
       "submitLabel": "Request my call",
-      "successMessage": "We will confirm the exact time by email or WhatsApp before we call."
+      "successMessage": "We will confirm the exact time by email before we call."
     },
     "photos": {
       "hero": "minimal-meeting-room",

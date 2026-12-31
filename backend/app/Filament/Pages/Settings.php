@@ -39,7 +39,7 @@ class Settings extends Page
     protected static ?int $navigationSort = 2;
 
     /** Keys edited on this page; everything else (logo, url) is kept as is. */
-    private const KEYS = ['name', 'legalName', 'email', 'phones', 'whatsapp', 'address', 'social', 'disclaimer', 'primaryCta', 'pricesPublishedOn', 'leadNotifyEmail', 'robotsAiBlocked', 'robotsAiAllowed', 'robotsDisallow'];
+    private const KEYS = ['name', 'legalName', 'email', 'address', 'social', 'disclaimer', 'primaryCta', 'pricesPublishedOn', 'leadNotifyEmail', 'robotsAiBlocked', 'robotsAiAllowed', 'robotsDisallow'];
 
     /** @var array<string, mixed> */
     public array $data = [];
@@ -59,12 +59,6 @@ class Settings extends Page
             ])->columns(3),
             Section::make('Contact')->schema([
                 TextInput::make('email')->label('Public email')->email()->required(),
-                TextInput::make('whatsapp')->label('WhatsApp link')->url()->placeholder('https://wa.me/918200455497'),
-                Repeater::make('phones')->schema([
-                    TextInput::make('label')->required()->maxLength(30),
-                    TextInput::make('value')->label('Number as shown')->required()->maxLength(40),
-                    TextInput::make('href')->label('Dial link')->required()->startsWith(['tel:'])->maxLength(40),
-                ])->columns(3)->maxItems(4)->columnSpanFull(),
                 Repeater::make('social')->label('Social profiles')->schema([
                     TextInput::make('label')->required()->maxLength(30),
                     TextInput::make('href')->label('Link')->url()->required(),

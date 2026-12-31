@@ -491,7 +491,7 @@
           "steps": [
             {
               "title": "Free consultation",
-              "text": "Tell us about your business, the visas you need, your budget and your timeline. Call, video or WhatsApp, from anywhere in the world."
+              "text": "Tell us about your business, the visas you need, your budget and your timeline. We can meet online, from anywhere in the world."
             },
             {
               "title": "Structure and jurisdiction",
@@ -1221,7 +1221,7 @@
         },
         "data": {
           "title": "Questions founders ask us.",
-          "intro": "Can’t find your answer? Email info@silverwebbuzz.com or message us on WhatsApp.",
+          "intro": "Can’t find your answer? Email info@silverwebbuzz.com.",
           "items": [
             {
               "question": "Do you register UAE companies yourselves?",
@@ -1300,7 +1300,7 @@
             },
             {
               "name": "phone",
-              "label": "Phone or WhatsApp",
+              "label": "Phone",
               "type": "tel",
               "autoComplete": "tel",
               "half": true
@@ -1335,24 +1335,9 @@
           ],
           "aside": [
             {
-              "label": "India",
-              "value": "+91 82 0045 5497",
-              "href": "tel:+918200455497"
-            },
-            {
-              "label": "USA",
-              "value": "+1 415 792 1109",
-              "href": "tel:+14157921109"
-            },
-            {
               "label": "Email",
               "value": "info@silverwebbuzz.com",
               "href": "mailto:info@silverwebbuzz.com"
-            },
-            {
-              "label": "WhatsApp",
-              "value": "+91 82 0045 5497",
-              "href": "https://wa.me/918200455497"
             },
             {
               "label": "Office",
@@ -1783,10 +1768,9 @@
               "variant": "light"
             },
             {
-              "label": "WhatsApp us",
-              "href": "https://wa.me/918200455497",
-              "variant": "outline-light",
-              "external": true
+              "label": "Email us",
+              "href": "mailto:info@silverwebbuzz.com",
+              "variant": "outline-light"
             }
           ]
         }
@@ -2047,7 +2031,7 @@
         "settings": {},
         "data": {
           "title": "What we collect",
-          "html": "<h3>When you send an enquiry</h3>\n<p>When you fill in a form on our website, we collect what you enter: usually your name, email address, phone number, the service you are interested in and your message. With it we record:</p>\n<ul><li>the page you sent the form from and the page that referred you;</li><li>campaign tags in the link you followed, if any (for example utm_source);</li><li>your browser’s user-agent (browser and device type);</li><li>a one-way coded version (hash) of your IP address, used only to block abuse. We do not store your IP address itself.</li></ul>\n<h3>When you contact us directly</h3>\n<p>If you email, call or message us on WhatsApp, we keep the details you share and our correspondence with you.</p>\n<h3>When you become a client</h3>\n<p>To provide our services we may collect business and identity documents, such as passport copies, company documents and other information needed by licensed partners and authorities. We tell you what is needed for each service.</p>\n<h3>When you browse</h3>\n<p>We do not use analytics, advertising or tracking cookies, and our public pages set no cookies. Our servers keep standard technical logs (such as IP address, time and page requested) for a short period for security and troubleshooting. When a page cannot be found, we record the address requested and the referring page, not who visited.</p>"
+          "html": "<h3>When you send an enquiry</h3>\n<p>When you fill in a form on our website, we collect what you enter: usually your name, email address, phone number, the service you are interested in and your message. With it we record:</p>\n<ul><li>the page you sent the form from and the page that referred you;</li><li>campaign tags in the link you followed, if any (for example utm_source);</li><li>your browser’s user-agent (browser and device type);</li><li>a one-way coded version (hash) of your IP address, used only to block abuse. We do not store your IP address itself.</li></ul>\n<h3>When you contact us directly</h3>\n<p>If you email us or ask us for a call, we keep the details you share and our correspondence with you.</p>\n<h3>When you become a client</h3>\n<p>To provide our services we may collect business and identity documents, such as passport copies, company documents and other information needed by licensed partners and authorities. We tell you what is needed for each service.</p>\n<h3>When you browse</h3>\n<p>We do not use analytics, advertising or tracking cookies, and our public pages set no cookies. Our servers keep standard technical logs (such as IP address, time and page requested) for a short period for security and troubleshooting. When a page cannot be found, we record the address requested and the referring page, not who visited.</p>"
         }
       },
       {
@@ -2119,7 +2103,7 @@
         "settings": {},
         "data": {
           "title": "Other websites and services",
-          "html": "<p>Our website links to other services, such as WhatsApp and our social media profiles. When you use them, their own privacy policies apply.</p>"
+          "html": "<p>Our website links to other services, such as our social media profiles. When you use them, their own privacy policies apply.</p>"
         }
       },
       {

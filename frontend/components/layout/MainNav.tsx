@@ -6,7 +6,7 @@ import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { ButtonLink } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
 import { cn } from '@/lib/cn';
-import type { Cta, MenuItem, SiteSettings } from '@/lib/types';
+import type { Cta, MenuItem } from '@/lib/types';
 
 /**
  * Main navigation. Desktop: disclosure buttons that open mega panels (not an ARIA "menu", which
@@ -14,7 +14,7 @@ import type { Cta, MenuItem, SiteSettings } from '@/lib/types';
  * Mobile: a full-height drawer with nested <details> groups.
  * All links are real <a href> in the server HTML, so crawlers see the full menu.
  */
-type Contacts = { phones: SiteSettings['phones']; email: string; cta: Cta };
+type Contacts = { email: string; cta: Cta };
 
 export function MainNav({ items, cta, contacts }: { items: MenuItem[]; cta?: ReactNode; contacts: Contacts }) {
   const [open, setOpen] = useState<string | null>(null);
@@ -189,13 +189,6 @@ export function MainNav({ items, cta, contacts }: { items: MenuItem[]; cta?: Rea
             Request a call
           </ButtonLink>
           <ul className="mt-8 space-y-2 text-sm text-ink-300">
-            {contacts.phones.map((p) => (
-              <li key={p.href}>
-                <a href={p.href} className="hover:text-white">
-                  {p.label}: {p.value}
-                </a>
-              </li>
-            ))}
             <li>
               <a href={`mailto:${contacts.email}`} className="hover:text-white">
                 {contacts.email}

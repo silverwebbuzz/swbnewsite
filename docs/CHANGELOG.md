@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-31: Email is the only contact
+
+- Owner decision: no phone numbers or WhatsApp links on the site. info@silverwebbuzz.com is the only contact shown.
+- Removed from the header menu, footer, contact sections, "WhatsApp us" buttons (now "Email us"), llms.txt, structured data and the portfolio PDF. The phone and WhatsApp fields are gone from Settings.
+- The round button on every page now opens an email. "Request a call" stays: visitors leave their own number and the time is confirmed by email.
+- The careers pages use info@ instead of hr@silverwebbuzz.com.
+- A migration cleans stored settings, forms and pages, including pages edited in the admin. Forms still ask for the visitor's phone.
+
 ## 2026-12-31: Contact buttons, call requests and employee insurance
 
 - Every page has a round WhatsApp button at the bottom right, and a "Request a call" button from tablet size up (on phones the link is in the menu). The WhatsApp link comes from Settings; clearing it hides the button.
