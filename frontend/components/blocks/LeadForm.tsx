@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useActionState, useRef } from 'react';
 import { Button } from '@/components/ui/Button';
 import { Field } from '@/components/ui/Field';
@@ -97,9 +98,9 @@ export function LeadForm({ formKey, fields, submitLabel, consent }: { formKey: s
 function ConsentText({ text }: { text: string }) {
   return text.split(/(privacy policy)/i).map((part, index) =>
     part.toLowerCase() === 'privacy policy' ? (
-      <a key={index} href="/privacy-policy/" className="font-medium text-brand-700 underline underline-offset-2 hover:text-brand-800">
+      <Link key={index} href="/privacy-policy/" className="font-medium text-brand-700 underline underline-offset-2 hover:text-brand-800">
         {part}
-      </a>
+      </Link>
     ) : (
       part
     ),
