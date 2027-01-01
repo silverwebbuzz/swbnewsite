@@ -1,6 +1,6 @@
 # UAE pages (Phase 5)
 
-76 original pages under `/uae/`: company setup, free zones, mainland emirates, structures, visas, PRO and corporate changes, banking, tax, accounting, compliance and the free zone software offer. All are published as kind "UAE service" and can be edited in /swbadmin like any page.
+77 original pages under `/uae/`: company setup, free zones, mainland emirates, structures, visas, PRO and corporate changes, banking, tax, accounting, compliance and the free zone software offer. All are published as kind "UAE service" and can be edited in /swbadmin like any page.
 
 ## How they are built
 
@@ -35,6 +35,7 @@
   - Golden visa (checked again on 31 December 2026): AED 2m property or investment, AED 30,000 monthly salary, student grades, and terms of five or ten years. These figures are also in the eligibility check on the page: update the questions there too.
   - UBO updates: due within 15 days.
   - Employee insurance (31 December 2026): MOHRE basic health package AED 320 a year, ILOE premiums AED 5 or 10 a month with an AED 400 fine, bank guarantee AED 3,000 per worker, or a 30-month policy at AED 137.50, 180 or 250.
+  - Ecommerce launch (31 December 2026): TDRA certificate free, two working days, .ae domain needed for websites; Shopify Payments in the UAE on Advanced (August 2026) and before that Plus.
 
   Review these figures whenever the rules change.
 

@@ -20,6 +20,7 @@ Every /uae/ URL linked from the menus, footer and home page (revision 4). All 74
 - /uae/customs-registration/
 - /uae/document-attestation/
 - /uae/e-invoicing/
+- /uae/ecommerce-launch-package/
 - /uae/ecommerce-licence/
 - /uae/faq/
 - /uae/foundation/

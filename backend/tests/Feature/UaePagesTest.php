@@ -33,7 +33,7 @@ class UaePagesTest extends TestCase
     public function test_every_linked_uae_page_has_a_spec_with_the_legal_note_and_a_form(): void
     {
         $builder = new UaePageBuilder;
-        $this->assertCount(76, $builder->paths());
+        $this->assertCount(77, $builder->paths());
 
         foreach ($builder->paths() as $path) {
             $page = $builder->build($path);
@@ -198,6 +198,39 @@ class UaePagesTest extends TestCase
         $this->postJson('/api/v1/forms/call-request', [...$request, ...$answers, 'call_time' => 'Midnight'])->assertUnprocessable();
         $this->postJson('/api/v1/forms/call-request', [...$request, ...$answers])->assertCreated();
         $this->assertEquals($answers, Lead::sole()->data);
+    }
+
+    public function test_the_ecommerce_launch_page_uses_its_own_form_and_stores_the_answers(): void
+    {
+        Mail::fake();
+        config(['cms.altcha.enabled' => false]);
+        $this->artisan('cms:uae-pages', ['--only' => ['/uae/ecommerce-launch-package/']])->assertSuccessful();
+
+        $blocks = collect($this->getJson('/api/v1/content?path=/uae/ecommerce-launch-package/')->assertOk()->json('data.blocks'));
+        $this->assertSame('ecommerce-launch', $blocks->firstWhere('type', 'contactForm')['data']['formKey']);
+        $this->assertCount(3, $blocks->firstWhere('type', 'pricingCards')['data']['plans']);
+
+        $answers = ['products' => 'Handmade candles', 'customers' => 'Both', 'store_platform' => 'Shopify'];
+        $request = ['name' => 'Asha Patel', 'email' => 'asha@example.com', 'service' => 'Ecommerce launch: starting from scratch', ...$answers];
+        $this->postJson('/api/v1/forms/ecommerce-launch', [...$request, 'store_platform' => 'Unknown'])->assertUnprocessable();
+        $this->postJson('/api/v1/forms/ecommerce-launch', $request)->assertCreated();
+        $this->assertEquals($answers, Lead::sole()->data);
+    }
+
+    public function test_ecommerce_launch_link_is_added_to_the_menus_once(): void
+    {
+        $links = [['label' => 'Ecommerce licence', 'href' => '/uae/ecommerce-licence/'], ['label' => 'My link', 'href' => '/mine/']];
+        Menu::query()->updateOrCreate(['location' => 'header'], ['name' => 'Header', 'items' => [['label' => 'Setup', 'href' => '/uae/', 'groups' => [['title' => 'Start here', 'links' => $links]]]]]);
+        Menu::query()->updateOrCreate(['location' => 'footer'], ['name' => 'Footer', 'items' => [['title' => 'Setup', 'links' => [['label' => 'Setup packages', 'href' => '/uae/packages/']]]]]);
+
+        $migration = require database_path('migrations/2026_12_31_130100_add_ecommerce_launch_link_to_menus.php');
+        $migration->up();
+        $migration->up();
+
+        $header = Menu::query()->where('location', 'header')->sole()->items;
+        $this->assertSame(['/uae/ecommerce-licence/', '/uae/ecommerce-launch-package/', '/mine/'], array_column($header[0]['groups'][0]['links'], 'href'));
+        $footer = Menu::query()->where('location', 'footer')->sole()->items;
+        $this->assertSame(['/uae/packages/', '/uae/ecommerce-launch-package/'], array_column($footer[0]['links'], 'href'));
     }
 
     public function test_menu_migration_adds_the_new_links_once_and_keeps_other_edits(): void

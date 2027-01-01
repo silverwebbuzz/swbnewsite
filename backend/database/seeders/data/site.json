@@ -69,6 +69,10 @@
                 "href": "/uae/ecommerce-licence/"
               },
               {
+                "label": "Ecommerce launch package",
+                "href": "/uae/ecommerce-launch-package/"
+              },
+              {
                 "label": "Business activities",
                 "href": "/uae/business-activities/"
               },
@@ -757,6 +761,10 @@
           {
             "label": "Setup packages",
             "href": "/uae/packages/"
+          },
+          {
+            "label": "Ecommerce launch package",
+            "href": "/uae/ecommerce-launch-package/"
           }
         ]
       },

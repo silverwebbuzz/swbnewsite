@@ -1370,6 +1370,7 @@
             "<strong>Mainland company</strong> suits businesses that sell to UAE customers, need city premises or plan to hire a larger team.",
             "<strong>Holding and structuring</strong> suits investors and groups who need an offshore, holding, SPV or foundation layer above operating companies."
           ],
+          "Opening an online store? The <a href=\"/uae/ecommerce-launch-package/\">ecommerce launch package</a> adds the website, payments and VAT to the licence.",
           "Not sure? Start with the free consultation; we recommend one, and you can change your mind before anything is filed."
         ]
       }
@@ -2105,14 +2106,14 @@
       "description": "How to sell online in the UAE legally: mainland and free zone ecommerce licences, Dubai eTrader, TDRA approval, the 2023 e-commerce law, payments, VAT and marketplaces."
     },
     "secondaryCta": {
-      "label": "See ecommerce development",
-      "href": "/services/shopify-development-company/"
+      "label": "See the launch package",
+      "href": "/uae/ecommerce-launch-package/"
     },
     "intro": {
       "title": "Online selling is licensed trade.",
       "body": [
         "In the UAE, selling through a website, an app, a marketplace or social media is treated like any other trade: you need a licence that covers e-commerce. The rules are set by Federal Decree-Law No. 14 of 2023 on trading by modern technology means, which covers both physical goods sold online and digital products such as subscriptions and services.",
-        "Facts on this page were checked against the UAE government portal (u.ae) and Dubai's official portals on 11 December 2026."
+        "Facts on this page were checked against the UAE government portal (u.ae) and Dubai's official portals on 11 December 2026, and TDRA's approval rules on 31 December 2026."
       ]
     },
     "points": {
@@ -2187,9 +2188,9 @@
       ]
     ],
     "related": [
+      "/uae/ecommerce-launch-package/",
       "/uae/payment-gateway/",
       "/uae/vat/registration/",
-      "/uae/trade-licence/",
       "/uae/bank-account/"
     ],
     "heading": "Selling online in the UAE: which licence you need, and the rules that come with it.",
@@ -2213,7 +2214,7 @@
         "title": "Rules every online seller follows.",
         "body": [
           [
-            "<strong>TDRA approval:</strong> e-commerce licences need a no-objection certificate for the e-activity from the Telecommunications and Digital Government Regulatory Authority.",
+            "<strong>TDRA approval:</strong> e-commerce licences need a no-objection certificate for the e-activity from the Telecommunications and Digital Government Regulatory Authority. If you sell through a website, TDRA says it must be on a .ae domain.",
             "<strong>Permitted products only:</strong> sell only goods and services approved for trade in the UAE, and get the extra approvals restricted products need, such as food, cosmetics, supplements or medical items.",
             "<strong>Honest information:</strong> accurate product descriptions, prices and terms, with no misleading practices.",
             "<strong>Invoices:</strong> issue an electronic invoice for every purchase.",
@@ -2255,7 +2256,7 @@
         "eyebrow": "Launch checklist",
         "title": "Launching a compliant online store, step by step.",
         "body": [
-          "<ol><li>Choose the route: mainland, free zone or a home-based licence.</li><li>Get the licence with e-commerce and product activities.</li><li>Obtain the TDRA no-objection certificate for the e-activity.</li><li>Open a corporate bank account.</li><li>Apply for a payment gateway with your licence, bank details and live website.</li><li>Register with customs if you import stock.</li><li>Publish clear terms, delivery, refund and privacy policies and your licence details on the site.</li><li>Register for VAT when you approach the threshold, and for corporate tax.</li></ol>"
+          "<ol><li>Choose the route: mainland, free zone or a home-based licence.</li><li>Get the licence with e-commerce and product activities.</li><li>Register a .ae domain and obtain the TDRA no-objection certificate for the e-activity.</li><li>Open a corporate bank account.</li><li>Apply for a payment gateway with your licence, bank details and live website.</li><li>Register with customs if you import stock.</li><li>Publish clear terms, delivery, refund and privacy policies and your licence details on the site.</li><li>Register for VAT when you approach the threshold, and for corporate tax.</li></ol>"
         ]
       }
     ],
@@ -2506,6 +2507,331 @@
     "photos": {
       "hero": "burj-al-arab-coast",
       "form": "burj-khalifa-night"
+    }
+  },
+  {
+    "path": "/uae/ecommerce-launch-package/",
+    "nav": "Ecommerce launch package",
+    "title": "UAE ecommerce launch package",
+    "heading": "Launch your online store in the UAE: licence, bank, payments and website together.",
+    "summary": "Licence, bank account, payments, online store and VAT, planned and quoted as one project.",
+    "eyebrow": "Ecommerce launch package",
+    "parent": "/uae/packages/",
+    "lead": "Opening an online store in the UAE usually means a setup consultant, a bank, a payment provider, a web agency and an accountant. We bring the work into one plan and one written quote, and our own developers build the store.",
+    "seo": {
+      "title": "UAE Ecommerce Launch Package: Licence, Bank, Payments and Store",
+      "description": "Start selling online in the UAE with one plan: ecommerce licence, TDRA approval, .ae domain, bank account, payment gateway, Shopify or WooCommerce store, and VAT."
+    },
+    "primaryCta": "Get a quote",
+    "secondaryCta": {
+      "label": "See the options",
+      "href": "#packages"
+    },
+    "intro": {
+      "title": "Why these jobs belong together.",
+      "body": [
+        "Each part of an online store waits for another. The payment provider asks for your licence, your bank account and a working website. The website needs a .ae address and the right company name. The licence has to list the products you plan to sell. When separate companies handle each part, a small mismatch can send you back to the start.",
+        "We plan everything around one order of work, so the store is being built while the licence and bank file move forward.",
+        "The rules on this page were checked against u.ae, TDRA, the Federal Tax Authority and Shopify's help pages on 31 December 2026."
+      ],
+      "photo": "online-store-laptop"
+    },
+    "points": {
+      "eyebrow": "What is included",
+      "anchor": "included",
+      "title": "Six parts, one plan.",
+      "items": [
+        [
+          "Ecommerce licence",
+          "Mainland or free zone, with activities that match what you sell. A licensed UAE partner handles the filing.",
+          "document",
+          "/uae/ecommerce-licence/"
+        ],
+        [
+          "TDRA approval and .ae domain",
+          "The no-objection certificate for selling online, and the web address it depends on.",
+          "globe"
+        ],
+        [
+          "Business bank account",
+          "A prepared bank file and introductions to banks that suit online sellers.",
+          "bank",
+          "/uae/bank-account/"
+        ],
+        [
+          "Online store",
+          "Shopify, WooCommerce or custom, designed and built by our own developers.",
+          "cart",
+          "/services/ecommerce-development-services/"
+        ],
+        [
+          "Payments and delivery",
+          "A payment provider that accepts your licence, plus courier and order settings.",
+          "wallet",
+          "/uae/payment-gateway/"
+        ],
+        [
+          "VAT and invoices",
+          "Tax settings in the store, clear digital invoices, and registration when you need it.",
+          "receipt",
+          "/uae/vat/registration/"
+        ]
+      ],
+      "photos": [
+        "signing-papers",
+        "laptop-keyboard",
+        "business-consultation",
+        "developer-laptop",
+        "card-payment",
+        "desk-calculator"
+      ]
+    },
+    "blocks": [
+      {
+        "id": "packages",
+        "type": "pricingCards",
+        "settings": {
+          "eyebrow": "Options",
+          "anchor": "packages"
+        },
+        "data": {
+          "title": "Start from where you are now.",
+          "intro": "Already have a licence or a store? You only pay for the parts that are missing.",
+          "plans": [
+            {
+              "name": "Store for a licensed company",
+              "description": "You have a UAE licence and need to start selling online.",
+              "features": [
+                "Check that your licence covers online sales",
+                "TDRA approval and .ae domain guidance",
+                "Shopify or WooCommerce store",
+                "Payment provider application and connection",
+                "Delivery, VAT and invoice settings",
+                "Testing and launch"
+              ],
+              "cta": {
+                "label": "Get a quote",
+                "href": "#contact"
+              }
+            },
+            {
+              "name": "Full launch",
+              "description": "You are starting from an idea and need everything.",
+              "features": [
+                "Mainland or free zone recommendation",
+                "Licence coordinated with a licensed partner",
+                "TDRA approval and .ae domain guidance",
+                "Bank file and bank introductions",
+                "Shopify or WooCommerce store",
+                "Payment provider application and connection",
+                "Delivery, VAT and invoice settings",
+                "Testing and launch"
+              ],
+              "cta": {
+                "label": "Get a quote",
+                "href": "#contact"
+              }
+            },
+            {
+              "name": "Licence for an existing store",
+              "description": "You already sell online elsewhere and want a UAE company.",
+              "features": [
+                "Mainland or free zone recommendation",
+                "Licence coordinated with a licensed partner",
+                "TDRA approval and .ae domain guidance",
+                "Bank file and bank introductions",
+                "Store updates for UAE prices, VAT and policies",
+                "UAE payment provider connection"
+              ],
+              "cta": {
+                "label": "Get a quote",
+                "href": "#contact"
+              }
+            }
+          ],
+          "disclaimer": "Each quote lists our work, partner fees and government fees on separate lines. Licences, bank accounts and payment providers are approved by the authority, bank or provider, so approval cannot be guaranteed."
+        }
+      }
+    ],
+    "sections": [
+      {
+        "anchor": "rules",
+        "eyebrow": "Before you build",
+        "title": "Three rules that shape the store.",
+        "at": "middle",
+        "body": [
+          "<h3>Your website needs a .ae address</h3>",
+          "Every ecommerce licence needs approval from TDRA, the UAE's telecoms and digital government regulator. TDRA says that a website used for the activity must be on a .ae domain. If you already own a .com, plan for a .ae address as well. TDRA lists the certificate as free, with an expected time of two working days.",
+          "<h3>A free zone licence has limits on the mainland</h3>",
+          "Free zone companies can trade inside their zone and internationally. According to u.ae, selling directly on the mainland may need a local distributor or extra approvals. If most of your customers will be in the UAE, we compare both routes before you pay for a licence.",
+          "<h3>Some products need their own approval</h3>",
+          "Food, cosmetics, supplements and medical items are common examples. We check your product list first, because it affects the licence, the import process and which payment providers will accept you."
+        ],
+        "photo": "packing-parcel"
+      },
+      {
+        "anchor": "platform",
+        "eyebrow": "The store",
+        "title": "Shopify or WooCommerce for a UAE store?",
+        "at": "middle",
+        "body": [
+          "<table><tbody><tr><th>Question</th><th>Shopify</th><th>WooCommerce</th></tr><tr><td>Who runs the hosting?</td><td>Shopify, as part of your plan</td><td>You choose and pay for hosting</td></tr><tr><td>Running costs</td><td>Monthly plan and any paid apps</td><td>Hosting, updates and any paid plugins</td></tr><tr><td>Taking card payments</td><td>Shopify Payments on eligible plans, or another provider</td><td>A separate payment provider</td></tr><tr><td>Suits</td><td>Teams that want simple daily running</td><td>Content-rich stores that need more control</td></tr></tbody></table>",
+          "Shopify opened Shopify Payments to UAE stores on its Advanced plan in August 2026; before that it was only for Plus. It accepts sole establishments and LLCs, on the mainland or in a free zone, with a UAE bank account in AED. On other plans you connect a separate payment provider.",
+          "Selling a large or unusual range? We also build on Magento and custom platforms. Starting prices for a standard store are on our <a href=\"/e-commerce-packages/\">ecommerce website packages</a> page; a UAE payment provider and other extras are quoted on top."
+        ]
+      },
+      {
+        "anchor": "costs",
+        "eyebrow": "Costs",
+        "title": "What your quote covers, and what others charge.",
+        "at": "end",
+        "body": [
+          "There is no single price here because the licence route, product range and number of visas change the total. Your quote separates three kinds of cost:",
+          [
+            "<strong>Our work:</strong> planning, coordination, store design and build, connections, testing and launch.",
+            "<strong>Setup costs:</strong> licence and authority fees, partner fees, any visas and any office or desk.",
+            "<strong>Running costs paid to others:</strong> domain, hosting or Shopify plan, paid apps, payment provider fees, couriers and licence renewal."
+          ],
+          "For a first look at the setup part, try the <a href=\"/uae/cost-calculator/\">setup cost calculator</a>."
+        ],
+        "photo": "finance-tablet"
+      }
+    ],
+    "steps": {
+      "title": "From idea to first order.",
+      "intro": "Steps two to four overlap where they can. Timing depends on the authority, the bank and how soon your documents and product details are ready.",
+      "items": [
+        [
+          "Plan and quote",
+          "We go through your products, customers and budget, then send a written plan with every cost on its own line."
+        ],
+        [
+          "Licence and .ae address",
+          "A licensed partner files the licence. The domain and TDRA approval are arranged alongside it."
+        ],
+        [
+          "Bank file and store build",
+          "We prepare the bank application while our developers design the store and load your products."
+        ],
+        [
+          "Payment approval",
+          "The provider reviews your licence, bank account and finished website, including your policies."
+        ],
+        [
+          "Test and launch",
+          "We place test orders, check delivery, refunds and invoices, then open the store."
+        ],
+        [
+          "After launch",
+          "Help with store updates, bookkeeping, VAT and renewals, if you want it."
+        ]
+      ]
+    },
+    "table": {
+      "eyebrow": "Who does what",
+      "title": "Clear roles from the start.",
+      "columns": [
+        "Silver WebBuzz",
+        "Partner, bank or authority",
+        "You"
+      ],
+      "rows": [
+        [
+          "Licence",
+          "Advice and documents",
+          "Files and issues the licence",
+          "Choose the route and sign"
+        ],
+        [
+          "Bank account",
+          "Bank file and introductions",
+          "Reviews and decides",
+          "Attend any bank meeting"
+        ],
+        [
+          "Online store",
+          "Design, build and testing",
+          "Not involved",
+          "Products, photos and approval"
+        ],
+        [
+          "Payments",
+          "Application help and connection",
+          "Reviews and decides",
+          "Sign the provider agreement"
+        ],
+        [
+          "VAT",
+          "Store settings and registration help",
+          "Issues the tax number",
+          "Share your sales figures"
+        ]
+      ]
+    },
+    "checklist": {
+      "eyebrow": "What to prepare",
+      "title": "What helps us start quickly.",
+      "items": [
+        "Passport copies for each owner, plus Emirates ID or visa for UAE residents",
+        "Two or three possible company names",
+        "A list of products, with where they come from",
+        "Where your customers are and where you will keep stock",
+        "Your logo, product photos and descriptions, if you have them",
+        "Your current licence or store link, if you already have one"
+      ]
+    },
+    "faq": [
+      [
+        "How much does the package cost?",
+        "It depends on your licence route, products, visas and store. We send a written quote with our work, partner fees and government fees on separate lines."
+      ],
+      [
+        "How long does it take to launch?",
+        "There is no fixed time, because the authority, bank and payment provider each make their own decision. We give you a realistic schedule once we know your route and products, and build the store in parallel to save time."
+      ],
+      [
+        "Can I use my existing .com website?",
+        "You can keep it, but TDRA says a website used for an ecommerce activity must be on a .ae domain. We help you add a .ae address and set up the redirects between the two."
+      ],
+      [
+        "Can I start the store before the licence is issued?",
+        "Yes. Design, product pages and policies can all be prepared. We open the store for orders only when the licence and payments are ready."
+      ],
+      [
+        "Do you guarantee the bank account or payment gateway?",
+        "No. Banks and payment providers make their own decisions. We prepare a complete file and suggest providers that suit your licence and products."
+      ],
+      [
+        "Do I need to register for VAT straight away?",
+        "A UAE business must register when its taxable sales and imports pass AED 375,000 in the previous 12 months, or are expected to in the next 30 days. You can choose to register from AED 187,500. Different rules apply to businesses based outside the UAE."
+      ],
+      [
+        "Who owns the store and the domain?",
+        "You do. The store, content, customer data and domain are held in your name or your company's name."
+      ],
+      [
+        "Can I also sell on marketplaces?",
+        "Yes, if your licence covers it. Marketplaces have their own checks, and we can connect your store so stock and orders stay in step."
+      ]
+    ],
+    "relatedTitle": "Read more about each part.",
+    "related": [
+      "/uae/ecommerce-licence/",
+      "/uae/payment-gateway/",
+      "/uae/bank-account/",
+      "/uae/customs-registration/"
+    ],
+    "form": {
+      "eyebrow": "Get a quote",
+      "title": "Tell us about your store.",
+      "intro": "A few details are enough for a first plan. We reply by email, and there is no obligation.",
+      "formKey": "ecommerce-launch",
+      "submitLabel": "Get my quote",
+      "successMessage": "We will review your details and reply by email with questions or a first plan."
+    },
+    "photos": {
+      "hero": "boxes-hand-truck",
+      "form": "dubai-business-bay-night"
     }
   }
 ]

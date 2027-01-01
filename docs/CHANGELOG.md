@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-31: UAE ecommerce launch package
+
+- New page /uae/ecommerce-launch-package/: licence, TDRA approval, .ae domain, bank account, store, payments and VAT as one project, with three starting points. No price is shown: visitors ask for a quote.
+- Its form (`ecommerce-launch`, added by a migration) asks what they sell, where they are now, where customers are and which platform. The answers are saved on the lead.
+- A migration adds the page to the header and footer menus and keeps other menu edits.
+- The ecommerce licence page now says a website needs a .ae domain for TDRA approval, and the payment gateway page covers Shopify Payments in the UAE. The setup packages and e-commerce packages pages link to the new page.
+- Sources read on 31 December 2026: u.ae (ecommerce), TDRA (certificate for e-activity) and Shopify (changelog and UAE requirements). The VAT thresholds come from search extracts of the Federal Tax Authority's pages, which did not open.
+- After deploying without this database, run `cms:uae-pages`, then `cms:uae-pages --refresh` with `--only=` for /uae/ecommerce-licence/, /uae/packages/ and /uae/payment-gateway/, and `cms:it-pages --only=/e-commerce-packages/`.
+
 ## 2026-12-31: Email is the only contact
 
 - Owner decision: no phone numbers or WhatsApp links on the site. info@silverwebbuzz.com is the only contact shown.
