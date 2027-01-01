@@ -25,7 +25,7 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.5'
-          extensions: pdo_sqlite, intl, zip, gd, exif, bcmath, redis, imagick
+          extensions: pdo_sqlite, intl, zip, gd, exif, bcmath, redis
           coverage: none
       - uses: actions/cache@v4
         with:
@@ -80,7 +80,7 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.5'
-          extensions: pdo_mysql, intl, zip, gd, exif, bcmath, imagick
+          extensions: pdo_mysql, intl, zip, gd, exif, bcmath
           coverage: none
       - uses: actions/cache@v4
         with:

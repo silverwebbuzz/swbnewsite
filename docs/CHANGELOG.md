@@ -3,7 +3,7 @@
 ## 2027-01-01: Server setup no longer reports installed PHP extensions as missing
 
 - `server-setup.sh` and `apache-config.sh` piped a list into `grep -q` with `pipefail` on, which failed at random. They now read the list once and then search it.
-- On this server PHP 8.5's imagick needs the `ImageMagick7-libs` package (remi-safe).
+- Image sizes are now made with GD instead of imagick. Webuzo's PHP 8.5 cannot load imagick: its own font library clashes with the system's. Images over 50 megapixels are kept but not resized.
 
 ## 2027-01-01: Only what the live site needs in git
 

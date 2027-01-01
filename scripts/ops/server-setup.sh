@@ -2,7 +2,7 @@
 # One-time preparation of the Webuzo server for the site (run as root from the repository folder,
 # after .env.production and backend/.env are filled in). Safe to run again. See docs/launch.md.
 # It does not touch the domain's routing: that is scripts/ops/apache-config.sh, later.
-#   1. PHP: turns on the imagick extension for the site's PHP version (image sizes) and checks the rest.
+#   1. PHP: checks the extensions the site needs.
 #   2. Files: ownership by the site user, readable by Apache where it serves files, secrets private.
 #   3. PM2: the site user's own PM2, started at boot (root's PM2 and its apps are left alone).
 #   4. Backups folder, and the internal Apache listener for Laravel.
@@ -20,21 +20,22 @@ echo "==> PHP $("$PHP_BIN" -r 'echo PHP_VERSION;') ($PHP_BIN)"
 # The list is read once into a variable: piping php straight into "grep -q" fails at random under
 # pipefail, because grep stops reading at the first match.
 modules="$("$PHP_BIN" -m 2>/dev/null)"
-if ! grep -qix imagick <<<"$modules"; then
-  echo "extension=imagick.so" > "$PHP_DIR/etc/php.d/zz-swbnewsite-imagick.ini"
+# An earlier version of this script turned on imagick, which cannot load here (font library clash).
+if [ -f "$PHP_DIR/etc/php.d/zz-swbnewsite-imagick.ini" ]; then
+  rm -f "$PHP_DIR/etc/php.d/zz-swbnewsite-imagick.ini"
   systemctl restart "$PHP_SERVICE"
-  modules="$("$PHP_BIN" -m 2>/dev/null)"
 fi
 missing=""
-for ext in pdo_mysql intl zip gd exif bcmath pcntl mbstring fileinfo sodium imagick "Zend OPcache"; do
+for ext in pdo_mysql intl zip gd exif bcmath pcntl mbstring fileinfo sodium "Zend OPcache"; do
   grep -qix "$ext" <<<"$modules" || missing="$missing $ext"
 done
 if [ -n "$missing" ]; then
   echo "Missing PHP extensions:$missing. Turn them on in Webuzo (PHP extensions for $(basename "$PHP_DIR")) and run again." >&2
   exit 1
 fi
-"$PHP_BIN" -r 'exit(in_array("WEBP", Imagick::queryFormats("WEBP")) ? 0 : 1);' \
-  || { echo "ImageMagick has no WebP support: dnf install ImageMagick7-libs libwebp, then run again." >&2; exit 1; }
+# Image sizes are made with GD (backend/app/Support/MediaVariants.php).
+"$PHP_BIN" -r '$i = gd_info(); exit(!empty($i["WebP Support"]) && !empty($i["JPEG Support"]) && !empty($i["PNG Support"]) ? 0 : 1);' \
+  || { echo "PHP's gd extension cannot handle WebP, JPEG and PNG images. Send this message to the developer." >&2; exit 1; }
 [ -S "$PHP_FPM_SOCKET" ] || { echo "No PHP-FPM socket at $PHP_FPM_SOCKET. Check PHP_FPM_SOCKET in .env.production." >&2; exit 1; }
 pool="$(grep -rls "$SWB_USER" "$PHP_DIR/etc/php-fpm.d" 2>/dev/null | head -1 || true)"
 echo "PHP-FPM pool: ${pool:-not found}; $(grep -hE '^\s*pm\.max_children' "${pool:-/dev/null}" 2>/dev/null || echo 'pm.max_children: default') (keep NEXT_BUILD_CPUS x 6 at or below it)"

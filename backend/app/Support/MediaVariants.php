@@ -3,9 +3,10 @@
 namespace App\Support;
 
 use App\Models\Media;
+use GdImage;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Storage;
-use Imagick;
+use RuntimeException;
 use Throwable;
 
 /**
@@ -14,12 +15,16 @@ use Throwable;
  *
  * All four widths always exist (never upscaled: a small image's copies keep its own size), so the
  * front end can build srcset URLs from the original path alone (frontend/lib/image-loader.ts).
- * nginx serves them as static files with long-lived cache headers: no image server at runtime.
+ * Uses GD, because the live server's PHP cannot load imagick.
+ * Apache serves them as static files with long-lived cache headers: no image server at runtime.
  */
 class MediaVariants
 {
     /** Keep in sync with WIDTHS in frontend/lib/image-loader.ts. */
     public const WIDTHS = [480, 768, 1200, 1600];
+
+    /** GD holds the whole image in memory: 50 megapixels fit in the 512 MB set in public/.user.ini. */
+    private const MAX_PIXELS = 50_000_000;
 
     private const RASTER = ['image/jpeg', 'image/png', 'image/webp', 'image/avif'];
 
@@ -45,25 +50,31 @@ class MediaVariants
         $disk = Storage::disk($media->disk);
 
         try {
-            $source = new Imagick($disk->path($media->path));
-            $source->autoOrient();
-            $source->stripImage();
+            $source = $this->read($disk->path($media->path), $media->mime_type);
+            $sourceWidth = imagesx($source);
+            $sourceHeight = imagesy($source);
 
             foreach (self::WIDTHS as $width) {
-                $copy = clone $source;
+                $copyWidth = min($width, $sourceWidth);
+                $copyHeight = max(1, (int) round($sourceHeight * $copyWidth / $sourceWidth));
+                $copy = imagecreatetruecolor($copyWidth, $copyHeight);
+                imagealphablending($copy, false);
+                imagesavealpha($copy, true);
+                imagecopyresampled($copy, $source, 0, 0, 0, 0, $copyWidth, $copyHeight, $sourceWidth, $sourceHeight);
 
-                if ($copy->getImageWidth() > $width) {
-                    $copy->resizeImage($width, 0, Imagick::FILTER_LANCZOS, 1);
+                ob_start();
+                try {
+                    $written = imagewebp($copy, null, 80);
+                } finally {
+                    $webp = (string) ob_get_clean();
                 }
 
-                $copy->setImageFormat('webp');
-                $copy->setImageCompressionQuality(80);
-                $copy->setOption('webp:method', '4');
-                $disk->put(self::variantPath($media->path, $width), $copy->getImagesBlob());
-                $copy->clear();
-            }
+                if (! $written || $webp === '') {
+                    throw new RuntimeException('GD could not write WebP.');
+                }
 
-            $source->clear();
+                $disk->put(self::variantPath($media->path, $width), $webp);
+            }
         } catch (Throwable $e) {
             Log::warning('Media variants failed', ['media' => $media->id, 'error' => $e->getMessage()]);
 
@@ -73,6 +84,45 @@ class MediaVariants
         $media->forceFill(['variants' => self::WIDTHS])->saveQuietly();
 
         return true;
+    }
+
+    /**
+     * The image in true colour, turned upright if a phone stored it rotated (EXIF).
+     */
+    private function read(string $file, string $mimeType): GdImage
+    {
+        [$width, $height] = getimagesize($file) ?: [0, 0];
+
+        if ($width * $height > self::MAX_PIXELS) {
+            throw new RuntimeException("Image too large to resize: {$width}x{$height} pixels.");
+        }
+
+        $image = imagecreatefromstring((string) file_get_contents($file));
+
+        if ($image === false) {
+            throw new RuntimeException('GD could not read the image.');
+        }
+
+        imagepalettetotruecolor($image);
+        $orientation = $mimeType === 'image/jpeg' ? (int) ((@exif_read_data($file) ?: [])['Orientation'] ?? 1) : 1;
+
+        // GD turns anticlockwise; the mirrored orientations (2, 4, 5, 7) are flipped afterwards.
+        $angle = match ($orientation) {
+            3, 4 => 180,
+            5, 6 => 270,
+            7, 8 => 90,
+            default => 0,
+        };
+
+        if ($angle !== 0) {
+            $image = imagerotate($image, $angle, 0);
+        }
+
+        if (in_array($orientation, [2, 4, 5, 7], true)) {
+            imageflip($image, IMG_FLIP_HORIZONTAL);
+        }
+
+        return $image;
     }
 
     public function delete(Media $media): void

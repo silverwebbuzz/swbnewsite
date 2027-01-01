@@ -68,7 +68,7 @@ This guide takes the site from the build machine to www.silverwebbuzz.com on the
    - `SWB_KEEP_PATHS` in `.env.production`: the client folders that stay.
    - Leave `ROBOTS_ALLOW_INDEXING=false` and `INDEXNOW_KEY` empty for now.
 4. **Prepare the server:** `scripts/ops/server-setup.sh`. It:
-   - turns on the imagick extension for PHP 8.5 and checks the other extensions;
+   - checks the PHP 8.5 extensions the site needs;
    - sets file ownership and permissions;
    - starts the site user's PM2 at boot;
    - creates the backups folder;
