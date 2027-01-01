@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Backs up the database (compressed dump, KEEP_DAYS daily copies) and mirrors the media library.
 #   On the server (root or the site user), daily from root's crontab:
-#     15 2 * * * /home/silverwebbuzz_in/swbnewsite/scripts/ops/backup.sh >> /home/silverwebbuzz_in/swb-backups/backup.log 2>&1
+#     15 2 * * * /home/silverwebbuzz_in/new/scripts/ops/backup.sh >> /home/silverwebbuzz_in/swb-backups/backup.log 2>&1
 #   On the build machine (local Docker stack), e.g. to move the content to the server:
 #     scripts/ops/backup.sh --docker          writes to ./backups
 # Off-server copy: set RCLONE_REMOTE in .env.production (any rclone remote) and install rclone.

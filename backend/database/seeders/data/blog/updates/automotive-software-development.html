@@ -1,0 +1,76 @@
+<p>Automotive software controls much of what a modern car does, from braking and battery charging to maps and music. Building it is different from building a normal app, because a mistake can affect safety and a car may stay on the road for 15 years or more.</p>
+<p>This guide explains the main types of automotive software, how it is developed, which standards matter and what is changing now.</p>
+<h2>What is automotive software development?</h2>
+<p>It is the work of designing, building, testing and updating software for vehicles and the services connected to them. It covers small programs inside control units, the screens drivers use, and the cloud systems and phone apps behind them.</p>
+<h2>Main types of automotive software</h2>
+<table><thead><tr><th>Type</th><th>Examples</th><th>Safety level</th></tr></thead><tbody>
+<tr><td>Control software</td><td>Engine, brakes, steering, airbags</td><td>Very high</td></tr>
+<tr><td>Driver assistance (ADAS)</td><td>Emergency braking, lane keeping, adaptive cruise control</td><td>Very high</td></tr>
+<tr><td>Battery and charging</td><td>Battery health, temperature, charging speed</td><td>High</td></tr>
+<tr><td>Infotainment</td><td>Navigation, media, voice control, phone connection</td><td>Lower, but it must not distract the driver</td></tr>
+<tr><td>Connected services</td><td>Remote diagnosis, tracking, emergency calls, updates</td><td>Depends on the function</td></tr>
+<tr><td>Business systems</td><td>Fleet, dealer, rental and service software</td><td>Normally not safety-critical</td></tr>
+</tbody></table>
+<p>{{photo:freeway-aerial}}</p>
+<h2>What is a software-defined vehicle?</h2>
+<p>In a software-defined vehicle, many functions can be improved after the car is sold. Instead of many separate control units, the car uses fewer and more powerful computers. New features and fixes arrive through over-the-air updates, much like a phone.</p>
+<p>Two examples show the direction:</p>
+<ul>
+<li><strong>Toyota Arene.</strong> Toyota's software development platform was first used in the new RAV4, announced in May 2025, for parts of the cockpit and safety features.</li>
+<li><strong>General Motors.</strong> In October 2025, GM presented a new central computing platform for future petrol and electric vehicles. The older "Ultifi" name is no longer used in its branding.</li>
+</ul>
+<h2>How a vehicle software system is built</h2>
+<ol>
+<li><strong>Hardware:</strong> sensors, cameras, control units and networks such as CAN and automotive Ethernet.</li>
+<li><strong>Base software:</strong> the operating system and drivers.</li>
+<li><strong>Middleware:</strong> the layer that lets parts from different suppliers work together. AUTOSAR is the best-known standard.</li>
+<li><strong>Applications:</strong> the functions drivers notice.</li>
+<li><strong>Cloud:</strong> updates, data, user accounts and phone apps.</li>
+</ol>
+<h3>Languages and tools</h3>
+<p>C and C++ are common in control units, often with the MISRA coding rules. Python is used for data, testing and AI. MATLAB and Simulink help teams design and simulate control systems. Kotlin and Java are common in Android-based car screens. Rust is attracting interest because it prevents many memory errors.</p>
+<h2>The development process</h2>
+<p>Safety-related teams often use the V-model. Every requirement on the left side of the "V" has a matching test on the right side.</p>
+<ol>
+<li><strong>Requirements:</strong> what the system must do, and what must never happen.</li>
+<li><strong>Risk analysis:</strong> possible failures and attacks.</li>
+<li><strong>Design:</strong> how the parts work together.</li>
+<li><strong>Coding and review:</strong> small, traceable changes.</li>
+<li><strong>Testing:</strong> first in simulation, then with real control units, then in a vehicle.</li>
+<li><strong>Release:</strong> with proof that each requirement was tested.</li>
+<li><strong>Support:</strong> updates and security fixes for many years.</li>
+</ol>
+<p>Apps, dealer portals and fleet systems can use faster agile methods. The team must be clear about which parts affect safety and which do not.</p>
+<h2>Safety and security rules</h2>
+<table><thead><tr><th>Standard or rule</th><th>What it covers</th></tr></thead><tbody>
+<tr><td>ISO 26262</td><td>Functional safety of electrical and electronic systems in road vehicles</td></tr>
+<tr><td>ISO/SAE 21434</td><td>Cybersecurity engineering over the life of the vehicle</td></tr>
+<tr><td>UN Regulation 155</td><td>Cybersecurity management for vehicle approval</td></tr>
+<tr><td>UN Regulation 156</td><td>Software updates and how they are managed</td></tr>
+<tr><td>AIS-189 and AIS-190 (India)</td><td>Cybersecurity and software updates, similar to the UN rules</td></tr>
+</tbody></table>
+<p>In the European Union, the two UN regulations have applied to all new vehicles since July 2024. India published draft rules in June 2026 that would make AIS-189 and AIS-190 mandatory in phases. Check the final text and dates before you plan a product for India.</p>
+<h2>Common challenges</h2>
+<ul>
+<li><strong>Long life.</strong> Phones change every few years. Cars do not. When 3G networks closed in the USA, some older cars lost their connected services.</li>
+<li><strong>Many suppliers.</strong> One car can contain software from dozens of companies.</li>
+<li><strong>Exact timing.</strong> A brake command cannot wait for another task to finish.</li>
+<li><strong>Security.</strong> Every connection is a possible way in.</li>
+<li><strong>Updates.</strong> A failed update must never leave the driver with an unsafe car.</li>
+<li><strong>Driver trust.</strong> Many drivers dislike paying monthly for functions already built into the car.</li>
+</ul>
+<p>{{photo:coding-workstation}}</p>
+<h2>Where AI helps</h2>
+<p>AI is used to recognise people, lanes and signs, predict when a part will fail and understand voice commands. It also helps developers write tests and search large amounts of driving data.</p>
+<p>AI results are not always predictable. Safety functions therefore need strict limits, extensive testing and a safe fallback.</p>
+<h2>How to plan an automotive software project</h2>
+<ol>
+<li>Decide whether the product affects safety. This changes the cost, team and schedule.</li>
+<li>List the countries where it will be used, and the rules in each.</li>
+<li>Define which vehicle data you need, who owns it and how the driver gives permission.</li>
+<li>Build a small version and test it with real users or vehicles.</li>
+<li>Plan updates, security fixes and support before the first release.</li>
+</ol>
+<h2>What Silver WebBuzz can build</h2>
+<p>We develop the connected and business side: mobile apps, dashboards, dealer and service portals, customer booking and AI features that use your data. For safety-critical control software, work with a supplier that is assessed for ISO 26262.</p>
+<p>See our <a href="/services/mobile-app-development/">mobile app development</a> and <a href="/services/artificial-intelligence-development-company/">AI development</a> services.</p>

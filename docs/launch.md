@@ -1,6 +1,6 @@
 # Launch runbook
 
-This guide takes the site from the build machine to www.silverwebbuzz.com on the Webuzo server, then covers day-to-day operations. The server runs the site directly, without Docker. Commands run as root on the server from the repository folder, `/home/silverwebbuzz_in/swbnewsite`, unless a step says otherwise.
+This guide takes the site from the build machine to www.silverwebbuzz.com on the Webuzo server, then covers day-to-day operations. The server runs the site directly, without Docker. Commands run as root on the server from the repository folder, `/home/silverwebbuzz_in/new`, unless a step says otherwise.
 
 ## 0. Status and what the owner provides
 
@@ -25,7 +25,7 @@ This guide takes the site from the build machine to www.silverwebbuzz.com on the
 
 | Part | Where |
 |---|---|
-| Code | `/home/silverwebbuzz_in/swbnewsite`, a clone of the GitHub repository, owned by the site user `silverwebbuzz_in` |
+| Code | `/home/silverwebbuzz_in/new`, a clone of the GitHub repository, owned by the site user `silverwebbuzz_in` |
 | Server settings | `.env.production` (from `.env.production.example`) and `backend/.env` (from `backend/.env.production.example`). Both private (chmod 600), never in git. |
 | Laravel (admin, API, media) | PHP 8.5 FPM pool of the site user, behind an internal Apache listener on `127.0.0.1:8081` (`deploy/apache/internal.conf.tpl`) |
 | Next.js site | PM2 process `swb-site` on `127.0.0.1:3100`, serving the release in `frontend/builds/<release>` |
@@ -53,8 +53,8 @@ This guide takes the site from the build machine to www.silverwebbuzz.com on the
 1. **Database.** In Webuzo, create a database and a user with all privileges on it (Databases). Note the full names; Webuzo may prefix them with the account name. Use a generated password: `openssl rand -hex 16`.
 2. **Code:**
    ```sh
-   git clone https://github.com/silverwebbuzz/swbnewsite.git /home/silverwebbuzz_in/swbnewsite
-   cd /home/silverwebbuzz_in/swbnewsite
+   git clone https://github.com/silverwebbuzz/swbnewsite.git /home/silverwebbuzz_in/new
+   cd /home/silverwebbuzz_in/new
    cp .env.production.example .env.production
    cp backend/.env.production.example backend/.env
    ```
@@ -187,7 +187,7 @@ Switch `mode` to `enforce` once TLS reports are clean.
 
 - **Daily:** add to root's crontab (`crontab -e`):
   ```
-  15 2 * * * /home/silverwebbuzz_in/swbnewsite/scripts/ops/backup.sh >> /home/silverwebbuzz_in/swb-backups/backup.log 2>&1
+  15 2 * * * /home/silverwebbuzz_in/new/scripts/ops/backup.sh >> /home/silverwebbuzz_in/swb-backups/backup.log 2>&1
   ```
 - **What it keeps:**
   - a compressed database dump every day (14 days on the server);
@@ -203,7 +203,7 @@ Switch `mode` to `enforce` once TLS reports are clean.
 
 ## 8. Routine operations
 
-| Task | Command (as root, in `/home/silverwebbuzz_in/swbnewsite`) |
+| Task | Command (as root, in `/home/silverwebbuzz_in/new`) |
 |---|---|
 | Deploy a new version | `scripts/ops/deploy.sh`. It pulls the latest code from GitHub (fast-forward only; it stops if the server has local edits), installs packages, migrates, then builds the site into a new release folder while the current one keeps serving. It switches over, checks the new release answers, and puts the previous one back if not. `--no-pull` deploys the checkout as it is. |
 | Status and logs | `scripts/ops/pm2.sh status`, `scripts/ops/pm2.sh logs swb-site`. Laravel: `backend/storage/logs/laravel-<date>.log`. Apache: `/usr/local/apps/apache2/logs/silverwebbuzz.com.err` and `swbnewsite-cms.err`. |

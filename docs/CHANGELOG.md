@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027-01-01: Ten old blog posts rewritten
+
+- The ten old posts with the most Google impressions have new titles, search texts, body text and common questions: online shopping sites, AI integration, Shopify experts, ecommerce business ideas, automotive software, AI in digital marketing, SaaS ecommerce, Shopify cost, Shopify setup, ecommerce maintenance. Addresses, publish dates, categories and main pictures stay the same.
+- The text is in `backend/database/seeders/data/blog/updates`. After deploying, run `php artisan cms:blog-updates` (`--dry-run` shows what would change). It skips any post edited in the admin, and the old version stays in the post's revisions.
+- Shopify's prices in the cost and setup posts are dated 1 January 2027 and need a fresh check when the posts are updated.
+- Tests no longer call the running site when they save content.
+
 ## 2027-01-01: UAE blog posts and "Blog" in the menus
 
 - Five UAE posts added as drafts, each with a main photo, two photos in the text and common questions: free zone or mainland, company setup cost, business bank account, corporate tax for small companies, starting an ecommerce business. Two new blog categories: UAE Business Setup (`/uae-business-setup/`) and UAE Tax and Banking (`/uae-tax-and-banking/`).
