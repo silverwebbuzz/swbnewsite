@@ -152,6 +152,22 @@
           "After a residence visa expires or is cancelled, ICP allows a grace period to leave or change status: 180 days for golden, green and some other categories, 90 days for skilled workers at levels 1 to 3 and property owners, 60 days for some sponsored categories and 30 days for others. After that, ICP charges an overstay fine of AED 50 a day.",
           "Residents who stay outside the UAE for more than 180 days in a row usually lose their residence, unless they hold a golden visa or an exception applies."
         ]
+      },
+      {
+        "anchor": "plan",
+        "eyebrow": "Plan ahead",
+        "title": "Things that slow visa applications down.",
+        "at": "end",
+        "body": [
+          [
+            "A passport close to its expiry date.",
+            "Names spelled differently on certificates and passports.",
+            "Degrees or marriage certificates not yet attested.",
+            "An old visa or work permit that was never cancelled.",
+            "A company licence or establishment card about to expire."
+          ],
+          "We check these points before the first application. It is also why we ask about your family and staff plans early: the order in which visas are issued can save a second round of paperwork."
+        ]
       }
     ],
     "photos": {
@@ -238,7 +254,8 @@
         "eyebrow": "Long-term options",
         "title": "Moving to a green or golden visa.",
         "body": [
-          "A green or golden visa removes the link to a sponsor, gives longer grace periods and, for the golden visa, lets you stay outside the UAE for long periods without losing residence. Investors usually qualify through the value of their capital or investment. See our <a href=\"/uae/visas/golden/\">golden visa</a> page."
+          "A green or golden visa removes the link to a sponsor, gives longer grace periods and, for the golden visa, lets you stay outside the UAE for long periods without losing residence. Investors usually qualify through the value of their capital or investment. See our <a href=\"/uae/visas/golden/\">golden visa</a> page.",
+          "Keep evidence as you go: audited accounts, capital records and property papers are much easier to collect now than years later."
         ],
         "photo": "desert-dunes-gold"
       },
@@ -253,7 +270,17 @@
             "Keep your Emirates ID and health insurance current.",
             "Do not stay outside the UAE for more than 180 days in a row on a standard residence visa.",
             "Update the authority if your shareholding changes."
-          ]
+          ],
+          "Set reminders for the company's dates as well as your own, because your visa depends on both."
+        ]
+      },
+      {
+        "anchor": "compare",
+        "eyebrow": "Partner or employee",
+        "title": "Should you be on the licence as investor or manager?",
+        "at": "end",
+        "body": [
+          "Some owners hold a visa as an investor, others as an employee of their own company. The choice can affect the documents you provide, the salary record banks see and how family sponsorship is assessed. If you have several partners, check first how much share capital each needs to qualify, because small holdings may not be enough. We compare the options before the licence is issued, while changes are still simple."
         ]
       }
     ],
@@ -375,7 +402,24 @@
             "Arrange health insurance before each residence permit is issued or renewed. See our guide to <a href=\"/uae/employee-insurance/\">employee insurance</a>.",
             "Keep work permits and visas valid, and renew them on time.",
             "Cancel permits and visas correctly when an employee leaves, and pay end-of-service dues."
-          ]
+          ],
+          "Keep a file for each employee with the signed contract, permit, visa, insurance and salary records. Inspectors, auditors and banks may all ask for parts of it."
+        ]
+      },
+      {
+        "anchor": "first-hire",
+        "eyebrow": "First hire",
+        "title": "Before you hire your first employee.",
+        "at": "end",
+        "body": [
+          [
+            "Check how many visas your office and licence allow.",
+            "Budget for the whole cost: visa, insurance, leave, flights if agreed, and end-of-service pay.",
+            "Write the job title to match the work, and check whether it needs an attested degree.",
+            "Ask whether the candidate has an active visa or notice period.",
+            "Set up payroll before the first salary date."
+          ],
+          "For a short project, a freelancer or an outsourced team may suit you better. We also provide <a href=\"/hire-dedicated-developers/\">dedicated developers</a> who work remotely, without a UAE visa."
         ]
       }
     ],
@@ -466,7 +510,8 @@
         "eyebrow": "Parents",
         "title": "Sponsoring parents.",
         "body": [
-          "Parents are sponsored under a separate category with stricter conditions. ICP's guidance shows a higher minimum salary, AED 10,000 on one published page, and suitable housing. Requirements differ between emirates and change, so we confirm the current rule before you apply."
+          "Parents are sponsored under a separate category with stricter conditions. ICP's guidance shows a higher minimum salary, AED 10,000 on one published page, and suitable housing. Requirements differ between emirates and change, so we confirm the current rule before you apply.",
+          "Prepare proof that you support them, along with health insurance that covers their age. Insurance for older parents can take time to find, so ask for quotes early."
         ]
       },
       {
@@ -474,7 +519,8 @@
         "eyebrow": "Documents",
         "title": "Attestation and translation.",
         "body": [
-          "Marriage and birth certificates issued outside the UAE normally need attestation in the issuing country and by the UAE Ministry of Foreign Affairs, and legal translation into Arabic where required. This is often the slowest part, so start early. See our <a href=\"/uae/document-attestation/\">attestation</a> and <a href=\"/uae/legal-translation/\">translation</a> services."
+          "Marriage and birth certificates issued outside the UAE normally need attestation in the issuing country and by the UAE Ministry of Foreign Affairs, and legal translation into Arabic where required. This is often the slowest part, so start early. See our <a href=\"/uae/document-attestation/\">attestation</a> and <a href=\"/uae/legal-translation/\">translation</a> services.",
+          "If a name changed after marriage, or is spelled differently on two documents, tell us at the start. An extra supporting paper may be needed."
         ],
         "photo": "books-window"
       },
@@ -510,6 +556,15 @@
             "Keep every family visa on the same renewal timeline as yours, so no one is left with an expired visa when you renew."
           ],
           "We set up the renewal dates for the whole family in one reminder, alongside your own visa and Emirates ID."
+        ]
+      },
+      {
+        "anchor": "moving",
+        "eyebrow": "Moving together",
+        "title": "Planning the move with your family.",
+        "at": "end",
+        "body": [
+          "Many families arrive in two stages: the sponsor first, then the others once the home and the visa are ready. This gives time to register the lease, which the application may need. Check school admission dates as well, because places can fill before the visas are issued, and schools often ask for transfer certificates that must be attested at home."
         ]
       }
     ],
@@ -1317,7 +1372,8 @@
         "eyebrow": "Green visa",
         "title": "The green visa for freelancers.",
         "body": [
-          "ICP lists three main conditions: a freelance or self-employment permit from MOHRE, at least a bachelor's degree or specialised diploma, and annual freelance income of at least AED 360,000 over the previous two years, or proof of financial solvency for the stay. It gives five years of residence without a sponsor, renewable, and allows family sponsorship."
+          "ICP lists three main conditions: a freelance or self-employment permit from MOHRE, at least a bachelor's degree or specialised diploma, and annual freelance income of at least AED 360,000 over the previous two years, or proof of financial solvency for the stay. It gives five years of residence without a sponsor, renewable, and allows family sponsorship.",
+          "Because you sponsor yourself, the visa is not tied to a free zone or to one client. That suits freelancers who change clients often or plan to stay for several years. The work permit comes first: without it, the residence application cannot start."
         ],
         "photo": "consultant-office"
       },
@@ -1326,7 +1382,14 @@
         "eyebrow": "Free zone freelance",
         "title": "Free zone freelance visas.",
         "body": [
-          "Several free zones offer freelance licences or permits with a residence visa, for example Ajman Free Zone's sole professional licence, RAKEZ's freelancer licence and DAFZA's Talent Pass. They usually have lower income requirements and let you invoice UAE and foreign clients in your own name. See our <a href=\"/uae/freelance-permit/\">freelance permit</a> page."
+          "Several free zones offer freelance licences or permits with a residence visa, for example Ajman Free Zone's sole professional licence, RAKEZ's freelancer licence and DAFZA's Talent Pass. They usually have lower income requirements and let you invoice UAE and foreign clients in your own name. See our <a href=\"/uae/freelance-permit/\">freelance permit</a> page.",
+          "The permit and the visa are usually sold as one package, renewed together. Before you choose a zone, compare these points:",
+          [
+            "which professions its freelance list covers;",
+            "whether you work under your own name or a brand name;",
+            "whether the package includes a desk or only a registered address;",
+            "the renewal cost, not only the first-year offer."
+          ]
         ],
         "photo": "office-coworking"
       },
@@ -1354,6 +1417,31 @@
             "proof of stable income or financial solvency for the period of residence."
           ],
           "We review the file with you first, so you only apply when the evidence is complete."
+        ]
+      },
+      {
+        "anchor": "apply",
+        "eyebrow": "Step by step",
+        "title": "How an application usually runs.",
+        "at": "end",
+        "body": [
+          "<ol><li><strong>Pick the route.</strong> We look at who pays you, your income record and your qualifications.</li><li><strong>Collect the evidence.</strong> Contracts, invoices, bank statements and certificates, attested where needed.</li><li><strong>Get the permit.</strong> This applies to the free zone and green visa routes. Remote workers skip it.</li><li><strong>Apply for residence.</strong> Entry permit or change of status, medical test and Emirates ID.</li><li><strong>Set up your working life.</strong> Bank account, invoicing and, where the thresholds are met, tax registration.</li></ol>",
+          "Already in the UAE on a visit visa or an employer's visa? Tell us when it ends. The timing decides whether you change status inside the country or start from abroad."
+        ]
+      },
+      {
+        "anchor": "working",
+        "eyebrow": "After you arrive",
+        "title": "Living and working on the visa.",
+        "at": "end",
+        "body": [
+          "A freelance visa gives you residence, but you run your own affairs. Plan for these from the first month:",
+          [
+            "<strong>Invoices:</strong> use the name on your permit, and keep a copy of every contract.",
+            "<strong>Tax:</strong> freelancers can have corporate tax and VAT duties once turnover passes the thresholds. See our <a href=\"/uae/corporate-tax/registration/\">corporate tax registration</a> page.",
+            "<strong>Health insurance:</strong> you arrange your own, and it has to be valid when you renew.",
+            "<strong>Renewal:</strong> start early, because the permit has to be renewed before the visa."
+          ]
         ]
       }
     ],

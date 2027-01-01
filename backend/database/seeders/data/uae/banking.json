@@ -495,7 +495,8 @@
             "Two-factor sign-in for staff and clients.",
             "Data retention rules that match your compliance duties.",
             "Hosting in the region you choose."
-          ]
+          ],
+          "Setup firms hold passports, bank letters and ownership records, so security is planned at the start. We agree who can see, edit, export and delete each type of record, and we test those rules before real client data goes in."
         ]
       },
       {
@@ -529,7 +530,8 @@
             "Email, SMS and WhatsApp notifications.",
             "Identity verification and screening services, for KYC.",
             "Authority systems, where an official API or file exchange is available."
-          ]
+          ],
+          "Not every system offers a clean connection. Where there is no official one, we design a simple import or export instead of relying on workarounds that break when the other system changes."
         ]
       },
       {
@@ -538,9 +540,20 @@
         "title": "Moving from spreadsheets or an old system.",
         "at": "end",
         "body": [
-          "Your existing client list, companies, visas and expiry dates are imported before launch, checked against the source and corrected where records disagree. Staff are trained on the new screens, and the old system stays available read-only until everyone is comfortable."
+          "Your existing client list, companies, visas and expiry dates are imported before launch, checked against the source and corrected where records disagree. Staff are trained on the new screens, and the old system stays available read-only until everyone is comfortable.",
+          "We usually run one trial import first. Your team checks a sample of clients against the source, we correct the rules, and only then is the full import done."
         ],
         "photo": "laptop-coding"
+      },
+      {
+        "anchor": "roles",
+        "eyebrow": "Who uses it",
+        "title": "One system, different screens.",
+        "at": "end",
+        "body": [
+          "<table><tbody><tr><th>User</th><th>What they see</th></tr><tr><td>Sales</td><td>Enquiries, quotes and follow-ups</td></tr><tr><td>Operations</td><td>Applications, missing documents and next steps</td></tr><tr><td>PRO team</td><td>Visas, Emirates IDs and expiry dates</td></tr><tr><td>Accounts</td><td>Invoices, receipts and amounts due</td></tr><tr><td>Clients</td><td>Their own companies, documents and requests</td></tr><tr><td>Managers</td><td>Workload, renewals and revenue</td></tr></tbody></table>",
+          "Each screen shows only what that person needs, which keeps training short and limits who can open sensitive files."
+        ]
       }
     ],
     "faq": [

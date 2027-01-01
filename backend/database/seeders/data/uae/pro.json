@@ -121,6 +121,22 @@
           "An in-house PRO makes sense once a company handles a steady stream of hires, renewals and approvals every week. Below that, outsourcing usually costs less and avoids a single point of failure when your PRO is on leave or moves on. Many companies mix the two: an office manager keeps the records and an outsourced team handles submissions.",
           "Whichever you choose, keep the master register of dates, logins and documents in the company's name, not in one person's inbox."
         ]
+      },
+      {
+        "anchor": "send",
+        "eyebrow": "Getting started",
+        "title": "What we need to take over your PRO work.",
+        "at": "end",
+        "body": [
+          [
+            "A copy of the trade licence, establishment card and lease.",
+            "A list of staff with visa and Emirates ID expiry dates.",
+            "Details of who can sign, and any powers of attorney.",
+            "Access rights for the government portals, in your company's name.",
+            "Any open applications, fines or rejected requests."
+          ],
+          "We begin with a short review that lists what is valid, what expires next and what is missing. You keep that list, whether or not you continue with us."
+        ]
       }
     ],
     "faq": [
@@ -231,7 +247,8 @@
         "title": "When documents need attestation.",
         "at": "middle",
         "body": [
-          "<table><tbody><tr><th>Purpose</th><th>Documents</th></tr><tr><td>Employment visa for skilled roles, golden visa</td><td>Degree certificates and transcripts</td></tr><tr><td>Family visa</td><td>Marriage and birth certificates</td></tr><tr><td>Corporate shareholder or branch</td><td>Certificate of incorporation, memorandum, board resolution, power of attorney</td></tr><tr><td>School admission</td><td>Transfer certificates and school records</td></tr><tr><td>Court or property matters</td><td>Powers of attorney, declarations</td></tr></tbody></table>"
+          "<table><tbody><tr><th>Purpose</th><th>Documents</th></tr><tr><td>Employment visa for skilled roles, golden visa</td><td>Degree certificates and transcripts</td></tr><tr><td>Family visa</td><td>Marriage and birth certificates</td></tr><tr><td>Corporate shareholder or branch</td><td>Certificate of incorporation, memorandum, board resolution, power of attorney</td></tr><tr><td>School admission</td><td>Transfer certificates and school records</td></tr><tr><td>Court or property matters</td><td>Powers of attorney, declarations</td></tr></tbody></table>",
+          "Ask the office that will receive the document what it needs, in writing if possible. Two authorities can want different versions of the same certificate."
         ]
       },
       {
@@ -261,6 +278,22 @@
           "<h3>Corporate documents, for a foreign shareholder</h3>",
           "The certificate of incorporation and the board resolution are notarised, attested by the home foreign ministry and the UAE embassy, then MOFA. Some free zones accept them in English; mainland authorities usually need Arabic translations.",
           "The chain differs by country, so we confirm the route for your documents before anything is sent."
+        ]
+      },
+      {
+        "anchor": "prepare",
+        "eyebrow": "Before you send anything",
+        "title": "Prepare your originals.",
+        "at": "end",
+        "body": [
+          [
+            "Check that names match your passport, including spelling and order.",
+            "Replace damaged, laminated or unclear certificates first.",
+            "Ask the university or registry to confirm the document, where your country requires it.",
+            "Scan everything in colour before it leaves your hands.",
+            "Use a tracked courier, and keep the receipt."
+          ],
+          "One certificate may be needed for a visa, a licence and a school place. Tell us about every use at the start, and we will plan enough certified copies."
         ]
       }
     ],
@@ -351,7 +384,8 @@
         "eyebrow": "Who translates",
         "title": "Licensed legal translators.",
         "body": [
-          "The Ministry of Justice registers legal translators after qualification checks, an exam and an oath, and approves them for specific languages. Their translations carry a stamp that UAE authorities recognise. Some authorities also want the translation itself attested by the Ministry of Justice."
+          "The Ministry of Justice registers legal translators after qualification checks, an exam and an oath, and approves them for specific languages. Their translations carry a stamp that UAE authorities recognise. Some authorities also want the translation itself attested by the Ministry of Justice.",
+          "Before you order, check that the translator is approved for your exact language pair. A translator registered for one language cannot certify another."
         ]
       },
       {
@@ -366,7 +400,8 @@
             "Contracts and legal notices for courts",
             "Judgments and documents for enforcement",
             "Commercial agreements filed with authorities"
-          ]
+          ],
+          "Not everything needs a legal translation. Emails, brochures and internal policies usually only need an ordinary one, which costs less."
         ],
         "photo": "books-window"
       },
@@ -376,7 +411,8 @@
         "title": "Attest first, then translate.",
         "at": "end",
         "body": [
-          "Foreign documents are usually attested in full before they are translated, so the translation covers the attestation stamps too. Translating too early can mean doing it twice. We plan attestation and translation together; see our <a href=\"/uae/document-attestation/\">attestation</a> page."
+          "Foreign documents are usually attested in full before they are translated, so the translation covers the attestation stamps too. Translating too early can mean doing it twice. We plan attestation and translation together; see our <a href=\"/uae/document-attestation/\">attestation</a> page.",
+          "There are exceptions, so confirm the order with the authority that will receive the file."
         ]
       },
       {
@@ -401,6 +437,15 @@
         "at": "end",
         "body": [
           "A standard certificate is usually quick once the source is clear. Longer documents, such as a memorandum of association, a contract or a court file, take longer and may need a second review. If the translation must then be notarised or attested, add that step to your plan."
+        ]
+      },
+      {
+        "anchor": "prepare",
+        "eyebrow": "Before you order",
+        "title": "How to get a translation right first time.",
+        "at": "end",
+        "body": [
+          "Send a clear scan of every page, including the back, stamps and handwritten notes. Add the spelling of each person's name as it appears in the passport or Emirates ID, and the exact company name from the licence. Tell the translator which authority will receive it and by when. Then read the names, dates and numbers yourself before the stamped copy is issued; these are the details most often corrected."
         ]
       }
     ],
@@ -553,7 +598,8 @@
         "eyebrow": "Notarisation",
         "title": "Notarisation, in person or remotely.",
         "body": [
-          "Dubai's notary services allow many transactions online through a smart notary service, for parties holding a valid Emirates ID. Parties with a passport only usually appear in person, or act through an attested power of attorney. Other emirates have their own notary services."
+          "Dubai's notary services allow many transactions online through a smart notary service, for parties holding a valid Emirates ID. Parties with a passport only usually appear in person, or act through an attested power of attorney. Other emirates have their own notary services.",
+          "Whichever way you sign, the names, passport numbers and share percentages have to match the supporting documents exactly. We check the draft against them before the appointment."
         ],
         "photo": "partners-laptop"
       },
@@ -570,7 +616,8 @@
             "Bank mandate and authorised signatories",
             "Visas linked to outgoing or incoming shareholders or managers",
             "Contracts and letterheads that show company details"
-          ]
+          ],
+          "Give yourself one list with a date beside each item. The bank and the tax authority are the two that cause the most trouble when they are forgotten."
         ]
       },
       {
@@ -594,6 +641,23 @@
             "Changing shareholders without planning the visas linked to them.",
             "Forgetting to update the bank mandate, so payments stop when a signatory leaves."
           ]
+        ]
+      },
+      {
+        "anchor": "wording",
+        "eyebrow": "Worth a review",
+        "title": "Clauses to look at while you are changing it.",
+        "at": "end",
+        "body": [
+          "An amendment is a good time to read the whole memorandum, not only the clause you came to change. Check these points:",
+          [
+            "who can sign alone, and for what amount;",
+            "how profit is shared, if that differs from the shareholding;",
+            "what happens if a partner dies, leaves or wants to sell;",
+            "how decisions are made when partners disagree;",
+            "whether the listed activities still match the business."
+          ],
+          "Wording that affects partners' rights should be reviewed by a licensed UAE lawyer. We can coordinate that review."
         ]
       }
     ],
@@ -675,7 +739,8 @@
             "Approvals needed for regulated activities.",
             "Whether the company has debts, guarantees or disputes that affect the price.",
             "How the transfer is taxed in the seller's home country and in the UAE."
-          ]
+          ],
+          "Agree who pays the transfer costs and which date the change takes effect. Both are small points that often cause arguments late in the process."
         ],
         "photo": "business-consultation"
       },
@@ -706,7 +771,24 @@
             "For corporate parties: attested incorporation documents, a board resolution approving the transfer and a power of attorney for the signatory.",
             "The current memorandum and licence.",
             "Any approval required for regulated activities."
-          ]
+          ],
+          "Foreign documents have to be attested and translated before the signing date, so ask for them first."
+        ]
+      },
+      {
+        "anchor": "buyer",
+        "eyebrow": "For buyers",
+        "title": "What to check before you buy shares.",
+        "at": "end",
+        "body": [
+          [
+            "Audited or reconciled accounts, and bank statements that support them.",
+            "VAT and corporate tax filings, with proof of payment.",
+            "Employee contracts, unpaid wages and end-of-service amounts.",
+            "Leases, supplier contracts and any personal guarantees.",
+            "Fines or blocks on the licence or visa file."
+          ],
+          "A company keeps its history when its shares change hands, including its debts. Ask the seller for written assurances, and have a licensed lawyer prepare the agreement."
         ]
       }
     ],
@@ -865,7 +947,8 @@
         "eyebrow": "Classes",
         "title": "Choosing classes.",
         "body": [
-          "Goods and services are grouped into international classes. You file for each class you need: for example, software, online services and clothing are separate classes. Filing too narrowly leaves gaps; filing too widely costs more. We help you choose with a licensed trademark agent."
+          "Goods and services are grouped into international classes. You file for each class you need: for example, software, online services and clothing are separate classes. Filing too narrowly leaves gaps; filing too widely costs more. We help you choose with a licensed trademark agent.",
+          "Think about where the brand will be in three years as well. A café that plans to sell packaged coffee, for example, may need more than the restaurant class."
         ],
         "photo": "fashion-store"
       },
@@ -889,7 +972,8 @@
         "title": "Free zone and foreign owners.",
         "at": "end",
         "body": [
-          "Trademark registration is federal, so it covers the whole UAE whether your company is in a free zone or on the mainland. Foreign companies and individuals can register too. If you sell across the region, consider filing in other GCC countries or through the international system."
+          "Trademark registration is federal, so it covers the whole UAE whether your company is in a free zone or on the mainland. Foreign companies and individuals can register too. If you sell across the region, consider filing in other GCC countries or through the international system.",
+          "If you register abroad first, tell us the filing date. An earlier application in another country can sometimes be used to support the UAE one, within a limited period."
         ]
       },
       {
@@ -913,6 +997,22 @@
             "Check that the owner named on the application is the company or person who should hold the brand long term.",
             "If you file through an agent and are outside the UAE, prepare a notarised, attested and translated power of attorney."
           ]
+        ]
+      },
+      {
+        "anchor": "using",
+        "eyebrow": "After registration",
+        "title": "Using and protecting your mark.",
+        "at": "end",
+        "body": [
+          [
+            "Use the mark as it was registered. A redesigned logo may need its own application.",
+            "Keep dated proof of use, such as invoices, packaging and web pages.",
+            "Put the mark in your company's name, not an employee's or a designer's.",
+            "Add a clause on brand use to agency, distributor and franchise contracts.",
+            "Watch marketplaces and social media for copies, and act early."
+          ],
+          "Registration gives you the right to object, but nobody monitors the market for you. We can set up a simple watch routine with a licensed agent."
         ]
       }
     ],
@@ -989,7 +1089,8 @@
             "Any local service agent agreement renewed, where one applies.",
             "No outstanding fines with the authority.",
             "Renewal fees for the coming year."
-          ]
+          ],
+          "Free zones usually handle this through their own portal, where the office package and the licence are renewed together."
         ]
       },
       {
@@ -998,7 +1099,8 @@
         "title": "Records that follow the licence.",
         "at": "end",
         "body": [
-          "After renewal, check the establishment card, the MOHRE file for mainland employers, visas due for renewal, and Chamber of Commerce membership where it applies. Update your bank with the new licence copy; banks often ask for it."
+          "After renewal, check the establishment card, the MOHRE file for mainland employers, visas due for renewal, and Chamber of Commerce membership where it applies. Update your bank with the new licence copy; banks often ask for it.",
+          "Suppliers, payment gateways and marketplaces may also need the new copy. Send it to them in the same week, before a payment is held."
         ]
       },
       {
@@ -1017,6 +1119,23 @@
         "at": "end",
         "body": [
           "Renewal is a good moment to add or remove activities, move to a different office package or change the number of visas allowed. Doing it together can save a separate amendment later. Tell us what you would like to change three months ahead, so the approvals are ready in time. See our <a href=\"/uae/licence-amendment/\">licence amendment</a> page."
+        ]
+      },
+      {
+        "anchor": "decide",
+        "eyebrow": "Before you pay",
+        "title": "Is the same licence still right?",
+        "at": "end",
+        "body": [
+          "Renewal is the one moment each year when changing course is cheap. Ask yourself:",
+          [
+            "Are we using every activity on the licence, and is any missing?",
+            "Do we still need this much office space and this many visas?",
+            "Are our customers now mostly on the mainland, or mostly abroad?",
+            "Would another zone or emirate fit better from next year?",
+            "If the company is no longer trading, should it be closed instead?"
+          ],
+          "If the answer to the last question is yes, read about <a href=\"/uae/licence-cancellation/\">licence cancellation</a> before the expiry date, not after it."
         ]
       }
     ],
@@ -1153,7 +1272,8 @@
         "title": "Updating everything else.",
         "at": "end",
         "body": [
-          "After a licence amendment, update the establishment card, FTA tax registrations, bank records, UBO register, visas where needed, and contracts, invoices and website details. A trade name change in particular touches every document with your company name."
+          "After a licence amendment, update the establishment card, FTA tax registrations, bank records, UBO register, visas where needed, and contracts, invoices and website details. A trade name change in particular touches every document with your company name.",
+          "Keep the old and the new licence together in your files. Banks and customers sometimes ask for proof that both names belong to the same company."
         ]
       },
       {
@@ -1170,6 +1290,16 @@
         "title": "Changing your trade name.",
         "body": [
           "A new trade name must be reserved and approved before the licence is updated. After that, the change spreads to every record: bank accounts, FTA registrations, the establishment card, contracts, invoices, the website and signage. Plan a switch-over date and update them in one go, so customers and banks are not dealing with two names for long."
+        ]
+      },
+      {
+        "anchor": "prepare",
+        "eyebrow": "Before you apply",
+        "title": "What to have ready.",
+        "at": "end",
+        "body": [
+          "<table><tbody><tr><th>Change</th><th>Usually needed</th></tr><tr><td>Activity</td><td>A short description of the new work and any outside approval</td></tr><tr><td>Trade name</td><td>Two or three name choices and a resolution</td></tr><tr><td>Address</td><td>The new lease, registered where required</td></tr><tr><td>Manager</td><td>Passport and Emirates ID copies and a resolution</td></tr><tr><td>Partners or shares</td><td>An amended memorandum and identity documents</td></tr></tbody></table>",
+          "The authority confirms the final list for your licence. Changes to partners or shares have their own steps, explained on our <a href=\"/uae/share-transfer/\">share transfer</a> and <a href=\"/uae/moa-amendment/\">MoA amendment</a> pages."
         ]
       }
     ],
@@ -1319,7 +1449,33 @@
             "Forgetting corporate tax: a final return and deregistration are needed.",
             "Leaving employee visas active, which blocks cancellation.",
             "Skipping the creditor notice where liquidation is required."
-          ]
+          ],
+          "A quiet company still has open files. Check each one, and ask for written confirmation that it is closed."
+        ]
+      },
+      {
+        "anchor": "people",
+        "eyebrow": "Staff and family",
+        "title": "Looking after visas before you close.",
+        "at": "end",
+        "body": [
+          "Employees' work permits and visas are cancelled before the company's own file. Agree final salaries and end-of-service payments in writing first. Owners should plan their own residence too: if your visa depends on the company, your family's visas do as well, and a grace period starts once it is cancelled."
+        ]
+      },
+      {
+        "anchor": "records",
+        "eyebrow": "After closure",
+        "title": "What to keep.",
+        "at": "end",
+        "body": [
+          [
+            "The cancellation or deregistration certificate.",
+            "Final VAT and corporate tax returns and the FTA's confirmation.",
+            "Bank closure letters and the last statements.",
+            "Employee settlements and visa cancellation papers.",
+            "Accounting records and invoices, for the period the tax law requires."
+          ],
+          "Store them somewhere you can reach after you leave the UAE. Banks and tax offices in other countries may ask for them years later."
         ]
       }
     ],
@@ -1411,7 +1567,8 @@
         "title": "Tax on closure.",
         "at": "end",
         "body": [
-          "File final VAT and corporate tax returns and apply to deregister for both. VAT may be due on assets held at deregistration. The FTA usually needs to clear the company before the licence can be cancelled. See our <a href=\"/uae/vat/deregistration/\">VAT deregistration</a> page."
+          "File final VAT and corporate tax returns and apply to deregister for both. VAT may be due on assets held at deregistration. The FTA usually needs to clear the company before the licence can be cancelled. See our <a href=\"/uae/vat/deregistration/\">VAT deregistration</a> page.",
+          "Plan how remaining stock, vehicles and equipment will leave the company. Selling or giving them to an owner can have tax effects of its own."
         ]
       },
       {
@@ -1436,7 +1593,18 @@
         "title": "Prepare before you resolve to close.",
         "at": "end",
         "body": [
-          "Most delays happen because the company is not ready when the resolution is signed. Before that, reconcile the books, list every contract, lease and subscription to end, agree the staff exit plan, and confirm that no returns are missing with the FTA. A clean starting point keeps the liquidation to its minimum timeline."
+          "Most delays happen because the company is not ready when the resolution is signed. Before that, reconcile the books, list every contract, lease and subscription to end, agree the staff exit plan, and confirm that no returns are missing with the FTA. A clean starting point keeps the liquidation to its minimum timeline.",
+          "Keep enough cash in the account for the liquidator, final salaries, notices and government fees. Running out of money halfway is a common reason for a stalled closure."
+        ]
+      },
+      {
+        "anchor": "options",
+        "eyebrow": "Before you close",
+        "title": "Alternatives worth considering.",
+        "at": "end",
+        "body": [
+          "<table><tbody><tr><th>Option</th><th>When it can make sense</th></tr><tr><td>Sell the shares</td><td>Someone wants the licence, contracts or team</td></tr><tr><td>Reduce the licence</td><td>The business is smaller but still earning</td></tr><tr><td>Change the activity</td><td>The market moved, but the company is healthy</td></tr><tr><td>Close it properly</td><td>There is no future use and costs continue</td></tr></tbody></table>",
+          "Leaving the company unused is not one of the options. Licence fines and tax duties continue until it is formally closed."
         ]
       }
     ],

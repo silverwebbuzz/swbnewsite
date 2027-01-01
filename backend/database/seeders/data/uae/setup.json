@@ -1493,8 +1493,62 @@
         "data": {
           "title": "Build your first-year cost list.",
           "intro": "Answer a few short questions to see what goes into your first-year cost. No contact details needed to see the list.",
-          "activities": [{"label": "Consulting and professional services", "text": "Advisory, recruitment, training, design"}, {"label": "Technology and software", "text": "IT services, software, apps, telecoms"}, {"label": "Ecommerce and retail", "text": "Online stores, marketplaces, shops"}, {"label": "Trading, import and export", "text": "General trading, wholesale, logistics"}, {"label": "Food and hospitality", "text": "Restaurants, catering, hotels, tourism"}, {"label": "Construction and real estate", "text": "Contracting, engineering, property"}, {"label": "Marketing and media", "text": "Agencies, content, events, publishing"}, {"label": "Finance and investment", "text": "Holding, funds, insurance, financial services"}, {"label": "Health and education", "text": "Clinics, wellness, schools, research"}, {"label": "Manufacturing and industry", "text": "Production, assembly, warehousing"}, {"label": "Crypto and virtual assets", "text": "Web3, tokens, blockchain services"}, {"label": "Something else or not sure", "text": "Tell us at the last step"}],
-          "reasons": ["Start a new company", "Expand or open a branch", "Move an existing company to the UAE", "Get a residence visa"],
+          "activities": [
+            {
+              "label": "Consulting and professional services",
+              "text": "Advisory, recruitment, training, design"
+            },
+            {
+              "label": "Technology and software",
+              "text": "IT services, software, apps, telecoms"
+            },
+            {
+              "label": "Ecommerce and retail",
+              "text": "Online stores, marketplaces, shops"
+            },
+            {
+              "label": "Trading, import and export",
+              "text": "General trading, wholesale, logistics"
+            },
+            {
+              "label": "Food and hospitality",
+              "text": "Restaurants, catering, hotels, tourism"
+            },
+            {
+              "label": "Construction and real estate",
+              "text": "Contracting, engineering, property"
+            },
+            {
+              "label": "Marketing and media",
+              "text": "Agencies, content, events, publishing"
+            },
+            {
+              "label": "Finance and investment",
+              "text": "Holding, funds, insurance, financial services"
+            },
+            {
+              "label": "Health and education",
+              "text": "Clinics, wellness, schools, research"
+            },
+            {
+              "label": "Manufacturing and industry",
+              "text": "Production, assembly, warehousing"
+            },
+            {
+              "label": "Crypto and virtual assets",
+              "text": "Web3, tokens, blockchain services"
+            },
+            {
+              "label": "Something else or not sure",
+              "text": "Tell us at the last step"
+            }
+          ],
+          "reasons": [
+            "Start a new company",
+            "Expand or open a branch",
+            "Move an existing company to the UAE",
+            "Get a residence visa"
+          ],
           "submitLabel": "Send my answers",
           "consent": "We use your details only to reply to this enquiry. See our privacy policy.",
           "currency": "AED",
@@ -1511,7 +1565,11 @@
             {
               "key": "offshore",
               "label": "Offshore"
-            }, { "key": "unsure", "label": "Not sure yet" }
+            },
+            {
+              "key": "unsure",
+              "label": "Not sure yet"
+            }
           ],
           "offices": [
             {
@@ -1709,6 +1767,23 @@
             "<strong>Mainland:</strong> separate fees for the name, initial approval, licence and memorandum, plus a real office lease. Higher entry cost, but full access to the UAE market.",
             "<strong>Offshore:</strong> registry and registered agent fees only, with no office and no visas."
           ]
+        ]
+      },
+      {
+        "anchor": "compare-quotes",
+        "eyebrow": "Comparing quotes",
+        "title": "How to compare two setup quotes fairly.",
+        "at": "end",
+        "body": [
+          "Two quotes for the same company can look very different because they leave different things out. Before you choose, ask each provider:",
+          [
+            "Does the price include the office or desk, and for how long?",
+            "How many visas are included, and what does each extra one cost?",
+            "Are medical tests, Emirates ID and insurance in the price?",
+            "Which fees go to the authority, and which to the provider?",
+            "What will the second year cost?"
+          ],
+          "Put the answers side by side for two years, not one. A low first-year offer can become the more expensive choice at renewal."
         ]
       }
     ],
@@ -2388,6 +2463,16 @@
         "body": [
           "Banks compare your licence activities with your business plan, contracts, invoices and expected transactions. Clear, specific activities that match your real business make account opening smoother. Activities banks see as higher risk, such as general trading, gold and precious metals, crypto assets or money services, bring extra questions and documents, and some banks decline them.",
           "If you are unsure how an activity will look to a bank, ask before the licence is issued: changing it afterwards means an amendment."
+        ]
+      },
+      {
+        "anchor": "describe",
+        "eyebrow": "Put it in writing",
+        "title": "Describe your business before you choose.",
+        "at": "end",
+        "body": [
+          "Licensing officers and banks read activities literally, so start with a short description in plain words. Answer four questions: what do you sell, who buys it, where is it delivered, and how are you paid?",
+          "For example, “We design websites for small shops in the Gulf, work online and invoice monthly” points to design and IT services. “We buy phone cases in China and sell them on marketplaces” points to trading, ecommerce and import. Send us your version, and we will match it to the exact names on the authority's list."
         ]
       }
     ],

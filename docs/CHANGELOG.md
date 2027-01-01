@@ -1,5 +1,13 @@
 # Changelog
 
+## 2027-01-01: Fuller pages and less empty space
+
+- Layout: photos now sit beside the heading and text together and change sides down the page. Section gaps are smaller (96px at most, was 136px), and two sections of the same colour in a row no longer double the gap. Five-step processes fit one row on wide screens.
+- Content: 50 UAE pages and 69 IT pages have fuller sections and new ones (checklists, comparison tables, interview questions, what to launch first). The team, life, about and applications pages each have a new section. All 18 blog and case study categories have an intro.
+- The new text is practical guidance. It adds no new fees, tax rates or legal limits.
+- The contact page no longer says "call us first".
+- The team, life, about, applications and contact pages and the category intros are stored only in the database, so use a database file made after this change.
+
 ## 2027-01-01: One database file for the launch
 
 - The 33 migration files are merged into one: `0001_01_01_000000_create_database.php`. The structure was compared with the previous database (columns, indexes, foreign keys) and is the same.

@@ -76,7 +76,7 @@
   /* Layout */
   --container-site: 77.5rem; /* 1240px */
   --container-prose: 48.75rem; /* 780px */
-  --spacing-section: clamp(4.5rem, 3rem + 6vw, 8.5rem); /* 72px → 136px */
+  --spacing-section: clamp(3.5rem, 2.25rem + 3.75vw, 6rem); /* 56px → 96px */
 
   --animate-fade-up: fade-up 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   @keyframes fade-up {
@@ -154,4 +154,10 @@
   .dark-tone :is(h1, h2, h3, h4) { color: #fff; }
   .dark-tone :focus-visible { outline-color: #fff; }
   .dark-tone ::selection { background: var(--color-brand-600); color: #fff; }
+}
+
+/* Two full sections of the same light tone in a row: one gap between them, not two. */
+.bg-surface.py-\(--spacing-section\) + .bg-surface.py-\(--spacing-section\),
+.bg-surface-muted.py-\(--spacing-section\) + .bg-surface-muted.py-\(--spacing-section\) {
+  padding-top: 0;
 }

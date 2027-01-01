@@ -78,7 +78,8 @@
             "Marketing sites that load fast and rank well.",
             "Customer portals connected to existing back ends.",
             "Headless storefronts for ecommerce brands."
-          ]
+          ],
+          "If your site is mostly text pages that rarely change, you may not need React at all. We recommend it where people interact with the screen: filtering, editing, comparing and working with live data."
         ],
         "at": "middle",
         "photo": "designer-screens"
@@ -88,7 +89,8 @@
         "eyebrow": "Quality",
         "title": "How we keep React code healthy.",
         "body": [
-          "We use TypeScript, linting and automated tests, keep bundles small with code splitting, and measure Core Web Vitals before release. Components are documented so your team can extend them confidently."
+          "We use TypeScript, linting and automated tests, keep bundles small with code splitting, and measure Core Web Vitals before release. Components are documented so your team can extend them confidently.",
+          "You receive the repository, the setup notes and a short guide to the structure, so another team can take over without starting again."
         ],
         "at": "end"
       },
@@ -267,7 +269,8 @@
             "Everything included: routing, forms, HTTP and testing.",
             "Strong conventions that help large teams work together.",
             "Regular releases with long-term support."
-          ]
+          ],
+          "These strengths matter most when several developers work on the same product for years. A new team member can find their way around, because Angular projects tend to look alike."
         ],
         "at": "middle"
       },
@@ -276,7 +279,8 @@
         "eyebrow": "Migration",
         "title": "Leaving AngularJS behind.",
         "body": [
-          "AngularJS reached the end of official support, which means no more security fixes. We migrate in stages: running old and new code side by side where needed, moving screens one by one and testing each step, so the application keeps working for users throughout."
+          "AngularJS reached the end of official support, which means no more security fixes. We migrate in stages: running old and new code side by side where needed, moving screens one by one and testing each step, so the application keeps working for users throughout.",
+          "Your users keep working during the move. We start with the screens that change most often, so the benefit shows early and the oldest code is replaced last."
         ],
         "at": "middle"
       },
@@ -290,7 +294,8 @@
             "Customer portals for banks, insurers and utilities.",
             "Internal tools replacing spreadsheets.",
             "Large forms and multi-step workflows."
-          ]
+          ],
+          "What they share is a lot of data entry, many user roles and strict rules. Angular's structure helps keep that complexity under control."
         ],
         "at": "end"
       },
@@ -463,7 +468,8 @@
         "eyebrow": "Frameworks",
         "title": "Frameworks we work with.",
         "body": [
-          "<table><tbody><tr><th>Framework</th><th>Good for</th></tr><tr><td>React</td><td>Complex interfaces and large ecosystems</td></tr><tr><td>Vue.js</td><td>Approachable, flexible front ends</td></tr><tr><td>Angular</td><td>Large, structured enterprise apps</td></tr><tr><td>Svelte</td><td>Very fast, lightweight interfaces</td></tr><tr><td>Ember.js and Backbone.js</td><td>Maintaining existing applications</td></tr><tr><td>Node.js</td><td>APIs and real-time back ends</td></tr></tbody></table>"
+          "<table><tbody><tr><th>Framework</th><th>Good for</th></tr><tr><td>React</td><td>Complex interfaces and large ecosystems</td></tr><tr><td>Vue.js</td><td>Approachable, flexible front ends</td></tr><tr><td>Angular</td><td>Large, structured enterprise apps</td></tr><tr><td>Svelte</td><td>Very fast, lightweight interfaces</td></tr><tr><td>Ember.js and Backbone.js</td><td>Maintaining existing applications</td></tr><tr><td>Node.js</td><td>APIs and real-time back ends</td></tr></tbody></table>",
+          "Already using one of these? We usually stay with it. Rewriting a working product in a different framework rarely pays for itself unless the old one holds you back."
         ],
         "at": "middle",
         "photo": "web-design-books"
@@ -479,7 +485,8 @@
             "Fast feedback while developing.",
             "Asynchronous by design, ideal for real-time apps.",
             "Continuous improvement through yearly language updates."
-          ]
+          ],
+          "The same freedom can lead to messy projects, so we agree standards early: TypeScript where it helps, one code style, and as few outside packages as the work allows."
         ],
         "at": "end"
       },
@@ -661,7 +668,8 @@
             "One language across front end and back end.",
             "A huge package ecosystem.",
             "Well suited to microservices and serverless deployment."
-          ]
+          ],
+          "It is less suited to heavy calculations, such as video processing or large reports. In those cases we move the work to a background service, so the rest of the app stays quick."
         ],
         "at": "middle"
       },
@@ -676,7 +684,8 @@
             "Live tracking for delivery and ride-hailing apps.",
             "Data pipelines and integration services.",
             "Back ends for SaaS products."
-          ]
+          ],
+          "They have one thing in common: many small requests at the same time. That is the kind of load Node.js handles well."
         ],
         "at": "middle"
       },
@@ -685,7 +694,8 @@
         "eyebrow": "Reliability",
         "title": "Built for production.",
         "body": [
-          "We add automated tests, structured logging, monitoring and graceful error handling, and deploy with containers or serverless platforms so services scale with demand. Security basics, such as input validation, rate limiting and dependency checks, are part of every build."
+          "We add automated tests, structured logging, monitoring and graceful error handling, and deploy with containers or serverless platforms so services scale with demand. Security basics, such as input validation, rate limiting and dependency checks, are part of every build.",
+          "Before launch we test with realistic traffic, note where it slows down, and agree what should happen if an outside service stops responding."
         ],
         "at": "end"
       },
@@ -862,7 +872,8 @@
             "Very widely adopted, with a large community.",
             "Easy to extend with middleware.",
             "Actively maintained."
-          ]
+          ],
+          "The flip side of that freedom is that Express makes few decisions for you. Folder structure, validation and error handling are up to the team, which is why we set them on day one."
         ],
         "at": "middle"
       },
@@ -885,7 +896,8 @@
             "Webhooks and integration services.",
             "Microservices within larger systems.",
             "Real-time features with Socket.IO."
-          ]
+          ],
+          "Small services like these are also easy to test and replace. If one part of your system needs to change often, putting it behind its own API keeps the rest stable."
         ],
         "at": "end"
       },
@@ -1056,7 +1068,8 @@
             "<strong>Lower cost:</strong> less coordination and duplicated effort.",
             "<strong>Quality:</strong> testing covers the whole system, not just parts.",
             "<strong>One point of contact</strong> for everything."
-          ]
+          ],
+          "You also have one team to call. When a page is slow, nobody argues about whether the front end or the server is at fault; the same people look at both."
         ],
         "at": "middle"
       },
@@ -1070,7 +1083,8 @@
             "Marketplaces with buyers, sellers and admins.",
             "Booking and scheduling platforms.",
             "Internal business systems with web and mobile access."
-          ]
+          ],
+          "Each one has a public side, a private side and an admin side. Planning them together avoids the common problem of an admin panel added in a hurry at the end."
         ],
         "at": "middle"
       },
@@ -1079,7 +1093,8 @@
         "eyebrow": "Stacks",
         "title": "Popular stacks we use.",
         "body": [
-          "<table><tbody><tr><th>Stack</th><th>Typical use</th></tr><tr><td>Laravel with Vue.js or React</td><td>Business applications and SaaS</td></tr><tr><td>Next.js with Node.js</td><td>Fast websites and JavaScript-only teams</td></tr><tr><td>MERN (MongoDB, Express, React, Node.js)</td><td>Real-time and flexible-data apps</td></tr><tr><td>Flutter with Laravel or Node.js</td><td>Mobile-first products</td></tr></tbody></table>"
+          "<table><tbody><tr><th>Stack</th><th>Typical use</th></tr><tr><td>Laravel with Vue.js or React</td><td>Business applications and SaaS</td></tr><tr><td>Next.js with Node.js</td><td>Fast websites and JavaScript-only teams</td></tr><tr><td>MERN (MongoDB, Express, React, Node.js)</td><td>Real-time and flexible-data apps</td></tr><tr><td>Flutter with Laravel or Node.js</td><td>Mobile-first products</td></tr></tbody></table>",
+          "We choose with your future team in mind. A stack that local developers know is worth more to you than one that is new this year."
         ],
         "at": "end",
         "photo": "coding-workstation"
@@ -1268,7 +1283,8 @@
             "<a href=\"/ecommerce-applications/\">Ecommerce</a>, <a href=\"/restaurant-management-applications/\">restaurant</a> and <a href=\"/event-booking-applications/\">event</a> apps.",
             "<a href=\"/education-applications/\">Education</a>, <a href=\"/health-fitness-applications/\">fitness</a> and <a href=\"/pharma-doctor-applications/\">healthcare</a> apps.",
             "<a href=\"/job-portal-applications/\">Job portal</a>, <a href=\"/property-applications/\">real estate</a> and <a href=\"/dating-applications/\">dating</a> apps."
-          ]
+          ],
+          "Each page lists typical features, user types and a starting price, so you can compare your idea with a plan that already exists. Your own app can mix parts from several of them."
         ],
         "at": "middle"
       },
@@ -1277,7 +1293,8 @@
         "eyebrow": "Cost",
         "title": "What affects the cost of an app.",
         "body": [
-          "The number of screens and user roles, back-end and admin features, integrations, and whether you need one platform or two. Our <a href=\"/mobile-developments-packages/\">mobile app packages</a> give starting prices by size, and each app idea page shows a typical timeline and starting price."
+          "The number of screens and user roles, back-end and admin features, integrations, and whether you need one platform or two. Our <a href=\"/mobile-developments-packages/\">mobile app packages</a> give starting prices by size, and each app idea page shows a typical timeline and starting price.",
+          "To control the budget, mark every feature as needed at launch, useful later, or nice to have. Moving the last group out of the first version is usually the easiest saving."
         ],
         "at": "end"
       },
@@ -1464,7 +1481,8 @@
             "Performance tuning for low-memory phones.",
             "Offline support where connectivity is unreliable.",
             "Following Google Play policies for a smooth review."
-          ]
+          ],
+          "We ask which phones your customers use. An app for delivery staff with low-cost handsets is tested differently from one for people who buy the newest models."
         ],
         "at": "middle"
       },
@@ -1478,7 +1496,8 @@
             "Field service and delivery apps for staff.",
             "Apps for kiosks, tablets and dedicated devices.",
             "Companion apps for hardware and IoT devices."
-          ]
+          ],
+          "Android is a strong choice where you supply the device, such as scanners, kiosks and tablets, because you can choose the hardware and lock it to one purpose."
         ],
         "at": "middle"
       },
@@ -1487,7 +1506,8 @@
         "eyebrow": "Release",
         "title": "Getting onto Google Play.",
         "body": [
-          "We prepare the store listing, screenshots and privacy details, set up testing tracks for your team and handle the review process. After launch we monitor crashes and reviews and release updates as Android evolves."
+          "We prepare the store listing, screenshots and privacy details, set up testing tracks for your team and handle the review process. After launch we monitor crashes and reviews and release updates as Android evolves.",
+          "The developer account stays in your company's name, so you keep control of the app, its reviews and its history."
         ],
         "at": "end"
       },
@@ -1661,7 +1681,8 @@
             "Privacy labels and permissions handled correctly.",
             "Accessibility features such as Dynamic Type and VoiceOver.",
             "Testing on current and older iPhones and iPads."
-          ]
+          ],
+          "Small details make an app feel at home on an iPhone: the back gesture, the keyboard type for each field, and text that grows with the user's settings. We check them on every screen."
         ],
         "at": "middle"
       },
@@ -1675,7 +1696,8 @@
             "Health and fitness apps using HealthKit.",
             "Business apps for teams using iPads.",
             "Companion apps for connected devices."
-          ]
+          ],
+          "If most of your customers use iPhones, starting with iOS alone can be sensible. You learn from real users first, then decide on Android with better information."
         ],
         "at": "middle"
       },
@@ -1684,7 +1706,8 @@
         "eyebrow": "App Store",
         "title": "Getting through App Store review.",
         "body": [
-          "Apple reviews every app and update. We prepare listings, privacy details and test accounts, check the app against Apple's guidelines before submission and handle any questions from the review team."
+          "Apple reviews every app and update. We prepare listings, privacy details and test accounts, check the app against Apple's guidelines before submission and handle any questions from the review team.",
+          "Common reasons for rejection are missing test logins, unclear payment rules and permissions that are not explained. We go through these before sending the app, and plan time for a second round."
         ],
         "at": "end"
       },
@@ -1874,7 +1897,8 @@
             "Booking, delivery and marketplace apps.",
             "Fitness, education and content apps.",
             "Business apps for staff and customers."
-          ]
+          ],
+          "These apps share standard screens, forms, lists, maps and payments. Flutter handles them well, and the same team can look after both platforms afterwards."
         ],
         "at": "middle"
       },
@@ -1883,7 +1907,8 @@
         "eyebrow": "Honest advice",
         "title": "When Flutter is not the best fit.",
         "body": [
-          "Apps that depend on the very newest platform features on launch day, or on heavy 3D graphics, may be better native. We say so up front rather than force a tool onto the wrong job."
+          "Apps that depend on the very newest platform features on launch day, or on heavy 3D graphics, may be better native. We say so up front rather than force a tool onto the wrong job.",
+          "We also check your existing systems. If you already have a strong native or React team, building on those skills may serve you better than adding a new language."
         ],
         "at": "end"
       },
@@ -2054,7 +2079,8 @@
             "Fast refresh for quick development.",
             "A large library ecosystem.",
             "Shared skills with React web teams."
-          ]
+          ],
+          "It is a natural step if you already have a React website. Business rules, types and some of the logic can be shared, and your developers can read the mobile code from the start."
         ],
         "at": "middle"
       },
@@ -2068,7 +2094,8 @@
             "Commerce, booking and content apps.",
             "Internal apps for staff.",
             "MVPs launching on both stores."
-          ]
+          ],
+          "Before we begin, we check the unusual parts, such as Bluetooth, background location or video, with a short technical test. That removes most surprises later."
         ],
         "at": "middle"
       },
@@ -2077,7 +2104,8 @@
         "eyebrow": "Upgrades",
         "title": "Keeping React Native apps current.",
         "body": [
-          "React Native and its libraries move quickly. We upgrade apps in planned steps, replace unmaintained libraries and test on real devices, so apps keep passing store reviews and working on new OS versions."
+          "React Native and its libraries move quickly. We upgrade apps in planned steps, replace unmaintained libraries and test on real devices, so apps keep passing store reviews and working on new OS versions.",
+          "Small, regular upgrades cost less than one big jump every few years. We recommend planning them as part of maintenance instead of waiting for something to break."
         ],
         "at": "end"
       },
@@ -2245,7 +2273,8 @@
             "Theming for a consistent brand.",
             "Native features through Capacitor.",
             "Quick time to market for form- and content-heavy apps."
-          ]
+          ],
+          "For teams that already build websites, this means no new language to learn. The same people can maintain the site and the app."
         ],
         "at": "middle"
       },
@@ -2254,7 +2283,8 @@
         "eyebrow": "Fit",
         "title": "When Ionic is the right choice.",
         "body": [
-          "Ionic is a good fit for business apps, internal tools and content apps, especially when your team already builds for the web. For graphics-heavy or performance-critical apps, we usually recommend Flutter or native development."
+          "Ionic is a good fit for business apps, internal tools and content apps, especially when your team already builds for the web. For graphics-heavy or performance-critical apps, we usually recommend Flutter or native development.",
+          "We can build one real screen first and try it on your staff's phones. If it feels right there, the rest of the project is low risk."
         ],
         "at": "middle"
       },
@@ -2268,7 +2298,8 @@
             "Customer portals with a mobile app.",
             "Content and catalogue apps.",
             "Progressive web apps for quick reach."
-          ]
+          ],
+          "Offline use is worth discussing early. If people work in basements, warehouses or on the road, the app should save their input and send it when the signal returns."
         ],
         "at": "end"
       },

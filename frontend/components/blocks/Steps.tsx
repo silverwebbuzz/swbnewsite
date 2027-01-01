@@ -10,8 +10,9 @@ export function Steps({ id, data, settings, number }: StepsBlock & { number?: nu
   const tone = settings?.tone ?? 'muted';
   const dark = tone === 'dark';
   const headingId = `${id}-title`;
-  const perRow = data.steps.length !== 4 && data.steps.length % 3 === 0 ? 3 : 4;
-  const cols = perRow === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4';
+  // Five steps fit one row on wide screens, so the last one is not left alone.
+  const perRow = data.steps.length === 5 ? 5 : data.steps.length !== 4 && data.steps.length % 3 === 0 ? 3 : 4;
+  const cols = perRow === 5 ? 'lg:grid-cols-3 xl:grid-cols-5' : perRow === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4';
   return (
     <Section tone={tone} id={settings?.anchor} labelledBy={headingId}>
       <SectionHeading id={headingId} eyebrow={settings?.eyebrow} number={number} title={data.title} intro={data.intro} dark={dark} layout="split" />
@@ -45,7 +46,7 @@ export function Steps({ id, data, settings, number }: StepsBlock & { number?: nu
               </div>
               {/* Rail across the gap to the next card on wide screens. */}
               {!lastInRow ? (
-                <span aria-hidden className={cn('absolute top-[3.35rem] -right-5 hidden h-px w-5 lg:block', dark ? 'bg-white/15' : 'bg-line-strong')} />
+                <span aria-hidden className={cn('absolute top-[3.35rem] -right-5 hidden h-px w-5', perRow === 5 && i === 2 ? 'xl:block' : 'lg:block', dark ? 'bg-white/15' : 'bg-line-strong')} />
               ) : null}
               <h3 className="mt-6 text-xl leading-snug font-semibold tracking-[-0.015em]">
                 <span className="sr-only">Step {i + 1}: </span>

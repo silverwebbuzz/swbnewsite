@@ -78,7 +78,8 @@
         "title": "Year-end accounts.",
         "at": "end",
         "body": [
-          "At year end we prepare the financial statements, the fixed asset register, accruals and prepayments, and schedules for the auditor where an audit is needed. The same figures feed the corporate tax return, so we prepare them together."
+          "At year end we prepare the financial statements, the fixed asset register, accruals and prepayments, and schedules for the auditor where an audit is needed. The same figures feed the corporate tax return, so we prepare them together.",
+          "We also compare the year with the one before and ask about anything unusual, such as a margin that moved sharply or a balance nobody can explain. Questions like these are easier to answer now than in front of an auditor."
         ]
       },
       {
@@ -116,6 +117,23 @@
         "at": "end",
         "body": [
           "The same figures support your VAT returns, the corporate tax return and the audit, so we keep them consistent: VAT codes on every transaction, related-party payments recorded separately, and year-end schedules prepared in the format auditors expect. Where an audit is needed, we work alongside the licensed audit firm."
+        ]
+      },
+      {
+        "anchor": "catch-up-guide",
+        "eyebrow": "Behind on your books?",
+        "title": "Catching up on missing months.",
+        "at": "end",
+        "body": [
+          "Many companies come to us with several months, or a whole year, not yet recorded. We work through it in order:",
+          [
+            "collect bank statements first, because they show every movement;",
+            "match invoices and bills to the payments, and list what is missing;",
+            "separate personal spending from company spending;",
+            "check VAT returns already filed against the corrected books;",
+            "close each month before moving to the next."
+          ],
+          "If past returns turn out to be wrong, we explain the options for correcting them before anything is filed."
         ]
       }
     ],
@@ -245,7 +263,8 @@
             "30 days' basic pay for each year after that;",
             "a total capped at two years' pay."
           ],
-          "All wages, entitlements and gratuity are due within 14 days of the contract ending. Some employers use an approved savings scheme instead of gratuity."
+          "All wages, entitlements and gratuity are due within 14 days of the contract ending. Some employers use an approved savings scheme instead of gratuity.",
+          "Because the amount grows every month, we show it in your accounts as it builds up. A long-serving employee leaving should not come as a surprise to your cash flow."
         ]
       },
       {
@@ -254,7 +273,8 @@
         "title": "Final settlements.",
         "at": "end",
         "body": [
-          "A final settlement includes unpaid salary, accrued leave, gratuity, notice pay where due, and any agreed benefits, less permitted deductions. We calculate it, prepare the payment and keep the records MOHRE or the free zone may ask for."
+          "A final settlement includes unpaid salary, accrued leave, gratuity, notice pay where due, and any agreed benefits, less permitted deductions. We calculate it, prepare the payment and keep the records MOHRE or the free zone may ask for.",
+          "Agree the last working day, the leave balance and any company property to be returned before the calculation starts. Disputes usually come from one of these three, not from the arithmetic."
         ]
       },
       {
@@ -282,6 +302,23 @@
             "Warnings, resignations, termination letters and final settlements."
           ],
           "These records answer most questions from MOHRE, the free zone or an employee, and they are the basis for every final settlement."
+        ]
+      },
+      {
+        "anchor": "setup",
+        "eyebrow": "Getting started",
+        "title": "Setting up payroll for the first time.",
+        "at": "end",
+        "body": [
+          "Before the first salary date, we collect and check:",
+          [
+            "your establishment details and bank or exchange house arrangement;",
+            "each employee's contract, with basic pay and allowances shown separately;",
+            "personal bank details, or the card used for salaries;",
+            "leave taken so far, and the start date used for gratuity;",
+            "who approves the payroll, and who does it when that person is away."
+          ],
+          "Moving from another provider? We run one month side by side with the old system and compare the results before we switch."
         ]
       }
     ],
@@ -590,7 +627,8 @@
             "Board and investor packs.",
             "Financial controls: approvals, segregation of duties and month-end close.",
             "Coordination with tax advisers on corporate tax, VAT and transfer pricing."
-          ]
+          ],
+          "Reports are short enough to read in one sitting. Each one ends with the decisions that need to be made, not only the numbers."
         ]
       },
       {
@@ -605,7 +643,8 @@
             "End-of-service gratuity as a growing liability.",
             "E-invoicing readiness for 2027.",
             "Bank covenants and documents for financing."
-          ]
+          ],
+          "A CFO also watches timing. VAT, rent cheques, visa renewals and annual licence fees often land in the same weeks, so the cash forecast shows them well ahead."
         ]
       },
       {
@@ -642,6 +681,16 @@
           "Lenders and investors look for the same things: books that reconcile, a forecast built on stated assumptions, an explanation of how the money will be used and repaid, and evidence that tax filings are up to date. We prepare the pack, test the numbers before they are shared, and join the meetings where that helps."
         ],
         "photo": "signing-papers"
+      },
+      {
+        "anchor": "compare",
+        "eyebrow": "Roles",
+        "title": "Bookkeeper, accountant or CFO?",
+        "at": "end",
+        "body": [
+          "<table><tbody><tr><th>Role</th><th>Main job</th><th>Looks at</th></tr><tr><td>Bookkeeper</td><td>Records transactions correctly</td><td>Yesterday</td></tr><tr><td>Accountant</td><td>Closes the month, prepares statements and tax figures</td><td>Last month and last year</td></tr><tr><td>Part-time CFO</td><td>Plans cash, prices, hiring and funding</td><td>The next 12 months and beyond</td></tr></tbody></table>",
+          "Most growing companies need all three jobs done, but not three full-time people. We can work with your existing bookkeeper or accountant, or provide <a href=\"/uae/accounting/\">monthly bookkeeping</a> alongside the CFO role."
+        ]
       }
     ],
     "faq": [
@@ -716,7 +765,8 @@
             "Loan agreements, related-party transactions and contracts",
             "Payroll records and gratuity calculation",
             "VAT and corporate tax filings"
-          ]
+          ],
+          "We keep a numbered request list, so everyone can see which items are ready, which are missing and who is responsible."
         ],
         "photo": "receipts-spike"
       },
@@ -726,7 +776,8 @@
         "title": "Plan backwards from the deadline.",
         "at": "end",
         "body": [
-          "The corporate tax return is due nine months after the year end, and audited statements must be ready before it. Free zone renewals may need them sooner. Book the auditor early and close the books within two to three months of year end."
+          "The corporate tax return is due nine months after the year end, and audited statements must be ready before it. Free zone renewals may need them sooner. Book the auditor early and close the books within two to three months of year end.",
+          "A first audit takes more time than a repeat one, because the auditor also has to check the opening balances. Allow for that in your first year."
         ],
         "photo": "calendar-year"
       },
@@ -754,7 +805,18 @@
         "title": "After the auditor signs.",
         "at": "end",
         "body": [
-          "The audited statements go to the free zone, the bank or with the corporate tax return, as each requires. Auditors often send a management letter with recommendations on controls; we help you act on it, so next year's audit is quicker."
+          "The audited statements go to the free zone, the bank or with the corporate tax return, as each requires. Auditors often send a management letter with recommendations on controls; we help you act on it, so next year's audit is quicker.",
+          "Keep the signed statements, the adjustments and the working papers together. The next auditor, a bank or a buyer may ask for them."
+        ]
+      },
+      {
+        "anchor": "our-role",
+        "eyebrow": "Our role",
+        "title": "What we do, and what the auditor does.",
+        "at": "middle",
+        "body": [
+          "<table><tbody><tr><th>Task</th><th>Silver WebBuzz</th><th>Licensed auditor</th></tr><tr><td>Bring the books up to date</td><td>Yes</td><td>No</td></tr><tr><td>Prepare schedules and supporting files</td><td>Yes</td><td>No</td></tr><tr><td>Answer day-to-day questions</td><td>Yes, with your team</td><td>Asks the questions</td></tr><tr><td>Test the figures and sign the opinion</td><td>No</td><td>Yes</td></tr></tbody></table>",
+          "The two roles stay separate on purpose. An auditor has to be independent of the people who prepared the accounts. If you do not have an auditor yet, we can suggest firms that your authority accepts."
         ]
       }
     ],
@@ -874,7 +936,8 @@
         "title": "Choosing software.",
         "at": "middle",
         "body": [
-          "<table><tbody><tr><th>Consider</th><th>Why it matters</th></tr><tr><td>UAE VAT support</td><td>Tax codes, VAT return report and invoice format</td></tr><tr><td>E-invoicing</td><td>Connection to accredited service providers from 2027</td></tr><tr><td>Multi-currency</td><td>For foreign customers and suppliers</td></tr><tr><td>Integrations</td><td>Your store, CRM, payment gateway and payroll</td></tr><tr><td>Users and access</td><td>Roles for staff, accountant and auditor</td></tr><tr><td>Arabic support</td><td>For invoices and records the FTA may ask for</td></tr></tbody></table>"
+          "<table><tbody><tr><th>Consider</th><th>Why it matters</th></tr><tr><td>UAE VAT support</td><td>Tax codes, VAT return report and invoice format</td></tr><tr><td>E-invoicing</td><td>Connection to accredited service providers from 2027</td></tr><tr><td>Multi-currency</td><td>For foreign customers and suppliers</td></tr><tr><td>Integrations</td><td>Your store, CRM, payment gateway and payroll</td></tr><tr><td>Users and access</td><td>Roles for staff, accountant and auditor</td></tr><tr><td>Arabic support</td><td>For invoices and records the FTA may ask for</td></tr></tbody></table>",
+          "Ask who will use the system every week. A simple tool that your team keeps up to date is worth more than a powerful one that nobody opens."
         ]
       },
       {
@@ -889,7 +952,8 @@
             "Opening balances that do not agree with the last financial statements.",
             "Several people sharing one login, so nobody knows who changed what.",
             "Bank feeds connected but never reconciled."
-          ]
+          ],
+          "We check each of these before handover, and run a test VAT return to confirm that sales and purchases land in the right boxes."
         ]
       },
       {
@@ -901,6 +965,32 @@
           "E-invoicing changes how invoices leave your system, so the data behind them needs to be complete. Start now: keep customer names, addresses and tax registration numbers accurate, use consistent item descriptions, and check that invoice numbering has no gaps. Ask your software provider how it will connect to an accredited service provider, and plan the switch before the date that applies to your business."
         ],
         "photo": "businessman-laptop"
+      },
+      {
+        "anchor": "migration",
+        "eyebrow": "Moving over",
+        "title": "Switching from an old system or spreadsheets.",
+        "at": "end",
+        "body": [
+          "The best time to switch is the start of a financial year or a VAT period. If you cannot wait, a month end works too. We move the data in this order:",
+          [
+            "chart of accounts, tax codes and opening balances;",
+            "customers and suppliers, with tax registration numbers;",
+            "unpaid invoices and bills;",
+            "products and stock, where you hold any;",
+            "past transactions, only as far back as you need them."
+          ],
+          "Keep read-only access to the old records. Tax records must be kept for several years, even after you change software."
+        ]
+      },
+      {
+        "anchor": "handover",
+        "eyebrow": "After setup",
+        "title": "Training and support.",
+        "at": "end",
+        "body": [
+          "Your team practises with its own invoices and bills, not with sample data. We show how to raise an invoice, record a bill, match the bank and read the three main reports. After that, we check the first month end together, so small habits are corrected early."
+        ]
       }
     ],
     "faq": [
@@ -996,7 +1086,8 @@
             "Details of nominee directors and shareholders, and who they act for.",
             "Supporting documents."
           ],
-          "The register is filed with the licensing authority and kept up to date."
+          "The register is filed with the licensing authority and kept up to date.",
+          "Small companies often assume that the licence already covers this. It does not: the register is a separate record, and it has to match the licence, the memorandum and the bank's file."
         ],
         "photo": "rubber-stamp"
       },
@@ -1005,7 +1096,8 @@
         "eyebrow": "Changes",
         "title": "When things change.",
         "body": [
-          "A change in ownership cannot be registered until the new owner states whether it changes the beneficial owner and provides the new details. Updates must reach the registrar within the deadline in the rules; some free zones set their own, such as DAFZA's 14 days. Late or incorrect filings carry administrative penalties under Cabinet Resolution No. 132 of 2023."
+          "A change in ownership cannot be registered until the new owner states whether it changes the beneficial owner and provides the new details. Updates must reach the registrar within the deadline in the rules; some free zones set their own, such as DAFZA's 14 days. Late or incorrect filings carry administrative penalties under Cabinet Resolution No. 132 of 2023.",
+          "Typical triggers are a share sale, a new partner, a change of passport or address, and a change in a parent company abroad."
         ]
       },
       {
@@ -1035,6 +1127,22 @@
           "Documents from abroad may need attestation and translation before the authority accepts them."
         ],
         "photo": "passport-desk"
+      },
+      {
+        "anchor": "errors",
+        "eyebrow": "Avoid delays",
+        "title": "Common mistakes in UBO filings.",
+        "at": "end",
+        "body": [
+          [
+            "Naming the parent company as the beneficial owner. The owner has to be a person.",
+            "Adding up only direct shares and missing those held through another company.",
+            "Forgetting that control can come from voting rights or a side agreement.",
+            "Using an expired passport copy.",
+            "Updating the licence after a share transfer, but not the register."
+          ],
+          "We compare your register with your licence and memorandum once a year, usually at renewal, so differences are found before an authority or a bank finds them."
+        ]
       }
     ],
     "steps": {
@@ -1180,7 +1288,8 @@
         "title": "Building the programme.",
         "at": "middle",
         "body": [
-          "Start with a business-wide risk assessment, then write policies that match it: how you identify customers and beneficial owners, when you apply enhanced due diligence, how you screen against sanctions lists, how staff escalate concerns, and how records are kept. Appoint a compliance officer and train staff at least yearly."
+          "Start with a business-wide risk assessment, then write policies that match it: how you identify customers and beneficial owners, when you apply enhanced due diligence, how you screen against sanctions lists, how staff escalate concerns, and how records are kept. Appoint a compliance officer and train staff at least yearly.",
+          "Keep it in proportion. A two-person property brokerage and a gold trader with many cash customers face different risks, and their policies should not look the same."
         ]
       },
       {
@@ -1207,7 +1316,24 @@
         "title": "Keeping the programme up to date.",
         "at": "end",
         "body": [
-          "An AML programme is not a one-off document. Review the risk assessment when your services, customers or countries change and at least once a year, retrain staff, keep due diligence and transaction records for the period the law requires, and test that the procedures are followed. Supervisors inspect businesses and expect to see this evidence."
+          "An AML programme is not a one-off document. Review the risk assessment when your services, customers or countries change and at least once a year, retrain staff, keep due diligence and transaction records for the period the law requires, and test that the procedures are followed. Supervisors inspect businesses and expect to see this evidence.",
+          "Keep a simple log of each review: the date, who did it, what changed and why. It is the first thing an inspector is likely to ask for."
+        ]
+      },
+      {
+        "anchor": "red-flags",
+        "eyebrow": "Warning signs",
+        "title": "Situations that deserve a closer look.",
+        "at": "end",
+        "body": [
+          [
+            "A customer avoids questions about who owns the company.",
+            "The money comes from someone who is not part of the deal.",
+            "The structure is complicated and nobody can explain why.",
+            "A customer wants to pay in cash when a transfer would be normal.",
+            "Documents do not match each other, or look altered."
+          ],
+          "None of these proves wrongdoing. They mean your staff should ask more, write down the answer and pass it to the compliance officer. Staff should not tell the customer that a report is being considered."
         ]
       }
     ],
@@ -1283,7 +1409,8 @@
         "eyebrow": "Free zones",
         "title": "Free zones and designated zones.",
         "body": [
-          "Goods moving into some free zones (designated zones for VAT) are treated as outside the UAE for VAT until they leave for the mainland. Free zone companies still need customs codes to clear goods. We check how your zone is treated."
+          "Goods moving into some free zones (designated zones for VAT) are treated as outside the UAE for VAT until they leave for the mainland. Free zone companies still need customs codes to clear goods. We check how your zone is treated.",
+          "The same item can therefore follow two paths. Stock kept in the zone and re-exported is handled differently from stock sold to a mainland customer, so tell your clearing agent the destination before the goods arrive."
         ]
       },
       {
@@ -1311,6 +1438,25 @@
           "Some goods need approval from another government body before customs releases them, for example food, cosmetics, medicines, medical devices, chemicals and some electronics. Others are prohibited. Check this before you order, because goods can be held at the port until the approval arrives. We check your product list and tell you which approvals apply."
         ],
         "photo": "delivery-truck"
+      },
+      {
+        "anchor": "documents",
+        "eyebrow": "Paperwork",
+        "title": "Documents a shipment usually needs.",
+        "at": "end",
+        "body": [
+          "<table><tbody><tr><th>Document</th><th>What it shows</th></tr><tr><td>Commercial invoice</td><td>Seller, buyer, goods, value and currency</td></tr><tr><td>Packing list</td><td>Number of boxes, weights and contents</td></tr><tr><td>Bill of lading or air waybill</td><td>The transport contract and who receives the goods</td></tr><tr><td>Certificate of origin</td><td>Where the goods were made</td></tr><tr><td>Permits</td><td>Approval for restricted goods</td></tr></tbody></table>",
+          "Names, quantities and values should match on every page. A small difference between the invoice and the packing list is a common reason for questions at the border."
+        ]
+      },
+      {
+        "anchor": "agent",
+        "eyebrow": "Who clears the goods",
+        "title": "Working with a clearing agent.",
+        "at": "end",
+        "body": [
+          "Most small importers use a licensed clearing agent or a courier to submit the declaration. You remain responsible for what it says, so agree the product codes in writing, ask for a copy of every declaration, and keep it with the supplier's invoice for your VAT and corporate tax records."
+        ]
       }
     ],
     "steps": {
@@ -1500,9 +1646,29 @@
         "title": "How we keep your calendar.",
         "at": "end",
         "body": [
-          "Each client has a calendar built from their own licence, visas, tax periods and financial year. Reminders go out in advance, with a list of what each task needs, so documents are ready before the deadline rather than on it. When a rule changes, we update every affected calendar."
+          "Each client has a calendar built from their own licence, visas, tax periods and financial year. Reminders go out in advance, with a list of what each task needs, so documents are ready before the deadline rather than on it. When a rule changes, we update every affected calendar.",
+          "You stay in control: nothing is filed without your approval, and each completed task is recorded with its date and reference number."
         ],
         "photo": "office-wall-calendar"
+      },
+      {
+        "anchor": "owners",
+        "eyebrow": "Responsibility",
+        "title": "Who should own each date.",
+        "at": "end",
+        "body": [
+          "<table><tbody><tr><th>Date</th><th>Usually looked after by</th></tr><tr><td>Licence and lease</td><td>Owner or office manager</td></tr><tr><td>Visas and Emirates IDs</td><td>HR or PRO</td></tr><tr><td>VAT and corporate tax</td><td>Accountant</td></tr><tr><td>Ownership register</td><td>Owner or company secretary</td></tr><tr><td>Insurance policies</td><td>HR or office manager</td></tr></tbody></table>",
+          "A deadline without a name beside it is usually the one that gets missed. Even in a company of one, write down who prepares the documents and who presses submit."
+        ]
+      },
+      {
+        "anchor": "missed",
+        "eyebrow": "If you are late",
+        "title": "What to do after a missed deadline.",
+        "at": "end",
+        "body": [
+          "File as soon as you can. Many penalties grow with time, so waiting rarely helps. Then check what else depends on that date, because an expired licence can hold up visas and bank services. Finally, keep proof of what you filed and when. We can review the position and set out the order in which to fix things."
+        ]
       }
     ],
     "faq": [

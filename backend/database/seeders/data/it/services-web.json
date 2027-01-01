@@ -77,7 +77,8 @@
             "<strong>Ecommerce platforms:</strong> stores that are easy to manage and quick to check out.",
             "<strong>Web applications:</strong> portals, dashboards, booking systems and SaaS products.",
             "<strong>Content platforms:</strong> news, publishing and knowledge sites on a CMS."
-          ]
+          ],
+          "Not sure which one you need? Describe what a visitor should be able to do on the site. The answer usually shows whether it is a simple website, a store or an application."
         ],
         "at": "middle",
         "photo": "developer-laptop"
@@ -109,7 +110,8 @@
             "A booking system for appointments, rooms or equipment.",
             "A SaaS product, from first version to paying customers.",
             "An internal tool that replaces spreadsheets and email chains."
-          ]
+          ],
+          "We also take on sites that another team started. We review the code first, tell you honestly what can be kept, and agree the next steps before any new work begins."
         ],
         "at": "middle"
       },
@@ -302,7 +304,8 @@
             "<strong>Consistency:</strong> colours, type and components used the same way everywhere.",
             "<strong>Speed:</strong> designs that load fast, without heavy effects.",
             "<strong>Accessibility:</strong> readable contrast, sizes and keyboard support."
-          ]
+          ],
+          "We test these with a simple exercise: show the page to someone new for five seconds, then ask what the company does. If they cannot answer, the design is not finished."
         ],
         "at": "middle"
       },
@@ -317,7 +320,8 @@
             "A clickable prototype to share with your team.",
             "A component library with colours, type, buttons and forms.",
             "Exported assets and specifications for developers."
-          ]
+          ],
+          "All files are handed over in an editable format. Your own designers or another agency can continue from them at any time."
         ],
         "at": "middle",
         "photo": "typewriter-desk"
@@ -511,7 +515,8 @@
             "Security hardening, regular updates and backups.",
             "Staging sites so changes are tested before they go live.",
             "Editor-friendly blocks so your team can update pages without breaking layouts."
-          ]
+          ],
+          "We keep the number of plugins low. Every plugin is code that has to be updated, so each one needs a good reason to be there."
         ],
         "at": "middle"
       },
@@ -526,7 +531,8 @@
             "WooCommerce stores, from a few products to large catalogues.",
             "Membership sites, directories and learning platforms.",
             "Headless set-ups where WordPress powers a React or Next.js front end."
-          ]
+          ],
+          "When WordPress is not the right choice, for example for a complex booking system or a product with many user roles, we suggest a better option before you spend the budget."
         ],
         "at": "middle"
       },
@@ -733,7 +739,8 @@
         "eyebrow": "Platforms",
         "title": "Choosing the right platform.",
         "body": [
-          "<table><tbody><tr><th>Platform</th><th>Best for</th></tr><tr><td>Shopify</td><td>Most stores that want speed to market and low maintenance</td></tr><tr><td>WooCommerce</td><td>Content-rich stores and full control on WordPress</td></tr><tr><td>Magento (Adobe Commerce)</td><td>Large catalogues, several stores and B2B</td></tr><tr><td>BigCommerce</td><td>Growing brands wanting built-in features and multi-channel selling</td></tr><tr><td>PrestaShop and OpenCart</td><td>Cost-conscious stores that want open source</td></tr><tr><td>Custom</td><td>Unusual models such as marketplaces and subscriptions</td></tr></tbody></table>"
+          "<table><tbody><tr><th>Platform</th><th>Best for</th></tr><tr><td>Shopify</td><td>Most stores that want speed to market and low maintenance</td></tr><tr><td>WooCommerce</td><td>Content-rich stores and full control on WordPress</td></tr><tr><td>Magento (Adobe Commerce)</td><td>Large catalogues, several stores and B2B</td></tr><tr><td>BigCommerce</td><td>Growing brands wanting built-in features and multi-channel selling</td></tr><tr><td>PrestaShop and OpenCart</td><td>Cost-conscious stores that want open source</td></tr><tr><td>Custom</td><td>Unusual models such as marketplaces and subscriptions</td></tr></tbody></table>",
+          "Starting in the UAE? Our <a href=\"/uae/ecommerce-launch-package/\">ecommerce launch package</a> combines the store with the licence, bank account and payment setup."
         ],
         "at": "middle",
         "photo": "card-payment"
@@ -749,7 +756,8 @@
             "Reviews, recommendations and bundles that raise order value.",
             "Abandoned-cart emails and back-in-stock alerts.",
             "Accurate stock, delivery dates and order tracking."
-          ]
+          ],
+          "We add these in order of effect. Speed and checkout come first, because they help every visitor. Recommendations and loyalty features work better once there is steady traffic."
         ],
         "at": "middle"
       },
@@ -946,13 +954,14 @@
         "eyebrow": "Approach",
         "title": "How we approach Magento projects.",
         "body": [
-          "We start with discovery and strategy: your catalogue, pricing rules, integrations and growth plans. Design and UX follow, then development and integration in sprints. Before launch we test functionality, performance and security, and after launch we monitor and improve the store."
+          "We start with discovery and strategy: your catalogue, pricing rules, integrations and growth plans. Design and UX follow, then development and integration in sprints. Before launch we test functionality, performance and security, and after launch we monitor and improve the store.",
+          "Large catalogues get extra attention. We test imports, search and filters with your real number of products, because a demo with fifty items hides the problems you will meet with fifty thousand."
         ],
         "at": "middle"
       },
       {
         "anchor": "signs",
-        "eyebrow": "When to call us",
+        "eyebrow": "When to contact us",
         "title": "Signs your Magento store needs attention.",
         "body": [
           [
@@ -961,7 +970,8 @@
             "Extensions conflict or break after updates.",
             "Stock, prices or orders are re-keyed manually between systems.",
             "Checkout errors or abandoned carts are rising."
-          ]
+          ],
+          "If you recognise two or more of these, begin with a health check. It lists the problems by urgency, so you can fix the risky ones first and plan the rest."
         ],
         "at": "middle"
       },
@@ -1145,7 +1155,8 @@
             "<strong>Multi-channel:</strong> sell on marketplaces and social platforms.",
             "<strong>Marketing and analytics:</strong> promotions and reports included.",
             "<strong>Open APIs:</strong> connect any system you need."
-          ]
+          ],
+          "These built-in tools reduce the number of monthly app fees, which is worth including when you compare platform prices."
         ],
         "at": "middle"
       },
@@ -1159,7 +1170,8 @@
             "B2B sellers needing customer groups and price lists.",
             "Merchants selling across marketplaces and social channels.",
             "Stores moving off self-hosted platforms to reduce maintenance."
-          ]
+          ],
+          "It is less suitable if you need full control of the server or very unusual checkout steps. We check those points before recommending it."
         ],
         "at": "middle"
       },
@@ -1168,7 +1180,8 @@
         "eyebrow": "Migration",
         "title": "Moving to BigCommerce safely.",
         "body": [
-          "A migration moves products, categories, customers and order history, then sets up redirects from old URLs so search rankings carry over. We test the new store with real orders before switching, and launch at a quiet time with the old store kept available as a fallback."
+          "A migration moves products, categories, customers and order history, then sets up redirects from old URLs so search rankings carry over. We test the new store with real orders before switching, and launch at a quiet time with the old store kept available as a fallback.",
+          "Web addresses matter most. We list every old product and category page and point it to the new one, so customers and search engines still find them."
         ],
         "at": "end"
       },
@@ -1334,7 +1347,8 @@
             "Multi-language and multi-currency selling.",
             "Built-in marketing and promotion tools.",
             "Flexible payment and shipping options."
-          ]
+          ],
+          "Remember that open source is free to download, not free to run. Plan for hosting, updates, security and the occasional paid module."
         ],
         "at": "middle"
       },
@@ -1347,7 +1361,8 @@
             "Merchants selling in several European countries and languages.",
             "Cost-conscious stores that want open source and no platform fees.",
             "Shops needing custom features through modules."
-          ]
+          ],
+          "Selling in several countries also means different taxes, delivery rules and legal texts. We set these up by country and test an order for each one."
         ],
         "at": "middle"
       },
@@ -1356,7 +1371,8 @@
         "eyebrow": "Upgrades",
         "title": "Keeping PrestaShop up to date.",
         "body": [
-          "Older PrestaShop versions miss security fixes and features. We upgrade stores on a staging copy, check themes and modules for compatibility, fix what breaks and switch over once everything works, so customers never see a broken store."
+          "Older PrestaShop versions miss security fixes and features. We upgrade stores on a staging copy, check themes and modules for compatibility, fix what breaks and switch over once everything works, so customers never see a broken store.",
+          "We make a full backup first and keep the old version ready. If anything unexpected happens on the day, the store can go back to it quickly."
         ],
         "at": "end"
       },
@@ -1536,7 +1552,8 @@
             "Analytics and reporting on content performance.",
             "Multichannel delivery to web, apps and other channels.",
             "Strong security and enterprise integrations."
-          ]
+          ],
+          "These tools pay off when there is a team to use them. We help you start with one or two personalised journeys, prove they work, and build from there."
         ],
         "at": "middle"
       },
@@ -1550,7 +1567,8 @@
             "Personalised experiences for different customer segments.",
             "Moving from Sitecore XP to XM Cloud with a headless front end.",
             "Integrating Sitecore with CRM and marketing automation."
-          ]
+          ],
+          "Large sites often have years of unused templates and content. Reviewing them before a move makes the project smaller and the new site easier to manage."
         ],
         "at": "middle"
       },
@@ -1559,7 +1577,8 @@
         "eyebrow": "Headless",
         "title": "Sitecore and modern front ends.",
         "body": [
-          "Newer Sitecore projects often separate content from presentation: editors work in Sitecore, and a front end built with Next.js delivers fast pages. This makes sites quicker and easier to change, and lets the same content serve apps and other channels."
+          "Newer Sitecore projects often separate content from presentation: editors work in Sitecore, and a front end built with Next.js delivers fast pages. This makes sites quicker and easier to change, and lets the same content serve apps and other channels.",
+          "It also changes how editors preview their work, so we involve them early and make sure the new setup still feels simple to use."
         ],
         "at": "end"
       },
@@ -1735,7 +1754,8 @@
             "<strong>Symfony:</strong> for large, long-lived enterprise applications.",
             "<strong>CodeIgniter:</strong> for lightweight applications and existing CodeIgniter projects.",
             "<strong>CakePHP:</strong> for maintaining existing CakePHP systems."
-          ]
+          ],
+          "For small jobs, plain PHP or the existing code may be enough. We do not add a framework only because it is popular."
         ],
         "at": "middle"
       },
@@ -1750,7 +1770,8 @@
             "Social and community platforms.",
             "Blogs and content sites on PHP CMSs.",
             "APIs for mobile apps and partners."
-          ]
+          ],
+          "Many of these have been running for years and hold important data. We start with a backup, a test copy and a list of what the system does today, so nothing is lost."
         ],
         "at": "middle"
       },
@@ -1964,7 +1985,8 @@
             "Booking, scheduling and workflow systems.",
             "APIs for mobile apps.",
             "Marketplaces and custom ecommerce."
-          ]
+          ],
+          "All of them have accounts, permissions, emails, payments and background jobs. Laravel includes solid building blocks for these, so more of your budget goes into the features that are unique to you."
         ],
         "at": "middle"
       },
@@ -2000,7 +2022,8 @@
             "Queues for slow tasks such as emails and reports.",
             "Error monitoring and logs in production.",
             "Regular framework and package updates."
-          ]
+          ],
+          "You do not need to read the tests to benefit from them. They let us change an old feature months later and know within minutes whether something else broke."
         ],
         "photo": "laptop-keyboard"
       },
@@ -2167,7 +2190,8 @@
             "Built-in libraries, including form validation and database tools.",
             "Fast performance on modest hosting.",
             "A short learning curve."
-          ]
+          ],
+          "It suits small teams that want to understand the whole application. For large products with many integrations, we usually suggest Laravel and explain the difference in cost."
         ],
         "at": "middle"
       },
@@ -2181,7 +2205,8 @@
             "Adding features to existing business systems.",
             "Lightweight portals and admin tools.",
             "Security reviews and fixes for older applications."
-          ]
+          ],
+          "If your system still does its job, improving it can be wiser than replacing it. We compare both options with real estimates."
         ],
         "at": "middle"
       },
@@ -2215,7 +2240,8 @@
             "Caching for pages and query results.",
             "Upgrading to a supported PHP version, which is often faster on its own.",
             "Moving heavy tasks into background jobs."
-          ]
+          ],
+          "We measure before and after every change. You get a short report with the slowest pages, what caused the delay and how much time was saved."
         ]
       },
       {
@@ -2386,7 +2412,8 @@
             "High-fidelity screens for every device.",
             "A clickable prototype.",
             "A design system with components and guidelines."
-          ]
+          ],
+          "Developers get more than pictures. We describe what happens when a list is empty, a form fails or a name is very long, because those moments are where apps often feel unfinished."
         ],
         "at": "middle"
       },
@@ -2395,7 +2422,8 @@
         "eyebrow": "Why it pays",
         "title": "Why design pays for itself.",
         "body": [
-          "Fixing a usability problem in design costs far less than fixing it after development. Clear, tested designs also reduce support requests, improve conversion and make development faster, because developers build from complete specifications instead of guessing."
+          "Fixing a usability problem in design costs far less than fixing it after development. Clear, tested designs also reduce support requests, improve conversion and make development faster, because developers build from complete specifications instead of guessing.",
+          "You can test this cheaply. Five short sessions with real users often reveal the biggest problems, long before anyone writes code."
         ],
         "at": "end"
       },

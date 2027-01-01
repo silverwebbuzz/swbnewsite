@@ -101,7 +101,8 @@
             "Upgrading old Laravel versions.",
             "Admin panels and reporting.",
             "Integrations with payment gateways, CRMs and other services."
-          ]
+          ],
+          "Send us a few tasks from your own list, and we match them to a developer who has done similar work."
         ],
         "photo": "coding-workstation"
       },
@@ -115,6 +116,22 @@
           "The first week falls within the trial, so you can judge the fit on real work."
         ],
         "photo": "coffee-talk"
+      },
+      {
+        "anchor": "interview",
+        "eyebrow": "Interview guide",
+        "title": "Questions worth asking in the interview.",
+        "at": "end",
+        "body": [
+          "You meet the developer before you decide. These questions show how someone thinks, not only what they remember:",
+          [
+            "How do you keep controllers small as an application grows?",
+            "When would you use a queue, and how do you handle failed jobs?",
+            "How do you find and fix a slow database query?",
+            "How would you upgrade an app that is two major versions behind?"
+          ],
+          "Ask for an example from a real project each time. Clear, simple explanations are a good sign, and so is saying “I don't know, but this is how I would find out”."
+        ]
       }
     ],
     "process": "hire",
@@ -302,7 +319,8 @@
             "Building APIs and integrations.",
             "Fixing bugs, security issues and slow pages.",
             "Moving older code to a modern framework."
-          ]
+          ],
+          "Older systems are welcome. A developer first reads the code and writes down the risks, so you can decide what to fix, keep or replace."
         ],
         "photo": "laptop-keyboard"
       },
@@ -316,6 +334,22 @@
           "The first week falls within the trial, so you can judge the fit on real work."
         ],
         "photo": "casual-meeting-room"
+      },
+      {
+        "anchor": "interview",
+        "eyebrow": "Interview guide",
+        "title": "Questions worth asking in the interview.",
+        "at": "end",
+        "body": [
+          "You meet the developer before you decide. These questions show how someone thinks, not only what they remember:",
+          [
+            "How do you protect a form and a database query from attack?",
+            "How would you begin with an old system that has no tests?",
+            "What changed for you in recent PHP versions?",
+            "When is a framework not needed?"
+          ],
+          "Ask for an example from a real project each time. Clear, simple explanations are a good sign, and so is saying “I don't know, but this is how I would find out”."
+        ]
       }
     ],
     "process": "hire",
@@ -501,7 +535,8 @@
             "Upgrading between Symfony versions.",
             "Integrations with enterprise systems.",
             "Improving tests and code quality in existing projects."
-          ]
+          ],
+          "For long-lived systems, we suggest at least a short overlap with the people who built them, so that the reasons behind past decisions are not lost."
         ],
         "photo": "coding-workstation"
       },
@@ -515,6 +550,22 @@
           "The first week falls within the trial, so you can judge the fit on real work."
         ],
         "photo": "open-office-desks"
+      },
+      {
+        "anchor": "interview",
+        "eyebrow": "Interview guide",
+        "title": "Questions worth asking in the interview.",
+        "at": "end",
+        "body": [
+          "You meet the developer before you decide. These questions show how someone thinks, not only what they remember:",
+          [
+            "How do you organise services in a large application?",
+            "When do you use Messenger instead of a direct call?",
+            "How do you design and document an API?",
+            "How do you prepare for the next long-term support release?"
+          ],
+          "Ask for an example from a real project each time. Clear, simple explanations are a good sign, and so is saying “I don't know, but this is how I would find out”."
+        ]
       }
     ],
     "process": "hire",
@@ -700,7 +751,8 @@
             "Moving from Vue 2 to Vue 3.",
             "Component libraries and design systems.",
             "Connecting front ends to APIs and back ends."
-          ]
+          ],
+          "The same developer can often help with the API behind the screens, or work beside your back-end team with an agreed format."
         ],
         "photo": "laptop-coding"
       },
@@ -714,6 +766,22 @@
           "The first week falls within the trial, so you can judge the fit on real work."
         ],
         "photo": "coffee-talk"
+      },
+      {
+        "anchor": "interview",
+        "eyebrow": "Interview guide",
+        "title": "Questions worth asking in the interview.",
+        "at": "end",
+        "body": [
+          "You meet the developer before you decide. These questions show how someone thinks, not only what they remember:",
+          [
+            "When do you put data in a shared store, and when in a component?",
+            "How do you keep a long list fast?",
+            "How would you add Vue to an existing page?",
+            "How do you test a component?"
+          ],
+          "Ask for an example from a real project each time. Clear, simple explanations are a good sign, and so is saying “I don't know, but this is how I would find out”."
+        ]
       }
     ],
     "process": "hire",
@@ -897,7 +965,8 @@
             "Upgrading Angular versions.",
             "Forms-heavy business applications.",
             "Shared component libraries for several apps."
-          ]
+          ],
+          "If your app still runs on AngularJS, tell us which version. The answer changes the kind of experience you need."
         ],
         "photo": "laptop-coding"
       },
@@ -911,6 +980,22 @@
           "The first week falls within the trial, so you can judge the fit on real work."
         ],
         "photo": "minimal-meeting-room"
+      },
+      {
+        "anchor": "interview",
+        "eyebrow": "Interview guide",
+        "title": "Questions worth asking in the interview.",
+        "at": "end",
+        "body": [
+          "You meet the developer before you decide. These questions show how someone thinks, not only what they remember:",
+          [
+            "How do you manage data that several screens share?",
+            "How do you avoid memory leaks with subscriptions?",
+            "How do you keep the first page load small?",
+            "How do you plan a major version upgrade?"
+          ],
+          "Ask for an example from a real project each time. Clear, simple explanations are a good sign, and so is saying “I don't know, but this is how I would find out”."
+        ]
       }
     ],
     "process": "hire",
@@ -1095,7 +1180,8 @@
             "Shopify apps and integrations.",
             "Speed and conversion improvements.",
             "Shopify Plus features such as checkout customisation."
-          ]
+          ],
+          "Tell us your plan, your theme and the apps you use. It helps us choose someone who has worked with a similar setup."
         ],
         "photo": "packing-parcel"
       },
@@ -1109,6 +1195,22 @@
           "The first week falls within the trial, so you can judge the fit on real work."
         ],
         "photo": "coffee-talk"
+      },
+      {
+        "anchor": "interview",
+        "eyebrow": "Interview guide",
+        "title": "Questions worth asking in the interview.",
+        "at": "end",
+        "body": [
+          "You meet the developer before you decide. These questions show how someone thinks, not only what they remember:",
+          [
+            "When do you build a theme section, and when do you need an app?",
+            "How do you keep a theme fast after adding apps?",
+            "How do you test changes without affecting live customers?",
+            "Which parts of checkout can be changed on our plan?"
+          ],
+          "Ask for an example from a real project each time. Clear, simple explanations are a good sign, and so is saying “I don't know, but this is how I would find out”."
+        ]
       }
     ],
     "process": "hire",
@@ -1299,7 +1401,8 @@
             "Integrations with ERP, shipping and payment systems.",
             "Speed improvements for large catalogues.",
             "Fixing bugs, conflicts and security issues."
-          ]
+          ],
+          "We ask for a staging copy before the first task, so that updates and changes can be tried without touching real orders."
         ],
         "photo": "card-payment"
       },
@@ -1313,6 +1416,22 @@
           "The first week falls within the trial, so you can judge the fit on real work."
         ],
         "photo": "casual-meeting-room"
+      },
+      {
+        "anchor": "interview",
+        "eyebrow": "Interview guide",
+        "title": "Questions worth asking in the interview.",
+        "at": "end",
+        "body": [
+          "You meet the developer before you decide. These questions show how someone thinks, not only what they remember:",
+          [
+            "How do you change a template without breaking future updates?",
+            "How do you choose between a plugin and custom code?",
+            "What do you check when checkout is slow?",
+            "How do you update a busy store safely?"
+          ],
+          "Ask for an example from a real project each time. Clear, simple explanations are a good sign, and so is saying “I don't know, but this is how I would find out”."
+        ]
       }
     ],
     "process": "hire",
@@ -1496,7 +1615,8 @@
             "Speed and security fixes.",
             "Migrations from other platforms.",
             "Ongoing updates and content support."
-          ]
+          ],
+          "Many clients start with a list of small fixes. It is a low-risk way to see how the developer works before larger tasks."
         ],
         "photo": "hands-laptop"
       },
@@ -1510,6 +1630,22 @@
           "The first week falls within the trial, so you can judge the fit on real work."
         ],
         "photo": "open-office-desks"
+      },
+      {
+        "anchor": "interview",
+        "eyebrow": "Interview guide",
+        "title": "Questions worth asking in the interview.",
+        "at": "end",
+        "body": [
+          "You meet the developer before you decide. These questions show how someone thinks, not only what they remember:",
+          [
+            "How do you build a page that editors can change safely?",
+            "How many plugins are too many, and why?",
+            "What do you do first when a site has been hacked?",
+            "How do you move a site without losing search traffic?"
+          ],
+          "Ask for an example from a real project each time. Clear, simple explanations are a good sign, and so is saying “I don't know, but this is how I would find out”."
+        ]
       }
     ],
     "process": "hire",
@@ -1701,7 +1837,8 @@
             "Integrations with ERP, PIM and warehouse systems.",
             "Performance tuning and hosting changes.",
             "Migrations from Magento 1 or to another platform."
-          ]
+          ],
+          "Share your version number and the list of extensions. Both affect which developer fits and how long the first tasks will take."
         ],
         "photo": "server-technician"
       },
@@ -1715,6 +1852,22 @@
           "The first week falls within the trial, so you can judge the fit on real work."
         ],
         "photo": "coffee-talk"
+      },
+      {
+        "anchor": "interview",
+        "eyebrow": "Interview guide",
+        "title": "Questions worth asking in the interview.",
+        "at": "end",
+        "body": [
+          "You meet the developer before you decide. These questions show how someone thinks, not only what they remember:",
+          [
+            "How do you change core behaviour without editing core files?",
+            "What causes slow category pages, and how do you check?",
+            "How do you apply a security patch on a live store?",
+            "How do you connect stock and orders to another system?"
+          ],
+          "Ask for an example from a real project each time. Clear, simple explanations are a good sign, and so is saying “I don't know, but this is how I would find out”."
+        ]
       }
     ],
     "process": "hire",
@@ -1899,7 +2052,8 @@
             "Long-term maintenance of existing software.",
             "Specialist skills for a fixed period.",
             "Covering roles while you recruit."
-          ]
+          ],
+          "You can start with one person and add others later. We suggest beginning with the role that is holding your project back most."
         ],
         "photo": "sticky-notes-board"
       },
@@ -1913,6 +2067,22 @@
           "The first week falls within the trial, so you can judge the fit on real work."
         ],
         "photo": "minimal-meeting-room"
+      },
+      {
+        "anchor": "interview",
+        "eyebrow": "Interview guide",
+        "title": "Questions worth asking in the interview.",
+        "at": "end",
+        "body": [
+          "You meet the developer before you decide. These questions show how someone thinks, not only what they remember:",
+          [
+            "Which project are you most proud of, and what was your part in it?",
+            "How do you estimate a task you have never done before?",
+            "What do you do when requirements are unclear?",
+            "How do you hand over your work before a holiday?"
+          ],
+          "Ask for an example from a real project each time. Clear, simple explanations are a good sign, and so is saying “I don't know, but this is how I would find out”."
+        ]
       }
     ],
     "process": "hire",

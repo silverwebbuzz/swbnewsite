@@ -143,6 +143,16 @@
             "Paying shareholders or relatives above market rates, which corporate tax may not allow as a deduction."
           ]
         ]
+      },
+      {
+        "anchor": "start",
+        "eyebrow": "Where to begin",
+        "title": "A sensible order if you are starting now.",
+        "at": "end",
+        "body": [
+          "<ol><li>Confirm your financial year and licence date.</li><li>Register for corporate tax.</li><li>Check your sales and imports against the VAT thresholds.</li><li>Set up bookkeeping before the first VAT period.</li><li>Put every filing date in one calendar.</li></ol>",
+          "Already trading and unsure what has been filed? We start with a review of your registrations, returns and books, then list what needs attention first."
+        ]
       }
     ],
     "faq": [
@@ -264,6 +274,22 @@
           "See <a href=\"/uae/corporate-tax/return-filing/\">corporate tax return filing</a> for the next step."
         ],
         "photo": "consultant-office"
+      },
+      {
+        "anchor": "mistakes",
+        "eyebrow": "Avoid rejection",
+        "title": "Why applications are sent back.",
+        "at": "end",
+        "body": [
+          [
+            "The licence uploaded has expired, or a page is missing.",
+            "Owner details do not match the licence or memorandum.",
+            "The financial year entered is different from the one in the memorandum.",
+            "A company with several licences leaves some of them out.",
+            "The contact email belongs to someone who has left."
+          ],
+          "Check the message area in your tax account after you submit. If the authority asks for more information, a late answer can delay the registration."
+        ]
       }
     ],
     "steps": {
@@ -423,7 +449,24 @@
         "title": "Late filing and payment.",
         "at": "end",
         "body": [
-          "Late filing and late payment each carry administrative penalties that grow with every month of delay. Errors found after filing are corrected through a voluntary disclosure. File on time even if some figures need correction later."
+          "Late filing and late payment each carry administrative penalties that grow with every month of delay. Errors found after filing are corrected through a voluntary disclosure. File on time even if some figures need correction later.",
+          "If you cannot pay in full, file anyway. The two duties are separate, and filing on time avoids one of the two penalties."
+        ]
+      },
+      {
+        "anchor": "records",
+        "eyebrow": "Keep ready",
+        "title": "Papers that support your return.",
+        "at": "end",
+        "body": [
+          [
+            "Final trial balance and financial statements.",
+            "A schedule showing how profit became taxable income.",
+            "Loan agreements and interest calculations.",
+            "Contracts and pricing notes for related parties.",
+            "Evidence for every relief or exemption claimed."
+          ],
+          "Nobody asks for these when you press submit. They matter when a question arrives a year or two later and the person who prepared the figures is no longer there."
         ]
       }
     ],
@@ -544,6 +587,22 @@
         "body": [
           "A company that fails any condition stops being a qualifying free zone person for that tax period and the following four tax periods, so the effect lasts five years. During that time all its taxable income is taxed at the standard rates. It also cannot use Small Business Relief while it is a QFZP.",
           "Plan your contracts, customers and substance before the year starts, not after. We review your position each year before the books close."
+        ]
+      },
+      {
+        "anchor": "year",
+        "eyebrow": "Through the year",
+        "title": "Checks to make before year end.",
+        "at": "end",
+        "body": [
+          [
+            "Tag each sale by customer type and location as it is invoiced.",
+            "Review the split between qualifying and other income every quarter.",
+            "Keep proof of staff, premises and spending in the zone.",
+            "Agree market prices with related companies in writing.",
+            "Book the auditor early."
+          ],
+          "The status is tested on the whole year, so a problem found in the eleventh month is often too late to fix."
         ]
       }
     ],
@@ -672,7 +731,24 @@
         "title": "Timing and validity.",
         "at": "end",
         "body": [
-          "A TRC covers a 12-month period and is issued electronically; printed copies can be ordered. Apply for a new certificate for each period you need to cover. Foreign authorities sometimes need their own form signed and stamped by the FTA as well, which the FTA handles alongside the treaty certificate."
+          "A TRC covers a 12-month period and is issued electronically; printed copies can be ordered. Apply for a new certificate for each period you need to cover. Foreign authorities sometimes need their own form signed and stamped by the FTA as well, which the FTA handles alongside the treaty certificate.",
+          "Ask the office abroad for its exact requirements first: which period it needs, whether it wants its own form, and whether the certificate must be attested."
+        ]
+      },
+      {
+        "anchor": "problems",
+        "eyebrow": "Avoid rejection",
+        "title": "Common reasons for delay.",
+        "at": "end",
+        "body": [
+          [
+            "Travel records that do not support the days claimed.",
+            "A lease in someone else's name.",
+            "Bank statements that do not cover the full period.",
+            "A period that has not been completed, or is entered incorrectly.",
+            "Different spellings of a name across documents."
+          ],
+          "A certificate supports your position, but the other country still applies its own rules. Speak to a tax adviser there before you rely on it."
         ]
       }
     ],
@@ -784,7 +860,26 @@
         "at": "end",
         "body": [
           "The UAE follows the OECD methods: comparable uncontrolled price, resale price, cost plus, transactional net margin and profit split. In practice many groups use a cost-plus mark-up for routine services and benchmark it against comparable companies.",
-          "The FTA can adjust prices it considers not at arm's length, which increases taxable income. Good documentation written at the time is the best defence."
+          "The FTA can adjust prices it considers not at arm's length, which increases taxable income. Good documentation written at the time is the best defence.",
+          "The method matters less than the reasoning. Write down why you chose it and where the comparison figures came from, at the time the price is set."
+        ]
+      },
+      {
+        "anchor": "examples",
+        "eyebrow": "In practice",
+        "title": "Everyday transactions the rules reach.",
+        "at": "end",
+        "body": [
+          "<table><tbody><tr><th>Transaction</th><th>What to keep</th></tr><tr><td>Salary paid to an owner</td><td>Role, hours and a market comparison</td></tr><tr><td>Loan from a shareholder</td><td>Loan agreement, interest rate and repayment terms</td></tr><tr><td>Shared staff or office</td><td>How the cost is divided, and why</td></tr><tr><td>Goods sold to a sister company</td><td>Price list and comparison with outside customers</td></tr><tr><td>Use of a brand or software</td><td>Licence agreement and how the fee was set</td></tr></tbody></table>"
+        ]
+      },
+      {
+        "anchor": "start",
+        "eyebrow": "Getting started",
+        "title": "A simple routine for smaller groups.",
+        "at": "end",
+        "body": [
+          "List every payment between the company, its owners, their relatives and other companies they control. Put a short agreement behind each one. Review the prices once a year, before the books close, so that any correction goes into the right period. This is usually enough to answer first questions, and it makes the formal files quicker to prepare if you need them later."
         ]
       }
     ],
@@ -1162,6 +1257,23 @@
           "If an error in a filed return changes the VAT due by AED 10,000 or less, you can correct it in the next return. Above AED 10,000, you file a voluntary disclosure within 20 business days of finding the error. Disclosing before the FTA finds the error keeps penalties lower.",
           "Late filing and late payment carry administrative penalties, which were revised from 14 April 2026."
         ]
+      },
+      {
+        "anchor": "checks",
+        "eyebrow": "Before you submit",
+        "title": "Ten minutes of checks that prevent corrections.",
+        "at": "end",
+        "body": [
+          [
+            "Does the sales total agree with your accounting software?",
+            "Is every large purchase backed by a valid tax invoice?",
+            "Are exports supported by shipping evidence?",
+            "Have imports been included, and only once?",
+            "Were credit notes and cancelled invoices recorded?",
+            "Is any private or blocked expense claimed by mistake?"
+          ],
+          "Compare the result with the previous return. A big change may be correct, but you should be able to explain it in one sentence."
+        ]
       }
     ],
     "steps": {
@@ -1261,7 +1373,8 @@
         "title": "How long a refund takes.",
         "body": [
           "The FTA aims to decide within 20 business days of a complete application, and can extend this for complex claims. Once approved, it aims to pay within five business days to the bank account on your EmaraTax profile.",
-          "Large or unusual claims often get questions: invoices, contracts, proof of payment and export evidence. Clean records shorten the review."
+          "Large or unusual claims often get questions: invoices, contracts, proof of payment and export evidence. Clean records shorten the review.",
+          "Answer questions through the tax account, in one complete reply. Sending files in several parts usually extends the review."
         ],
         "photo": "coffee-notebook"
       },
@@ -1278,6 +1391,23 @@
             "<strong>Exhibitions and conferences, and some charities and government bodies:</strong> special schemes."
           ],
           "Each scheme has its own conditions and deadlines. We tell you which one fits."
+        ]
+      },
+      {
+        "anchor": "file",
+        "eyebrow": "Build the file",
+        "title": "A refund file that is easy to approve.",
+        "at": "end",
+        "body": [
+          "Reviewers look at whether the claim can be followed from the return to the invoice to the bank. Prepare it in that order:",
+          [
+            "a list of the largest purchase invoices, with supplier tax numbers;",
+            "copies of those invoices, addressed to your company;",
+            "bank proof that they were paid;",
+            "export or customs papers for zero-rated sales;",
+            "a short note explaining why you are in credit."
+          ],
+          "A new company that bought equipment, or an exporter with few local sales, has a simple story. Tell it in the note, and most questions are answered before they are asked."
         ]
       }
     ],
@@ -1580,7 +1710,8 @@
             "Once you are in scope, tax invoices and credit notes must be issued and sent as e-invoices.",
             "Input VAT recovery needs the invoice in e-invoice form where the supplier was required to issue one.",
             "An e-invoice is a valid tax invoice only if it also meets the VAT invoice rules."
-          ]
+          ],
+          "Your product list, customer details and tax codes therefore need to be right before the first invoice is sent, not corrected afterwards."
         ]
       },
       {
@@ -1590,6 +1721,16 @@
         "at": "middle",
         "body": [
           "The FTA has warned that penalties apply for missing the deadlines, including a monthly penalty for not appointing an ASP on time, as well as for failing to issue or send e-invoices. The ASP deadline for the largest businesses passed on 30 October 2026, so if you are in that group and have not appointed one, act now."
+        ]
+      },
+      {
+        "anchor": "prepare",
+        "eyebrow": "Get ready",
+        "title": "What to do before your start date.",
+        "at": "end",
+        "body": [
+          "<ol><li>Find out which group your company falls into, and write down the date.</li><li>List every system that creates an invoice, including your online store.</li><li>Clean customer records: legal names, addresses and tax numbers.</li><li>Choose an accredited service provider and ask how it connects.</li><li>Test with a few customers before the deadline.</li></ol>",
+          "Invoices made by hand in a word processor are the hardest to move. If you still use them, switch to accounting software first. Our <a href=\"/uae/accounting-software/\">accounting software</a> page explains the options."
         ]
       }
     ],

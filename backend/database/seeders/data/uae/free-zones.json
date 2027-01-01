@@ -869,7 +869,8 @@
         "eyebrow": "Licences",
         "title": "Licence types.",
         "body": [
-          "RAKEZ licenses commercial, service, industrial and general trading activities, plus e-commerce and freelance options. Commercial and service activities can often be combined. Industrial licences need a suitable facility and, for some activities, environmental or other approvals."
+          "RAKEZ licenses commercial, service, industrial and general trading activities, plus e-commerce and freelance options. Commercial and service activities can often be combined. Industrial licences need a suitable facility and, for some activities, environmental or other approvals.",
+          "When you are unsure which category fits, describe what you sell and who buys it. We match that to RAKEZ's activity list before anything is filed, because changing the category later takes an amendment."
         ]
       },
       {
@@ -880,6 +881,22 @@
         "body": [
           "RAKEZ is generally one of the lower-cost options for small companies, and its packages bundle licence, facility and visa allocation. The items you will pay for are the licence package, establishment card, visa costs per person, any facility upgrade and annual renewal. We send a written plan with the fees as published on the day we check them.",
           "Free zone companies can pay 0% corporate tax on qualifying income if they meet the Qualifying Free Zone Person conditions. A non-free zone company is taxed at the standard rates: 0% up to AED 375,000 and 9% above."
+        ]
+      },
+      {
+        "anchor": "choose",
+        "eyebrow": "Before you decide",
+        "title": "Questions to settle before you choose RAKEZ.",
+        "at": "end",
+        "body": [
+          [
+            "Do your customers or your bank expect a Dubai address?",
+            "How often will you or your staff need to be at the facility?",
+            "Will you need more space within two years, and is it available in the same zone?",
+            "Does your product need power, water or waste handling beyond a normal unit?",
+            "Will you sell to mainland customers, and how will goods reach them?"
+          ],
+          "If most of your answers point to a small office with Dubai clients, compare <a href=\"/uae/free-zones/ifza/\">IFZA</a> or <a href=\"/uae/free-zones/meydan/\">Meydan</a> first."
         ]
       }
     ],
@@ -995,7 +1012,8 @@
         "title": "Activities, office and visas.",
         "body": [
           "Choose activities from SPC's list; publishing and printing sit alongside commercial, IT and professional categories. Some activities need outside approval before the licence is issued.",
-          "Every licence comes with a lease agreement, so you have a registered address from day one. Your visa allocation depends on the package and space you choose; more staff need more space."
+          "Every licence comes with a lease agreement, so you have a registered address from day one. Your visa allocation depends on the package and space you choose; more staff need more space.",
+          "Write down the work you expect to do in the next year, not only what you do today. Adding an activity at the start is simpler than amending the licence a few months later."
         ],
         "photo": "consultant-office"
       },
@@ -1007,6 +1025,22 @@
         "body": [
           "SPC publishes starting prices for its packages and offers instalment payment options. The items to budget are the licence package, establishment card, visa costs per person, any space upgrade and annual renewal. We send a written plan with the fees as published on the day we check them.",
           "Corporate tax registration is required; qualifying income can be taxed at 0% if the company meets the Qualifying Free Zone Person conditions. VAT follows the usual thresholds."
+        ]
+      },
+      {
+        "anchor": "after",
+        "eyebrow": "After the licence",
+        "title": "Your first weeks with an SPC company.",
+        "at": "end",
+        "body": [
+          [
+            "Open the establishment card file if you need residence visas.",
+            "Apply for a business bank account with your licence, lease and a short business summary.",
+            "Register for corporate tax; zero income does not remove the duty.",
+            "Set up bookkeeping from the first invoice.",
+            "Put the renewal date in your calendar."
+          ],
+          "Banks look at the real business behind the licence. Contracts, a working website and a clear description of your customers help more than the name of the zone. See our <a href=\"/uae/bank-account/\">business bank account</a> page."
         ]
       }
     ],
@@ -1125,7 +1159,8 @@
             "Freelancers moving into a company, and small service businesses.",
             "Founders who want several activities on one licence at a low entry cost."
           ],
-          "If you need a Dubai address, warehousing or a financial licence, compare other zones."
+          "If you need a Dubai address, warehousing or a financial licence, compare other zones.",
+          "Shams works best when your work is done online, at client sites or on location. If customers visit you every day, think about where that will happen before you choose the zone."
         ],
         "photo": "freelancer-laptop"
       },
@@ -1137,6 +1172,22 @@
         "body": [
           "Shams prices its packages with VAT included, and charges e-channel and some government fees separately. Budget for the package, establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
           "A Shams company registers for corporate tax; qualifying income can be taxed at 0% under the Qualifying Free Zone Person conditions. VAT follows the usual thresholds."
+        ]
+      },
+      {
+        "anchor": "after",
+        "eyebrow": "After the licence",
+        "title": "What to arrange once you are licensed.",
+        "at": "end",
+        "body": [
+          [
+            "Residence visas for you and your team, within your package's limit.",
+            "A business bank account, with examples of your work and client contracts ready.",
+            "Corporate tax registration and simple monthly bookkeeping.",
+            "Permits for filming, events or advertising, where a project needs them.",
+            "A trademark, if your channel or brand name matters to the business."
+          ],
+          "Creators often mix personal and business income at first. Keep them apart from day one: it makes tax, banking and any later sale far easier. Our <a href=\"/uae/accounting/\">accounting</a> page explains what to keep each month."
         ]
       }
     ],
@@ -1251,7 +1302,8 @@
         "eyebrow": "Freelancers",
         "title": "The sole professional licence.",
         "body": [
-          "AFZ's sole professional licence covers about forty professional categories. It gives the holder one residence visa and the right to sponsor family members. It suits consultants, designers, developers and similar professionals working on their own."
+          "AFZ's sole professional licence covers about forty professional categories. It gives the holder one residence visa and the right to sponsor family members. It suits consultants, designers, developers and similar professionals working on their own.",
+          "If you plan to hire staff, bring in a partner or sell products, a company licence is usually the better start. Moving from one to the other later means a new application, not a small change."
         ],
         "photo": "consultant-office"
       },
@@ -1263,6 +1315,16 @@
         "body": [
           "AFZ is among the lower-cost zones and publishes an online cost calculator. Budget for the licence, facility, establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
           "Corporate tax registration is required; qualifying income can be taxed at 0% under the Qualifying Free Zone Person conditions. VAT follows the usual thresholds."
+        ]
+      },
+      {
+        "anchor": "choose",
+        "eyebrow": "Compare",
+        "title": "Free zone or Ajman mainland?",
+        "at": "end",
+        "body": [
+          "<table><tbody><tr><th>Question</th><th>Ajman Free Zone</th><th>Ajman mainland</th></tr><tr><td>Selling straight to UAE customers</td><td>May need a distributor or extra approval</td><td>Allowed within your licensed activity</td></tr><tr><td>Trading abroad</td><td>Suits it well</td><td>Also possible</td></tr><tr><td>Premises</td><td>Packages, offices, warehouses and land</td><td>Rented premises in the emirate</td></tr><tr><td>Licensing body</td><td>The free zone</td><td>Ajman's Department of Economic Development</td></tr></tbody></table>",
+          "Still undecided? Read about <a href=\"/uae/mainland/ajman/\">Ajman mainland</a>, or send us your business plan and we will compare both with current fees."
         ]
       }
     ],

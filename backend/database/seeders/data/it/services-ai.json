@@ -78,7 +78,8 @@
             "Contracts, invoices and forms read and turned into structured data.",
             "Internal assistants that search policies, manuals and past work.",
             "Product features such as summaries, writing help and smart search."
-          ]
+          ],
+          "A good first use has three signs: people do the task often, a draft saves real time, and someone can check the result quickly. Tasks that fail any of these tests are better left for later."
         ],
         "at": "middle",
         "photo": "businessman-laptop"
@@ -97,7 +98,8 @@
         "eyebrow": "Cost",
         "title": "What affects the cost.",
         "body": [
-          "Costs depend on the use case, the amount and condition of your data, integrations and expected usage, since model usage is billed per request. We start with a proof of concept so you can judge value before committing to a full build, and we design for efficient model use to keep running costs predictable."
+          "Costs depend on the use case, the amount and condition of your data, integrations and expected usage, since model usage is billed per request. We start with a proof of concept so you can judge value before committing to a full build, and we design for efficient model use to keep running costs predictable.",
+          "Usage fees from the model provider are separate from our work. We estimate them from your expected volume, and add limits so a busy day does not become a surprise bill."
         ],
         "at": "end"
       },
@@ -320,7 +322,8 @@
             "Product recommendations and personalisation.",
             "Quality inspection from camera images.",
             "Fraud and anomaly detection."
-          ]
+          ],
+          "Not every one of these needs a custom model. Often an existing service, connected properly to your data and your workflow, gives most of the value sooner. We tell you when that is the better route."
         ],
         "at": "middle"
       },
@@ -338,7 +341,8 @@
         "eyebrow": "Cost",
         "title": "What AI development costs.",
         "body": [
-          "Basic AI-powered applications commonly range from $10,000 to $50,000, while advanced applications with machine learning and deep learning can cost $50,000 to $500,000 or more, depending on data, complexity and integrations. A proof of concept is the lowest-risk way to start."
+          "Basic AI-powered applications commonly range from $10,000 to $50,000, while advanced applications with machine learning and deep learning can cost $50,000 to $500,000 or more, depending on data, complexity and integrations. A proof of concept is the lowest-risk way to start.",
+          "We split larger projects into stages with a decision point after each one. You see what the first stage achieved before you commit to the next."
         ],
         "at": "end"
       },
@@ -552,7 +556,8 @@
             "Complete tasks through your systems.",
             "Hand over to a person with the full conversation.",
             "Report on common questions and gaps in your content."
-          ]
+          ],
+          "What it should not do matters as much. We agree the topics it must refuse, the tone it uses and the moment it stops guessing and asks a person to step in."
         ],
         "at": "middle"
       },
@@ -567,7 +572,8 @@
             "Order tracking and returns.",
             "HR and IT help desks for staff.",
             "Onboarding and product guidance inside apps."
-          ]
+          ],
+          "To find your best starting point, look at last month's messages. If the same ten questions make up most of them, a chatbot can take a real load off your team."
         ],
         "at": "middle"
       },
@@ -576,7 +582,8 @@
         "eyebrow": "Cost",
         "title": "What a chatbot costs.",
         "body": [
-          "A basic rule-based chatbot commonly costs between $2,000 and $5,000, while an advanced AI-powered chatbot with machine learning and custom functions can range from $10,000 to $50,000 or more. Running costs depend on conversation volume and the AI model used."
+          "A basic rule-based chatbot commonly costs between $2,000 and $5,000, while an advanced AI-powered chatbot with machine learning and custom functions can range from $10,000 to $50,000 or more. Running costs depend on conversation volume and the AI model used.",
+          "Running costs depend on how many conversations you have and how long they are. We include an estimate for your first months, so you can compare it with the time saved."
         ],
         "at": "end"
       },
@@ -783,7 +790,8 @@
             "Fraud and anomaly detection.",
             "Price optimisation.",
             "Text and document classification."
-          ]
+          ],
+          "Each of these needs past examples to learn from. If you have two years of sales records, a forecast is realistic. If the data was never collected, the first step is to start recording it."
         ],
         "at": "middle"
       },
@@ -792,7 +800,8 @@
         "eyebrow": "In production",
         "title": "Keeping models accurate over time.",
         "body": [
-          "Data changes, and models drift. We deploy models with monitoring for accuracy and data quality, schedule retraining and keep versions so changes can be rolled back. That turns a one-off model into a dependable part of your operations."
+          "Data changes, and models drift. We deploy models with monitoring for accuracy and data quality, schedule retraining and keep versions so changes can be rolled back. That turns a one-off model into a dependable part of your operations.",
+          "We also agree who watches the numbers and what happens when they fall. A model that nobody looks after slowly becomes a source of wrong decisions."
         ],
         "at": "middle"
       },
@@ -801,7 +810,8 @@
         "eyebrow": "Cost",
         "title": "What machine learning costs.",
         "body": [
-          "Machine learning projects commonly range from $10,000 to $150,000 or more, depending on scope, data condition, timelines and integration needs. A short discovery and proof of concept shows what accuracy is achievable before a larger investment."
+          "Machine learning projects commonly range from $10,000 to $150,000 or more, depending on scope, data condition, timelines and integration needs. A short discovery and proof of concept shows what accuracy is achievable before a larger investment.",
+          "Cleaning and joining data is usually the largest part of the work. Sending us a sample early gives you a far more accurate estimate."
         ],
         "at": "end"
       },
@@ -1009,7 +1019,8 @@
             "A realistic timeline and budget, including audits.",
             "Testing on test networks before anything goes live.",
             "Regulation that applies to your tokens or payments."
-          ]
+          ],
+          "Ask one plain question first: who needs to trust whom? If one company controls all the data, a normal database is cheaper and faster, and we will say so."
         ],
         "at": "middle"
       },
@@ -1018,7 +1029,8 @@
         "eyebrow": "Security",
         "title": "Security first.",
         "body": [
-          "Smart contracts are hard to change once deployed and often hold value, so mistakes are costly. We write contracts with established libraries, test them extensively, recommend independent audits and use upgrade and pause mechanisms where appropriate."
+          "Smart contracts are hard to change once deployed and often hold value, so mistakes are costly. We write contracts with established libraries, test them extensively, recommend independent audits and use upgrade and pause mechanisms where appropriate.",
+          "We also plan for the unexpected: who can pause a contract, how keys are stored, and what users are told if something goes wrong."
         ],
         "at": "middle"
       },
@@ -1032,7 +1044,8 @@
             "Supply chain traceability.",
             "Digital certificates and credentials.",
             "NFT platforms and marketplaces."
-          ]
+          ],
+          "In each of these, several parties need to check the same record without relying on one owner. That is where the technology adds something a shared spreadsheet cannot."
         ],
         "at": "end"
       },
@@ -1204,7 +1217,8 @@
             "<strong>Social interaction:</strong> community spaces and branded worlds.",
             "<strong>Navigation:</strong> virtual tours of venues and campuses.",
             "<strong>Learning:</strong> immersive training and education."
-          ]
+          ],
+          "Start with one visit in mind. What does a person do in the first two minutes, and why would they come back? A small space with a clear purpose does better than a large empty one."
         ],
         "at": "middle"
       },
@@ -1222,7 +1236,8 @@
         "eyebrow": "Responsible design",
         "title": "Safety and compliance.",
         "body": [
-          "Shared spaces need moderation, privacy controls and clear rules, and virtual payments may be regulated. We build in reporting and moderation tools and help you plan for the rules that apply in your markets."
+          "Shared spaces need moderation, privacy controls and clear rules, and virtual payments may be regulated. We build in reporting and moderation tools and help you plan for the rules that apply in your markets.",
+          "We also think about comfort: simple movement controls, short sessions, and options for people who cannot use a headset or prefer not to."
         ],
         "at": "end"
       },
@@ -1392,7 +1407,8 @@
             "Role-based access and full audit trails.",
             "Secure coding, penetration testing and dependency checks.",
             "Architecture that supports KYC, AML and data protection requirements."
-          ]
+          ],
+          "Access is reviewed during the project too. Test environments use made-up customer data, and production keys are never shared by email or chat."
         ],
         "at": "middle"
       },
@@ -1407,7 +1423,8 @@
             "KYC and identity verification providers.",
             "Core banking and accounting systems.",
             "Market data and credit bureaus."
-          ]
+          ],
+          "Each provider has its own contract, test environment and approval process. We list them at the start, because waiting for access is often what decides the launch date."
         ],
         "at": "middle"
       },
@@ -1416,7 +1433,8 @@
         "eyebrow": "Regulation",
         "title": "Working with your compliance team.",
         "body": [
-          "Financial services are regulated differently in each country. We build the technical controls your regulator expects and document them, while licensing and legal decisions stay with you and your advisers."
+          "Financial services are regulated differently in each country. We build the technical controls your regulator expects and document them, while licensing and legal decisions stay with you and your advisers.",
+          "Bring your compliance adviser in early. A rule about identity checks or record keeping can change the sign-up screens, and it is cheaper to design for it than to rebuild."
         ],
         "at": "end"
       },
@@ -1611,7 +1629,8 @@
             "Online membership and payments.",
             "Leaderboards and challenges.",
             "Merchandise and ticket sales."
-          ]
+          ],
+          "Choose by audience. Fans want speed on match day, club members want easy booking, and coaches want clear records. Trying to serve all three in version one usually slows everyone down."
         ],
         "at": "middle"
       },
@@ -1620,7 +1639,8 @@
         "eyebrow": "Data",
         "title": "Live data and integrations.",
         "body": [
-          "We integrate sports data feeds for scores and statistics, streaming providers for video and payment gateways for memberships and tickets, so the app stays current without manual updates."
+          "We integrate sports data feeds for scores and statistics, streaming providers for video and payment gateways for memberships and tickets, so the app stays current without manual updates.",
+          "Data feeds are licensed, and the price depends on the sport, the league and the level of detail. We help you compare providers before the design depends on one of them."
         ],
         "at": "end"
       },

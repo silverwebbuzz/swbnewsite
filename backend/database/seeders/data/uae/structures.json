@@ -234,7 +234,8 @@
         "eyebrow": "Ownership",
         "title": "Ownership and legal forms.",
         "body": [
-          "Federal law allows up to 100% foreign ownership of most mainland companies; strategic activities keep restrictions. Common legal forms are the LLC, the sole establishment and the branch of a foreign or UAE company. Some activities also need approval from a sector regulator, for example in health, education or food."
+          "Federal law allows up to 100% foreign ownership of most mainland companies; strategic activities keep restrictions. Common legal forms are the LLC, the sole establishment and the branch of a foreign or UAE company. Some activities also need approval from a sector regulator, for example in health, education or food.",
+          "Choose the form with the future in mind. An LLC limits each partner's liability and makes it easier to add partners, while a sole establishment is simpler but ties the business to one person."
         ],
         "photo": "business-consultation"
       },
@@ -246,6 +247,16 @@
         "body": [
           "Budget for the trade name, licence fees, any outside approvals, the office lease (registered through Abu Dhabi's tenancy system), the establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
           "Corporate tax applies at 0% up to AED 375,000 of taxable income and 9% above. VAT registration is mandatory above AED 375,000 of taxable supplies and imports in 12 months."
+        ]
+      },
+      {
+        "anchor": "compare",
+        "eyebrow": "Compare",
+        "title": "Mainland, ADGM or KEZAD?",
+        "at": "end",
+        "body": [
+          "<table><tbody><tr><th>If you are</th><th>Look first at</th></tr><tr><td>Serving customers and government bodies in the emirate</td><td>Mainland</td></tr><tr><td>A fund, holding company or financial firm</td><td>ADGM</td></tr><tr><td>A manufacturer or logistics company needing land</td><td>KEZAD and other industrial zones</td></tr><tr><td>A media or gaming company</td><td>Abu Dhabi's media free zone</td></tr></tbody></table>",
+          "Groups often combine two: a holding company in one place and an operating licence on the mainland. We compare cost and tax before you commit."
         ]
       }
     ],
@@ -359,7 +370,8 @@
             "<strong>E-commerce trading licence:</strong> for online trade without physical premises.",
             "<strong>Instant licence:</strong> for office-based activities that need no outside approvals."
           ],
-          "Sharjah also has home-based licences for UAE citizens."
+          "Sharjah also has home-based licences for UAE citizens.",
+          "The right type depends on what happens at the premises. Storing goods, repairing equipment and meeting clients can each lead to a different category, so describe the daily work when you apply."
         ]
       },
       {
@@ -385,6 +397,23 @@
         "body": [
           "Budget for the trade name, licence fees, any outside approvals, the lease and its approval, the establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
           "Corporate tax applies at 0% up to AED 375,000 of taxable income and 9% above, and VAT registration follows the usual AED 375,000 threshold."
+        ]
+      },
+      {
+        "anchor": "premises",
+        "eyebrow": "Premises",
+        "title": "Choosing a location in Sharjah.",
+        "at": "end",
+        "body": [
+          "Rent is often the main reason to choose Sharjah, so choose the building as carefully as the licence:",
+          [
+            "Confirm that the unit is approved for your activity before you sign.",
+            "Ask about power, loading access, ceiling height and parking.",
+            "Check travel times to your customers at the hours you will really drive.",
+            "Ask what fit-out approvals are needed, and who pays for them.",
+            "Compare the yearly rent with service charges included."
+          ],
+          "If your staff or customers are mostly in Dubai, add the cost of daily travel before you compare."
         ]
       }
     ],
@@ -488,7 +517,8 @@
         "eyebrow": "Digital licence",
         "title": "Ajman's Go Business service.",
         "body": [
-          "Ajman DED's Go Business service issues commercial licences in five digital steps: log in with UAE PASS, reserve the trade name, register the activities, pay online and receive the licence. It suits simple commercial activities; regulated activities and industrial licences follow the standard route with approvals."
+          "Ajman DED's Go Business service issues commercial licences in five digital steps: log in with UAE PASS, reserve the trade name, register the activities, pay online and receive the licence. It suits simple commercial activities; regulated activities and industrial licences follow the standard route with approvals.",
+          "Have your documents ready before you log in: passport or Emirates ID copies, two or three name choices, a clear activity and your premises details."
         ]
       },
       {
@@ -502,7 +532,8 @@
             "Service firms whose staff live in Ajman or Sharjah.",
             "Founders who want mainland rights at a lower cost."
           ],
-          "Compare with <a href=\"/uae/free-zones/ajman/\">Ajman Free Zone</a> if you do not need to sell directly to UAE customers."
+          "Compare with <a href=\"/uae/free-zones/ajman/\">Ajman Free Zone</a> if you do not need to sell directly to UAE customers.",
+          "Ajman is compact, so staff, suppliers and customers are usually close together. That helps workshops, delivery businesses and trades that visit several sites a day."
         ],
         "photo": "fashion-store"
       },
@@ -514,6 +545,24 @@
         "body": [
           "Budget for the trade name, licence fees, the premises lease, any outside approvals, the establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
           "Corporate tax applies at 0% up to AED 375,000 of taxable income and 9% above, and VAT registration follows the usual threshold."
+        ]
+      },
+      {
+        "anchor": "premises",
+        "eyebrow": "Premises",
+        "title": "Finding the right place.",
+        "at": "end",
+        "body": [
+          "A shop, an office and a workshop have different requirements. Before you sign a lease, confirm that the building accepts your activity, and ask which safety or municipality approvals apply. Food, health and industrial businesses should check this first, because fitting out the wrong unit is costly."
+        ]
+      },
+      {
+        "anchor": "growing",
+        "eyebrow": "Growing",
+        "title": "When your business outgrows Ajman.",
+        "at": "end",
+        "body": [
+          "Many owners start here to keep costs low, then find that most of their customers are in Dubai or Sharjah. You can add a branch in another emirate while you keep the original company, or move your base once the numbers justify it. Keep clean accounts and contracts from the start, because landlords, banks and licensing offices will ask for them at that point."
         ]
       }
     ],
@@ -627,7 +676,8 @@
             "Logistics and trading companies using the emirate's ports.",
             "Tourism and hospitality businesses.",
             "Small companies wanting lower overheads and mainland rights."
-          ]
+          ],
+          "Distance matters in this choice. If your team meets clients in Dubai several times a week, the time on the road can cost more than the rent you save. If you make, store or ship goods, the location often works in your favour."
         ],
         "photo": "warehouse"
       },
@@ -639,6 +689,22 @@
         "body": [
           "RAK DED sets licence fees by category, and a 2026 Executive Council resolution updated them. Budget for licence fees, the premises lease, any outside approvals, the establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
           "Corporate tax applies at 0% up to AED 375,000 of taxable income and 9% above, and VAT registration follows the usual threshold."
+        ]
+      },
+      {
+        "anchor": "checks",
+        "eyebrow": "Before you decide",
+        "title": "Points to check first.",
+        "at": "end",
+        "body": [
+          [
+            "Visit the industrial area or building, not only the website.",
+            "Ask for the power, water and waste limits in writing.",
+            "Check which approvals apply to food, chemicals, health and tourism.",
+            "Ask where staff will live and how they will travel.",
+            "Compare the mainland and RAKEZ for the same activity and space."
+          ],
+          "We prepare this comparison with you, using quotes from the same week, so you can see both routes side by side."
         ]
       }
     ],
@@ -744,7 +810,8 @@
         "title": "Umm Al Quwain.",
         "body": [
           "Umm Al Quwain's Department of Economic Development regulates licences for all economic activities in the emirate and offers e-services. Licences are renewed every year, and late renewal is fined.",
-          "Umm Al Quwain suits light industry, workshops and small businesses that want low costs close to Ajman, Sharjah and Dubai."
+          "Umm Al Quwain suits light industry, workshops and small businesses that want low costs close to Ajman, Sharjah and Dubai.",
+          "Because the emirate is small, check that suppliers, staff housing and transport suit your plans before you choose it on price alone."
         ],
         "photo": "beach-aerial"
       },
@@ -756,6 +823,25 @@
         "body": [
           "Budget for licence fees, the premises lease, any outside approvals, the establishment card, visa costs per person and annual renewal. We send a written plan with the fees as published on the day we check them.",
           "Corporate tax and VAT follow the same federal rules as every other emirate: 0% up to AED 375,000 of taxable income and 9% above, with VAT registration above AED 375,000 of taxable supplies."
+        ]
+      },
+      {
+        "anchor": "compare",
+        "eyebrow": "Compare",
+        "title": "Which of the two fits better?",
+        "at": "end",
+        "body": [
+          "<table><tbody><tr><th>Your business</th><th>Look first at</th></tr><tr><td>Shipping, fuel, storage or marine services</td><td>Fujairah</td></tr><tr><td>Trade through the east coast</td><td>Fujairah</td></tr><tr><td>A small workshop serving Dubai and Sharjah</td><td>Umm Al Quwain</td></tr><tr><td>Light manufacturing on a limited budget</td><td>Umm Al Quwain</td></tr><tr><td>Tourism on the coast</td><td>Either, depending on the site</td></tr></tbody></table>",
+          "Both emirates also have free zones. If you mainly trade abroad, compare those as well before you decide on a mainland licence."
+        ]
+      },
+      {
+        "anchor": "practical",
+        "eyebrow": "Practical points",
+        "title": "What to plan for in a smaller emirate.",
+        "at": "end",
+        "body": [
+          "Banks, auditors and specialist suppliers may have fewer branches nearby, so expect to travel for certain meetings. Recruitment can take longer if staff have to relocate. On the other hand, you deal with fewer offices, and it is easier to know the people handling your file. We help you weigh this against the savings."
         ]
       }
     ],
@@ -927,7 +1013,24 @@
             "Use a free zone company if you do not need to sell directly to UAE mainland customers.",
             "Use a free zone company with Dubai's Free Zone Mainland Operating Permit for eligible activities."
           ],
-          "We compare cost and liability for each option."
+          "We compare cost and liability for each option.",
+          "If you already have an agent and no longer need one, ask about changing your legal form. It takes planning, because the licence, the bank mandate and existing contracts are all affected."
+        ]
+      },
+      {
+        "anchor": "choose",
+        "eyebrow": "Choosing an agent",
+        "title": "What to look for in a service agent.",
+        "at": "end",
+        "body": [
+          [
+            "A clear written agreement with a fixed annual fee.",
+            "No claim on ownership, profit or the bank account.",
+            "Experience with your licensing authority.",
+            "An agreed response time for signatures and renewals.",
+            "Simple terms for ending the agreement."
+          ],
+          "Ask what happens if the agent travels, falls ill or dies. A company acting as agent can offer more continuity than one person. Have the agreement reviewed by a licensed lawyer before it is notarised."
         ]
       }
     ],
@@ -1153,7 +1256,8 @@
             "Lease an office for operations.",
             "Carry out regulated financial activities without authorisation."
           ],
-          "If you need any of these, use an operating company alongside the SPV, or a holding company that can hold a licence."
+          "If you need any of these, use an operating company alongside the SPV, or a holding company that can hold a licence.",
+          "In practice, think of the SPV as a box that holds something. Work, staff and customers belong in a different company."
         ]
       },
       {
@@ -1341,6 +1445,22 @@
             "avoiding corporate tax is not its main purpose."
           ],
           "Extra conditions apply where a public benefit entity is a beneficiary. Foreign foundations and trusts can qualify too. This is general information, not tax advice; we introduce you to a tax adviser."
+        ]
+      },
+      {
+        "anchor": "questions",
+        "eyebrow": "Before you start",
+        "title": "Decisions the family should make first.",
+        "at": "end",
+        "body": [
+          [
+            "Which assets go in now, and which later?",
+            "Who sits on the council, and who replaces them?",
+            "Who benefits, when, and under what conditions?",
+            "How much control does the founder want to keep?",
+            "What should happen if family members disagree?"
+          ],
+          "The legal setup is usually the quick part. Writing down these answers takes longer, and it is what makes the foundation work after the founder has gone. Involve your lawyer and a tax adviser in each country where the family lives."
         ]
       }
     ],
@@ -1530,6 +1650,15 @@
           "A UAE branch of a foreign company is a permanent establishment for corporate tax. It registers with the Federal Tax Authority and pays tax on the profit attributable to the branch: 0% up to AED 375,000 and 9% above. A free zone branch may qualify for 0% on qualifying income if it meets the Qualifying Free Zone Person conditions. VAT registration follows the usual thresholds.",
           "The parent's home country may also tax the branch profit, usually with relief for UAE tax. Check with a tax adviser in both countries."
         ]
+      },
+      {
+        "anchor": "decide",
+        "eyebrow": "Making the choice",
+        "title": "When a branch is the better answer.",
+        "at": "end",
+        "body": [
+          "A branch suits a parent company that wants to use its own name, track record and accounts, for example to bid on contracts that ask for experience. A subsidiary suits a parent that wants to limit its risk, bring in a partner or sell the UAE business one day. If you are testing the market, ask your home-country tax adviser too: the two are often taxed differently there."
+        ]
       }
     ],
     "steps": {
@@ -1685,7 +1814,24 @@
             "Trading goods, unless the licence covers it.",
             "Using a brand name, on licences issued in your own name."
           ],
-          "Freelancers still register for corporate tax if their business turnover passes AED 1 million in a year, and for VAT once taxable supplies pass AED 375,000."
+          "Freelancers still register for corporate tax if their business turnover passes AED 1 million in a year, and for VAT once taxable supplies pass AED 375,000.",
+          "Check your contracts as well. A client may ask for a company licence, professional insurance or a VAT number before signing, whatever your permit allows."
+        ]
+      },
+      {
+        "anchor": "start",
+        "eyebrow": "First month",
+        "title": "Getting your freelance business running.",
+        "at": "end",
+        "body": [
+          [
+            "Open a bank account that matches the name on your permit.",
+            "Prepare one contract template and one invoice template.",
+            "Agree deposits and payment dates before you start work.",
+            "Put part of each payment aside for renewals, insurance and tax.",
+            "Keep a record of income from the first invoice."
+          ],
+          "Need a website or portfolio? Our own team can <a href=\"/services/website-development/\">build one</a>, so clients can find and check you online."
         ]
       }
     ],

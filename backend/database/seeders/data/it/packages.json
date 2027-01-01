@@ -130,7 +130,8 @@
         "at": "end",
         "body": [
           "Start with what the site must achieve: enquiries, bookings, sales or information. List the pages and features you need, then pick the smallest package that covers them. Ask about support after launch, and check the provider's portfolio for similar sites.",
-          "Not sure? Tell us about your business and we will recommend a package, or quote a custom build."
+          "Not sure? Tell us about your business and we will recommend a package, or quote a custom build.",
+          "Count the page types, not the pages. Twenty service pages with the same layout take less work than six pages that all look different."
         ]
       },
       {
@@ -329,7 +330,8 @@
         "eyebrow": "Platforms",
         "title": "Which platform suits you?",
         "body": [
-          "<table><tbody><tr><th></th><th>WordPress (WooCommerce)</th><th>Shopify</th><th>Magento</th></tr><tr><td>Best for</td><td>Content-rich stores, full control</td><td>Most stores that want simplicity</td><td>Large or complex catalogues</td></tr><tr><td>Hosting</td><td>Your own</td><td>Included in Shopify plans</td><td>Your own</td></tr><tr><td>Running costs</td><td>Hosting and plugins</td><td>Monthly Shopify plan and apps</td><td>Hosting and maintenance</td></tr><tr><td>Ease of use</td><td>Easy</td><td>Easiest</td><td>Needs technical support</td></tr></tbody></table>"
+          "<table><tbody><tr><th></th><th>WordPress (WooCommerce)</th><th>Shopify</th><th>Magento</th></tr><tr><td>Best for</td><td>Content-rich stores, full control</td><td>Most stores that want simplicity</td><td>Large or complex catalogues</td></tr><tr><td>Hosting</td><td>Your own</td><td>Included in Shopify plans</td><td>Your own</td></tr><tr><td>Running costs</td><td>Hosting and plugins</td><td>Monthly Shopify plan and apps</td><td>Hosting and maintenance</td></tr><tr><td>Ease of use</td><td>Easy</td><td>Easiest</td><td>Needs technical support</td></tr></tbody></table>",
+          "All three can sell the same product well. The real difference is who will run the store each day, and how much they want to manage themselves."
         ]
       },
       {
@@ -344,7 +346,8 @@
             "Shipping and tax settings for where you sell.",
             "Ownership of the store, content and data.",
             "Testing before launch, and support after it."
-          ]
+          ],
+          "Ask how products will be added as well. Writing descriptions and preparing photos often takes longer than building the store, so decide early who will do it."
         ]
       },
       {
@@ -537,7 +540,8 @@
             "<strong>Back end:</strong> admin panels, databases and integrations with other systems.",
             "<strong>Design:</strong> custom animations and illustrations add time.",
             "<strong>After launch:</strong> hosting, updates for new OS versions and new features."
-          ]
+          ],
+          "Running costs come on top: hosting, messages, maps and store accounts. We list them in the quote, so the monthly figure is clear before you decide."
         ]
       },
       {
@@ -562,7 +566,8 @@
         "title": "What happens after you choose a package.",
         "at": "end",
         "body": [
-          "<ol><li>Choose a package, or send us your requirements and we will suggest one.</li><li>A short call confirms the scope and timeline.</li><li>We send a written proposal and start once it is approved.</li><li>You review progress at agreed milestones.</li><li>Launch, followed by the support period in your package.</li></ol>"
+          "<ol><li>Choose a package, or send us your requirements and we will suggest one.</li><li>A short call confirms the scope and timeline.</li><li>We send a written proposal and start once it is approved.</li><li>You review progress at agreed milestones.</li><li>Launch, followed by the support period in your package.</li></ol>",
+          "Start the store accounts early. Apple and Google both check the company behind a developer account, and that can take some time."
         ]
       }
     ],
@@ -701,7 +706,8 @@
             "Projects whose scope will change as you learn.",
             "Design or development help alongside your own team."
           ],
-          "For a clearly defined project, a fixed quote may suit better. We will tell you which is cheaper for your case."
+          "For a clearly defined project, a fixed quote may suit better. We will tell you which is cheaper for your case.",
+          "They work less well for a large new product with a fixed launch date. In that case a planned project with agreed stages gives you more certainty."
         ]
       },
       {
@@ -710,7 +716,8 @@
         "title": "How we plan and report the hours.",
         "at": "end",
         "body": [
-          "We agree priorities at the start of each block, estimate the tasks, and report hours used and work done every week. If a task will take longer than estimated, we tell you before going over."
+          "We agree priorities at the start of each block, estimate the tasks, and report hours used and work done every week. If a task will take longer than estimated, we tell you before going over.",
+          "You can change priorities at any time. If something urgent comes up, we move it to the top and tell you which task will wait."
         ]
       },
       {
@@ -719,7 +726,8 @@
         "title": "Getting started with hourly blocks.",
         "at": "end",
         "body": [
-          "<ol><li>Choose a block of hours.</li><li>Tell us the first tasks.</li><li>We confirm estimates for each task before work starts.</li><li>You receive regular reports of hours used and work done.</li></ol>"
+          "<ol><li>Choose a block of hours.</li><li>Tell us the first tasks.</li><li>We confirm estimates for each task before work starts.</li><li>You receive regular reports of hours used and work done.</li></ol>",
+          "For an existing site or app, we also need access to the code, the hosting and a test copy. We send a short list, and explain how to share logins safely."
         ],
         "photo": "office-wall-calendar"
       }
@@ -941,7 +949,8 @@
             "<strong>Number of keywords:</strong> more keywords mean more pages and content to optimise.",
             "<strong>Site condition:</strong> technical problems must be fixed before rankings improve.",
             "<strong>Local or global:</strong> local SEO focuses on maps and citations; national and global SEO need more content and links."
-          ]
+          ],
+          "Your own time counts too. A few answers from someone who knows the business make the content better than anything we could write alone."
         ]
       },
       {
@@ -1159,7 +1168,8 @@
             "Technical SEO, such as speed, mobile layout and clean code, is built in rather than fixed later.",
             "Content is written once, for visitors and search engines.",
             "One team is responsible for both, so nothing falls between suppliers."
-          ]
+          ],
+          "It also avoids doing things twice. Page addresses, headings and menus are decided with search in mind from the beginning, instead of being changed a month after launch."
         ]
       },
       {
