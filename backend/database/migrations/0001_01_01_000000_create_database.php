@@ -16,8 +16,9 @@ return new class extends Migration
 {
     public function up(): void
     {
-        $this->accounts();
+        // First: accounts() clears the permission cache, which lives in the cache table on the live server.
         $this->system();
+        $this->accounts();
         $this->content();
         $this->enquiries();
         $this->builtInForms();
