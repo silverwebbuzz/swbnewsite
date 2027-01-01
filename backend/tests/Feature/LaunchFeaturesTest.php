@@ -6,6 +6,7 @@ use App\Enums\ContentStatus;
 use App\Enums\PageKind;
 use App\Filament\InitialsAvatarProvider;
 use App\Jobs\PingIndexNow;
+use App\Jobs\RevalidateFrontend;
 use App\Models\NotFoundHit;
 use App\Models\Page;
 use App\Models\Post;
@@ -102,5 +103,24 @@ class LaunchFeaturesTest extends TestCase
 
         $this->assertStringStartsWith('data:image/svg+xml;base64,', $avatar);
         $this->assertStringContainsString('>BK</text>', base64_decode(substr($avatar, 26)));
+    }
+
+    public function test_scheduled_posts_refresh_the_site_when_their_time_comes(): void
+    {
+        // The live server's cache: unlike the array store it cannot give objects back.
+        config(['cache.default' => 'database']);
+        $this->travelTo(now()->startOfHour());
+        $this->artisan('schedule:run')->assertSuccessful();
+
+        $post = Post::factory()->create(['published_at' => now()->addSeconds(90)]);
+
+        Queue::fake();
+        $this->travel(1)->minutes();
+        $this->artisan('schedule:run')->assertSuccessful();
+        Queue::assertNotPushed(RevalidateFrontend::class);
+
+        $this->travel(1)->minutes();
+        $this->artisan('schedule:run')->assertSuccessful();
+        Queue::assertPushed(RevalidateFrontend::class, fn (RevalidateFrontend $job): bool => in_array('page:'.$post->path, $job->tags, true));
     }
 }

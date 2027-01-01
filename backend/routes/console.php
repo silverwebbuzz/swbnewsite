@@ -31,12 +31,14 @@ Schedule::command('activitylog:clean --force')->daily()->name('prune-activity-lo
 // Scheduled publishing: when a page, post, case study or Q&A reaches its publish time, refresh the
 // site so it appears in pages, listings and the sitemap (saving it in the admin did that earlier).
 Schedule::call(function (): void {
-    $since = Cache::get('scheduled-publish:checked-at', now()->subMinutes(10));
+    // A plain timestamp: the cache does not restore objects (config cache.serializable_classes).
+    $checked = Cache::get('scheduled-publish:checked-at');
     $now = now();
+    $since = is_int($checked) ? $now->copy()->setTimestamp($checked) : $now->copy()->subMinutes(10);
     $paths = collect([Page::class, Post::class, CaseStudy::class, Question::class])
         ->flatMap(fn (string $class) => $class::query()->published()->whereBetween('published_at', [$since, $now])->pluck('path'))
         ->all();
-    Cache::forever('scheduled-publish:checked-at', $now);
+    Cache::forever('scheduled-publish:checked-at', $now->getTimestamp());
 
     if ($paths !== []) {
         RevalidateFrontend::dispatch(['pages', 'paths', 'sitemap', ...array_map(fn (string $path): string => 'page:'.$path, $paths)]);

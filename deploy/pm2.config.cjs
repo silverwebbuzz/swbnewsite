@@ -33,8 +33,11 @@ module.exports = {
       name: 'swb-site',
       cwd: path.join(root, 'frontend'),
       script: 'node_modules/next/dist/bin/next',
-      args: `start -H 127.0.0.1 -p ${env.SITE_PORT}`,
+      // "localhost", not 127.0.0.1: Next.js compares this name with its own URL when proxy.ts shows the
+      // not-found page, and a mismatch answers 500 instead of 404. ipv4first keeps it on 127.0.0.1.
+      args: `start -H localhost -p ${env.SITE_PORT}`,
       interpreter: node,
+      interpreter_args: '--dns-result-order=ipv4first',
       env: {
         NODE_ENV: 'production',
         NEXT_TELEMETRY_DISABLED: '1',

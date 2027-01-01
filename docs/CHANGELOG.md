@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-01: Fixes from the first go-live attempt
+
+- Unknown URLs answered 500 instead of 404 behind Apache with HTTPS. The site process now starts with the host name `localhost` (still only on 127.0.0.1).
+- The every-minute scheduled publishing task failed from its second run on, because it kept a date object in the cache. It now keeps a timestamp, so posts with a future publish time appear on time.
+
 ## 2027-01-01: Server setup no longer reports installed PHP extensions as missing
 
 - `server-setup.sh` and `apache-config.sh` piped a list into `grep -q` with `pipefail` on, which failed at random. They now read the list once and then search it.
