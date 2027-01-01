@@ -17,26 +17,30 @@ PHP_DIR="$(dirname "$(dirname "$PHP_BIN")")"
 PHP_SERVICE="php-fpm$(basename "$PHP_DIR" | tr -dc '0-9')"
 
 echo "==> PHP $("$PHP_BIN" -r 'echo PHP_VERSION;') ($PHP_BIN)"
-if ! "$PHP_BIN" -m | grep -qi '^imagick$'; then
+# The list is read once into a variable: piping php straight into "grep -q" fails at random under
+# pipefail, because grep stops reading at the first match.
+modules="$("$PHP_BIN" -m 2>/dev/null)"
+if ! grep -qix imagick <<<"$modules"; then
   echo "extension=imagick.so" > "$PHP_DIR/etc/php.d/zz-swbnewsite-imagick.ini"
   systemctl restart "$PHP_SERVICE"
+  modules="$("$PHP_BIN" -m 2>/dev/null)"
 fi
 missing=""
 for ext in pdo_mysql intl zip gd exif bcmath pcntl mbstring fileinfo sodium imagick "Zend OPcache"; do
-  "$PHP_BIN" -m | grep -qix "$ext" || missing="$missing $ext"
+  grep -qix "$ext" <<<"$modules" || missing="$missing $ext"
 done
 if [ -n "$missing" ]; then
   echo "Missing PHP extensions:$missing. Turn them on in Webuzo (PHP extensions for $(basename "$PHP_DIR")) and run again." >&2
   exit 1
 fi
 "$PHP_BIN" -r 'exit(in_array("WEBP", Imagick::queryFormats("WEBP")) ? 0 : 1);' \
-  || { echo "ImageMagick has no WebP support: dnf install ImageMagick-libs libwebp, then run again." >&2; exit 1; }
+  || { echo "ImageMagick has no WebP support: dnf install ImageMagick7-libs libwebp, then run again." >&2; exit 1; }
 [ -S "$PHP_FPM_SOCKET" ] || { echo "No PHP-FPM socket at $PHP_FPM_SOCKET. Check PHP_FPM_SOCKET in .env.production." >&2; exit 1; }
 pool="$(grep -rls "$SWB_USER" "$PHP_DIR/etc/php-fpm.d" 2>/dev/null | head -1 || true)"
 echo "PHP-FPM pool: ${pool:-not found}; $(grep -hE '^\s*pm\.max_children' "${pool:-/dev/null}" 2>/dev/null || echo 'pm.max_children: default') (keep NEXT_BUILD_CPUS x 6 at or below it)"
 
 echo "==> Files"
-APACHE_GROUP="$(ps -o group= -C httpd 2>/dev/null | grep -v root | sort | uniq -c | sort -rn | awk 'NR==1{print $2}')"
+APACHE_GROUP="$(ps -o group= -C httpd 2>/dev/null | grep -v root | sort | uniq -c | sort -rn | awk 'NR==1{print $2}' || true)"
 APACHE_GROUP="${APACHE_GROUP:-nobody}"
 chown -R "$SWB_USER:$SWB_USER" "$SWB_ROOT"
 # Apache (group $APACHE_GROUP) serves backend/public and the media library; nothing else.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-01: Server setup no longer reports installed PHP extensions as missing
+
+- `server-setup.sh` and `apache-config.sh` piped a list into `grep -q` with `pipefail` on, which failed at random. They now read the list once and then search it.
+- On this server PHP 8.5's imagick needs the `ImageMagick7-libs` package (remi-safe).
+
 ## 2027-01-01: Only what the live site needs in git
 
 - Removed from git, kept on the build machine: the old-site crawler, two sample-content scripts, two one-time server reports and eight planning files. `docs/content-plan.csv` stays, because the list of removed URLs is built from it.

@@ -74,7 +74,8 @@ case "$ACTION" in
     render deploy/apache/internal.conf.tpl "" > "$tmp"
     apply "$target" "$tmp"
     rm -f "$tmp"
-    if ! "$APACHECTL" -t -D DUMP_INCLUDES 2>/dev/null | grep -q swbnewsite-internal.conf; then
+    includes="$("$APACHECTL" -t -D DUMP_INCLUDES 2>/dev/null || true)"
+    if ! grep -q swbnewsite-internal.conf <<<"$includes"; then
       echo "Warning: Apache does not include $target. Check that httpd.conf includes $APACHE_CONF_DIR/*.conf." >&2
       exit 1
     fi
