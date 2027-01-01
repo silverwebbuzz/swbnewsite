@@ -58,13 +58,15 @@ if ! runuser -u "$APACHE_GROUP" -- test -x "$HOME_DIR" 2>/dev/null && ! runuser 
 fi
 
 echo "==> PM2 for $SWB_USER (started at boot)"
-PM2="$(PATH="$NODE_DIR:$PATH" command -v pm2 || true)"
-if [ -z "$PM2" ]; then
-  PATH="$NODE_DIR:$PATH" npm install -g pm2
-  PM2="$(PATH="$NODE_DIR:$PATH" command -v pm2)"
+# PM2 must sit next to the site's own Node: one from root's nvm (/root/.nvm) cannot be read by the site user.
+PM2="$NODE_DIR/pm2"
+CLEAN_PATH="$NODE_DIR:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+if [ ! -x "$PM2" ]; then
+  PATH="$CLEAN_PATH" "$NODE_DIR/npm" install -g --prefix "$(dirname "$NODE_DIR")" pm2
 fi
-if ! systemctl is-enabled "pm2-$SWB_USER" >/dev/null 2>&1; then
-  env PATH="$NODE_DIR:$PATH" "$PM2" startup systemd -u "$SWB_USER" --hp "$HOME_DIR"
+UNIT="/etc/systemd/system/pm2-$SWB_USER.service"
+if [ ! -f "$UNIT" ] || grep -q '/root/' "$UNIT"; then
+  env PATH="$CLEAN_PATH" "$PM2" startup systemd -u "$SWB_USER" --hp "$HOME_DIR"
 fi
 
 echo "==> Backups folder"

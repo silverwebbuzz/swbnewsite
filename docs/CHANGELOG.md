@@ -4,6 +4,7 @@
 
 - `server-setup.sh` and `apache-config.sh` piped a list into `grep -q` with `pipefail` on, which failed at random. They now read the list once and then search it.
 - Image sizes are now made with GD instead of imagick. Webuzo's PHP 8.5 cannot load imagick: its own font library clashes with the system's. Images over 50 megapixels are kept but not resized.
+- `server-setup.sh` installs PM2 next to the site's Node 24 and repairs a start-up service that pointed to root's private copy.
 
 ## 2027-01-01: Only what the live site needs in git
 
