@@ -1,7 +1,7 @@
 # Design system (Phase 2)
 
-The visual style matches silverwebbuzz.com/portfolio/. Tokens were extracted from that page on 2026-12-09 (`scripts/crawler/design-tokens.mjs` → `scripts/output/design/portfolio-design.json`).
-The section flow follows the layout patterns noted in `docs/reference-sites.md` (hero → trust strip → services → how it works → proof → FAQ → contact). No text, images, icons or code were taken from reference sites.
+The visual style matches silverwebbuzz.com/portfolio/. Tokens were extracted from that page on 2026-12-09.
+The section flow follows the layout patterns (hero → trust strip → services → how it works → proof → FAQ → contact). No text, images, icons or code were taken from reference sites.
 
 ## Tokens (`frontend/app/globals.css`, Tailwind 4 `@theme`)
 

@@ -86,7 +86,7 @@ On the build machine (local Docker stack):
 
 ```sh
 scripts/ops/backup.sh --docker
-rsync -a backups/ root@147.93.62.3:/home/silverwebbuzz_in/swb-backups/
+rsync -a backups/ root@<server-ip>:/home/silverwebbuzz_in/swb-backups/
 ```
 
 On the server:
@@ -117,7 +117,7 @@ scripts/ops/artisan.sh cms:create-admin owner@example.com --name="Owner Name"
 ## 4. Check on a test subdomain
 
 1. In Webuzo, add the subdomain `new.silverwebbuzz.com`. Any empty document root will do, because the new site's routing takes over.
-2. In Cloudflare, add an `A` record `new` → `147.93.62.3` (proxied).
+2. In Cloudflare, add an `A` record `new` → `<server-ip>` (proxied).
 3. Install an SSL certificate for it in Webuzo.
 4. Route it to the new site: `scripts/ops/apache-config.sh install new.silverwebbuzz.com`.
 5. Check:
@@ -165,7 +165,7 @@ Add these DNS records in Cloudflare (DNS only, grey cloud). Replace the provider
 
 | Type | Name | Value |
 |---|---|---|
-| TXT | `@` | `v=spf1 include:<provider-spf-domain> ~all`, or `v=spf1 ip4:147.93.62.3 ~all` for the server's own mail. Keep one SPF record only; add the mailbox host (e.g. Google Workspace `include:_spf.google.com`) to the same record. |
+| TXT | `@` | `v=spf1 include:<provider-spf-domain> ~all`, or `v=spf1 ip4:<server-ip> ~all` for the server's own mail. Keep one SPF record only; add the mailbox host (e.g. Google Workspace `include:_spf.google.com`) to the same record. |
 | TXT/CNAME | `<selector>._domainkey` | DKIM key from the provider or from Webuzo (Email → DKIM). |
 | TXT | `_dmarc` | Start with `v=DMARC1; p=quarantine; rua=mailto:dmarc@silverwebbuzz.com; adkim=s; aspf=s`. Move to `p=reject` after 2–4 weeks of clean reports. |
 | TXT | `_mta-sts` | `v=STSv1; id=20261210` (change the id whenever the policy changes). |
@@ -235,7 +235,7 @@ Keep the scheduler running; the privacy policy promises these deletions.
 - **Visitor IP addresses.** Apache passes Laravel exactly one address: the one from `CF-Connecting-IP` when the request really comes from Cloudflare (`deploy/apache/cloudflare-ips.txt`), otherwise the direct peer. Forged forwarding headers are dropped. Refresh the Cloudflare list if Cloudflare announces new ranges, then re-run `apache-config.sh install`.
 - **Internal endpoints.** `/revalidate` and `/api/v1/not-found` are not reachable from the internet. Laravel and Next.js listen only on 127.0.0.1 (ports 8081 and 3100).
 - **Files.** Apache serves only `backend/public` and the media library; PHP runs only Laravel's `index.php`, and never in the media folder. The settings files are readable by the site user only.
-- **Server firewall.** The server's firewall is currently off, so MariaDB (port 3306) is reachable from the internet. Recommended: turn on firewalld and allow only SSH, web (80/443), mail and the Webuzo panel ports. This affects every site on the server, so it is the server owner's decision.
+- **Server firewall.** Before go-live, allow only SSH, web (80/443), mail and the Webuzo panel ports from outside; the database must not be reachable from the internet. This affects every site on the server, so it is the server owner's decision.
 - **HSTS.**
   - The header includes `preload`, but the domain is only added to browsers' preload lists if you submit it at hstspreload.org.
   - Submit only once every subdomain (including mail-related ones) works over HTTPS, because preloading is hard to undo.

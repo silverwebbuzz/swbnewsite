@@ -55,7 +55,7 @@ Browser form   ──► GET /api/v1/altcha, POST /api/v1/forms/{key}
 ```
 docker compose up -d                                   # site, admin, queue, scheduler, mail
 docker compose exec php php artisan migrate --seed     # tables + roles + Phase 2 content (never overwrites edits)
-docker compose exec php php artisan cms:import-legacy  # Phase 4 import from the old-site crawl (docs/content-import.md)
+docker compose exec php php artisan cms:import-legacy  # Phase 4 import from the old-site crawl
 docker compose exec php php artisan cms:uae-pages      # Phase 5 UAE pages from data/uae/*.json (docs/uae-pages.md)
 docker compose exec php php artisan cms:photos         # import the page photos listed in data/photos.json (CC0 / public domain only)
 docker compose exec php php artisan cms:it-pages       # IT service, hire, app and package pages from data/it/*.json

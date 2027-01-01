@@ -19,7 +19,7 @@ use Illuminate\Support\Carbon;
 use Illuminate\Support\Str;
 
 /**
- * Imports the content the plan keeps (docs/content-plan.md) into the CMS.
+ * Imports the content the plan keeps (docs/content-plan.csv) into the CMS.
  *
  * Safe to re-run: a record whose path already exists is never overwritten. With $refresh, a record
  * is re-imported only if nobody has edited it since its import (its content still matches the

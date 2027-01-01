@@ -15,6 +15,21 @@ vendor/
 # machine (never deleted) but is not needed to run or deploy the site. Earlier copies remain in git history.
 /scripts/output/
 
+# Finished one-time work (old-site crawl, planning notes, server reports): kept on the build machine only.
+/scripts/crawler/
+/scripts/cms/export-sample.mjs
+/scripts/cms/ts-hooks.mjs
+/scripts/ops/server-check.sh
+/scripts/ops/server-check-2.sh
+/docs/content-import.md
+/docs/content-plan.md
+/docs/media-alt-review.csv
+/docs/page-inventory.csv
+/docs/reference-sites.md
+/docs/reference-topic-gap.md
+/docs/seo-audit.md
+/docs/url-map.csv
+
 # Owner-supplied WordPress uploads backup (large, kept on disk only)
 /scripts/input/
 /scripts/output/reference/*/shots/

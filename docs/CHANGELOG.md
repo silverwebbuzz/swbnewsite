@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-01: Only what the live site needs in git
+
+- Removed from git, kept on the build machine: the old-site crawler, two sample-content scripts, two one-time server reports and eight planning files. `docs/content-plan.csv` stays, because the list of removed URLs is built from it.
+- The launch guide no longer shows the server's address or its firewall state.
+
 ## 2027-01-01: Fuller pages and less empty space
 
 - Layout: photos now sit beside the heading and text together and change sides down the page. Section gaps are smaller (96px at most, was 136px), and two sections of the same colour in a row no longer double the gap. Five-step processes fit one row on wide screens.

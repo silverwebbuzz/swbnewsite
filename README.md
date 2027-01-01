@@ -1,6 +1,6 @@
 # silverwebbuzz.com rebuild
 
-Monorepo: `frontend/` (Next.js, Phase 2), `backend/` (Laravel 13 + Filament 5 headless CMS), `scripts/` (crawler, migration), `docs/`.
+Monorepo: `frontend/` (Next.js, Phase 2), `backend/` (Laravel 13 + Filament 5 headless CMS), `scripts/` (deploy, backup and quality checks), `docs/`.
 
 ## Local development (Docker)
 

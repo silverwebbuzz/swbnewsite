@@ -2,14 +2,7 @@
   "name": "swb-scripts",
   "private": true,
   "type": "module",
-  "description": "Crawler, audit and migration scripts for the silverwebbuzz.com rebuild",
-  "scripts": {
-    "crawl": "node crawler/crawl.mjs",
-    "rest": "node crawler/wp-rest.mjs",
-    "media": "node crawler/media.mjs",
-    "audit": "node crawler/audit.mjs",
-    "reextract": "node crawler/reextract.mjs"
-  },
+  "description": "Operations and quality-check scripts for the silverwebbuzz.com rebuild",
   "dependencies": {
     "cheerio": "^1.2.0",
     "image-size": "^2.3.0",
