@@ -1,5 +1,13 @@
 # Changelog
 
+## 2027-01-01: One database file for the launch
+
+- The 33 migration files are merged into one: `0001_01_01_000000_create_database.php`. The structure was compared with the previous database (columns, indexes, foreign keys) and is the same.
+- The live database comes from one file made by `scripts/ops/backup.sh --docker` (structure and content). It holds admin accounts and any leads, so it stays out of this public repository.
+- No `cms:uae-pages` or `cms:it-pages` command is needed after loading that file. The "after deploying" notes in the entries below no longer apply.
+- Backups made before 1 January 2027 do not work with the merged migration. Use a newer one.
+- After the launch, each database change gets its own new migration, so live data is kept.
+
 ## 2026-12-31: UAE ecommerce launch package
 
 - New page /uae/ecommerce-launch-package/: licence, TDRA approval, .ae domain, bank account, store, payments and VAT as one project, with three starting points. No price is shown: visitors ask for a quote.

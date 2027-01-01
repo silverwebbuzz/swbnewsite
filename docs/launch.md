@@ -80,6 +80,8 @@ This guide takes the site from the build machine to www.silverwebbuzz.com on the
 
 All content (pages, posts, case studies, media, admin users, leads) was created on the build machine. The site build reads every page from the CMS, so the content goes in before the first site build.
 
+The whole database, structure and content, is one file: `backups/db/swb-<stamp>.sql.gz`. Photos are separate files in `backups/media`. Use the newest file, made on or after 1 January 2027; no other content commands are needed. Never commit it: it holds admin accounts and leads, and the repository is public.
+
 On the build machine (local Docker stack):
 
 ```sh

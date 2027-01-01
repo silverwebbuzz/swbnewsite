@@ -7,10 +7,8 @@ use App\Enums\PageKind;
 use App\Mail\LeadReceived;
 use App\Models\Lead;
 use App\Models\Media;
-use App\Models\Menu;
 use App\Models\Page;
 use App\Models\Setting;
-use App\Support\ContentChecksum;
 use App\Support\Uae\UaePageBuilder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Http;
@@ -215,61 +213,6 @@ class UaePagesTest extends TestCase
         $this->postJson('/api/v1/forms/ecommerce-launch', [...$request, 'store_platform' => 'Unknown'])->assertUnprocessable();
         $this->postJson('/api/v1/forms/ecommerce-launch', $request)->assertCreated();
         $this->assertEquals($answers, Lead::sole()->data);
-    }
-
-    public function test_ecommerce_launch_link_is_added_to_the_menus_once(): void
-    {
-        $links = [['label' => 'Ecommerce licence', 'href' => '/uae/ecommerce-licence/'], ['label' => 'My link', 'href' => '/mine/']];
-        Menu::query()->updateOrCreate(['location' => 'header'], ['name' => 'Header', 'items' => [['label' => 'Setup', 'href' => '/uae/', 'groups' => [['title' => 'Start here', 'links' => $links]]]]]);
-        Menu::query()->updateOrCreate(['location' => 'footer'], ['name' => 'Footer', 'items' => [['title' => 'Setup', 'links' => [['label' => 'Setup packages', 'href' => '/uae/packages/']]]]]);
-
-        $migration = require database_path('migrations/2026_12_31_130100_add_ecommerce_launch_link_to_menus.php');
-        $migration->up();
-        $migration->up();
-
-        $header = Menu::query()->where('location', 'header')->sole()->items;
-        $this->assertSame(['/uae/ecommerce-licence/', '/uae/ecommerce-launch-package/', '/mine/'], array_column($header[0]['groups'][0]['links'], 'href'));
-        $footer = Menu::query()->where('location', 'footer')->sole()->items;
-        $this->assertSame(['/uae/packages/', '/uae/ecommerce-launch-package/'], array_column($footer[0]['links'], 'href'));
-    }
-
-    public function test_menu_migration_adds_the_new_links_once_and_keeps_other_edits(): void
-    {
-        $links = [['label' => 'Payroll', 'href' => '/uae/payroll-wps/'], ['label' => 'My link', 'href' => '/mine/']];
-        Menu::query()->updateOrCreate(['location' => 'header'], ['name' => 'Header', 'items' => [['label' => 'Tax', 'href' => '/uae/tax-accounting/', 'groups' => [['title' => 'Accounting', 'links' => $links]]]]]);
-        Menu::query()->updateOrCreate(['location' => 'footer'], ['name' => 'Footer', 'items' => [['title' => 'Company', 'links' => [['label' => 'Contact us', 'href' => '/contact-us/']]]]]);
-
-        $migration = require database_path('migrations/2026_12_31_110100_add_insurance_and_call_links_to_menus.php');
-        $migration->up();
-        $migration->up();
-
-        $header = Menu::query()->where('location', 'header')->sole()->items;
-        $this->assertSame(['/uae/payroll-wps/', '/uae/employee-insurance/', '/mine/'], array_column($header[0]['groups'][0]['links'], 'href'));
-        $footer = Menu::query()->where('location', 'footer')->sole()->items;
-        $this->assertSame(['/contact-us/', '/uae/request-a-call/'], array_column($footer[0]['links'], 'href'));
-    }
-
-    public function test_phone_numbers_are_removed_from_stored_content_and_unedited_pages_stay_refreshable(): void
-    {
-        $this->artisan('cms:uae-pages', ['--only' => ['/uae/packages/']])->assertSuccessful();
-        $page = Page::query()->where('path', '/uae/packages/')->sole();
-        $blocks = $page->blocks;
-        $last = array_key_last($blocks);
-        $clean = $blocks[$last]['data']['aside'];
-        $blocks[$last]['data']['aside'] = [['label' => 'India', 'value' => '+91 00', 'href' => 'tel:+9100'], ...$clean];
-        $legacy = [...$page->legacy, 'checksum' => ContentChecksum::make([...$page->only(['title', 'excerpt', 'seo', 'kind']), 'blocks' => $blocks])];
-        $page->update(['blocks' => $blocks, 'legacy' => $legacy]);
-
-        $edited = Page::query()->create(['path' => '/mine/', 'title' => 'Mine', 'kind' => PageKind::Uae, 'status' => ContentStatus::Published, 'blocks' => [['id' => 'cta', 'type' => 'ctaBanner', 'data' => ['title' => 'Kept', 'ctas' => [['label' => 'WhatsApp us', 'href' => 'https://wa.me/9100', 'variant' => 'light', 'external' => true]]]]]]);
-        Setting::query()->updateOrCreate(['key' => 'phones'], ['value' => [['label' => 'India']]]);
-        $this->assertArrayHasKey('phones', Setting::allValues());
-
-        (require database_path('migrations/2026_12_31_120000_remove_phone_numbers_from_content.php'))->up();
-
-        $this->assertEquals($clean, $page->fresh()->blocks[$last]['data']['aside']);
-        $this->artisan('cms:uae-pages', ['--only' => ['/uae/packages/'], '--refresh' => true, '-v' => true])->expectsOutputToContain('already up to date');
-        $this->assertEquals(['title' => 'Kept', 'ctas' => [['label' => 'Email us', 'href' => 'mailto:info@silverwebbuzz.com', 'variant' => 'light']]], $edited->fresh()->blocks[0]['data']);
-        $this->assertArrayNotHasKey('phones', Setting::allValues());
     }
 
     public function test_no_page_data_holds_a_phone_or_whatsapp_link(): void
