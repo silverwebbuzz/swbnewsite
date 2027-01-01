@@ -635,7 +635,7 @@
             "title": "Guides and tools",
             "links": [
               {
-                "label": "Insights and articles",
+                "label": "Blog",
                 "href": "/blogs/"
               },
               {
@@ -680,6 +680,10 @@
               {
                 "label": "Case studies",
                 "href": "/case-study/"
+              },
+              {
+                "label": "Blog",
+                "href": "/blogs/"
               },
               {
                 "label": "Team",
@@ -951,7 +955,7 @@
             "href": "/case-study/"
           },
           {
-            "label": "Insights",
+            "label": "Blog",
             "href": "/blogs/"
           },
           {

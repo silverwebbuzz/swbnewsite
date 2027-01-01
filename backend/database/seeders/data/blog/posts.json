@@ -1,0 +1,90 @@
+{
+  "categories": [
+    {
+      "name": "UAE Business Setup",
+      "slug": "uae-business-setup",
+      "path": "/uae-business-setup/",
+      "description": "Plain guides to starting a company in the UAE: free zone or mainland, licences, costs, visas and the steps in between.",
+      "seo": { "title": "UAE Business Setup Guides", "description": "Plain guides to starting a company in the UAE: free zone or mainland, licences, real costs and the steps in between." }
+    },
+    {
+      "name": "UAE Tax and Banking",
+      "slug": "uae-tax-and-banking",
+      "path": "/uae-tax-and-banking/",
+      "description": "Corporate tax, VAT and business banking in the UAE, explained for owners of small and new companies.",
+      "seo": { "title": "UAE Tax and Banking Guides", "description": "Corporate tax, VAT and business banking in the UAE, explained in plain words for owners of small and new companies." }
+    }
+  ],
+  "posts": [
+    {
+      "slug": "free-zone-or-mainland-uae",
+      "title": "Free Zone or Mainland in the UAE: How to Choose",
+      "excerpt": "The choice depends mostly on where your customers are. Compare selling rights, offices, visas and tax, with three simple examples.",
+      "seo": { "title": "Free Zone or Mainland in the UAE: How to Choose", "description": "Free zone or mainland? Compare where you can sell, ownership, office, visas and corporate tax, with examples and five questions to ask before you pay." },
+      "categories": ["uae-business-setup"],
+      "photo": "dubai-city-aerial",
+      "faq": [
+        ["Which is cheaper, free zone or mainland?", "A free zone with a flexi desk usually costs less to start. The mainland normally needs an office lease and several separate fees. Compare the cost over two years, including visas and renewal."],
+        ["Can I own 100% of a mainland company?", "Yes, for most activities. Some sectors, such as banking, telecommunications and security, have their own rules."],
+        ["Can I get a residence visa with both?", "Yes. Both can sponsor owners and staff. The number of visas depends on the authority and your office."],
+        ["Can I move from a free zone to the mainland later?", "You can add a mainland branch or company, or set up a new one. It is not a simple change of address, so plan for a new licence and lease."]
+      ]
+    },
+    {
+      "slug": "uae-company-setup-cost",
+      "title": "UAE Company Setup Cost: What You Really Pay in Year One",
+      "excerpt": "The licence price is only the start. See a worked example with published prices, and seven costs that new owners often miss.",
+      "seo": { "title": "UAE Company Setup Cost: What You Really Pay", "description": "What a UAE company really costs in year one: licence, visa, establishment card, office and tax, with published prices and seven costs founders often miss." },
+      "categories": ["uae-business-setup"],
+      "photo": "dubai-marina-towers",
+      "faq": [
+        ["What is the cheapest way to start a company in the UAE?", "Usually a free zone licence with a flexi desk and no visa. It is only good value if the licence covers your activity and the zone suits your customers."],
+        ["Can I set up a company without a visa?", "Yes, many free zones offer licences without visas. Check with banks first, because some prefer a signatory who lives in the UAE."],
+        ["Is the renewal the same price as the first year?", "Not always. Some setup fees are paid once, but the licence, office and insurance return every year. Ask for the renewal price in writing."],
+        ["Is the bank's minimum balance a cost?", "It is not a fee, because the money stays yours. You should still plan for it, since you cannot use it for daily spending."]
+      ]
+    },
+    {
+      "slug": "open-uae-business-bank-account",
+      "title": "How to Open a UAE Business Bank Account (and Avoid Refusal)",
+      "excerpt": "What banks check, which documents to prepare, how long it takes, and what to do if a bank says no.",
+      "seo": { "title": "How to Open a UAE Business Bank Account", "description": "What UAE banks check, the documents to prepare, how long it takes under the 2026 Central Bank rules, and how to fix the usual reasons for refusal." },
+      "categories": ["uae-tax-and-banking"],
+      "photo": "difc-aerial",
+      "faq": [
+        ["Can I open a UAE business account from abroad?", "Some banks allow part or all of the process online, but many want to meet a signatory. Ask the bank before you book travel."],
+        ["Do I need a UAE residence visa?", "Not at every bank, but many prefer at least one signatory who lives in the UAE. Owners who live abroad should expect extra checks."],
+        ["Does a bank have to tell me why it refused?", "For small and medium-sized businesses, yes, in writing. The exceptions are reasons related to financial crime risk or where the law does not allow it."],
+        ["Can anyone guarantee a bank account?", "Treat such promises with care. The bank makes the final decision after its own checks."]
+      ]
+    },
+    {
+      "slug": "uae-corporate-tax-small-business",
+      "title": "UAE Corporate Tax for Small and New Companies",
+      "excerpt": "Many small companies pay no corporate tax, but they must still register and file. Here are the rates, the relief, the dates and the penalties.",
+      "seo": { "title": "UAE Corporate Tax for Small and New Companies", "description": "UAE corporate tax for small companies: the 0% and 9% rates, Small Business Relief to 2029, registration and filing dates, penalties and examples." },
+      "categories": ["uae-tax-and-banking"],
+      "photo": "glass-building",
+      "faq": [
+        ["Do I register if my company has no income yet?", "Yes. A new UAE company registers within three months of incorporation, even if it has not made a sale."],
+        ["Is Small Business Relief automatic?", "No. You choose it in your corporate tax return, and you must meet the conditions for that period."],
+        ["Do free zone companies file a return?", "Yes. Every registered company files, including those that expect to pay 0%."],
+        ["Do I need an audit?", "You need audited accounts if revenue is above AED 50 million or if you use the free zone 0% rate. Some free zones also ask for an audit under their own rules."]
+      ]
+    },
+    {
+      "slug": "start-ecommerce-business-uae",
+      "title": "How to Start an Ecommerce Business in the UAE: 9 Steps",
+      "excerpt": "Licence, .ae domain, bank account, online store, payments, delivery and tax, in an order that saves you from doing work twice.",
+      "seo": { "title": "How to Start an Ecommerce Business in the UAE", "description": "Start an online store in the UAE in 9 steps: licence, TDRA approval and .ae domain, bank account, store, payments, delivery, VAT and launch." },
+      "categories": ["uae-business-setup", "e-commerce"],
+      "photo": "warehouse",
+      "faq": [
+        ["Can I sell on Instagram without a licence?", "No. Selling through social media is trade and needs a licence that covers it."],
+        ["Can I do dropshipping from the UAE?", "Yes, with a licence that covers it. You are still responsible for the product, the delivery and refunds."],
+        ["Do I need a .ae domain?", "TDRA says a website used for an ecommerce activity must be on a .ae domain. You can keep a .com as well."],
+        ["Do I need to charge VAT from the first sale?", "Only once you are registered. Registration is required when taxable sales and imports pass AED 375,000 in 12 months, or are expected to in the next 30 days."]
+      ]
+    }
+  ]
+}

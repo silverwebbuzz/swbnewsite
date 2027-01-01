@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027-01-01: UAE blog posts and "Blog" in the menus
+
+- Five UAE posts added as drafts, each with a main photo, two photos in the text and common questions: free zone or mainland, company setup cost, business bank account, corporate tax for small companies, starting an ecommerce business. Two new blog categories: UAE Business Setup (`/uae-business-setup/`) and UAE Tax and Banking (`/uae-tax-and-banking/`).
+- The text is in `backend/database/seeders/data/blog`. `php artisan cms:blog-posts` adds missing posts as drafts and never changes existing ones; `--publish` also publishes those still in draft. The posts link to each other, so publish them together.
+- Fees and rules were checked on official pages. The free zone prices in the cost post are dated 1 January 2027 and need a fresh check when the post is updated.
+- Header: "Blog" added under Company, and "Insights and articles" under Resources is now "Blog". Footer: "Insights" is now "Blog". A migration makes this change on the live site.
+
 ## 2027-01-01: Fixes from the first go-live attempt
 
 - Unknown URLs answered 500 instead of 404 behind Apache with HTTPS. The site process now starts with the host name `localhost` (still only on 127.0.0.1).
