@@ -43,9 +43,10 @@ echo "PHP-FPM pool: ${pool:-not found}; $(grep -hE '^\s*pm\.max_children' "${poo
 echo "==> Files"
 APACHE_GROUP="$(ps -o group= -C httpd 2>/dev/null | grep -v root | sort | uniq -c | sort -rn | awk 'NR==1{print $2}' || true)"
 APACHE_GROUP="${APACHE_GROUP:-nobody}"
+# Before chown: a folder made by root afterwards would stay root's, and the site could not write photos.
+mkdir -p backend/storage/app/public/media
 chown -R "$SWB_USER:$SWB_USER" "$SWB_ROOT"
 # Apache (group $APACHE_GROUP) serves backend/public and the media library; nothing else.
-mkdir -p backend/storage/app/public/media
 chgrp "$APACHE_GROUP" "$SWB_ROOT" backend backend/storage backend/storage/app backend/storage/app/public
 chmod 750 "$SWB_ROOT" backend backend/storage backend/storage/app backend/storage/app/public
 chgrp -R "$APACHE_GROUP" backend/public backend/storage/app/public/media

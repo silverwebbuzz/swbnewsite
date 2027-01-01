@@ -6,6 +6,7 @@
 - Image sizes are now made with GD instead of imagick. Webuzo's PHP 8.5 cannot load imagick: its own font library clashes with the system's. Images over 50 megapixels are kept but not resized.
 - `server-setup.sh` installs PM2 next to the site's Node 24 and repairs a start-up service that pointed to root's private copy.
 - The database creation migration makes the cache table first. It failed on an empty database with `CACHE_STORE=database`, the live server's setting.
+- `server-setup.sh` creates the media folder before setting ownership. It was left owned by root, so photos could not be copied in.
 
 ## 2027-01-01: Only what the live site needs in git
 
